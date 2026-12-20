@@ -1,5 +1,19 @@
 [
   {
+    "time": "2026-12-20T21:44:59.450Z",
+    "api": "datagokr-license",
+    "probe": "doc",
+    "kind": "page",
+    "detail": {
+      "from": [
+        "2026-12-09"
+      ],
+      "to": [
+        "2026-12-14"
+      ]
+    }
+  },
+  {
     "time": "2026-12-11T07:17:08.425Z",
     "api": "datagokr-nts-status",
     "probe": "data",
