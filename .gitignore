@@ -1,0 +1,23 @@
+# 생성물. GitHub Actions가 매번 새로 만들어 Pages에 올린다.
+site/
+
+# 키와 개인 설정은 올리지 않는다.
+.env
+.env.*
+*.local
+*.pem
+*.key
+
+# 도구가 만드는 것
+node_modules/
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
+CLAUDE.md
+
+# 작업 기록과 내부 현황 문서는 공개 저장소에 올리지 않는다
+작업자(AI)_문서/
+사용자_문서/

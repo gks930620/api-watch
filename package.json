@@ -1,0 +1,18 @@
+{
+  "name": "api-watch",
+  "version": "0.2.0",
+  "private": true,
+  "description": "한국에서 많이 쓰는 공개 API의 응답 상태와 구조 변경을 주기적으로 확인해 기록하는 도구",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check": "node src/check.js",
+    "build": "node src/build.js",
+    "watch": "node src/check.js && node src/build.js",
+    "test": "node --test",
+    "test:leak": "node --test test/leak.test.js"
+  },
+  "license": "MIT"
+}

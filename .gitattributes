@@ -1,0 +1,2 @@
+# 줄바꿈을 LF로 통일한다. Windows에서 올린 파일과 GitHub Actions가 쓰는 data/ 가 서로 다른 줄바꿈으로 바뀌지 않게 한다.
+* text=auto eol=lf

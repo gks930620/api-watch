@@ -1,0 +1,43 @@
+[
+  {
+    "time": "2026-12-11T07:17:08.425Z",
+    "api": "datagokr-nts-status",
+    "probe": "data",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2026-12-10T19:05:20.226Z",
+    "api": "datagokr-nts-status",
+    "probe": "data",
+    "kind": "down",
+    "detail": {
+      "error": "timeout"
+    }
+  },
+  {
+    "time": "2026-12-10T18:58:36.499Z",
+    "api": "datagokr-license",
+    "probe": "doc",
+    "kind": "page",
+    "detail": {
+      "from": [
+        "2026-08-25"
+      ],
+      "to": [
+        "2026-12-09"
+      ]
+    }
+  },
+  {
+    "time": "2026-12-07T20:31:32.746Z",
+    "api": "aladin",
+    "probe": "search",
+    "kind": "alarm",
+    "detail": {
+      "text": "rCode\":999, \"errorMessage\":\"www.aladin.co.kr 도메인을 통한 OpenAPI서비스는 종료되었습니다.\" }"
+    }
+  }
+]

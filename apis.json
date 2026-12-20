@@ -1,0 +1,372 @@
+[
+  {
+    "id": "neis",
+    "name": "나이스 교육정보 개방 포털",
+    "provider": "교육부",
+    "category": "공공",
+    "docs": "https://open.neis.go.kr/",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "school", "kind": "api", "depth": "full", "url": "https://open.neis.go.kr/hub/schoolInfo?Type=json&pIndex=1&pSize=1" }
+    ]
+  },
+  {
+    "id": "assembly",
+    "name": "열린국회정보",
+    "provider": "국회사무처",
+    "category": "공공",
+    "docs": "https://open.assembly.go.kr/portal/openapi/openApiDevPage.do",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "bills", "kind": "api", "depth": "full", "url": "https://open.assembly.go.kr/portal/openapi/nzmimeepazxkubdpn?Type=json&pIndex=1&pSize=1&AGE=22" }
+    ]
+  },
+  {
+    "id": "foodsafety",
+    "name": "식품안전나라",
+    "provider": "식품의약품안전처",
+    "category": "공공",
+    "docs": "https://www.foodsafetykorea.go.kr/api/main.do",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "recall", "kind": "api", "depth": "full", "url": "http://openapi.foodsafetykorea.go.kr/api/sample/I0490/json/1/1" }
+    ]
+  },
+  {
+    "id": "seoul-opendata",
+    "name": "서울 열린데이터광장",
+    "provider": "서울특별시",
+    "category": "공공",
+    "docs": "https://data.seoul.go.kr/",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "bike", "kind": "api", "depth": "full", "url": "http://openapi.seoul.go.kr:8088/sample/json/bikeList/1/1/" }
+    ]
+  },
+  {
+    "id": "datagokr-animal",
+    "portalId": 15098931,
+    "name": "구조동물 조회 (유기동물 공고)",
+    "provider": "농림축산식품부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15098931/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "data", "kind": "api", "depth": "full", "requireKey": true, "url": "https://apis.data.go.kr/1543061/abandonmentPublicService_v2/abandonmentPublic_v2?serviceKey=${DATA_GO_KR_KEY}&pageNo=1&numOfRows=1&_type=json", "expect": "\"resultCode\"\\s*:\\s*\"?0+\"?[,}]" },
+      { "id": "doc", "kind": "page", "url": "https://www.data.go.kr/data/15098931/openapi.do", "pattern": "\"dateModified\":\"([0-9-]+)\"" }
+    ]
+  },
+  {
+    "id": "datagokr-holiday",
+    "portalId": 15012690,
+    "name": "특일 정보 (공휴일)",
+    "provider": "한국천문연구원",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15012690/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "data", "kind": "api", "depth": "full", "requireKey": true, "url": "https://apis.data.go.kr/B090041/openapi/service/SpcdeInfoService/getRestDeInfo?serviceKey=${DATA_GO_KR_KEY}&solYear=${YEAR}&numOfRows=5&_type=json", "expect": "\"resultCode\"\\s*:\\s*\"?0+\"?[,}]" },
+      { "id": "doc", "kind": "page", "url": "https://www.data.go.kr/data/15012690/openapi.do", "pattern": "\"dateModified\":\"([0-9-]+)\"" }
+    ]
+  },
+  {
+    "id": "datagokr-weather-short",
+    "portalId": 15084084,
+    "name": "단기예보 조회",
+    "provider": "기상청",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15084084/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "data", "kind": "api", "depth": "full", "requireKey": true, "url": "https://apis.data.go.kr/1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=${DATA_GO_KR_KEY}&pageNo=1&numOfRows=5&dataType=JSON&base_date=${YESTERDAY}&base_time=2300&nx=60&ny=127", "expect": "\"resultCode\"\\s*:\\s*\"?0+\"?[,}]" },
+      { "id": "doc", "kind": "page", "url": "https://www.data.go.kr/data/15084084/openapi.do", "pattern": "\"dateModified\":\"([0-9-]+)\"" }
+    ]
+  },
+  {
+    "id": "datagokr-nts-status",
+    "portalId": 15081808,
+    "name": "사업자등록 상태조회",
+    "provider": "국세청",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15081808/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "data", "kind": "api", "depth": "full", "requireKey": true, "url": "https://api.odcloud.kr/api/nts-businessman/v1/status?serviceKey=${DATA_GO_KR_KEY}", "expect": "\"status_code\"\\s*:\\s*\"OK\"", "method": "POST", "body":{"b_no":["0000000000"]} },
+      { "id": "doc", "kind": "page", "url": "https://www.data.go.kr/data/15081808/openapi.do", "pattern": "\"dateModified\":\"([0-9-]+)\"" }
+    ]
+  },
+  {
+    "id": "datagokr-onbid",
+    "portalId": 15157207,
+    "name": "온비드 부동산 물건목록 (공매 물건)",
+    "provider": "한국자산관리공사",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15157207/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "data", "kind": "api", "depth": "full", "requireKey": true, "url": "https://apis.data.go.kr/B010003/OnbidRlstListSrvc2/getRlstCltrList2?serviceKey=${DATA_GO_KR_KEY}&pageNo=1&numOfRows=1&resultType=json&prptDivCd=0007&pvctTrgtYn=N", "expect": "\"resultCode\"\\s*:\\s*\"?0+\"?[,}]" },
+      { "id": "doc", "kind": "page", "url": "https://www.data.go.kr/data/15157207/openapi.do", "pattern": "\"dateModified\":\"([0-9-]+)\"" }
+    ]
+  },
+  {
+    "id": "datagokr-tide",
+    "portalId": 15156018,
+    "name": "조석예보 (고·저조)",
+    "provider": "국립해양조사원",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15156018/openapi.do",
+    "lifecycle": "moved",
+    "changedAt": "2026-03-31",
+    "note": "(구)바다누리 해양정보 서비스 OPEN API는 2026-03-31까지 제공되고 종료됐다(키 발급은 2025-12-31 종료). 신규 바다누리와 공공데이터포털의 API를 써야 한다.",
+    "source": "http://www.khoa.go.kr/oceangrid/khoa/board/noticeView.do?board_post_seq=191",
+    "probes": [
+      { "id": "doc", "kind": "page", "url": "https://www.data.go.kr/data/15156018/openapi.do", "pattern": "\"dateModified\":\"([0-9-]+)\"" }
+    ]
+  },
+  {
+    "id": "datagokr-license",
+    "portalId": 15154916,
+    "name": "지방행정 인허가 (일반음식점)",
+    "provider": "행정안전부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15154916/openapi.do",
+    "lifecycle": "moved",
+    "changedAt": "2026-01-29",
+    "note": "localdata.go.kr와 공공데이터포털에 나뉘어 있던 지방행정 인허가 데이터가 2026년 1월 공공데이터포털로 통합됐다(209종 모두 API 제공).",
+    "source": "https://m.korea.kr/multi/visualNewsView.do?newsId=148958753",
+    "probes": [
+      { "id": "doc", "kind": "page", "url": "https://www.data.go.kr/data/15154916/openapi.do", "pattern": "\"dateModified\":\"([0-9-]+)\"" }
+    ]
+  },
+  {
+    "id": "datagokr-subscription",
+    "portalId": 15098547,
+    "name": "청약홈 분양정보",
+    "provider": "한국부동산원",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15098547/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "doc", "kind": "page", "url": "https://www.data.go.kr/data/15098547/openapi.do", "pattern": "\"dateModified\":\"([0-9-]+)\"" }
+    ]
+  },
+  {
+    "id": "datagokr-g2b",
+    "portalId": 15129394,
+    "name": "나라장터 입찰공고정보",
+    "provider": "조달청",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15129394/openapi.do",
+    "lifecycle": "active",
+    "changedAt": "2026-11-10",
+    "note": "2026-11-10부터 조회 기간이 1개월에서 7일로 줄었다.",
+    "source": "https://www.data.go.kr/data/15129394/openapi.do",
+    "probes": [
+      { "id": "doc", "kind": "page", "url": "https://www.data.go.kr/data/15129394/openapi.do", "pattern": "\"dateModified\":\"([0-9-]+)\"" }
+    ]
+  },
+  {
+    "id": "koreaexim",
+    "name": "한국수출입은행 환율",
+    "provider": "한국수출입은행",
+    "category": "금융",
+    "docs": "https://www.koreaexim.go.kr/ir/HPHKIR020M01?apino=2&viewtype=C",
+    "lifecycle": "active",
+    "changedAt": "2026-04-30",
+    "note": "API 도메인이 www.koreaexim.go.kr에서 oapi.koreaexim.go.kr로 바뀌었다. 기존 도메인은 2026-04-30 종료 예정으로 공지됐다.",
+    "source": "https://www.data.go.kr/data/3068846/openapi.do",
+    "probes": [
+      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://oapi.koreaexim.go.kr/site/program/financial/exchangeJSON?authkey=${KOREAEXIM_KEY}&data=AP01" }
+    ]
+  },
+  {
+    "id": "dart",
+    "name": "DART 오픈API",
+    "provider": "금융감독원",
+    "category": "금융",
+    "docs": "https://opendart.fss.or.kr/",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://opendart.fss.or.kr/api/list.json?crtfc_key=${DART_KEY}" }
+    ]
+  },
+  {
+    "id": "upbit",
+    "name": "업비트",
+    "provider": "두나무",
+    "category": "금융",
+    "docs": "https://docs.upbit.com/",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "ticker", "kind": "api", "depth": "full", "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC" }
+    ]
+  },
+  {
+    "id": "sec-edgar",
+    "name": "SEC EDGAR",
+    "provider": "미국 증권거래위원회",
+    "category": "금융",
+    "docs": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "submissions", "kind": "api", "depth": "full", "url": "https://data.sec.gov/submissions/CIK0000320193.json" }
+    ]
+  },
+  {
+    "id": "tosspayments",
+    "name": "토스페이먼츠",
+    "provider": "토스페이먼츠",
+    "category": "금융",
+    "docs": "https://docs.tosspayments.com/reference",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://api.tosspayments.com/v1/payments/x" }
+    ]
+  },
+  {
+    "id": "naver-search",
+    "name": "네이버 검색 API (블로그)",
+    "provider": "네이버",
+    "category": "검색",
+    "docs": "https://developers.naver.com/docs/serviceapi/search/blog/blog.md",
+    "lifecycle": "active",
+    "changedAt": "2026-07-31",
+    "note": "개발자센터 신규 신청은 2026-07-30에 끝났고, 기존 이용자는 2027-06-30까지 쓸 수 있다. 이후에는 NAVER API HUB로 옮겨야 한다.",
+    "source": "https://developers.naver.com/products/terms/",
+    "probes": [
+      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://openapi.naver.com/v1/search/blog.json?query=test", "headers":{"X-Naver-Client-Id": "${NAVER_CLIENT_ID}", "X-Naver-Client-Secret": "${NAVER_CLIENT_SECRET}"} }
+    ]
+  },
+  {
+    "id": "naver-shopping",
+    "name": "네이버 쇼핑 검색 API",
+    "provider": "네이버",
+    "category": "검색",
+    "docs": "https://developers.naver.com/docs/serviceapi/search/shopping/shopping.md",
+    "lifecycle": "ended",
+    "endedAt": "2026-07-31",
+    "note": "약관 부칙에 따라 Search API 중 쇼핑·책·학술정보가 2026-07-31 24:00에 종료됐다. 키 없이 호출하면 인증 오류만 돌아와 종료 여부를 구분할 수 없다.",
+    "source": "https://developers.naver.com/products/terms/",
+    "probes": [
+      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://openapi.naver.com/v1/search/shop.json?query=test", "headers":{"X-Naver-Client-Id": "${NAVER_CLIENT_ID}", "X-Naver-Client-Secret": "${NAVER_CLIENT_SECRET}"} }
+    ]
+  },
+  {
+    "id": "naver-book",
+    "name": "네이버 책 검색 API",
+    "provider": "네이버",
+    "category": "검색",
+    "docs": "https://developers.naver.com/docs/serviceapi/search/book/book.md",
+    "lifecycle": "ended",
+    "endedAt": "2026-07-31",
+    "note": "약관 부칙에 따라 Search API 중 쇼핑·책·학술정보가 2026-07-31 24:00에 종료됐다.",
+    "source": "https://developers.naver.com/products/terms/",
+    "probes": [
+      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://openapi.naver.com/v1/search/book.json?query=test", "headers":{"X-Naver-Client-Id": "${NAVER_CLIENT_ID}", "X-Naver-Client-Secret": "${NAVER_CLIENT_SECRET}"} }
+    ]
+  },
+  {
+    "id": "kakao-local",
+    "name": "카카오 로컬",
+    "provider": "카카오",
+    "category": "지도",
+    "docs": "https://developers.kakao.com/docs/latest/ko/local/dev-guide",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://dapi.kakao.com/v2/local/search/keyword.json?query=test", "headers":{"Authorization": "KakaoAK ${KAKAO_REST_KEY}"} }
+    ]
+  },
+  {
+    "id": "odsay",
+    "name": "ODsay 대중교통",
+    "provider": "ODsay",
+    "category": "지도",
+    "docs": "https://lab.odsay.com/guide/releaseReference",
+    "lifecycle": "active",
+    "note": "무료 플랜은 하루 30건이다. 약관이 결과 데이터의 저장과 가공을 금지한다.",
+    "source": "https://lab.odsay.com/doc/totalPolicy",
+    "probes": [
+      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://api.odsay.com/v1/api/searchStation?stationName=seoul&apiKey=${ODSAY_KEY}" }
+    ]
+  },
+  {
+    "id": "aladin",
+    "name": "알라딘 Open API",
+    "provider": "알라딘",
+    "category": "도서",
+    "docs": "https://blog.aladin.co.kr/openapi",
+    "lifecycle": "ended",
+    "endedAt": "2026-10-30",
+    "note": "신규 키 발급은 2026-09-04에, 기존 이용자 서비스는 2026-10-30에 끝났다.",
+    "source": "https://blog.aladin.co.kr/openapi/17486624",
+    "probes": [
+      { "id": "search", "kind": "api", "depth": "gateway", "url": "http://www.aladin.co.kr/ttb/api/ItemSearch.aspx?ttbkey=${ALADIN_TTB_KEY}&Query=test&output=js" }
+    ]
+  },
+  {
+    "id": "tmdb",
+    "name": "TMDB",
+    "provider": "The Movie Database",
+    "category": "영상",
+    "docs": "https://developer.themoviedb.org/docs",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://api.themoviedb.org/3/movie/550?api_key=${TMDB_KEY}" }
+    ]
+  },
+  {
+    "id": "kobis",
+    "name": "KOBIS 영화진흥위원회",
+    "provider": "영화진흥위원회",
+    "category": "영상",
+    "docs": "https://www.kobis.or.kr/kobisopenapi/homepg/main/main.do",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "http://www.kobis.or.kr/kobisopenapi/webservice/rest/boxoffice/searchDailyBoxOfficeList.json?key=${KOBIS_KEY}&targetDt=20261201" }
+    ]
+  },
+  {
+    "id": "chzzk",
+    "name": "치지직 Open API",
+    "provider": "네이버",
+    "category": "영상",
+    "docs": "https://chzzk.gitbook.io/chzzk",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://openapi.chzzk.naver.com/open/v1/lives?size=1" }
+    ]
+  },
+  {
+    "id": "riot",
+    "name": "Riot Games API",
+    "provider": "Riot Games",
+    "category": "게임",
+    "docs": "https://developer.riotgames.com/",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://kr.api.riotgames.com/lol/status/v4/platform-data" }
+    ]
+  },
+  {
+    "id": "nexon",
+    "name": "넥슨 Open API",
+    "provider": "넥슨",
+    "category": "게임",
+    "docs": "https://openapi.nexon.com/",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://open.api.nexon.com/maplestory/v1/id?character_name=x" }
+    ]
+  },
+  {
+    "id": "github",
+    "name": "GitHub API",
+    "provider": "GitHub",
+    "category": "개발",
+    "docs": "https://docs.github.com/rest",
+    "lifecycle": "active",
+    "probes": [
+      { "id": "rate-limit", "kind": "api", "depth": "full", "url": "https://api.github.com/rate_limit" }
+    ]
+  }
+]

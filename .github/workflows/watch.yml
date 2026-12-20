@@ -1,0 +1,115 @@
+# 6시간마다 API를 점검하고, 점검 기록(data/)을 저장소에 커밋한 뒤 상태 페이지를 GitHub Pages에 올린다.
+#
+# 준비 (README의 "GitHub에 올리는 방법" 참고)
+#   1. Settings > Pages > Source 를 "GitHub Actions" 로 바꾼다.
+#   2. Settings > Secrets and variables > Actions 에 DATA_GO_KR_KEY 를 등록한다.
+#
+# 점검 기록을 아티팩트가 아니라 커밋으로 남기는 이유
+#   - 다음 점검이 이전 상태(data/state.json)와 비교해야 변경을 감지할 수 있다.
+#   - 아티팩트는 최대 90일 뒤 지워지고 다른 실행에서 꺼내 쓰기 번거롭다. 커밋은 그대로 변경 이력이 된다.
+#   - 기록에는 상태 코드·응답 시간·필드 이름만 들어가고, 커밋 전에 키 유출 검사를 통과해야 한다.
+name: watch
+
+on:
+  schedule:
+    # 매일 02:23, 08:23, 14:23, 20:23 (UTC) = 한국 시간 11:23, 17:23, 23:23, 05:23.
+    # 정각은 GitHub 쪽이 붐벼 늦게 시작되는 일이 많다. 한국 시간 새벽 3~4시대는 피한다
+    # (국세청 사업자등록 상태조회가 그 시간에 503을 주는 것을 두 번 봤다).
+    - cron: '23 2-23/6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    # 코드·등록부·글이 바뀌면 바로 다시 만든다. data/ 커밋은 여기 걸리지 않는다.
+    paths:
+      - 'src/**'
+      - 'content/**'
+      - 'apis.json'
+      - 'package.json'
+      - '.github/workflows/**'
+
+# 한 번에 하나만 돈다. 점검 기록 커밋이 서로 부딪히지 않게 한다.
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write # 점검 기록 커밋
+      pages: read # 공개 주소 읽기
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: 테스트
+        run: npm test
+      - id: pages
+        name: 공개 주소 확인
+        uses: actions/configure-pages@v6
+        # 주소를 못 읽어도 점검은 계속한다. 그때는 아래 기본 주소를 쓴다.
+        continue-on-error: true
+      - name: 점검
+        run: npm run check
+        env:
+          # 공공데이터포털 키. 없으면 해당 API는 "키 없음"으로 표시하고 호출하지 않는다.
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          # 아래는 선택. 등록하면 해당 API는 실제 데이터까지 확인하고, 없으면 접속만 확인한다.
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+          KAKAO_REST_KEY: ${{ secrets.KAKAO_REST_KEY }}
+          DART_KEY: ${{ secrets.DART_KEY }}
+          KOREAEXIM_KEY: ${{ secrets.KOREAEXIM_KEY }}
+          TMDB_KEY: ${{ secrets.TMDB_KEY }}
+          KOBIS_KEY: ${{ secrets.KOBIS_KEY }}
+          ODSAY_KEY: ${{ secrets.ODSAY_KEY }}
+      - name: 사이트 생성
+        run: npm run build
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
+      - name: 키 유출 검사 (실패하면 커밋도 배포도 하지 않는다)
+        run: node --test test/leak.test.js
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+          KAKAO_REST_KEY: ${{ secrets.KAKAO_REST_KEY }}
+          DART_KEY: ${{ secrets.DART_KEY }}
+          KOREAEXIM_KEY: ${{ secrets.KOREAEXIM_KEY }}
+          TMDB_KEY: ${{ secrets.TMDB_KEY }}
+          KOBIS_KEY: ${{ secrets.KOBIS_KEY }}
+          ODSAY_KEY: ${{ secrets.ODSAY_KEY }}
+      - name: 점검 기록 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "바뀐 기록이 없습니다."
+          else
+            git commit -m "점검 기록 갱신"
+            git pull --rebase
+            git push
+          fi
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5
