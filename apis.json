@@ -7,7 +7,12 @@
     "docs": "https://open.neis.go.kr/",
     "lifecycle": "active",
     "probes": [
-      { "id": "school", "kind": "api", "depth": "full", "url": "https://open.neis.go.kr/hub/schoolInfo?Type=json&pIndex=1&pSize=1" }
+      {
+        "id": "school",
+        "kind": "api",
+        "depth": "full",
+        "url": "https://open.neis.go.kr/hub/schoolInfo?Type=json&pIndex=1&pSize=1"
+      }
     ]
   },
   {
@@ -18,7 +23,12 @@
     "docs": "https://open.assembly.go.kr/portal/openapi/openApiDevPage.do",
     "lifecycle": "active",
     "probes": [
-      { "id": "bills", "kind": "api", "depth": "full", "url": "https://open.assembly.go.kr/portal/openapi/nzmimeepazxkubdpn?Type=json&pIndex=1&pSize=1&AGE=22" }
+      {
+        "id": "bills",
+        "kind": "api",
+        "depth": "full",
+        "url": "https://open.assembly.go.kr/portal/openapi/nzmimeepazxkubdpn?Type=json&pIndex=1&pSize=1&AGE=22"
+      }
     ]
   },
   {
@@ -29,7 +39,12 @@
     "docs": "https://www.foodsafetykorea.go.kr/api/main.do",
     "lifecycle": "active",
     "probes": [
-      { "id": "recall", "kind": "api", "depth": "full", "url": "http://openapi.foodsafetykorea.go.kr/api/sample/I0490/json/1/1" }
+      {
+        "id": "recall",
+        "kind": "api",
+        "depth": "full",
+        "url": "http://openapi.foodsafetykorea.go.kr/api/sample/I0490/json/1/1"
+      }
     ]
   },
   {
@@ -40,7 +55,12 @@
     "docs": "https://data.seoul.go.kr/",
     "lifecycle": "active",
     "probes": [
-      { "id": "bike", "kind": "api", "depth": "full", "url": "http://openapi.seoul.go.kr:8088/sample/json/bikeList/1/1/" }
+      {
+        "id": "bike",
+        "kind": "api",
+        "depth": "full",
+        "url": "http://openapi.seoul.go.kr:8088/sample/json/bikeList/1/1/"
+      }
     ]
   },
   {
@@ -52,8 +72,20 @@
     "docs": "https://www.data.go.kr/data/15098931/openapi.do",
     "lifecycle": "active",
     "probes": [
-      { "id": "data", "kind": "api", "depth": "full", "requireKey": true, "url": "https://apis.data.go.kr/1543061/abandonmentPublicService_v2/abandonmentPublic_v2?serviceKey=${DATA_GO_KR_KEY}&pageNo=1&numOfRows=1&_type=json", "expect": "\"resultCode\"\\s*:\\s*\"?0+\"?[,}]" },
-      { "id": "doc", "kind": "page", "url": "https://www.data.go.kr/data/15098931/openapi.do", "pattern": "\"dateModified\":\"([0-9-]+)\"" }
+      {
+        "id": "data",
+        "kind": "api",
+        "depth": "full",
+        "requireKey": true,
+        "url": "https://apis.data.go.kr/1543061/abandonmentPublicService_v2/abandonmentPublic_v2?serviceKey=${DATA_GO_KR_KEY}&pageNo=1&numOfRows=1&_type=json",
+        "expect": "\"resultCode\"\\s*:\\s*\"?0+\"?[,}]"
+      },
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15098931/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
     ]
   },
   {
@@ -65,8 +97,20 @@
     "docs": "https://www.data.go.kr/data/15012690/openapi.do",
     "lifecycle": "active",
     "probes": [
-      { "id": "data", "kind": "api", "depth": "full", "requireKey": true, "url": "https://apis.data.go.kr/B090041/openapi/service/SpcdeInfoService/getRestDeInfo?serviceKey=${DATA_GO_KR_KEY}&solYear=${YEAR}&numOfRows=5&_type=json", "expect": "\"resultCode\"\\s*:\\s*\"?0+\"?[,}]" },
-      { "id": "doc", "kind": "page", "url": "https://www.data.go.kr/data/15012690/openapi.do", "pattern": "\"dateModified\":\"([0-9-]+)\"" }
+      {
+        "id": "data",
+        "kind": "api",
+        "depth": "full",
+        "requireKey": true,
+        "url": "https://apis.data.go.kr/B090041/openapi/service/SpcdeInfoService/getRestDeInfo?serviceKey=${DATA_GO_KR_KEY}&solYear=${YEAR}&numOfRows=5&_type=json",
+        "expect": "\"resultCode\"\\s*:\\s*\"?0+\"?[,}]"
+      },
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15012690/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
     ]
   },
   {
@@ -78,8 +122,20 @@
     "docs": "https://www.data.go.kr/data/15084084/openapi.do",
     "lifecycle": "active",
     "probes": [
-      { "id": "data", "kind": "api", "depth": "full", "requireKey": true, "url": "https://apis.data.go.kr/1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=${DATA_GO_KR_KEY}&pageNo=1&numOfRows=5&dataType=JSON&base_date=${YESTERDAY}&base_time=2300&nx=60&ny=127", "expect": "\"resultCode\"\\s*:\\s*\"?0+\"?[,}]" },
-      { "id": "doc", "kind": "page", "url": "https://www.data.go.kr/data/15084084/openapi.do", "pattern": "\"dateModified\":\"([0-9-]+)\"" }
+      {
+        "id": "data",
+        "kind": "api",
+        "depth": "full",
+        "requireKey": true,
+        "url": "https://apis.data.go.kr/1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=${DATA_GO_KR_KEY}&pageNo=1&numOfRows=5&dataType=JSON&base_date=${YESTERDAY}&base_time=2300&nx=60&ny=127",
+        "expect": "\"resultCode\"\\s*:\\s*\"?0+\"?[,}]"
+      },
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15084084/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
     ]
   },
   {
@@ -91,8 +147,26 @@
     "docs": "https://www.data.go.kr/data/15081808/openapi.do",
     "lifecycle": "active",
     "probes": [
-      { "id": "data", "kind": "api", "depth": "full", "requireKey": true, "url": "https://api.odcloud.kr/api/nts-businessman/v1/status?serviceKey=${DATA_GO_KR_KEY}", "expect": "\"status_code\"\\s*:\\s*\"OK\"", "method": "POST", "body":{"b_no":["0000000000"]} },
-      { "id": "doc", "kind": "page", "url": "https://www.data.go.kr/data/15081808/openapi.do", "pattern": "\"dateModified\":\"([0-9-]+)\"" }
+      {
+        "id": "data",
+        "kind": "api",
+        "depth": "full",
+        "requireKey": true,
+        "url": "https://api.odcloud.kr/api/nts-businessman/v1/status?serviceKey=${DATA_GO_KR_KEY}",
+        "expect": "\"status_code\"\\s*:\\s*\"OK\"",
+        "method": "POST",
+        "body": {
+          "b_no": [
+            "0000000000"
+          ]
+        }
+      },
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15081808/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
     ]
   },
   {
@@ -104,8 +178,20 @@
     "docs": "https://www.data.go.kr/data/15157207/openapi.do",
     "lifecycle": "active",
     "probes": [
-      { "id": "data", "kind": "api", "depth": "full", "requireKey": true, "url": "https://apis.data.go.kr/B010003/OnbidRlstListSrvc2/getRlstCltrList2?serviceKey=${DATA_GO_KR_KEY}&pageNo=1&numOfRows=1&resultType=json&prptDivCd=0007&pvctTrgtYn=N", "expect": "\"resultCode\"\\s*:\\s*\"?0+\"?[,}]" },
-      { "id": "doc", "kind": "page", "url": "https://www.data.go.kr/data/15157207/openapi.do", "pattern": "\"dateModified\":\"([0-9-]+)\"" }
+      {
+        "id": "data",
+        "kind": "api",
+        "depth": "full",
+        "requireKey": true,
+        "url": "https://apis.data.go.kr/B010003/OnbidRlstListSrvc2/getRlstCltrList2?serviceKey=${DATA_GO_KR_KEY}&pageNo=1&numOfRows=1&resultType=json&prptDivCd=0007&pvctTrgtYn=N",
+        "expect": "\"resultCode\"\\s*:\\s*\"?0+\"?[,}]"
+      },
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15157207/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
     ]
   },
   {
@@ -120,7 +206,12 @@
     "note": "(구)바다누리 해양정보 서비스 OPEN API는 2026-03-31까지 제공되고 종료됐다(키 발급은 2025-12-31 종료). 신규 바다누리와 공공데이터포털의 API를 써야 한다.",
     "source": "http://www.khoa.go.kr/oceangrid/khoa/board/noticeView.do?board_post_seq=191",
     "probes": [
-      { "id": "doc", "kind": "page", "url": "https://www.data.go.kr/data/15156018/openapi.do", "pattern": "\"dateModified\":\"([0-9-]+)\"" }
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15156018/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
     ]
   },
   {
@@ -135,7 +226,12 @@
     "note": "localdata.go.kr와 공공데이터포털에 나뉘어 있던 지방행정 인허가 데이터가 2026년 1월 공공데이터포털로 통합됐다(209종 모두 API 제공).",
     "source": "https://m.korea.kr/multi/visualNewsView.do?newsId=148958753",
     "probes": [
-      { "id": "doc", "kind": "page", "url": "https://www.data.go.kr/data/15154916/openapi.do", "pattern": "\"dateModified\":\"([0-9-]+)\"" }
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15154916/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
     ]
   },
   {
@@ -147,7 +243,12 @@
     "docs": "https://www.data.go.kr/data/15098547/openapi.do",
     "lifecycle": "active",
     "probes": [
-      { "id": "doc", "kind": "page", "url": "https://www.data.go.kr/data/15098547/openapi.do", "pattern": "\"dateModified\":\"([0-9-]+)\"" }
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15098547/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
     ]
   },
   {
@@ -162,7 +263,12 @@
     "note": "2026-11-10부터 조회 기간이 1개월에서 7일로 줄었다.",
     "source": "https://www.data.go.kr/data/15129394/openapi.do",
     "probes": [
-      { "id": "doc", "kind": "page", "url": "https://www.data.go.kr/data/15129394/openapi.do", "pattern": "\"dateModified\":\"([0-9-]+)\"" }
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15129394/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
     ]
   },
   {
@@ -176,7 +282,12 @@
     "note": "API 도메인이 www.koreaexim.go.kr에서 oapi.koreaexim.go.kr로 바뀌었다. 기존 도메인은 2026-04-30 종료 예정으로 공지됐다.",
     "source": "https://www.data.go.kr/data/3068846/openapi.do",
     "probes": [
-      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://oapi.koreaexim.go.kr/site/program/financial/exchangeJSON?authkey=${KOREAEXIM_KEY}&data=AP01" }
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://oapi.koreaexim.go.kr/site/program/financial/exchangeJSON?authkey=${KOREAEXIM_KEY}&data=AP01"
+      }
     ]
   },
   {
@@ -187,7 +298,12 @@
     "docs": "https://opendart.fss.or.kr/",
     "lifecycle": "active",
     "probes": [
-      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://opendart.fss.or.kr/api/list.json?crtfc_key=${DART_KEY}" }
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://opendart.fss.or.kr/api/list.json?crtfc_key=${DART_KEY}"
+      }
     ]
   },
   {
@@ -198,7 +314,12 @@
     "docs": "https://docs.upbit.com/",
     "lifecycle": "active",
     "probes": [
-      { "id": "ticker", "kind": "api", "depth": "full", "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC" }
+      {
+        "id": "ticker",
+        "kind": "api",
+        "depth": "full",
+        "url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC"
+      }
     ]
   },
   {
@@ -209,7 +330,12 @@
     "docs": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
     "lifecycle": "active",
     "probes": [
-      { "id": "submissions", "kind": "api", "depth": "full", "url": "https://data.sec.gov/submissions/CIK0000320193.json" }
+      {
+        "id": "submissions",
+        "kind": "api",
+        "depth": "full",
+        "url": "https://data.sec.gov/submissions/CIK0000320193.json"
+      }
     ]
   },
   {
@@ -220,7 +346,12 @@
     "docs": "https://docs.tosspayments.com/reference",
     "lifecycle": "active",
     "probes": [
-      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://api.tosspayments.com/v1/payments/x" }
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://api.tosspayments.com/v1/payments/x"
+      }
     ]
   },
   {
@@ -234,7 +365,16 @@
     "note": "개발자센터 신규 신청은 2026-07-30에 끝났고, 기존 이용자는 2027-06-30까지 쓸 수 있다. 이후에는 NAVER API HUB로 옮겨야 한다.",
     "source": "https://developers.naver.com/products/terms/",
     "probes": [
-      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://openapi.naver.com/v1/search/blog.json?query=test", "headers":{"X-Naver-Client-Id": "${NAVER_CLIENT_ID}", "X-Naver-Client-Secret": "${NAVER_CLIENT_SECRET}"} }
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://openapi.naver.com/v1/search/blog.json?query=test",
+        "headers": {
+          "X-Naver-Client-Id": "${NAVER_CLIENT_ID}",
+          "X-Naver-Client-Secret": "${NAVER_CLIENT_SECRET}"
+        }
+      }
     ]
   },
   {
@@ -248,7 +388,16 @@
     "note": "약관 부칙에 따라 Search API 중 쇼핑·책·학술정보가 2026-07-31 24:00에 종료됐다. 키 없이 호출하면 인증 오류만 돌아와 종료 여부를 구분할 수 없다.",
     "source": "https://developers.naver.com/products/terms/",
     "probes": [
-      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://openapi.naver.com/v1/search/shop.json?query=test", "headers":{"X-Naver-Client-Id": "${NAVER_CLIENT_ID}", "X-Naver-Client-Secret": "${NAVER_CLIENT_SECRET}"} }
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://openapi.naver.com/v1/search/shop.json?query=test",
+        "headers": {
+          "X-Naver-Client-Id": "${NAVER_CLIENT_ID}",
+          "X-Naver-Client-Secret": "${NAVER_CLIENT_SECRET}"
+        }
+      }
     ]
   },
   {
@@ -262,7 +411,16 @@
     "note": "약관 부칙에 따라 Search API 중 쇼핑·책·학술정보가 2026-07-31 24:00에 종료됐다.",
     "source": "https://developers.naver.com/products/terms/",
     "probes": [
-      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://openapi.naver.com/v1/search/book.json?query=test", "headers":{"X-Naver-Client-Id": "${NAVER_CLIENT_ID}", "X-Naver-Client-Secret": "${NAVER_CLIENT_SECRET}"} }
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://openapi.naver.com/v1/search/book.json?query=test",
+        "headers": {
+          "X-Naver-Client-Id": "${NAVER_CLIENT_ID}",
+          "X-Naver-Client-Secret": "${NAVER_CLIENT_SECRET}"
+        }
+      }
     ]
   },
   {
@@ -273,7 +431,15 @@
     "docs": "https://developers.kakao.com/docs/latest/ko/local/dev-guide",
     "lifecycle": "active",
     "probes": [
-      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://dapi.kakao.com/v2/local/search/keyword.json?query=test", "headers":{"Authorization": "KakaoAK ${KAKAO_REST_KEY}"} }
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://dapi.kakao.com/v2/local/search/keyword.json?query=test",
+        "headers": {
+          "Authorization": "KakaoAK ${KAKAO_REST_KEY}"
+        }
+      }
     ]
   },
   {
@@ -286,7 +452,12 @@
     "note": "무료 플랜은 하루 30건이다. 약관이 결과 데이터의 저장과 가공을 금지한다.",
     "source": "https://lab.odsay.com/doc/totalPolicy",
     "probes": [
-      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://api.odsay.com/v1/api/searchStation?stationName=seoul&apiKey=${ODSAY_KEY}" }
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://api.odsay.com/v1/api/searchStation?stationName=seoul&apiKey=${ODSAY_KEY}"
+      }
     ]
   },
   {
@@ -300,7 +471,12 @@
     "note": "신규 키 발급은 2026-09-04에, 기존 이용자 서비스는 2026-10-30에 끝났다.",
     "source": "https://blog.aladin.co.kr/openapi/17486624",
     "probes": [
-      { "id": "search", "kind": "api", "depth": "gateway", "url": "http://www.aladin.co.kr/ttb/api/ItemSearch.aspx?ttbkey=${ALADIN_TTB_KEY}&Query=test&output=js" }
+      {
+        "id": "search",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "http://www.aladin.co.kr/ttb/api/ItemSearch.aspx?ttbkey=${ALADIN_TTB_KEY}&Query=test&output=js"
+      }
     ]
   },
   {
@@ -311,7 +487,12 @@
     "docs": "https://developer.themoviedb.org/docs",
     "lifecycle": "active",
     "probes": [
-      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://api.themoviedb.org/3/movie/550?api_key=${TMDB_KEY}" }
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://api.themoviedb.org/3/movie/550?api_key=${TMDB_KEY}"
+      }
     ]
   },
   {
@@ -322,7 +503,12 @@
     "docs": "https://www.kobis.or.kr/kobisopenapi/homepg/main/main.do",
     "lifecycle": "active",
     "probes": [
-      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "http://www.kobis.or.kr/kobisopenapi/webservice/rest/boxoffice/searchDailyBoxOfficeList.json?key=${KOBIS_KEY}&targetDt=20261201" }
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "http://www.kobis.or.kr/kobisopenapi/webservice/rest/boxoffice/searchDailyBoxOfficeList.json?key=${KOBIS_KEY}&targetDt=20261201"
+      }
     ]
   },
   {
@@ -333,7 +519,12 @@
     "docs": "https://chzzk.gitbook.io/chzzk",
     "lifecycle": "active",
     "probes": [
-      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://openapi.chzzk.naver.com/open/v1/lives?size=1" }
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://openapi.chzzk.naver.com/open/v1/lives?size=1"
+      }
     ]
   },
   {
@@ -344,7 +535,12 @@
     "docs": "https://developer.riotgames.com/",
     "lifecycle": "active",
     "probes": [
-      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://kr.api.riotgames.com/lol/status/v4/platform-data" }
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://kr.api.riotgames.com/lol/status/v4/platform-data"
+      }
     ]
   },
   {
@@ -355,7 +551,12 @@
     "docs": "https://openapi.nexon.com/",
     "lifecycle": "active",
     "probes": [
-      { "id": "gateway", "kind": "api", "depth": "gateway", "url": "https://open.api.nexon.com/maplestory/v1/id?character_name=x" }
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://open.api.nexon.com/maplestory/v1/id?character_name=x"
+      }
     ]
   },
   {
@@ -366,7 +567,2206 @@
     "docs": "https://docs.github.com/rest",
     "lifecycle": "active",
     "probes": [
-      { "id": "rate-limit", "kind": "api", "depth": "full", "url": "https://api.github.com/rate_limit" }
+      {
+        "id": "rate-limit",
+        "kind": "api",
+        "depth": "full",
+        "url": "https://api.github.com/rate_limit"
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15056910",
+    "portalId": 15056910,
+    "name": "연속지적도",
+    "provider": "국토교통부",
+    "category": "지도",
+    "docs": "https://www.data.go.kr/data/15056910/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15056910/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15073861",
+    "portalId": 15073861,
+    "name": "에어코리아_대기오염정보",
+    "provider": "한국환경공단",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15073861/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15073861/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15059464",
+    "portalId": 15059464,
+    "name": "시군구",
+    "provider": "국토교통부",
+    "category": "지도",
+    "docs": "https://www.data.go.kr/data/15059464/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15059464/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15071233",
+    "portalId": 15071233,
+    "name": "자동차종합정보 API서비스",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15071233/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15071233/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15101578",
+    "portalId": 15101578,
+    "name": "국문 관광정보 서비스_GW",
+    "provider": "한국관광공사",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15101578/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15101578/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15058453",
+    "portalId": 15058453,
+    "name": "공동주택 기본 정보제공 서비스",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15058453/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15058453/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15057017",
+    "portalId": 15057017,
+    "name": "실시간 주소정보 조회(검색API)",
+    "provider": "행정안전부",
+    "category": "지도",
+    "docs": "https://www.data.go.kr/data/15057017/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15057017/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15126469",
+    "portalId": 15126469,
+    "name": "아파트 매매 실거래가 자료",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15126469/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15126469/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-3068943",
+    "portalId": 3068943,
+    "name": "교통CCTV",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/3068943/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/3068943/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15094808",
+    "portalId": 15094808,
+    "name": "주식시세정보",
+    "provider": "금융위원회",
+    "category": "금융",
+    "docs": "https://www.data.go.kr/data/15094808/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15094808/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15058052",
+    "portalId": 15058052,
+    "name": "지하철 실시간 도착정보",
+    "provider": "서울특별시",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15058052/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15058052/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15040466",
+    "portalId": 15040466,
+    "name": "CCTV 화상자료",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15040466/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15040466/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15126468",
+    "portalId": 15126468,
+    "name": "아파트 매매 실거래가 상세 자료",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15126468/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15126468/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15134735",
+    "portalId": 15134735,
+    "name": "건축HUB_건축물대장정보 서비스",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15134735/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15134735/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15060073",
+    "portalId": 15060073,
+    "name": "조리식품의 레시피 DB",
+    "provider": "식품의약품안전처",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15060073/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15060073/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15101106",
+    "portalId": 15101106,
+    "name": "지오코더 API",
+    "provider": "국토교통부",
+    "category": "지도",
+    "docs": "https://www.data.go.kr/data/15101106/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15101106/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15012005",
+    "portalId": 15012005,
+    "name": "상가(상권)정보_API",
+    "provider": "소상공인시장진흥공단",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15012005/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15012005/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-3072018",
+    "portalId": 3072018,
+    "name": "성범죄자 지역별 통계",
+    "provider": "성평등가족부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/3072018/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/3072018/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15000193",
+    "portalId": 15000193,
+    "name": "노선정보조회 서비스",
+    "provider": "서울특별시",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15000193/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15000193/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-3076402",
+    "portalId": 3076402,
+    "name": "영화정보 DB",
+    "provider": "영화진흥위원회",
+    "category": "영상",
+    "docs": "https://www.data.go.kr/data/3076402/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/3076402/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15000332",
+    "portalId": 15000332,
+    "name": "버스위치정보조회 서비스",
+    "provider": "서울특별시",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15000332/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15000332/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15058569",
+    "portalId": 15058569,
+    "name": "지하철 실시간 열차 위치정보",
+    "provider": "서울특별시",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15058569/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15058569/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15057332",
+    "portalId": 15057332,
+    "name": "공동주택 단지 목록제공 서비스",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15057332/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15057332/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15126474",
+    "portalId": 15126474,
+    "name": "아파트 전월세 실거래가 자료",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15126474/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15126474/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-3046071",
+    "portalId": 3046071,
+    "name": "국민연금 가입 사업장 내역",
+    "provider": "국민연금공단",
+    "category": "금융",
+    "docs": "https://www.data.go.kr/data/3046071/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/3046071/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15059468",
+    "portalId": 15059468,
+    "name": "중기예보 조회서비스",
+    "provider": "기상청",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15059468/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15059468/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15000314",
+    "portalId": 15000314,
+    "name": "버스도착정보조회 서비스",
+    "provider": "서울특별시",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15000314/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15000314/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15059093",
+    "portalId": 15059093,
+    "name": "지상(종관, ASOS) 일자료 조회서비스",
+    "provider": "기상청",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15059093/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15059093/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15000124",
+    "portalId": 15000124,
+    "name": "도로명주소조회서비스",
+    "provider": "과학기술정보통신부 우정사업본부",
+    "category": "지도",
+    "docs": "https://www.data.go.kr/data/15000124/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15000124/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15126467",
+    "portalId": 15126467,
+    "name": "연립다세대 매매 실거래가 자료",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15126467/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15126467/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15106273",
+    "portalId": 15106273,
+    "name": "육군 장병 휴가 내역 조회",
+    "provider": "국방부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15106273/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15106273/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-3038225",
+    "portalId": 3038225,
+    "name": "워크넷 채용정보 채용목록 및 상세정보",
+    "provider": "한국고용정보원",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/3038225/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/3038225/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15057876",
+    "portalId": 15057876,
+    "name": "토지이용계획도",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15057876/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15057876/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15057570",
+    "portalId": 15057570,
+    "name": "지적도(WMS/WFS)",
+    "provider": "국토교통부",
+    "category": "지도",
+    "docs": "https://www.data.go.kr/data/15057570/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15057570/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15078166",
+    "portalId": 15078166,
+    "name": "코로나19 예방접종 현황",
+    "provider": "질병관리청",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15078166/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15078166/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15129397",
+    "portalId": 15129397,
+    "name": "나라장터 낙찰정보서비스",
+    "provider": "조달청",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15129397/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15129397/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15061948",
+    "portalId": 15061948,
+    "name": "안심식당 정보",
+    "provider": "농림축산식품부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15061948/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15061948/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15057210",
+    "portalId": 15057210,
+    "name": "지상(종관, ASOS) 시간자료 조회서비스",
+    "provider": "기상청",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15057210/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15057210/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-3065251",
+    "portalId": 3065251,
+    "name": "어린이집 정보",
+    "provider": "한국사회보장정보원",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/3065251/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/3065251/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15059008",
+    "portalId": 15059008,
+    "name": "행정구역도(WMS/WFS)",
+    "provider": "국토교통부",
+    "category": "지도",
+    "docs": "https://www.data.go.kr/data/15059008/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15059008/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15058359",
+    "portalId": 15058359,
+    "name": "건강기능식품 기능성 원료인정 현황",
+    "provider": "식품의약품안전처",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15058359/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15058359/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15001698",
+    "portalId": 15001698,
+    "name": "병원정보서비스",
+    "provider": "건강보험심사평가원",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15001698/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15001698/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15058981",
+    "portalId": 15058981,
+    "name": "레시피 재료정보",
+    "provider": "농림수산식품교육문화정보원",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15058981/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15058981/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15095677",
+    "portalId": 15095677,
+    "name": "의약품 제품 허가정보",
+    "provider": "식품의약품안전처",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15095677/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15095677/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15073855",
+    "portalId": 15073855,
+    "name": "에어코리아_대기오염통계 현황",
+    "provider": "한국환경공단",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15073855/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15073855/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15058404",
+    "portalId": 15058404,
+    "name": "노선별 지하철역 정보",
+    "provider": "서울교통공사",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15058404/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15058404/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15058202",
+    "portalId": 15058202,
+    "name": "읍면동",
+    "provider": "국토교통부",
+    "category": "지도",
+    "docs": "https://www.data.go.kr/data/15058202/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15058202/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15057023",
+    "portalId": 15057023,
+    "name": "공장등록 현황",
+    "provider": "경기도",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15057023/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15057023/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15000303",
+    "portalId": 15000303,
+    "name": "정류소정보조회 서비스",
+    "provider": "서울특별시",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15000303/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15000303/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15101791",
+    "portalId": 15101791,
+    "name": "침수흔적도(2020년)",
+    "provider": "행정안전부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15101791/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15101791/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15125364",
+    "portalId": 15125364,
+    "name": "K-Startup(사업소개,사업공고,콘텐츠 등)_조회서비스",
+    "provider": "창업진흥원",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15125364/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15125364/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15139470",
+    "portalId": 15139470,
+    "name": "단기예보 조회서비스(기상청API허브 연계)",
+    "provider": "기상청",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15139470/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15139470/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15124014",
+    "portalId": 15124014,
+    "name": "개별공시지가정보(WMS/WFS/속성정보)",
+    "provider": "국토교통부",
+    "category": "지도",
+    "docs": "https://www.data.go.kr/data/15124014/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15124014/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15000415",
+    "portalId": 15000415,
+    "name": "기상특보 조회서비스",
+    "provider": "기상청",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15000415/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15000415/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15020966",
+    "portalId": 15020966,
+    "name": "LX맵서비스",
+    "provider": "한국국토정보공사",
+    "category": "지도",
+    "docs": "https://www.data.go.kr/data/15020966/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15020966/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15059358",
+    "portalId": 15059358,
+    "name": "영상지도, 배경지도 API",
+    "provider": "국토교통부 국토지리정보원",
+    "category": "지도",
+    "docs": "https://www.data.go.kr/data/15059358/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15059358/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15059627",
+    "portalId": 15059627,
+    "name": "산업연관표",
+    "provider": "한국은행",
+    "category": "금융",
+    "docs": "https://www.data.go.kr/data/15059627/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15059627/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15127578",
+    "portalId": 15127578,
+    "name": "식품영양성분DB정보",
+    "provider": "식품의약품안전처",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15127578/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15127578/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15060549",
+    "portalId": 15060549,
+    "name": "바코드연계제품정보",
+    "provider": "식품의약품안전처",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15060549/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15060549/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15073877",
+    "portalId": 15073877,
+    "name": "에어코리아_측정소정보",
+    "provider": "한국환경공단",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15073877/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15073877/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15134761",
+    "portalId": 15134761,
+    "name": "부동산통계 조회 서비스",
+    "provider": "한국부동산원",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15134761/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15134761/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15057123",
+    "portalId": 15057123,
+    "name": "판례 본문 조회",
+    "provider": "법제처",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15057123/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15057123/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15058799",
+    "portalId": 15058799,
+    "name": "검색 API",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15058799/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15058799/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15077871",
+    "portalId": 15077871,
+    "name": "행정표준코드_법정동코드",
+    "provider": "행정안전부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15077871/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15077871/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15074311",
+    "portalId": 15074311,
+    "name": "건강기능식품 개별인정형 정보",
+    "provider": "식품의약품안전처",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15074311/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15074311/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15058815",
+    "portalId": 15058815,
+    "name": "나라장터 공공데이터개방표준서비스",
+    "provider": "조달청",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15058815/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15058815/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15085712",
+    "portalId": 15085712,
+    "name": "건강기능식품 영양DB",
+    "provider": "식품의약품안전처",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15085712/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15085712/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15123970",
+    "portalId": 15123970,
+    "name": "GIS건물통합정보(WMS/WFS)",
+    "provider": "국토교통부",
+    "category": "지도",
+    "docs": "https://www.data.go.kr/data/15123970/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15123970/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15020786",
+    "portalId": 15020786,
+    "name": "유치원 공시정보",
+    "provider": "한국교육학술정보원",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15020786/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15020786/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15076352",
+    "portalId": 15076352,
+    "name": "전기자동차 충전소 정보",
+    "provider": "한국환경공단",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15076352/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15076352/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15001699",
+    "portalId": 15001699,
+    "name": "의료기관별상세정보서비스",
+    "provider": "건강보험심사평가원",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15001699/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15001699/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15058814",
+    "portalId": 15058814,
+    "name": "광역시도",
+    "provider": "국토교통부",
+    "category": "지도",
+    "docs": "https://www.data.go.kr/data/15058814/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15058814/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15125569",
+    "portalId": 15125569,
+    "name": "가맹정보_정보공개서_목록_조회",
+    "provider": "공정거래위원회",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15125569/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15125569/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15126464",
+    "portalId": 15126464,
+    "name": "오피스텔 매매 실거래가 자료",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15126464/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15126464/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15073885",
+    "portalId": 15073885,
+    "name": "에어코리아_미세먼지 경보 발령 현황",
+    "provider": "한국환경공단",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15073885/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15073885/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15043459",
+    "portalId": 15043459,
+    "name": "기업 재무정보",
+    "provider": "금융위원회",
+    "category": "금융",
+    "docs": "https://www.data.go.kr/data/15043459/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15043459/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15094807",
+    "portalId": 15094807,
+    "name": "지수시세정보",
+    "provider": "금융위원회",
+    "category": "금융",
+    "docs": "https://www.data.go.kr/data/15094807/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15094807/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15129427",
+    "portalId": 15129427,
+    "name": "나라장터 계약정보서비스",
+    "provider": "조달청",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15129427/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15129427/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15000576",
+    "portalId": 15000576,
+    "name": "전국 약국 정보 조회 서비스",
+    "provider": "국립중앙의료원",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15000576/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15000576/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15064775",
+    "portalId": 15064775,
+    "name": "유통바코드",
+    "provider": "식품의약품안전처",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15064775/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15064775/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15044244",
+    "portalId": 15044244,
+    "name": "역별 요일별 환승인원",
+    "provider": "서울교통공사",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15044244/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15044244/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15098534",
+    "portalId": 15098534,
+    "name": "(TAGO)_버스정류소정보",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15098534/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15098534/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15059641",
+    "portalId": 15059641,
+    "name": "기업경영분석",
+    "provider": "한국은행",
+    "category": "금융",
+    "docs": "https://www.data.go.kr/data/15059641/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15059641/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15126463",
+    "portalId": 15126463,
+    "name": "상업업무용 부동산 매매 실거래가 자료",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15126463/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15126463/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15058180",
+    "portalId": 15058180,
+    "name": "도시계획(도로)",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15058180/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15058180/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15057007",
+    "portalId": 15057007,
+    "name": "항공정보도(WMS/WFS)",
+    "provider": "국토교통부",
+    "category": "지도",
+    "docs": "https://www.data.go.kr/data/15057007/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15057007/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15094775",
+    "portalId": 15094775,
+    "name": "KRX상장종목정보",
+    "provider": "금융위원회",
+    "category": "금융",
+    "docs": "https://www.data.go.kr/data/15094775/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15094775/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15060603",
+    "portalId": 15060603,
+    "name": "공시정보_고유번호",
+    "provider": "금융감독원",
+    "category": "금융",
+    "docs": "https://www.data.go.kr/data/15060603/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15060603/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15125683",
+    "portalId": 15125683,
+    "name": "지하철 실시간 도착정보(일괄)",
+    "provider": "서울특별시",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15125683/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15125683/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15057802",
+    "portalId": 15057802,
+    "name": "역간거리 및 소요시간",
+    "provider": "서울교통공사",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15057802/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15057802/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15126475",
+    "portalId": 15126475,
+    "name": "오피스텔 전월세 실거래가 자료",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15126475/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15126475/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15126473",
+    "portalId": 15126473,
+    "name": "연립다세대 전월세 실거래가 자료",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15126473/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15126473/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15015052",
+    "portalId": 15015052,
+    "name": "골프장현황도",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15015052/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15015052/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15129437",
+    "portalId": 15129437,
+    "name": "나라장터 사전규격정보서비스",
+    "provider": "조달청",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15129437/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15129437/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15059078",
+    "portalId": 15059078,
+    "name": "도로명주소 건물",
+    "provider": "국토교통부",
+    "category": "지도",
+    "docs": "https://www.data.go.kr/data/15059078/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15059078/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15056663",
+    "portalId": 15056663,
+    "name": "실시간 주소별 좌표정보 조회(검색API)",
+    "provider": "행정안전부",
+    "category": "지도",
+    "docs": "https://www.data.go.kr/data/15056663/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15056663/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15100475",
+    "portalId": 15100475,
+    "name": "품목별 국가별 수출입실적(GW)",
+    "provider": "관세청",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15100475/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15100475/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15080346",
+    "portalId": 15080346,
+    "name": "버스도착정보 조회",
+    "provider": "경기도",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15080346/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15080346/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15043184",
+    "portalId": 15043184,
+    "name": "기업기본정보",
+    "provider": "금융위원회",
+    "category": "금융",
+    "docs": "https://www.data.go.kr/data/15043184/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15043184/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15057268",
+    "portalId": 15057268,
+    "name": "업종별 사업체 현황",
+    "provider": "경기도",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15057268/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15057268/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15126465",
+    "portalId": 15126465,
+    "name": "단독/다가구 매매 실거래가 자료",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15126465/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15126465/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15000563",
+    "portalId": 15000563,
+    "name": "전국 응급의료기관 정보 조회 서비스",
+    "provider": "국립중앙의료원",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15000563/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15000563/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15034324",
+    "portalId": 15034324,
+    "name": "전국 지정유산 현황(목록,검색,위치정보,행사목록)",
+    "provider": "국가유산청",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15034324/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15034324/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15061409",
+    "portalId": 15061409,
+    "name": "스마트서울맵",
+    "provider": "서울특별시",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15061409/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15061409/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15126466",
+    "portalId": 15126466,
+    "name": "토지 매매 실거래가 자료",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15126466/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15126466/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15057232",
+    "portalId": 15057232,
+    "name": "등산로",
+    "provider": "국토교통부",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15057232/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15057232/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15075057",
+    "portalId": 15075057,
+    "name": "의약품개요정보(e약은요)",
+    "provider": "식품의약품안전처",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15075057/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15075057/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-3070263",
+    "portalId": 3070263,
+    "name": "영화박스오피스 DB",
+    "provider": "영화진흥위원회",
+    "category": "영상",
+    "docs": "https://www.data.go.kr/data/3070263/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/3070263/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-3045398",
+    "portalId": 3045398,
+    "name": "환경공간정보_토지피복지도 맵 서비스",
+    "provider": "기후에너지환경부",
+    "category": "지도",
+    "docs": "https://www.data.go.kr/data/3045398/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/3045398/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15087442",
+    "portalId": 15087442,
+    "name": "국가건강정보포털",
+    "provider": "질병관리청",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15087442/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15087442/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-3052419",
+    "portalId": 3052419,
+    "name": "2D 지도 API",
+    "provider": "국토교통부",
+    "category": "지도",
+    "docs": "https://www.data.go.kr/data/3052419/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/3052419/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15058822",
+    "portalId": 15058822,
+    "name": "축산물등급판정정보",
+    "provider": "축산물품질평가원",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15058822/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15058822/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15076822",
+    "portalId": 15076822,
+    "name": "실시간 전국 교통량",
+    "provider": "한국도로공사",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15076822/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15076822/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "datagokr-15085288",
+    "portalId": 15085288,
+    "name": "기상청_생활기상지수 조회서비스(4.0)",
+    "provider": "기상청",
+    "category": "공공",
+    "docs": "https://www.data.go.kr/data/15085288/openapi.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "doc",
+        "kind": "page",
+        "url": "https://www.data.go.kr/data/15085288/openapi.do",
+        "pattern": "\"dateModified\":\"([0-9-]+)\""
+      }
+    ]
+  },
+  {
+    "id": "bok-ecos",
+    "name": "한국은행 경제통계(ECOS)",
+    "provider": "한국은행",
+    "category": "금융",
+    "docs": "https://ecos.bok.or.kr/api/",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "data",
+        "kind": "api",
+        "depth": "full",
+        "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/kr/1/1/722Y001/D/20260101/20260110/0101000"
+      }
+    ]
+  },
+  {
+    "id": "gg-data",
+    "name": "경기데이터드림",
+    "provider": "경기도",
+    "category": "공공",
+    "docs": "https://data.gg.go.kr/",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "data",
+        "kind": "api",
+        "depth": "full",
+        "url": "https://openapi.gg.go.kr/RegionMnyFacltStus?Type=json&pIndex=1&pSize=1"
+      }
+    ]
+  },
+  {
+    "id": "seoul-subway",
+    "name": "서울 지하철 실시간 도착정보",
+    "provider": "서울특별시",
+    "category": "공공",
+    "docs": "https://data.seoul.go.kr/dataList/OA-12764/F/1/datasetView.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "data",
+        "kind": "api",
+        "depth": "full",
+        "url": "http://swopenapi.seoul.go.kr/api/subway/sample/json/realtimeStationArrival/0/5/%EC%84%9C%EC%9A%B8"
+      }
+    ]
+  },
+  {
+    "id": "bithumb",
+    "name": "빗썸",
+    "provider": "빗썸",
+    "category": "금융",
+    "docs": "https://apidocs.bithumb.com/",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "data",
+        "kind": "api",
+        "depth": "full",
+        "url": "https://api.bithumb.com/v1/ticker?markets=KRW-BTC"
+      }
+    ]
+  },
+  {
+    "id": "coinone",
+    "name": "코인원",
+    "provider": "코인원",
+    "category": "금융",
+    "docs": "https://docs.coinone.co.kr/",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "data",
+        "kind": "api",
+        "depth": "full",
+        "url": "https://api.coinone.co.kr/public/v2/ticker_new/KRW/BTC"
+      }
+    ]
+  },
+  {
+    "id": "korbit",
+    "name": "코빗",
+    "provider": "코빗",
+    "category": "금융",
+    "docs": "https://docs.korbit.co.kr/",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "data",
+        "kind": "api",
+        "depth": "full",
+        "url": "https://api.korbit.co.kr/v2/tickers?symbol=btc_krw"
+      }
+    ]
+  },
+  {
+    "id": "juso",
+    "name": "도로명주소 검색",
+    "provider": "행정안전부",
+    "category": "지도",
+    "docs": "https://business.juso.go.kr/",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://business.juso.go.kr/addrlink/addrLinkApi.do?currentPage=1&countPerPage=1&keyword=test&confmKey=${JUSO_KEY}&resultType=json"
+      }
+    ]
+  },
+  {
+    "id": "vworld",
+    "name": "브이월드 공간정보",
+    "provider": "국토교통부",
+    "category": "지도",
+    "docs": "https://www.vworld.kr/dev/v4api.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://api.vworld.kr/req/address?service=address&request=getcoord&address=test&type=road&key=${VWORLD_KEY}"
+      }
+    ]
+  },
+  {
+    "id": "kma-apihub",
+    "name": "기상청 API허브",
+    "provider": "기상청",
+    "category": "공공",
+    "docs": "https://apihub.kma.go.kr/",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://apihub.kma.go.kr/api/typ01/url/kma_sfctm2.php?stn=108&authKey=${KMA_APIHUB_KEY}"
+      }
+    ]
+  },
+  {
+    "id": "portone",
+    "name": "포트원 결제",
+    "provider": "포트원",
+    "category": "금융",
+    "docs": "https://developers.portone.io/",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://api.portone.io/payments/test"
+      }
+    ]
+  },
+  {
+    "id": "kosis",
+    "name": "국가통계포털(KOSIS)",
+    "provider": "통계청",
+    "category": "공공",
+    "docs": "https://kosis.kr/openapi/",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://kosis.kr/openapi/statisticsList.do?method=getList&apiKey=${KOSIS_KEY}&vwCd=MT_ZTITLE&parentListId=A&format=json&jsonVD=Y"
+      }
+    ]
+  },
+  {
+    "id": "kopis",
+    "name": "공연예술통합전산망(KOPIS)",
+    "provider": "예술경영지원센터",
+    "category": "영상",
+    "docs": "https://www.kopis.or.kr/por/cs/openapi/openApiInfo.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "http://www.kopis.or.kr/openApi/restful/pblprfr?service=${KOPIS_KEY}&stdate=20260101&eddate=20260110&cpage=1&rows=1"
+      }
+    ]
+  },
+  {
+    "id": "data4library",
+    "name": "도서관 정보나루",
+    "provider": "국립중앙도서관",
+    "category": "도서",
+    "docs": "https://www.data4library.kr/apiUtilization",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "http://data4library.kr/api/libSrch?authKey=${DATA4LIBRARY_KEY}&pageSize=1&format=json"
+      }
+    ]
+  },
+  {
+    "id": "nlk",
+    "name": "국립중앙도서관 소장자료 검색",
+    "provider": "국립중앙도서관",
+    "category": "도서",
+    "docs": "https://www.nl.go.kr/NL/contents/N31101030700.do",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://www.nl.go.kr/NL/search/openApi/search.do?key=${NLK_KEY}&kwd=test&pageSize=1&apiType=json"
+      }
+    ]
+  },
+  {
+    "id": "saramin",
+    "name": "사람인 채용정보",
+    "provider": "사람인",
+    "category": "검색",
+    "docs": "https://oapi.saramin.co.kr/",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://oapi.saramin.co.kr/job-search?access-key=${SARAMIN_KEY}&count=1"
+      }
+    ]
+  },
+  {
+    "id": "law",
+    "name": "국가법령정보",
+    "provider": "법제처",
+    "category": "공공",
+    "docs": "https://open.law.go.kr/",
+    "lifecycle": "active",
+    "probes": [
+      {
+        "id": "gateway",
+        "kind": "api",
+        "depth": "gateway",
+        "url": "https://www.law.go.kr/DRF/lawSearch.do?OC=${LAW_OC}&target=law&type=JSON&query=test"
+      }
     ]
   }
 ]
