@@ -1,5 +1,14 @@
 [
   {
+    "time": "2026-12-21T07:48:40.067Z",
+    "api": "aladin",
+    "probe": "search",
+    "kind": "alarm",
+    "detail": {
+      "text": "rCode\":999, \"errorMessage\":\"www.aladin.co.kr 도메인을 통한 OpenAPI서비스는 종료되었습니다.\" }"
+    }
+  },
+  {
     "time": "2026-12-20T21:44:59.450Z",
     "api": "datagokr-license",
     "probe": "doc",
