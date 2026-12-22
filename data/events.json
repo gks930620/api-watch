@@ -1,5 +1,56 @@
 [
   {
+    "time": "2026-12-22T20:27:45.270Z",
+    "api": "datagokr-license",
+    "probe": "doc",
+    "kind": "page",
+    "detail": {
+      "from": [
+        "2026-12-14"
+      ],
+      "to": [
+        "2026-12-22"
+      ]
+    }
+  },
+  {
+    "time": "2026-12-22T20:27:45.270Z",
+    "api": "datagokr-15126467",
+    "probe": "doc",
+    "kind": "page",
+    "detail": {
+      "from": [
+        "2026-10-20"
+      ],
+      "to": [
+        "2026-12-22"
+      ]
+    }
+  },
+  {
+    "time": "2026-12-22T20:27:45.270Z",
+    "api": "datagokr-15000415",
+    "probe": "doc",
+    "kind": "page",
+    "detail": {
+      "from": [
+        "2026-11-25"
+      ],
+      "to": [
+        "2026-12-22"
+      ]
+    }
+  },
+  {
+    "time": "2026-12-22T20:27:45.270Z",
+    "api": "law",
+    "probe": "gateway",
+    "kind": "down",
+    "detail": {
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    }
+  },
+  {
     "time": "2026-12-21T07:48:40.067Z",
     "api": "aladin",
     "probe": "search",
