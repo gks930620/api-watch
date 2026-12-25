@@ -1,5 +1,15 @@
 [
   {
+    "time": "2026-12-25T09:12:11.363Z",
+    "api": "datagokr-15138937",
+    "probe": "doc",
+    "kind": "status",
+    "detail": {
+      "from": 200,
+      "to": 404
+    }
+  },
+  {
     "time": "2026-12-24T20:01:57.729Z",
     "api": "datagokr-15101578",
     "probe": "doc",
