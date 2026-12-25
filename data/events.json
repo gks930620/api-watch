@@ -1,5 +1,14 @@
 [
   {
+    "time": "2026-12-25T19:57:18.712Z",
+    "api": "vworld",
+    "probe": "gateway",
+    "kind": "recovered",
+    "detail": {
+      "status": 502
+    }
+  },
+  {
     "time": "2026-12-25T09:12:11.363Z",
     "api": "datagokr-15138937",
     "probe": "doc",
