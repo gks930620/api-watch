@@ -1,5 +1,24 @@
 [
   {
+    "time": "2026-12-26T18:56:50.521Z",
+    "api": "seoul-subway",
+    "probe": "data",
+    "kind": "schema",
+    "detail": {
+      "status": 200,
+      "added": [
+        "$.status",
+        "$.code",
+        "$.message",
+        "$.link",
+        "$.developerMessage",
+        "$.total"
+      ],
+      "removed": [],
+      "changed": []
+    }
+  },
+  {
     "time": "2026-12-25T19:57:18.712Z",
     "api": "vworld",
     "probe": "gateway",
