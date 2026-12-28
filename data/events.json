@@ -1,5 +1,74 @@
 [
   {
+    "time": "2026-12-28T23:52:00.141Z",
+    "api": "kobis",
+    "probe": "gateway",
+    "kind": "down",
+    "detail": {
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    }
+  },
+  {
+    "time": "2026-12-28T23:52:00.141Z",
+    "api": "datagokr-15094808",
+    "probe": "doc",
+    "kind": "page",
+    "detail": {
+      "from": [
+        "2026-12-23"
+      ],
+      "to": [
+        "2026-12-28"
+      ]
+    }
+  },
+  {
+    "time": "2026-12-28T23:52:00.141Z",
+    "api": "datagokr-15094807",
+    "probe": "doc",
+    "kind": "page",
+    "detail": {
+      "from": [
+        "2026-12-17"
+      ],
+      "to": [
+        "2026-12-28"
+      ]
+    }
+  },
+  {
+    "time": "2026-12-28T23:52:00.141Z",
+    "api": "datagokr-15094775",
+    "probe": "doc",
+    "kind": "page",
+    "detail": {
+      "from": [
+        "2026-12-17"
+      ],
+      "to": [
+        "2026-12-28"
+      ]
+    }
+  },
+  {
+    "time": "2026-12-28T23:52:00.141Z",
+    "api": "data4library",
+    "probe": "gateway",
+    "kind": "down",
+    "detail": {
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    }
+  },
+  {
+    "time": "2026-12-28T23:52:00.141Z",
+    "api": "nlk",
+    "probe": "gateway",
+    "kind": "down",
+    "detail": {
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    }
+  },
+  {
     "time": "2026-12-26T18:56:50.521Z",
     "api": "seoul-subway",
     "probe": "data",
