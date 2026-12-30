@@ -1,5 +1,70 @@
 [
   {
+    "time": "2026-12-30T09:33:04.142Z",
+    "api": "law",
+    "probe": "gateway",
+    "kind": "down",
+    "detail": {
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    }
+  },
+  {
+    "time": "2026-12-30T09:33:04.142Z",
+    "api": "datagokr-15094806",
+    "probe": "doc",
+    "kind": "page",
+    "detail": {
+      "from": [
+        "2026-12-29"
+      ],
+      "to": [
+        "2026-12-30"
+      ]
+    }
+  },
+  {
+    "time": "2026-12-30T09:33:04.142Z",
+    "api": "datagokr-15094805",
+    "probe": "doc",
+    "kind": "page",
+    "detail": {
+      "from": [
+        "2026-12-29"
+      ],
+      "to": [
+        "2026-12-30"
+      ]
+    }
+  },
+  {
+    "time": "2026-12-30T09:33:04.142Z",
+    "api": "datagokr-15094784",
+    "probe": "doc",
+    "kind": "page",
+    "detail": {
+      "from": [
+        "2026-12-29"
+      ],
+      "to": [
+        "2026-12-30"
+      ]
+    }
+  },
+  {
+    "time": "2026-12-30T09:33:04.142Z",
+    "api": "datagokr-15094802",
+    "probe": "doc",
+    "kind": "page",
+    "detail": {
+      "from": [
+        "2026-12-29"
+      ],
+      "to": [
+        "2026-12-30"
+      ]
+    }
+  },
+  {
     "time": "2026-12-29T09:44:32.113Z",
     "api": "kobis",
     "probe": "gateway",
