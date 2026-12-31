@@ -1,5 +1,33 @@
 [
   {
+    "time": "2026-12-31T01:48:42.839Z",
+    "api": "seoul-subway",
+    "probe": "data",
+    "kind": "schema",
+    "detail": {
+      "status": 200,
+      "added": [],
+      "removed": [
+        "$.status",
+        "$.code",
+        "$.message",
+        "$.link",
+        "$.developerMessage",
+        "$.total"
+      ],
+      "changed": []
+    }
+  },
+  {
+    "time": "2026-12-31T01:48:42.839Z",
+    "api": "law",
+    "probe": "gateway",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
     "time": "2026-12-30T20:49:36.243Z",
     "api": "datagokr-animal",
     "probe": "doc",
