@@ -1,0 +1,14 @@
+{
+  "api": "15000897",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/9760000/CommonCodeService/getCommonSgCodeList?ServiceKey=***&pageNo=1&numOfRows=3&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><response>\n<header>\n<resultCode>INFO-00</resultCode>\n<resultMsg>NORMAL SERVICE</resultMsg>\n</header>\n<body>\n<items>\n  <item>\n    <num>1</num>\n    <sgId>19871216</sgId>\n    <sgName>제13대 대통령선거</sgName>\n    <sgTypecode>0</sgTypecode>\n    <sgVotedate>19871216</sgVotedate>\n  </item>\n  <item>\n    <num>2</num>\n    <sgId>19871216</sgId>\n    <sgName>대통령선거</sgName>\n    <sgTypecode>1</sgTypecode>\n    <sgVotedate>19871216</sgVotedate>\n  </item>\n  <item>\n    <num>3</num>\n    <sgId>19880426</sgId>\n    <sgName>제13대 국회의원선거</sgName>\n    <sgTypecode>0</sgTypecode>\n    <sgVotedate>19880426</sgVotedate>\n  </item>\n</items>\n<numOfRows>3</numOfRows>\n<pageNo>1</pageNo>\n<totalCount>198</totalCount>\n</body>\n</response>\n"
+}

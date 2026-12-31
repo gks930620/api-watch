@@ -1,0 +1,124 @@
+{
+  "api": "15059081",
+  "since": null,
+  "paths": {},
+  "events": [],
+  "xml": {
+    "since": "2026-12-22",
+    "paths": {
+      "NewZipCdListResponse": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "NewZipCdListResponse/cmmMsgHeader": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "NewZipCdListResponse/cmmMsgHeader/requestMsgId": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "NewZipCdListResponse/cmmMsgHeader/responseMsgId": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "NewZipCdListResponse/cmmMsgHeader/responseTime": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "NewZipCdListResponse/cmmMsgHeader/successYN": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "NewZipCdListResponse/cmmMsgHeader/returnCode": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "NewZipCdListResponse/cmmMsgHeader/errMsg": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "NewZipCdListResponse/cmmMsgHeader/totalCount": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "NewZipCdListResponse/cmmMsgHeader/countPerPage": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "NewZipCdListResponse/cmmMsgHeader/totalPage": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "NewZipCdListResponse/cmmMsgHeader/currentPage": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "NewZipCdListResponse/newZipCdList": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "NewZipCdListResponse/newZipCdList/zipNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "NewZipCdListResponse/newZipCdList/address": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "NewZipCdListResponse/newZipCdList/rangeKind": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      }
+    },
+    "events": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15073875",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:55:16.004Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/MdeqStdCdPrdtInfoService03/getMdeqStdCdPrdtInfoInq03?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<response>\n<header>\n<resultCode>00</resultCode>\n<resultMsg>NORMAL SERVICE.</resultMsg>\n</header>\n<body>\n<numOfRows>3</numOfRows>\n<pageNo>1</pageNo>\n<totalCount>2755412</totalCount>\n<items>\n<item>\n<UDIDI_CD>08809032120579</UDIDI_CD>\n<PRDLST_NM>조직 수복용 생체 재료</PRDLST_NM>\n<MDEQ_CLSF_NO>B04230.01</MDEQ_CLSF_NO>\n<CLSF_NO_GRAD_CD>4</CLSF_NO_GRAD_CD>\n<PERMIT_NO>제허 26-898 호</PERMIT_NO>\n<PRMSN_YMD>2026-12-14</PRMSN_YMD>\n<FOML_INFO>블래드코트(Bladcoat)</FOML_INFO>\n<PRDT_NM_INFO/>\n<HMBD_TRSPT_MDEQ_YN>예</HMBD_TRSPT_MDEQ_YN>\n<DSPSBL_MDEQ_YN>예</DSPSBL_MDEQ_YN>\n<TRCK_MNG_TRGT_YN>아니오</TRCK_MNG_TRGT_YN>\n<TOTAL_DEV>아니오</TOTAL_DEV>\n<CMBNMD_YN>아니오</CMBNMD_YN>\n<USE_BEFORE_STRLZT_NEED_YN>N</USE_BEFORE_STRLZT_NEED_YN>\n<STERILIZATION_METHOD_NM/>\n<USE_PURPS_CONT>방광상피의 손상된 GAG(glycosaminoglycan)층을 보충하여 일시적으로 방광염 증상 개선</USE_PURPS_CONT>\n<STRG_CND_INFO/>\n<CIRC_CND_INFO/>\n<MNFT_IPRT_ENTP_NM>(주)휴온스</MNFT_IPRT_ENTP_NM>\n<RCPRSLRY_TRGT_YN>N</RCPRSLRY_TRGT_YN>\n</item>\n<item>\n<UDIDI_CD>08809032120586</UDIDI_CD>\n<PRDLST_NM>조직 수복용 생체 재료</PRDLST_NM>\n<MDEQ_CLSF_NO>B04230.01</MDEQ_CLSF_NO>\n<CLSF_NO_GRAD_CD>4</CLSF_NO_GRAD_CD>\n<PERMIT_NO>제허 26-898 호</PERMIT_NO>\n<PRMSN_YMD>2026-12-14</PRMSN_YMD>\n<FOML_INFO>블래드코트 25(Bladcoat 25)</FOML_INFO>\n<PRDT_NM_INFO/>\n<HMBD_TRSPT_MDEQ_YN>예</HMBD_TRSPT_MDEQ_YN>\n<DSPSBL_MDEQ_YN>예</DSPSBL_MDEQ_YN>\n<TRCK_MNG_TRGT_YN>아니오</TRCK_MNG_TRGT_YN>\n<TOTAL_DEV>아니오</TOTAL_DEV>\n<CMBNMD_YN>아니오</CMBNMD_YN>\n<USE_BEFORE_STRLZT_NEED_YN>N</USE_BEFORE_STRLZT_NEED_YN>\n<STERILIZATION_METHOD_NM/>\n<USE_PURPS_CONT>방광상피의 손상된 GAG(glycosaminoglycan)층을 보충하여 일시적으로 방광염 증상 개선</USE_PURPS_CONT>\n<STRG_CND_INFO/>\n<CIRC_CND_INFO/>\n<MNFT_IPRT_ENTP_NM>(주)휴온스</MNFT_IPRT_ENTP_NM>\n<RCPRSLRY_TRGT_YN>N</RCPRSLRY_TRGT_YN>\n</item>\n<item>\n<UDIDI_CD>8800027401222</UDIDI_CD>\n<PRDLST_NM>기타 방사선 방어용 기구</PRDLST_NM>\n<MDEQ_CLSF_NO>A15050.01</MDEQ_CLSF_NO>\n<CLSF_NO_GRAD_CD>1</CLSF_NO_GRAD_CD>\n<PERMIT_NO>제신 26-1498 호</PERMIT_NO>\n<PRMSN_YMD>2026-12-10</PRMSN_YMD>\n<FOML_INFO>DS-STP-L</FOML_INFO>\n<PRDT_NM_INFO/>\n<HMBD_TRSPT_MDEQ_YN>아니오</HMBD_TRSPT_MDEQ_YN>\n<DSPSBL_MDEQ_YN>아니오</DSPSBL_MDEQ_YN>\n<TRCK_MNG_TRGT_YN>아니오</TRCK_MNG_TRGT_YN>\n<TOTAL_DEV>아니오</TOTAL_DEV>\n<CMBNMD_YN>아니오</CMBNMD_YN>\n<USE_BEFORE_STRLZT_NEED_YN>N</USE_BEFORE_STRLZT_NEED_YN>\n<STERILIZATION_METHOD_NM/>\n<USE_PURPS_CONT>그 밖에 분류되지 않은 방사선 장해 방어용 기구</USE_PURPS_CONT>\n<STRG_CND_INFO/>\n<CIRC_CND_INFO/>\n<MNFT_IPRT_ENTP_NM>대승의료기기(주)</MNFT_IPRT_ENTP_NM>\n<RCPRSLRY_TRGT_YN>N</RCPRSLRY_TRGT_YN>\n</item>\n</items>\n</body>\n</response>\n"
+}

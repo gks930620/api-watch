@@ -1,0 +1,14 @@
+{
+  "api": "holiday",
+  "sample": "ok-json-single",
+  "fetchedAt": "2026-12-21T10:07:03.886Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B090041/openapi/service/SpcdeInfoService/getRestDeInfo?serviceKey=***&solYear=2026&solMonth=12&_type=json&numOfRows=50&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"dateKind\":\"01\",\"dateName\":\"기독탄신일\",\"isHoliday\":\"Y\",\"locdate\":20261225,\"seq\":1}},\"numOfRows\":50,\"pageNo\":1,\"totalCount\":1}}}"
+}

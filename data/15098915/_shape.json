@@ -1,0 +1,608 @@
+{
+  "api": "15098915",
+  "since": "2026-12-21",
+  "paths": {
+    "$": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.header": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.header.reqNo": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.header.resultCode": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.header.resultMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].careNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].careRegNo": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].orgNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].divisionNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].saveTrgtAnimal": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].careAddr": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].jibunAddr": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].lat": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].lng": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].dsignationDate": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].weekOprStime": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].weekOprEtime": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].closeDay": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].vetPersonCnt": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].specsPersonCnt": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].careTel": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].dataStdDt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].weekCellStime": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].weekCellEtime": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].medicalCnt": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].breedCnt": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].quarabtineCnt": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].feedCnt": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].transCarCnt": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].weekendOprStime": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].weekendOprEtime": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].weekendCellStime": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item[].weekendCellEtime": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.numOfRows": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.pageNo": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.totalCount": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.OpenAPI_ServiceResponse": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.errMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.returnAuthMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.returnReasonCode": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    }
+  },
+  "events": [],
+  "xml": {
+    "since": "2026-12-21",
+    "paths": {
+      "response": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/header": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/header/reqNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/header/resultCode": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/header/resultMsg": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/careNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/careRegNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/orgNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/divisionNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/saveTrgtAnimal": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/careAddr": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/jibunAddr": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/lat": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/lng": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/dsignationDate": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/weekOprStime": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/weekOprEtime": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/closeDay": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/vetPersonCnt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/specsPersonCnt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/careTel": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/dataStdDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/weekCellStime": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/weekCellEtime": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/medicalCnt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/breedCnt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/quarabtineCnt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/feedCnt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/transCarCnt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/weekendOprStime": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/weekendOprEtime": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/weekendCellStime": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/weekendCellEtime": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/numOfRows": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/pageNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/totalCount": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      }
+    },
+    "events": []
+  }
+}

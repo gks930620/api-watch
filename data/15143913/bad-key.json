@@ -1,0 +1,17 @@
+{
+  "api": "15143913",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/MdclTursmService/detailCommon?serviceKey=***&numOfRows=3&pageNo=1&MobileOS=ETC&MobileApp=AppTest&langDivCd=ENG&contentId=3364920&_type=json",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/json",
+  "masked": [
+    "tel",
+    "telname"
+  ],
+  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\",\n      \"returnAuthMsg\": \"등록되지 않은 서비스키\",\n      \"returnReasonCode\": \"30\"\n    }\n  }\n}\n"
+}

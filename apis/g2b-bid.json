@@ -1,0 +1,280 @@
+{
+  "id": "g2b-bid",
+  "order": 7,
+  "name": "나라장터 입찰공고 (물품)",
+  "portalName": "조달청_나라장터 입찰공고정보서비스",
+  "provider": "조달청",
+  "category": "조달",
+  "summary": "조회 기간을 넣으면 그 사이에 올라온 물품 입찰공고의 공고명, 기관, 마감 일시, 추정가격을 준다. 용역·공사·외자는 기능(주소 끝)이 따로 있다.",
+  "portalUrl": "https://www.data.go.kr/data/15129394/openapi.do",
+  "approval": "자동승인 (개발·운영 모두)",
+  "dailyLimit": "개발계정 하루 1,000건",
+  "updateCycle": "실시간 (포털 표기)",
+  "license": "이용허락범위 제한 없음",
+  "portalCheckedAt": "2026-12-21",
+  "style": "traditional",
+  "watchId": "datagokr-g2b",
+  "mask": [
+    "ntceInsttOfclNm",
+    "ntceInsttOfclTelNo",
+    "ntceInsttOfclEmailAdrs",
+    "dminsttOfclEmailAdrs",
+    "exctvNm",
+    "crdtrNm"
+  ],
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1230000/ad/BidPublicInfoService02/getBidPblancListInfoThng02",
+    "keyParam": "serviceKey",
+    "params": [
+      {
+        "name": "pageNo",
+        "required": false,
+        "example": "1",
+        "desc": "쪽 번호"
+      },
+      {
+        "name": "numOfRows",
+        "required": false,
+        "example": "3",
+        "desc": "한 쪽에 받을 건수"
+      },
+      {
+        "name": "type",
+        "required": false,
+        "example": "json",
+        "desc": "json을 넣으면 JSON. 빼면 XML"
+      },
+      {
+        "name": "inqryDiv",
+        "required": true,
+        "example": "1",
+        "desc": "조회 구분. 1은 등록일시로 기간 조회, 2는 입찰공고번호로 조회"
+      },
+      {
+        "name": "inqryBgnDt",
+        "required": false,
+        "example": "{today-3}0000",
+        "desc": "조회 시작 일시 (YYYYMMDDHHmm). inqryDiv가 1이면 꼭 넣어야 한다"
+      },
+      {
+        "name": "inqryEndDt",
+        "required": false,
+        "example": "{today-1}2359",
+        "desc": "조회 끝 일시 (YYYYMMDDHHmm)"
+      },
+      {
+        "name": "bidNtceNo",
+        "required": false,
+        "desc": "입찰공고번호. inqryDiv가 2일 때"
+      }
+    ]
+  },
+  "samples": [
+    {
+      "id": "ok-json",
+      "label": "최근 사흘 (3건)",
+      "kind": "success",
+      "format": "json",
+      "params": {},
+      "expect": "\"resultCode\"\\s*:\\s*\"00\""
+    },
+    {
+      "id": "ok-json-single",
+      "label": "1건만 요청",
+      "kind": "success",
+      "format": "json",
+      "params": {
+        "numOfRows": "1"
+      },
+      "expect": "\"resultCode\"\\s*:\\s*\"00\""
+    },
+    {
+      "id": "ok-xml",
+      "label": "형식 변수를 뺀 요청",
+      "kind": "success",
+      "format": "xml",
+      "params": {
+        "type": null,
+        "numOfRows": "1"
+      },
+      "expect": "<resultCode>00</resultCode>"
+    },
+    {
+      "id": "empty-json",
+      "label": "공고가 없는 기간 (앞날)",
+      "kind": "empty",
+      "format": "json",
+      "params": {
+        "inqryBgnDt": "{today+20}0000",
+        "inqryEndDt": "{today+21}2359"
+      },
+      "expect": "\"totalCount\"\\s*:\\s*0"
+    },
+    {
+      "id": "bad-date",
+      "label": "날짜에 시각을 뺌 (8자리)",
+      "kind": "error",
+      "format": "json",
+      "params": {
+        "inqryBgnDt": "{today-3}",
+        "inqryEndDt": "{today-1}"
+      },
+      "expect": "\"resultCode\"\\s*:\\s*\"06\""
+    },
+    {
+      "id": "too-long",
+      "label": "석 달 치를 한 번에",
+      "kind": "error",
+      "format": "json",
+      "params": {
+        "inqryBgnDt": "{today-90}0000"
+      },
+      "expect": "\"resultCode\"\\s*:\\s*\"07\""
+    },
+    {
+      "id": "missing-param",
+      "label": "조회 기간을 뺌",
+      "kind": "error",
+      "format": "json",
+      "params": {
+        "inqryBgnDt": null,
+        "inqryEndDt": null
+      },
+      "expect": "\"resultCode\"\\s*:\\s*\"08\""
+    },
+    {
+      "id": "bad-key",
+      "label": "틀린 키",
+      "kind": "error",
+      "format": "json",
+      "params": {},
+      "expect": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR",
+      "fakeKey": true
+    }
+  ],
+  "fields": [
+    {
+      "name": "response.header.resultCode",
+      "meaning": "결과 코드. \"00\"이면 정상"
+    },
+    {
+      "name": "response.body.items",
+      "meaning": "공고 목록",
+      "note": "items 아래에 item이 없고 바로 배열이다. 0건이면 items가 아예 없다"
+    },
+    {
+      "name": "response.body.totalCount",
+      "meaning": "전체 건수"
+    },
+    {
+      "name": "bidNtceNo, bidNtceOrd",
+      "meaning": "입찰공고번호, 차수",
+      "note": "정정 공고가 나면 차수가 오른다(\"000\"부터)"
+    },
+    {
+      "name": "bidNtceNm",
+      "meaning": "입찰공고명"
+    },
+    {
+      "name": "ntceKindNm",
+      "meaning": "공고 종류 (등록공고, 변경공고 등)"
+    },
+    {
+      "name": "ntceInsttNm",
+      "meaning": "공고 기관"
+    },
+    {
+      "name": "dminsttNm",
+      "meaning": "수요 기관(실제로 쓸 곳)"
+    },
+    {
+      "name": "bidNtceDt",
+      "meaning": "공고 일시",
+      "note": "\"2026-12-24 06:50:27\" 꼴. 요청 변수의 날짜 꼴(YYYYMMDDHHmm)과 다르다"
+    },
+    {
+      "name": "bidBeginDt, bidClseDt",
+      "meaning": "입찰 시작, 마감 일시"
+    },
+    {
+      "name": "opengDt",
+      "meaning": "개찰 일시"
+    },
+    {
+      "name": "presmptPrce",
+      "meaning": "추정가격(원)",
+      "note": "글자로 온다. 빈 글자일 수 있다"
+    },
+    {
+      "name": "asignBdgtAmt",
+      "meaning": "배정 예산(원)",
+      "note": "글자로 온다"
+    },
+    {
+      "name": "cntrctCnclsMthdNm",
+      "meaning": "계약 방법 (제한경쟁, 수의계약 등)"
+    },
+    {
+      "name": "sucsfbidMthdNm",
+      "meaning": "낙찰자 정하는 방법"
+    },
+    {
+      "name": "bidNtceDtlUrl",
+      "meaning": "나라장터의 공고 상세 주소"
+    },
+    {
+      "name": "ntceSpecDocUrl1, ntceSpecFileNm1",
+      "meaning": "첨부 파일 주소와 이름",
+      "note": "1부터 10까지 칸이 따로 있다. 없으면 빈 글자"
+    },
+    {
+      "name": "ntceInsttOfclNm, ntceInsttOfclTelNo",
+      "meaning": "공고 기관 담당자 이름과 전화번호",
+      "note": "이 사이트에서는 가렸다"
+    }
+  ],
+  "pitfalls": [
+    {
+      "title": "오류일 때 맨 바깥 이름이 다르다",
+      "body": "정상은 \"response\"로 시작하는데 오류는 {\"nkoneps.com.response.ResponseError\": {\"header\": ...}}로 온다. HTTP 상태는 200이다. response.header만 보는 코드는 오류에서 undefined를 읽다가 죽는다.",
+      "source": "실제 호출",
+      "evidence": "\"조회 기간을 뺌\" 응답 (HTTP 200, 코드 08)"
+    },
+    {
+      "title": "날짜는 시각까지 12자리로 넣는다",
+      "body": "\"20261224\"처럼 8자리로 넣으면 코드 06 \"DATE Format 에러\"가 온다. \"202612240000\"처럼 넣는다.",
+      "source": "실제 호출",
+      "evidence": "\"날짜에 시각을 뺌\" 응답"
+    },
+    {
+      "title": "기간이 길면 거절된다",
+      "body": "90일 치를 한 번에 부르면 코드 07 \"입력범위값 초과 에러\"가 온다. 나눠서 부른다. 정확히 며칠까지 되는지는 재 보지 않았다.",
+      "source": "실제 호출",
+      "evidence": "\"석 달 치를 한 번에\" 응답"
+    },
+    {
+      "title": "코드 06·07·08의 뜻이 포털 공통 표에 없다",
+      "body": "이 API의 06은 날짜 꼴, 07은 범위 초과, 08은 필수값 빠짐이다. 포털 공통 오류 코드 표에서 찾으면 나오지 않는다. resultMsg를 같이 읽는다.",
+      "source": "실제 호출",
+      "evidence": "실패 응답 세 개"
+    },
+    {
+      "title": "0건이면 items가 아예 없다",
+      "body": "결과가 없으면 body에 totalCount 0만 있고 items 칸이 없다. 빈 배열로 올 것이라 보고 items.length를 읽으면 오류가 난다.",
+      "source": "실제 호출",
+      "evidence": "\"공고가 없는 기간\" 응답"
+    },
+    {
+      "title": "담당자 이름과 전화번호가 그대로 온다",
+      "body": "공고 기관 담당자 이름, 전화번호, 메일이 들어 있다. 화면에 다시 공개할 때는 꼭 필요한지 먼저 본다.",
+      "source": "실제 호출",
+      "evidence": "\"최근 사흘\" 응답 (이 사이트는 가려서 실음)"
+    }
+  ],
+  "demo": {
+    "type": "auto-table",
+    "sample": "ok-json",
+    "caption": "공고 목록을 표로"
+  }
+}

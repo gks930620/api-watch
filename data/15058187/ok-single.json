@@ -1,0 +1,14 @@
+{
+  "api": "15058187",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/FoodHistInfoService04/getRegEtcInfoList04?serviceKey=***&pageNo=1&numOfRows=1&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":15687,\"numOfRows\":1,\"items\":[{\"item\":{\"REGNUM\":\"1000015\",\"BRNCHNM\":\"대백마트(경산점)\",\"BADDRS\":\"경상북도 경산시\",\"BADDRS2\":null,\"CTRLMINISTRY\":\"1470088\",\"CTRL_MINISTRY_NM\":\"대구지방식품의약품안전청\"}}]}}"
+}

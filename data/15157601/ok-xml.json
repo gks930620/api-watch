@@ -1,0 +1,14 @@
+{
+  "api": "15157601",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551982/rte/mst_info?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"K0\",\"resultMsg\":\"NORMAL_SERVICE\",\"context\":\"https://ido.sharedata.go.kr/dcat/catalog/C0006.jsonld\",\"dataset\":\"KLID-DATASET-d0006\",\"service\":\"KLID-d0006-s0001\"},\"body\":{\"totalCount\":2617,\"pageNo\":1,\"numOfRows\":3,\"items\":{\"item\":[{\"stdgCd\":\"3100000000\",\"lclgvNm\":\"울산광역시\",\"rteId\":\"192000001\",\"rteNo\":\"중구01\",\"rteType\":\"지선버스\",\"stpnt\":\"농수산물유통센터정문\",\"edpnt\":\"농수산물유통센터정문\",\"vhclFstTm\":\"0700\",\"vhclLstTm\":\"1950\",\"totDt\":\"20261220071729\"},{\"stdgCd\":\"3100000000\",\"lclgvNm\":\"울산광역시\",\"rteId\":\"192000002\",\"rteNo\":\"중구01(농수산물유통센터정문 출발)\",\"rteType\":\"지선버스\",\"stpnt\":\"농수산물유통센터정문\",\"edpnt\":\"현대백화점정문\",\"vhclFstTm\":\"2020\",\"vhclLstTm\":\"2020\",\"totDt\":\"20261220071729\"},{\"stdgCd\":\"3100000000\",\"lclgvNm\":\"울산광역시\",\"rteId\":\"192000003\",\"rteNo\":\"중구01(현대백화점정문 출발)\",\"rteType\":\"지선버스\",\"stpnt\":\"현대백화점정문\",\"edpnt\":\"농수산물유통센터정문\",\"vhclFstTm\":\"2100\",\"vhclLstTm\":\"2100\",\"totDt\":\"20261220071729\"}]}}}"
+}

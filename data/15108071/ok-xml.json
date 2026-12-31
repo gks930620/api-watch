@@ -1,0 +1,14 @@
+{
+  "api": "15108071",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1741000/stdgPpltnHhStus/selectStdgPpltnHhStus?serviceKey=***&stdgCd=1111014000&srchFrYm=202210&srchToYm=202210&lv=4&regSeCd=1&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<Response>\n    <head>\n        <resultCode>0</resultCode>\n        <resultMsg>NORMAL_SERVICE</resultMsg>\n        <totalCount>23</totalCount>\n        <numOfRows>3</numOfRows>\n        <pageNo>1</pageNo>\n    </head>\n    <items>\n        <item>\n            <statsYm>202210</statsYm>\n            <admmCd>1111054000</admmCd>\n            <ctpvNm>서울특별시</ctpvNm>\n            <sggNm>종로구</sggNm>\n            <dongNm>삼청동</dongNm>\n            <tong>1</tong>\n            <ban>1</ban>\n            <stdgCd>1111014000</stdgCd>\n            <stdgNm>삼청동</stdgNm>\n            <totNmprCnt>60</totNmprCnt>\n            <hhCnt>25</hhCnt>\n            <hhNmpr>2.40</hhNmpr>\n            <maleNmprCnt>31</maleNmprCnt>\n            <femlNmprCnt>29</femlNmprCnt>\n            <maleFemlRate>1.07</maleFemlRate>\n        </item>\n        <item>\n            <statsYm>202210</statsYm>\n            <admmCd>1111054000</admmCd>\n            <ctpvNm>서울특별시</ctpvNm>\n            <sggNm>종로구</sggNm>\n            <dongNm>삼청동</dongNm>\n            <tong>1</tong>\n            <ban>2</ban>\n            <stdgCd>1111014000</stdgCd>\n            <stdgNm>삼청동</stdgNm>\n            <totNmprCnt>27</totNmprCnt>\n            <hhCnt>20</hhCnt>\n            <hhNmpr>1.35</hhNmpr>\n            <maleNmprCnt>9</maleNmprCnt>\n            <femlNmprCnt>18</femlNmprCnt>\n            <maleFemlRate>0.50</maleFemlRate>\n        </item>\n        <item>\n            <statsYm>202210</statsYm>\n            <admmCd>1111054000</admmCd>\n            <ctpvNm>서울특별시</ctpvNm>\n            <sggNm>종로구</sggNm>\n            <dongNm>삼청동</dongNm>\n            <tong>1</tong>\n            <ban>3</ban>\n            <stdgCd>1111014000</stdgCd>\n            <stdgNm>삼청동</stdgNm>\n            <totNmprCnt>50</totNmprCnt>\n            <hhCnt>26</hhCnt>\n            <hhNmpr>1.92</hhNmpr>\n            <maleNmprCnt>21</maleNmprCnt>\n            <femlNmprCnt>29</femlNmprCnt>\n            <maleFemlRate>0.72</maleFemlRate>\n        </item>\n    </items>\n</Response>\n"
+}

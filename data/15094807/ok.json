@@ -1,0 +1,14 @@
+{
+  "api": "15094807",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetMarketIndexInfoService_V3/getDerivationProductMarketIndex_V3?serviceKey=***&numOfRows=3&pageNo=1&resultType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":3,\"pageNo\":1,\"totalCount\":380643,\"items\":{\"item\":[{\"basDt\":\"20261218\",\"idxNm\":\"10년국채선물 레버리지지수\",\"clpr\":\"1911.82\",\"vs\":\"-10.57\",\"fltRt\":\"-.55\",\"mkp\":\"1909.36\",\"hipr\":\"1914.24\",\"lopr\":\"1905.56\",\"trqu\":\"0\",\"trPrc\":\"0\"},{\"basDt\":\"20261218\",\"idxNm\":\"10년국채선물 인버스 레버리지지수\",\"clpr\":\"870.69\",\"vs\":\"4.91\",\"fltRt\":\".57\",\"mkp\":\"871.8\",\"hipr\":\"873.51\",\"lopr\":\"869.61\",\"trqu\":\"0\",\"trPrc\":\"0\"},{\"basDt\":\"20261218\",\"idxNm\":\"10년국채선물 인버스지수\",\"clpr\":\"1265.72\",\"vs\":\"3.64\",\"fltRt\":\".29\",\"mkp\":\"1266.52\",\"hipr\":\"1267.77\",\"lopr\":\"1264.92\",\"trqu\":\"0\",\"trPrc\":\"0\"}]}}}}"
+}

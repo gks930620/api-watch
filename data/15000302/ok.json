@@ -1,0 +1,14 @@
+{
+  "api": "15000302",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "http://openapi.epost.go.kr/postal/downloadAreaCodeService/downloadAreaCodeService/getAreaCodeInfo?serviceKey=***&dwldSe=2&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?><AreaCodeInfoResponse><cmmMsgHeader><requestMsgId></requestMsgId><responseMsgId></responseMsgId><responseTime>20261227:204503159</responseTime><successYN>Y</successYN><returnCode>00</returnCode><errMsg></errMsg></cmmMsgHeader><file>http://www.epost.go.kr/search/areacd/areacd_chgaddr_DB.zip</file></AreaCodeInfoResponse>"
+}

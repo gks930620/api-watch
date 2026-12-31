@@ -1,0 +1,337 @@
+{
+  "api": "15154822",
+  "since": "2026-12-21",
+  "paths": {
+    "$": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.header": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.header.resultCode": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.header.resultMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.dataType": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.numOfRows": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.pageNo": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.totalCount": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-27"
+    },
+    "$.OpenAPI_ServiceResponse": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-27"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-27"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.errMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-27"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.returnAuthMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-27"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.returnReasonCode": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].PMCY_SALS_AREA": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].DAT_UPDT_PNT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].CLSBIZ_YMD": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].LOTNO_ADDR": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].TCBIZ_END_YMD": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].MNG_NO": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].TCBIZ_BGNG_YMD": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].SALS_STTS_CD": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].ROAD_NM_ZIP": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].LAST_MDFCN_PNT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].ROAD_NM_ADDR": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].BPLC_NM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].DTL_SALS_STTS_NM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].LCTN_ZIP": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].DAT_UPDT_SE": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].OPN_ATMY_GRP_CD": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].SALS_STTS_NM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].CRD_INFO_Y": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].LCPMT_YMD": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].CRD_INFO_X": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].DSGN_YMD": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].DTL_SALS_STTS_CD": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].LCPMT_RTRCN_YMD": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items.item[].TELNO": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-27",
+      "added": [
+        "$.response.body.items.item[]",
+        "$.response.body.items.item[].BPLC_NM",
+        "$.response.body.items.item[].CLSBIZ_YMD",
+        "$.response.body.items.item[].CRD_INFO_X",
+        "$.response.body.items.item[].CRD_INFO_Y",
+        "$.response.body.items.item[].DAT_UPDT_PNT",
+        "$.response.body.items.item[].DAT_UPDT_SE",
+        "$.response.body.items.item[].DSGN_YMD",
+        "$.response.body.items.item[].DTL_SALS_STTS_CD",
+        "$.response.body.items.item[].DTL_SALS_STTS_NM",
+        "$.response.body.items.item[].LAST_MDFCN_PNT",
+        "$.response.body.items.item[].LCPMT_RTRCN_YMD",
+        "$.response.body.items.item[].LCPMT_YMD",
+        "$.response.body.items.item[].LCTN_ZIP",
+        "$.response.body.items.item[].LOTNO_ADDR",
+        "$.response.body.items.item[].MNG_NO",
+        "$.response.body.items.item[].OPN_ATMY_GRP_CD",
+        "$.response.body.items.item[].PMCY_SALS_AREA",
+        "$.response.body.items.item[].ROAD_NM_ADDR",
+        "$.response.body.items.item[].ROAD_NM_ZIP",
+        "$.response.body.items.item[].SALS_STTS_CD",
+        "$.response.body.items.item[].SALS_STTS_NM",
+        "$.response.body.items.item[].TCBIZ_BGNG_YMD",
+        "$.response.body.items.item[].TCBIZ_END_YMD",
+        "$.response.body.items.item[].TELNO"
+      ],
+      "typeChanges": [],
+      "samples": [
+        "ok"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "api": "15012689",
+  "since": "2026-12-21",
+  "paths": {
+    "$": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.header": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.header.resultCode": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.header.resultMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item.lunAge": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item.solDay": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item.solMonth": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item.solWeek": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.items.item.solYear": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.numOfRows": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.pageNo": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.response.body.totalCount": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.OpenAPI_ServiceResponse": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.errMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.returnAuthMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.returnReasonCode": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    }
+  },
+  "events": [],
+  "xml": {
+    "since": "2026-12-21",
+    "paths": {
+      "response": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/header": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/header/resultCode": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/header/resultMsg": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/lunAge": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/solDay": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/solMonth": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/solWeek": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/items/item/solYear": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/numOfRows": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/pageNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "response/body/totalCount": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      }
+    },
+    "events": []
+  }
+}

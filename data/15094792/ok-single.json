@@ -1,0 +1,14 @@
+{
+  "api": "15094792",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/service/GetFundProductInfoService/getStandardCodeInfo?serviceKey=***&resultType=json&pageNo=1&numOfRows=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":1,\"pageNo\":1,\"totalCount\":184235,\"items\":{\"item\":[{\"basDt\":\"20261221\",\"srtnCd\":\"B8918\",\"fndNm\":\"신영마라톤지주회사증권모투자신탁(주식)\",\"ctg\":\"자산운용\",\"setpDt\":\"20151130\",\"fndTp\":\"주식형\",\"prdClsfCd\":\"12112Z12001011211111\",\"asoStdCd\":\"K55209B89189\"}]}}}}"
+}

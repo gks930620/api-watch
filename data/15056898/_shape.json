@@ -1,0 +1,385 @@
+{
+  "api": "15056898",
+  "since": "2026-12-22",
+  "paths": {
+    "$": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.header": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.header.resultCode": {
+      "types": [
+        "number",
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.header.resultMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item.abattCode": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item.birthYmd": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item.butcheryPlaceAddr": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item.butcheryPlaceNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item.butcheryWeight": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item.butcheryYmd": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item.cattleNo": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item.farmAddr": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item.farmNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item.farmNo": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item.inspectPassNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item.lsTypeCd": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item.lsTypeNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item.processPlaceNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item.qgradeNm": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item.sexCd": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item.sexNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item.vaccineLastinjectionOrder": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.response.body.items.item.vaccineLastinjectionYmd": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    }
+  },
+  "events": [],
+  "xml": {
+    "since": "2026-12-22",
+    "paths": {
+      "response": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/header": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/header/resultCode": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/header/resultMsg": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/abattCode": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/birthYmd": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/butcheryPlaceAddr": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/butcheryPlaceNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/butcheryWeight": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/butcheryYmd": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/cattleNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/farmAddr": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/farmNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/farmNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/inspectPassNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/lsTypeCd": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/lsTypeNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/processPlaceNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/qgradeNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/sexCd": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/sexNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/vaccineLastinjectionOrder": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/vaccineLastinjectionYmd": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      }
+    },
+    "events": []
+  }
+}

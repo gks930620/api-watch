@@ -1,0 +1,23 @@
+{
+  "api": "15058115",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551015/API8_2/raceHorseInfo_2?ServiceKey=***&pageNo=1&numOfRows=3&hr_name=%EA%B0%80%EA%B0%80%EB%82%98&hr_no=0041647&meet=1&act_gubun=n&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "owName",
+    "owNameEn",
+    "jkName",
+    "jkNameEn",
+    "trName",
+    "trNameEn",
+    "brNm",
+    "brPoNm"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"birthday\":20170210,\"chaksunT\":36480000,\"faHrName\":\"라이언메탈\",\"faHrNo\":\"0034637\",\"hrLastAmt\":\"매입\",\"hrName\":\"가가나\",\"hrNo\":\"0041647\",\"meet\":\"서울\",\"moHrName\":\"스트롱윈드\",\"moHrNo\":\"0031221\",\"name\":\"한국\",\"ord1CntT\":1,\"ord1CntY\":0,\"ord2CntT\":1,\"ord2CntY\":0,\"ord3CntT\":2,\"ord3CntY\":0,\"owName\":\"(가림)\",\"owNo\":\"-\",\"rank\":\"-\",\"rating\":0,\"rcCntT\":17,\"rcCntY\":0,\"sex\":\"수\",\"trName\":\"(가림)\",\"trNo\":\"-\"}},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":1}}}"
+}

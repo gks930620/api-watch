@@ -1,0 +1,4 @@
+rootProject.name = 'kr-essentials'
+
+// 공공데이터포털 응답 정리 라이브러리 (Spring 없이 쓰는 순수 Java)
+include 'portal-normalize'

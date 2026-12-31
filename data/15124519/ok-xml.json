@@ -1,0 +1,14 @@
+{
+  "api": "15124519",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1741000/pfc3/getPfctInfo3?serviceKey=***&pageIndex=1&recordCountPerPage=10&pfctSn=999",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE\"},\"body\":{\"recordCountPerPage\":10,\"pageIndex\":1,\"totalPageCnt\":1,\"totalCnt\":1,\"items\":[{\"pfctSn\":\"999\",\"pfctNm\":\"만월어린이공원 놀이터\",\"zip\":\"21563\",\"lotnoAddr\":\"인천 남동구 구월동\",\"lotnoDaddr\":\"1229-2\",\"ronaAddr\":null,\"ronaDaddr\":null,\"instlYmd\":\"20090817\",\"clsgYmd\":null,\"acptnYmd\":\"20090901\",\"etcSufa\":null,\"exfcYn\":\"N\",\"fcar\":null,\"instlPlaceCd\":\"A003\",\"instlPlaceCdNm\":\"도시공원\",\"dutyCd\":\"Q002\",\"dutyCdNm\":\"비의무\",\"prvtPblcYnCd\":\"C002\",\"prvtPblcYnCdNm\":\"공공\",\"operYnCd\":\"B001\",\"operYnCdNm\":\"운영\",\"idrodrCd\":\"O002\",\"idrodrCdNm\":\"실외\",\"exfcDsgnYmd\":null,\"rgnCd\":\"2820010100\",\"rgnCdNm\":\"인천광역시 남동구 구월동\",\"latCrtsVl\":\"37.4499053\",\"lotCrtsVl\":\"126.7164254\",\"wowaStylRideCd\":\"X002\",\"wowaStylRideCdNm\":\"미포함\"}]}}}"
+}

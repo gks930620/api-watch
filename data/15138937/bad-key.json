@@ -1,0 +1,14 @@
+{
+  "api": "15138937",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B553457/cultureinfo/realm2?serviceKey=***&PageNo=1&numOfrows=3&sido=%EC%84%9C%EC%9A%B8&from=20181029&to=20251231&place=%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80&gpsxfrom=127.00298547116853&gpsyfrom=37.49761794050167&gpsxto=127.00298547116853&gpsyto=37.49761794050167&keyword=%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80&sortStdr=1&realmCode=D000&serviceTp=A",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<OpenAPI_ServiceResponse>\n<cmmMsgHeader>\n  <errMsg>SERVICE_KEY_IS_NOT_REGISTERED_ERROR</errMsg>\n  <returnAuthMsg>등록되지 않은 서비스키</returnAuthMsg>\n  <returnReasonCode>30</returnReasonCode>\n</cmmMsgHeader>\n</OpenAPI_ServiceResponse>\n"
+}

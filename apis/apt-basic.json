@@ -1,0 +1,220 @@
+{
+  "id": "apt-basic",
+  "order": 8,
+  "name": "공동주택(아파트 단지) 기본 정보",
+  "portalName": "국토교통부_공동주택 기본 정보제공 서비스",
+  "provider": "국토교통부",
+  "category": "부동산",
+  "summary": "단지 코드를 넣으면 아파트 단지의 이름, 주소, 세대수, 동 수, 사용 승인일, 난방 방식, 관리사무소 연락처를 준다.",
+  "portalUrl": "https://www.data.go.kr/data/15058453/openapi.do",
+  "approval": "자동승인 (개발·운영 모두)",
+  "dailyLimit": "개발계정 하루 5,000건",
+  "updateCycle": "실시간 (포털 표기)",
+  "license": "이용허락범위 제한 없음",
+  "portalCheckedAt": "2026-12-21",
+  "style": "traditional",
+  "watchId": "datagokr-15058453",
+  "jsonOnly": true,
+  "mask": [
+    "kaptTel",
+    "kaptFax"
+  ],
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/AptBasisInfoServiceV6/getAphusBassInfoV6",
+    "keyParam": "serviceKey",
+    "params": [
+      {
+        "name": "kaptCode",
+        "required": true,
+        "example": "A15876402",
+        "desc": "단지 코드 (영문 1자 + 숫자 8자). 공동주택 단지 목록제공 서비스(15057332)에서 얻는다"
+      }
+    ]
+  },
+  "samples": [
+    {
+      "id": "ok-json",
+      "label": "단지 하나",
+      "kind": "success",
+      "format": "json",
+      "params": {},
+      "expect": "\"resultCode\"\\s*:\\s*\"00\""
+    },
+    {
+      "id": "unknown-code",
+      "label": "없는 단지 코드",
+      "kind": "empty",
+      "format": "json",
+      "params": {
+        "kaptCode": "A00000000"
+      },
+      "expect": "\"kaptCode\"\\s*:\\s*null"
+    },
+    {
+      "id": "two-codes",
+      "label": "코드 두 개를 쉼표로",
+      "kind": "empty",
+      "format": "json",
+      "params": {
+        "kaptCode": "A15876402,A10027953"
+      },
+      "expect": "\"kaptCode\"\\s*:\\s*null"
+    },
+    {
+      "id": "missing-param",
+      "label": "단지 코드를 뺌",
+      "kind": "error",
+      "format": "json",
+      "params": {
+        "kaptCode": null
+      },
+      "expect": "\"resultCode\"\\s*:\\s*\"00\""
+    },
+    {
+      "id": "bad-key",
+      "label": "틀린 키",
+      "kind": "error",
+      "format": "json",
+      "params": {},
+      "expect": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR",
+      "fakeKey": true
+    }
+  ],
+  "fields": [
+    {
+      "name": "response.header.resultCode",
+      "meaning": "결과 코드",
+      "note": "없는 코드를 넣어도 \"00\"이다"
+    },
+    {
+      "name": "response.body.item",
+      "meaning": "단지 정보",
+      "note": "items 없이 item 객체 하나가 온다"
+    },
+    {
+      "name": "kaptCode, kaptName",
+      "meaning": "단지 코드, 단지 이름"
+    },
+    {
+      "name": "kaptAddr",
+      "meaning": "지번 주소",
+      "note": "끝에 단지 이름이 붙어 온다"
+    },
+    {
+      "name": "doroJuso",
+      "meaning": "도로명 주소"
+    },
+    {
+      "name": "bjdCode",
+      "meaning": "법정동 코드 (10자리)"
+    },
+    {
+      "name": "zipcode",
+      "meaning": "우편번호"
+    },
+    {
+      "name": "codeAptNm",
+      "meaning": "단지 분류 (아파트, 주상복합 등)"
+    },
+    {
+      "name": "codeSaleNm",
+      "meaning": "분양 형태 (분양, 임대, 혼합)"
+    },
+    {
+      "name": "codeHeatNm",
+      "meaning": "난방 방식"
+    },
+    {
+      "name": "codeHallNm",
+      "meaning": "복도 유형 (계단식, 복도식, 혼합식)"
+    },
+    {
+      "name": "codeMgrNm",
+      "meaning": "관리 방식"
+    },
+    {
+      "name": "kaptUsedate",
+      "meaning": "사용 승인일 (YYYYMMDD)"
+    },
+    {
+      "name": "kaptDongCnt",
+      "meaning": "동 수",
+      "note": "글자로 온다(\"2\")"
+    },
+    {
+      "name": "kaptdaCnt, hoCnt",
+      "meaning": "세대수, 호수",
+      "note": "세대수는 소수점이 붙은 숫자(506.0), 호수는 정수다"
+    },
+    {
+      "name": "kaptTarea, privArea",
+      "meaning": "연면적, 전유 면적 합 (㎡)",
+      "note": "연면적은 숫자, 전유 면적은 글자로 온다"
+    },
+    {
+      "name": "kaptMparea60, kaptMparea85, kaptMparea135, kaptMparea136",
+      "meaning": "전용면적 구간별 세대수 (60 이하, 60~85, 85~135, 135 초과)"
+    },
+    {
+      "name": "kaptBcompany, kaptAcompany",
+      "meaning": "시공사, 시행사"
+    },
+    {
+      "name": "kaptTopFloor, kaptBaseFloor",
+      "meaning": "최고층, 지하층 수"
+    },
+    {
+      "name": "kaptdEcntp",
+      "meaning": "승강기 수 (승객용)"
+    },
+    {
+      "name": "kaptTel, kaptFax, kaptUrl",
+      "meaning": "관리사무소 전화, 팩스, 홈페이지",
+      "note": "이 사이트에서는 전화와 팩스를 가렸다"
+    }
+  ],
+  "pitfalls": [
+    {
+      "title": "없는 단지 코드를 넣어도 정상 코드가 온다",
+      "body": "resultCode가 \"00\", \"NORMAL SERVICE.\"이고 item의 모든 칸이 null이다. 오류로 걸러지지 않으므로 kaptCode가 null인지 본다.",
+      "source": "실제 호출",
+      "evidence": "\"없는 단지 코드\" 응답 (HTTP 200)"
+    },
+    {
+      "title": "필수 변수를 빼도 오류가 나지 않는다",
+      "body": "kaptCode를 아예 빼도 코드 11(필수 변수 없음)이 아니라 위와 똑같이 모두 null인 정상 응답이 온다. 변수 이름을 잘못 적어도 알 수 없다.",
+      "source": "실제 호출",
+      "evidence": "\"단지 코드를 뺌\" 응답"
+    },
+    {
+      "title": "한 번에 한 단지만 된다",
+      "body": "코드 두 개를 쉼표로 이어 넣으면 없는 코드로 처리된다. 단지마다 따로 부른다.",
+      "source": "실제 호출",
+      "evidence": "\"코드 두 개를 쉼표로\" 응답"
+    },
+    {
+      "title": "형식 변수를 넣지 않아도 JSON이다",
+      "body": "포털의 다른 API는 형식 변수를 빼면 XML이 오는데 이 API는 JSON이 온다. _type=xml을 넣어도 JSON이 왔다.",
+      "source": "실제 호출",
+      "evidence": "2026-12-27 실제 호출"
+    },
+    {
+      "title": "같은 뜻의 숫자인데 타입이 섞여 있다",
+      "body": "동 수(kaptDongCnt)와 전유 면적(privArea)은 글자, 연면적(kaptTarea)은 숫자, 세대수(kaptdaCnt)는 506.0처럼 소수점이 붙은 숫자로 온다.",
+      "source": "실제 호출",
+      "evidence": "\"단지 하나\" 응답"
+    },
+    {
+      "title": "단지 코드는 다른 API에서 얻는다",
+      "body": "이름이나 주소로 찾는 기능이 없다. 공동주택 단지 목록제공 서비스(15057332)에 시군구 코드나 법정동 코드를 넣어 단지 코드를 얻은 뒤 이 API를 부른다.",
+      "source": "문서",
+      "evidence": "포털 상세 페이지의 요청 변수(kaptCode 하나뿐)"
+    }
+  ],
+  "demo": {
+    "type": "auto-table",
+    "sample": "ok-json",
+    "caption": "단지 정보를 표로"
+  }
+}

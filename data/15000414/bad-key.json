@@ -1,0 +1,14 @@
+{
+  "api": "15000414",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T20:55:16.004Z",
+  "request": {
+    "method": "GET",
+    "url": "http://ws.bus.go.kr/api/rest/pathinfo/getPathInfoByBusNSub?serviceKey=***&startX=126.890001872801&startY=37.5757542035555&endX=127.04249040816&endY=37.5804217059895&_type=json",
+    "body": null
+  },
+  "status": 401,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"error\":\"Unauthorized\",\"message\":\"유효하지 않은 서비스키입니다: 등록되지 않은 서비스키\",\"status\":401}"
+}

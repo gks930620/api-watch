@@ -1,0 +1,252 @@
+{
+  "api": "15056721",
+  "since": "2026-12-21",
+  "paths": {
+    "$": {
+      "types": [
+        "array",
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$[].pageNo": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$[].resultCode": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$[].totalCount": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$[].numOfRows": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$[].totPage": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$[].resultMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$[].Y_COORD": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$[].INT_NO": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$[].X_COORD": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$[].REGION_CD": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$[].INT_NM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$[].UPD_DTIME": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.OpenAPI_ServiceResponse": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.errMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.returnAuthMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.returnReasonCode": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    }
+  },
+  "events": [],
+  "xml": {
+    "since": "2026-12-21",
+    "paths": {
+      "CrossRoadInfoResponse": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "CrossRoadInfoResponse/Header": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "CrossRoadInfoResponse/Header/resultCode": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "CrossRoadInfoResponse/Header/resultMsg": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "CrossRoadInfoResponse/Header/numOfRows": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "CrossRoadInfoResponse/Header/totPage": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "CrossRoadInfoResponse/Header/totalCount": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "CrossRoadInfoResponse/Header/pageNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "CrossRoadInfoResponse/CrossRoadInfoList": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "CrossRoadInfoResponse/CrossRoadInfoList/REGION_CD": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "CrossRoadInfoResponse/CrossRoadInfoList/INT_NO": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "CrossRoadInfoResponse/CrossRoadInfoList/INT_NM": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "CrossRoadInfoResponse/CrossRoadInfoList/X_COORD": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "CrossRoadInfoResponse/CrossRoadInfoList/Y_COORD": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      },
+      "CrossRoadInfoResponse/CrossRoadInfoList/UPD_DTIME": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-21",
+        "lastSeen": "2026-12-21"
+      }
+    },
+    "events": []
+  }
+}

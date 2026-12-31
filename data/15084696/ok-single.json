@@ -1,0 +1,14 @@
+{
+  "api": "15084696",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1400377/mtweather/mountListSearch?ServiceKey=***&pageNo=1&numOfRows=1&_type=json&localArea=1&obsid=1910&tm=202106301809",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"cprn\":10.4,\"hm10m\":67.5,\"hm2m\":71.5,\"localarea\":1,\"obsid\":1910,\"obsname\":\"홍릉수목원임외\",\"pa\":1000.7,\"rn\":10.5,\"tm\":\"2021-06-30 18:09\",\"tm10m\":26.7,\"tm2m\":25.3,\"ts\":26.8,\"wd10m\":358.5,\"wd10mstr\":\"N\",\"wd2m\":57.1,\"wd2mstr\":\"ENE\",\"ws10m\":0.7,\"ws2m\":0}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":1}}}"
+}

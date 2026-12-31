@@ -1,0 +1,14 @@
+{
+  "api": "15140153",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551177/statusOfAllFltDeOdp/getFltDeparturesDeOdp?serviceKey=***&pageNo=1&numOfRows=1&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":1,\"pageNo\":1,\"totalCount\":10107,\"items\":[{\"fid\":\"2026121100000008034542\",\"codeshare\":\"Master\",\"masterFlightId\":null,\"flightId\":\"VJ861Y\",\"airline\":\"비엣젯항공\",\"airport\":\"호찌민\",\"airportCode\":\"SGN\",\"passengerOrCargo\":\"Passenger\",\"scheduleDatetime\":\"202612180005\",\"estimatedDatetime\":\"202612180011\",\"chkinRange\":\"E12-E18\",\"fstandPosition\":\"106\",\"gateNumber\":\"106\",\"terminalId\":\"P02\",\"remark\":\"출발\",\"typeOfFlight\":\"I\",\"aircraftSubtype\":\"321\",\"aircraftRegNo\":\"VNA532\",\"tmp1\":null,\"tmp2\":null}]}}}"
+}

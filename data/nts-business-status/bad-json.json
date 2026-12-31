@@ -1,0 +1,14 @@
+{
+  "api": "nts-business-status",
+  "sample": "bad-json",
+  "fetchedAt": "2026-12-27T11:52:25.067Z",
+  "request": {
+    "method": "POST",
+    "url": "https://api.odcloud.kr/api/nts-businessman/v1/status?serviceKey=***&returnType=JSON",
+    "body": "{b_no"
+  },
+  "status": 400,
+  "contentType": "text/plain; charset=utf-8",
+  "masked": [],
+  "body": "{\"status_code\":\"BAD_JSON_REQUEST\"}\n"
+}

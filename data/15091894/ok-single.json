@@ -1,0 +1,16 @@
+{
+  "api": "15091894",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/affiliationCompSttusList/affiliationCompSttusListApi?ServiceKey=***&pageNo=1&numOfRows=1&presentnYear=202105&unityGrupCode=K1000032&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [
+    "rprsntvNm"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><affiliationCompSttusList><numOfRows>1</numOfRows><pageNo>1</pageNo><resultCode>00</resultCode><resultMsg>SUCCESS</resultMsg><totalCount>59</totalCount><affiliationCompSttus><entrprsNm>(주)멀티캠퍼스</entrprsNm><jurirno>1101111960792</jurirno><bizrno>1048153114</bizrno><rprsntvNm>(가림)</rprsntvNm><fondDe>20000504</fondDe><grinil>20000701</grinil><indutyNm>교육 서비스업</indutyNm><indutyCode>P85</indutyCode><ordtmEmplyCo>834</ordtmEmplyCo></affiliationCompSttus></affiliationCompSttusList>"
+}

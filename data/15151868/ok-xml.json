@@ -1,0 +1,14 @@
+{
+  "api": "15151868",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/AreaTarDemDsService/areaTarExpDsList?serviceKey=***&numOfRows=3&pageNo=1&MobileOS=ETC&MobileApp=AppTest&baseYm=202509&areaCd=11&signguCd=11530&tarExpDsIxCd=2201",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header>\n  <resultCode>0000</resultCode>\n  <resultMsg>OK</resultMsg>\n</header><body><items>\n  <item>\n    <baseYm>202509</baseYm>\n    <areaCd>11</areaCd>\n    <areaNm>서울특별시</areaNm>\n    <signguCd>11530</signguCd>\n    <signguNm>구로구</signguNm>\n    <tarExpDsIxCd>2201</tarExpDsIxCd>\n    <tarExpDsIxNm>외지인 소비액</tarExpDsIxNm>\n    <tarExpDsIxVal>82.05</tarExpDsIxVal>\n  </item>\n</items>  <numOfRows>1</numOfRows>\n  <pageNo>1</pageNo>\n  <totalCount>1</totalCount>\n</body></response>"
+}

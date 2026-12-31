@@ -1,0 +1,14 @@
+{
+  "api": "15110241",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/FftcBrandFrcsStatsService/getBrandFrcsStats?serviceKey=***&pageNo=1&numOfRows=1&resultType=json&yr=2021",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE\",\"numOfRows\":\"1\",\"pageNo\":\"1\",\"totalCount\":10242,\"items\":[{\"yr\":\"2021\",\"indutyLclasNm\":\"외식\",\"indutyMlsfcNm\":\"한식\",\"corpNm\":\"브라더푸드\",\"brandNm\":\"브라더직화배달삼겹\",\"frcsCnt\":6,\"newFrcsRgsCnt\":6,\"ctrtEndCnt\":0,\"ctrtCncltnCnt\":0,\"nmChgCnt\":0,\"avrgSlsAmt\":0,\"arUnitAvrgSlsAmt\":0}]}"
+}

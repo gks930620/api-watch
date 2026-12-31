@@ -1,0 +1,14 @@
+{
+  "api": "15129412",
+  "sample": "attempt",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1230000/at/PubPrcrmntStatInfoService/getInsttDivAccotPrcrmntSttus?serviceKey=***&pageNo=1&numOfRows=3&srchBssYmBgn=201603&srchBssYmEnd=201603&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\": {\n  \"header\": {\n    \"resultCode\": \"00\",\n    \"resultMsg\": \"정상\"\n  },\n  \"body\": {\n    \"numOfRows\": 3,\n    \"pageNo\": 1,\n    \"totalCount\": 0\n  }\n}}"
+}

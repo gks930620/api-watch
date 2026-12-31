@@ -1,0 +1,16 @@
+{
+  "api": "15157252",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B010003/OnbidCltrBidRsltListSrvc2/getCltrBidRsltList2?serviceKey=***&pageNo=1&numOfRows=1&resultType=json&cltrTypeCd=0001&prptDivCd=0007%2C0005&dspsMthodCd=0002&bidDivCd=0001&opbdDtStart=20241119&opbdDtEnd=20241120",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "onbidCltrNm:3"
+  ],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_CODE\"},\"body\":{\"items\":{\"item\":[{\"cltrMngNo\":\"2023-1100-065659\",\"pbctCdtnNo\":5058561,\"onbidCltrno\":1724511,\"onbidPbancNo\":795504,\"pbctNo\":9872176,\"prptDivCd\":\"0005\",\"prptDivNm\":\"기타일반재산\",\"dspsMthodCd\":\"0002\",\"dspsMthodNm\":\"임대\",\"cltrUsgLclsCtgrId\":\"10000\",\"cltrUsgMclsCtgrId\":\"10500\",\"cltrUsgSclsCtgrId\":\"10504\",\"cltrUsgLclsCtgrNm\":\"부동산\",\"cltrUsgMclsCtgrNm\":\"용도복합용건물\",\"cltrUsgSclsCtgrNm\":\"기타용도복합건물\",\"onbidCltrNm\":\"간석오거리역 역명부기 광고\",\"landSqms\":1,\"bldSqms\":1,\"pbctNsq\":\"1\",\"pbctsn\":\"1\",\"apslEvlAmt\":null,\"lowstBidPrcIndctCont\":\"비공개\",\"apslPrcCtrsLowstBidRto\":null,\"frstCtrsLowstBidPrcRto\":null,\"feeRate\":null,\"cltrOpbdDt\":\"202411201000\",\"pbctStatCd\":\"0011\",\"pbctStatNm\":\"유찰\",\"scfbAmt\":null,\"vldBddrNope\":0,\"nfctBddrNope\":0,\"apslPrcCtrsScfbPrcRto\":null,\"lowstBidCtrsScfbPrcRto\":0,\"drvDstc\":null,\"cltrMkrNm\":null,\"carMdlNm\":null,\"yrmdl\":null,\"fuelCont\":null,\"dsvlm\":null,\"amsStatCd\":null}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":22}}"
+}

@@ -1,0 +1,16 @@
+{
+  "api": "15000576",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:56:21.091Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552657/ErmctInsttInfoInqireService/getParmacyListInfoInqire?serviceKey=***&Q0=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C&Q1=%EA%B0%95%EB%82%A8%EA%B5%AC&QT=1&QN=%EC%82%BC%EC%84%B1%EC%95%BD%EA%B5%AD&ORD=NAME&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [
+    "dutyTel1"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"dutyAddr\":\"서울특별시 강남구 일원로 53 (일원동) \",\"dutyMapimg\":\"소림빌딩 1층\",\"dutyName\":\"E-삼성약국\",\"dutyTel1\":\"(가림)\",\"dutyTime1c\":1900,\"dutyTime1s\":\"0900\",\"dutyTime2c\":1900,\"dutyTime2s\":\"0900\",\"dutyTime3c\":1900,\"dutyTime3s\":\"0900\",\"dutyTime4c\":1900,\"dutyTime4s\":\"0900\",\"dutyTime5c\":1900,\"dutyTime5s\":\"0900\",\"dutyTime6c\":1300,\"dutyTime6s\":\"0900\",\"hpid\":\"C1104799\",\"postCdn1\":\"063\",\"postCdn2\":\"43 \",\"rnum\":1,\"wgs84Lat\":37.4892626357407,\"wgs84Lon\":127.081809638604}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":4}}}"
+}

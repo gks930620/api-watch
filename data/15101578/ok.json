@@ -1,0 +1,16 @@
+{
+  "api": "15101578",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T12:08:39.069Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/KorService2/locationBasedList2?serviceKey=***&numOfRows=3&pageNo=1&_type=json&MobileOS=ETC&MobileApp=AppTest&mapX=126.981611&mapY=37.568477&radius=1000",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [
+    "tel"
+  ],
+  "body": "{\"response\": {\"header\":{\"resultCode\":\"0000\",\"resultMsg\":\"OK\"},\"body\": {\"items\": {\"item\":[{\"addr1\":\"서울특별시 중구 청계천로 40 한국관광공사 서울센터\",\"addr2\":\"\",\"zipcode\":\"04521\",\"areacode\":\"\",\"cat1\":\"\",\"cat2\":\"\",\"cat3\":\"\",\"contentid\":\"2834048\",\"contenttypeid\":\"14\",\"createdtime\":\"20220808161730\",\"dist\":\"5.753076424057981\",\"firstimage\":\"https://tong.visitkorea.or.kr/cms/resource/95/4061495_image2_1.jpg\",\"firstimage2\":\"https://tong.visitkorea.or.kr/cms/resource/95/4061495_image3_1.jpg\",\"cpyrhtDivCd\":\"Type1\",\"mapx\":\"126.9816266395\",\"mapy\":\"37.5685272932\",\"mlevel\":\"6\",\"modifiedtime\":\"20261218150640\",\"sigungucode\":\"\",\"tel\":\"(가림)\",\"title\":\"하이커 그라운드\",\"lDongRegnCd\":\"11\",\"lDongSignguCd\":\"140\",\"lclsSystm1\":\"VE\",\"lclsSystm2\":\"VE07\",\"lclsSystm3\":\"VE070400\"},{\"addr1\":\"서울특별시 중구 청계천로 40 (다동)\",\"addr2\":\"한국관광공사 서울센터 1층\",\"zipcode\":\"04521\",\"areacode\":\"\",\"cat1\":\"\",\"cat2\":\"\",\"cat3\":\"\",\"contentid\":\"4133702\",\"contenttypeid\":\"12\",\"createdtime\":\"20261022211300\",\"dist\":\"5.905078739871546\",\"firstimage\":\"https://tong.visitkorea.or.kr/cms/resource/00/4133700_image2_1.jpg\",\"firstimage2\":\"https://tong.visitkorea.or.kr/cms/resource/00/4133700_image3_1.jpg\",\"cpyrhtDivCd\":\"Type1\",\"mapx\":\"126.9816272806\",\"mapy\":\"37.5685285762\",\"mlevel\":\"\",\"modifiedtime\":\"20261124140947\",\"sigungucode\":\"\",\"tel\":\"(가림)\",\"title\":\"한국의료관광비즈니스센터\",\"lDongRegnCd\":\"11\",\"lDongSignguCd\":\"140\",\"lclsSystm1\":\"EX\",\"lclsSystm2\":\"EX05\",\"lclsSystm3\":\"EX050800\"},{\"addr1\":\"서울특별시 중구 다동길 46 (다동)\",\"addr2\":\"\",\"zipcode\":\"04522\",\"areacode\":\"\",\"cat1\":\"\",\"cat2\":\"\",\"cat3\":\"\",\"contentid\":\"4025987\",\"contenttypeid\":\"38\",\"createdtime\":\"20260227143018\",\"dist\":\"69.0837572096993\",\"firstimage\":\"https://tong.visitkorea.or.kr/cms/resource/85/4042985_image2_1.jpg\",\"firstimage2\":\"https://tong.visitkorea.or.kr/cms/resource/85/4042985_image3_1.jpg\",\"cpyrhtDivCd\":\"Type3\",\"mapx\":\"126.981726148037\",\"mapy\":\"37.5678614943581\",\"mlevel\":\"\",\"modifiedtime\":\"20260326092041\",\"sigungucode\":\"\",\"tel\":\"(가림)\",\"title\":\"세븐일레븐 무교3호점\",\"lDongRegnCd\":\"11\",\"lDongSignguCd\":\"140\",\"lclsSystm1\":\"SH\",\"lclsSystm2\":\"SH04\",\"lclsSystm3\":\"SH040300\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":713}}}"
+}

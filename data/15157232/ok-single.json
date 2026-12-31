@@ -1,0 +1,28 @@
+{
+  "api": "15157232",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B010003/OnbidMvastListSrvc2/getMvastCltrList2?serviceKey=***&pageNo=1&numOfRows=1&resultType=json&prptDivCd=0007%2C0005&dspsMthodCd=0001&bidDivCd=0001&pvctTrgtYn=N",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "lctnEmdNm:3",
+    "lctnSdnm:3",
+    "lctnSggnm:3",
+    "ltnoPnu:3",
+    "onbidCltrNm:3",
+    "thnlImgUrlAdr:3",
+    "ltnoPnu",
+    "rdnmPnu",
+    "thnlImgUrlAdr",
+    "prptNm:3",
+    "mvastCmdtyNm:3",
+    "zadrNm:3",
+    "dtlCltrNm:3"
+  ],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_CODE\"},\"body\":{\"items\":{\"item\":[{\"onbidCltrno\":2038994,\"cltrMngNo\":\"2026-0700-038821\",\"pbctCdtnNo\":6324302,\"onbidPbancNo\":919356,\"pbctNo\":10131336,\"pbctNsq\":\"1\",\"pbctsn\":null,\"prptDivCd\":\"0005\",\"prptDivNm\":\"기타일반재산\",\"dspsMthodCd\":\"0001\",\"dspsMthodNm\":\"매각\",\"bidDivCd\":\"0001\",\"bidDivNm\":\"전자입찰\",\"bidMthodCd\":\"0001\",\"bidMthodNm\":\"최고가방식\",\"cptnMthodCd\":\"0001\",\"cptnMthodNm\":\"일반경쟁\",\"totalamtUnpcDivCd\":\"0001\",\"totalamtUnpcDivNm\":\"총액\",\"cltrUsgLclsCtgrId\":\"18000\",\"cltrUsgMclsCtgrId\":\"18100\",\"cltrUsgSclsCtgrId\":\"18101\",\"cltrUsgLclsCtgrNm\":\"측정/실험/의료\",\"cltrUsgMclsCtgrNm\":\"측정/실험및의료장비\",\"cltrUsgSclsCtgrNm\":\"의료장비및용품\",\"onbidCltrNm\":\"자동전자혈압계 등 20종 (이하 가림)\",\"usbdNft\":11,\"bidPrgnNft\":null,\"pvctTrgtYn\":\"N\",\"batcBidYn\":\"N\",\"cltrBidBgngDt\":\"202612160900\",\"cltrBidEndDt\":\"202612241600\",\"apslEvlAmt\":36874000,\"lowstBidPrcIndctCont\":\"29499200\",\"apslPrcCtrsLowstBidRto\":null,\"frstCtrsLowstBidPrcRto\":null,\"feeRate\":null,\"ltnoPnu\":\"(가림)\",\"rdnmPnu\":\"(가림)\",\"lctnSdnm\":\"강원특별자치도\",\"lctnSggnm\":\"홍천군\",\"lctnEmdNm\":\"홍천읍\",\"rqstOrgNm\":null,\"orgNm\":\"강원도 홍천군 보건소\",\"eltrGrprUseYn\":\"N\",\"collbBidPsblYn\":\"N\",\"twtmGthrBidPsblYn\":\"N\",\"subtBidPsblYn\":\"N\",\"evcRsbyTrgtCont\":\"낙찰자\",\"cltrMkrNm\":null,\"mdlNm\":null,\"mnftYr\":\"2022\",\"qntyCont\":\"25\",\"prdlcPlorCont\":null,\"usePerdQnty\":1,\"mvastSizeCont\":null,\"cltrWt\":null,\"cltrCstdPlcNm\":null,\"autrNm\":null,\"mbsNm\":null,\"mbsSctnoCont\":null,\"mvastCmdtyNm\":\"자동전자혈압계 등 20종 (이하 가림)\",\"prptNm\":\"자동전자혈압계 등 20종 (이하 가림)\",\"cltrPrdctNm\":\"자동전자혈압계 등 20종 25대\",\"splrItmNm\":null,\"dtbtRqrEdtmCont\":null,\"rentMthodNm\":null,\"rentPerdCont\":null,\"thnlImgUrlAdr\":\"(가림)\",\"mdfcnDt\":\"20261215094254\",\"crtnYn\":\"N\",\"pbctStatCd\":\"0003\",\"pbctStatNm\":\"입찰마감\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":1445}}"
+}

@@ -1,0 +1,18 @@
+{
+  "api": "15058923",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "http://data.ekape.or.kr/openapi-data/service/user/animalTrace/traceNoSearch?serviceKey=***&traceNo=L01709271277007&optionNo=9&corpNo=1178522046&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [
+    "mngrNm",
+    "reqerEntrpAddr",
+    "reqerEntrpNm"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":99,\"resultMsg\":\"등록되지 않은 서비스키\"}}}"
+}

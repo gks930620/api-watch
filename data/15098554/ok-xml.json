@@ -1,0 +1,14 @@
+{
+  "api": "15098554",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/SubwayInfo/GetKwrdFndSubwaySttnList?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"subwayStationId\":\"MTRARA1A01\",\"subwayStationName\":\"서울역\",\"subwayRouteName\":\"공항\"},{\"subwayStationId\":\"MTRARA1A02\",\"subwayStationName\":\"공덕\",\"subwayRouteName\":\"공항\"},{\"subwayStationId\":\"MTRARA1A03\",\"subwayStationName\":\"홍대입구\",\"subwayRouteName\":\"공항\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":1108}}}"
+}

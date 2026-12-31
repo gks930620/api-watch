@@ -1,0 +1,14 @@
+{
+  "api": "15110265",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/FftcBrandFntnStatsService/getBrandFntnStats?serviceKey=***&pageNo=1&numOfRows=3&yr=2021",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<EgovMap><resultCode>00</resultCode><resultMsg>NORMAL SERVICE</resultMsg><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>10242</totalCount><items><item><yr>2021</yr><indutyLclasNm>외식</indutyLclasNm><indutyMlsfcNm>한식</indutyMlsfcNm><brandNm>사계진미 숯불닭갈비</brandNm><corpNm>(주)준인터(JunInter)</corpNm><jngBzmnJngAmt>6600</jngBzmnJngAmt><jngBzmnEduAmt>3300</jngBzmnEduAmt><jngBzmnAssrncAmt>0</jngBzmnAssrncAmt><jngBzmnEtcAmt>94300</jngBzmnEtcAmt><smtnAmt>104200</smtnAmt></item><item><yr>2021</yr><indutyLclasNm>외식</indutyLclasNm><indutyMlsfcNm>한식</indutyMlsfcNm><brandNm>사골먹은감자탕</brandNm><corpNm>(주)비에프리테일</corpNm><jngBzmnJngAmt>5500</jngBzmnJngAmt><jngBzmnEduAmt>3300</jngBzmnEduAmt><jngBzmnAssrncAmt>2000</jngBzmnAssrncAmt><jngBzmnEtcAmt>46750</jngBzmnEtcAmt><smtnAmt>57550</smtnAmt></item><item><yr>2021</yr><indutyLclasNm>외식</indutyLclasNm><indutyMlsfcNm>한식</indutyMlsfcNm><brandNm>사람사는고깃집김일도</brandNm><corpNm>(주)고릴라에프앤디</corpNm><jngBzmnJngAmt>11000</jngBzmnJngAmt><jngBzmnEduAmt>3300</jngBzmnEduAmt><jngBzmnAssrncAmt>5000</jngBzmnAssrncAmt><jngBzmnEtcAmt>115225</jngBzmnEtcAmt><smtnAmt>134525</smtnAmt></item></items></EgovMap>"
+}

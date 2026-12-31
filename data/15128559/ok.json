@@ -1,0 +1,14 @@
+{
+  "api": "15128559",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/LocgoHubTarService1/areaBasedList1?serviceKey=***&pageNo=1&numOfRows=3&MobileOS=ETC&MobileApp=AppTest&baseYm=202503&areaCd=11&signguCd=11530&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\": {\"header\":{\"resultCode\":\"0000\",\"resultMsg\":\"OK\"},\"body\": {\"items\": {\"item\":[{\"baseYm\":\"202503\",\"mapX\":\"126.882825790362000\",\"mapY\":\"37.501164213239000\",\"areaCd\":\"11\",\"areaNm\":\"서울특별시\",\"signguCd\":\"11530\",\"signguNm\":\"구로구\",\"hubTatsCd\":\"b5ef6787d594080cd54b65a9bc884a9b\",\"hubTatsNm\":\"NC백화점/신구로점\",\"hubCtgryLclsNm\":\"관광지\",\"hubCtgryMclsNm\":\"쇼핑\",\"hubRank\":\"1\"},{\"baseYm\":\"202503\",\"mapX\":\"126.889241804891000\",\"mapY\":\"37.508691159691000\",\"areaCd\":\"11\",\"areaNm\":\"서울특별시\",\"signguCd\":\"11530\",\"signguNm\":\"구로구\",\"hubTatsCd\":\"ceee892d52a74a0205e1902abf00b5b7\",\"hubTatsNm\":\"현대백화점/디큐브시티점\",\"hubCtgryLclsNm\":\"관광지\",\"hubCtgryMclsNm\":\"쇼핑\",\"hubRank\":\"2\"},{\"baseYm\":\"202503\",\"mapX\":\"126.859195176504000\",\"mapY\":\"37.498510811254200\",\"areaCd\":\"11\",\"areaNm\":\"서울특별시\",\"signguCd\":\"11530\",\"signguNm\":\"구로구\",\"hubTatsCd\":\"42e31df078dda2b15c4dca3fbc4c9e5c\",\"hubTatsNm\":\"아이파크몰/고척점\",\"hubCtgryLclsNm\":\"관광지\",\"hubCtgryMclsNm\":\"쇼핑\",\"hubRank\":\"3\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":76}}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15129471",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1230000/at/ShoppingMallPrdctInfoService/getDlvrReqDtlInfoList?serviceKey=***&pageNo=1&numOfRows=3&type=json&inqryDiv=1&inqryBgnDate=20190101&inqryEndDate=20190131&dlvrReqNo=1220100120&dtilPrdctClsfcNoNm=%EC%9D%B4%EB%8F%99%ED%98%95%ED%8C%8C%EC%9D%BC%EC%84%9C%EB%9E%8D&prdctClsfcNoNm=%EC%9D%B4%EB%8F%99%ED%98%95%ED%8C%8C%EC%9D%BC%EC%84%9C%EB%9E%8D&prdctIdntNoNm=%ED%81%AC%EB%A1%9C%EB%B0%94%EA%B0%80%EA%B5%AC&cntrctNo=121710662",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\",\n      \"returnAuthMsg\": \"등록되지 않은 서비스키\",\n      \"returnReasonCode\": \"30\"\n    }\n  }\n}\n"
+}

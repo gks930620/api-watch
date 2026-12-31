@@ -1,0 +1,14 @@
+{
+  "api": "15081073",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1480523/WaterQualityService/getRadioActiveMaterList?ServiceKey=***&pageNo=1&numOfRows=3&resultType=JSON&ptNoList=1003A05%2C1003A74&from_wmyr=2014&to_wmyr=2015&from_wmwk=1&to_wmwk=2&wmyrList=2014%2C2015&wmwkList=1%2C2",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/plain;charset=UTF-8",
+  "masked": [],
+  "body": "{\"getRadioActiveMaterList\":{\"header\":{\"code\":\"00\",\"message\":\"NORMAL SERVICE\"},\"item\":[{\"RN\":1,\"PT_NO\":\"1003A05\",\"PT_NM\":\"영월2\",\"WMCYMD\":\"2014.09.15\",\"ACT1\":\"불검출\",\"ACT2\":\"불검출\",\"ACT3\":\"불검출\"},{\"RN\":2,\"PT_NO\":\"1003A05\",\"PT_NM\":\"영월2\",\"WMCYMD\":\"2015.04.20\",\"ACT1\":\"불검출\",\"ACT2\":\"불검출\",\"ACT3\":\"불검출\"},{\"RN\":3,\"PT_NO\":\"1003A05\",\"PT_NM\":\"영월2\",\"WMCYMD\":\"2015.10.30\",\"ACT1\":\"불검출\",\"ACT2\":\"불검출\",\"ACT3\":\"불검출\"}],\"rows\":null,\"numOfRows\":3,\"pageNo\":1,\"totalCount\":6}}"
+}

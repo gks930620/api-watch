@@ -1,0 +1,14 @@
+{
+  "api": "vilage-fcst",
+  "sample": "old-date",
+  "fetchedAt": "2026-12-27T11:52:25.067Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=***&pageNo=1&numOfRows=3&dataType=JSON&base_date=20200101&base_time=2300&nx=60&ny=127",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"10\",\"resultMsg\":\"최근 3일 간의 자료만 제공합니다.\"}}}"
+}

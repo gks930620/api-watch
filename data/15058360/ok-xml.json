@@ -1,0 +1,14 @@
+{
+  "api": "15058360",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/HtfsTrgetInfoService02/getHtfsInfoList02?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<response>\n<header>\n<resultCode>00</resultCode>\n<resultMsg>NORMAL SERVICE.</resultMsg>\n</header>\n<body>\n<numOfRows>3</numOfRows>\n<pageNo>1</pageNo>\n<totalCount>46891</totalCount>\n<items>\n<item>\n<PRDLST_NM>TEST(건기전문제조)</PRDLST_NM>\n<PRMS_DT>20260312</PRMS_DT>\n<DISPOS>불투명의 녹색 경질캅셀</DISPOS>\n<NTK_MTHD>1일 3회, 1회2캡슐(250mg/1캡슐) 식전 또는 식후에 물과 함께 섭취</NTK_MTHD>\n<CSTDY_MTHD>제조일로부터 2년</CSTDY_MTHD>\n<IFTKN_ATNT_MATR_CN>물과 함께 섭취한다.1)의약품과 함께 섭취하지 마세요</IFTKN_ATNT_MATR_CN>\n<PRIMARY_FNCLTY/>\n<STDR_STND>1</STDR_STND>\n<BSSH_NM>식약처TEST업소(건기전문제조)</BSSH_NM>\n<GU_PRDLST_MNF_MANAGE_NO>11111111114001</GU_PRDLST_MNF_MANAGE_NO>\n</item>\n<item>\n<PRDLST_NM>TEST(건기벤처제조)</PRDLST_NM>\n<PRMS_DT>20260312</PRMS_DT>\n<DISPOS>흰색의 내용물이 든 불투명한 경질캅셀</DISPOS>\n<NTK_MTHD>1일 3회 1회 1캅셀을 물과 함께 섭취</NTK_MTHD>\n<CSTDY_MTHD>제조일로부터 2년</CSTDY_MTHD>\n<IFTKN_ATNT_MATR_CN>알레르기 체질은 성분 확인 후 섭취</IFTKN_ATNT_MATR_CN>\n<PRIMARY_FNCLTY/>\n<STDR_STND/>\n<BSSH_NM>식약처TEST업소(건기벤처제조)</BSSH_NM>\n<GU_PRDLST_MNF_MANAGE_NO>11111111115001</GU_PRDLST_MNF_MANAGE_NO>\n</item>\n<item>\n<PRDLST_NM>고센난황레시틴</PRDLST_NM>\n<PRMS_DT>20040714</PRMS_DT>\n<DISPOS>황갈색의 액상 제품</DISPOS>\n<NTK_MTHD>1일 2회, 1회 2.5g 섭취</NTK_MTHD>\n<CSTDY_MTHD>제조일로부터 1년</CSTDY_MTHD>\n<IFTKN_ATNT_MATR_CN>알레르기 체질이신 경우 성분을 확인 하신 후, 섭취</IFTKN_ATNT_MATR_CN>\n<PRIMARY_FNCLTY>&#13;\n①콜레스테롤 개선</PRIMARY_FNCLTY>\n<STDR_STND/>\n<BSSH_NM>(주)고센바이오텍</BSSH_NM>\n<GU_PRDLST_MNF_MANAGE_NO>2004001505519</GU_PRDLST_MNF_MANAGE_NO>\n</item>\n</items>\n</body>\n</response>\n"
+}

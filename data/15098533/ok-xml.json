@@ -1,0 +1,14 @@
+{
+  "api": "15098533",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/BusLcInfoInqireService/getRouteAcctoBusLcList?serviceKey=***&pageNo=1&numOfRows=3&cityCode=25&routeId=DJB30300052",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><gpslati>36.282234</gpslati><gpslong>127.244652</gpslong><nodeid>DJB8005637</nodeid><nodenm>천마사</nodenm><nodeord>59</nodeord><routenm>202</routenm><routetp>간선버스</routetp><vehicleno>대전75자2511</vehicleno></item><item><gpslati>36.332889</gpslati><gpslong>127.437073</gpslong><nodeid>DJB9007514</nodeid><nodenm>대전역동광장종점</nodenm><nodeord>136</nodeord><routenm>202</routenm><routetp>간선버스</routetp><vehicleno>대전75자2323</vehicleno></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>2</totalCount></body></response>"
+}

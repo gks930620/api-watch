@@ -1,0 +1,14 @@
+{
+  "api": "15111773",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/CsmtcsReglMaterialInfoService/getCsmtcsReglMaterialInfoService?serviceKey=***&pageNo=1&numOfRows=1&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":7524,\"numOfRows\":1,\"items\":[{\"INGR_STD_NAME\":\"2,4,5-트라이메틸아닐린\",\"INGR_ENG_NAME\":\"2,4,5-Trimethylaniline\",\"PROH_NATIONAL\":\"EU,대만,아세안,중국,한국\",\"LIMIT_NATIONAL\":null}]}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15112968",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551177/StatusOfPassengerFlightsDeOdp/getPassengerDeparturesDeOdp?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><airline>비엣젯항공</airline><airport>호찌민</airport><airportCode>SGN</airportCode><chkinrange>E12-E18</chkinrange><codeshare>Master</codeshare><estimatedDateTime>202612180011</estimatedDateTime><fid>2026121100000008034542</fid><flightId>VJ861Y</flightId><fstandposition>106</fstandposition><gatenumber>106</gatenumber><masterflightid></masterflightid><remark>출발</remark><scheduleDateTime>202612180005</scheduleDateTime><terminalid>P02</terminalid><typeOfFlight>I</typeOfFlight></item><item><airline>썬푸꾸옥항공</airline><airport>호찌민</airport><airportCode>SGN</airportCode><chkinrange>E01-E11</chkinrange><codeshare>Master</codeshare><estimatedDateTime>202612180009</estimatedDateTime><fid>2026121200000008036800</fid><flightId>9G401</flightId><fstandposition>114</fstandposition><gatenumber>114</gatenumber><masterflightid></masterflightid><remark>출발</remark><scheduleDateTime>202612180010</scheduleDateTime><terminalid>P02</terminalid><typeOfFlight>I</typeOfFlight></item><item><airline>에티오피아항공</airline><airport>아디스아바바/볼레</airport><airportCode>ADD</airportCode><chkinrange>D26-D34</chkinrange><codeshare>Master</codeshare><estimatedDateTime>202612180052</estimatedDateTime><fid>2026121200000008037345</fid><flightId>ET673</flightId><fstandposition>14</fstandposition><gatenumber>14</gatenumber><masterflightid></masterflightid><remark>출발</remark><scheduleDateTime>202612180010</scheduleDateTime><terminalid>P01</terminalid><typeOfFlight>I</typeOfFlight></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>10107</totalCount></body></response>"
+}

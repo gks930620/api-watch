@@ -1,0 +1,16 @@
+{
+  "api": "15058519",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1192000/service/OceansBeachInfoService1/getOceansBeachInfo1?ServiceKey=***&pageNo=1&numOfRows=3&SIDO_NM=%EC%A0%9C%EC%A3%BC",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [
+    "linkTel"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><response>\n  <header>\n    <resultCode>00</resultCode>\n    <resultMsg>NORMAL SERVIE</resultMsg>\n  </header>\n  <body>\n    <items>\n  <item>\n    <num>1</num>\n    <sidoNm>제주</sidoNm>\n    <gugunNm>서귀포시</gugunNm>\n    <staNm>신양섭지코지</staNm>\n    <beachWid>80.000</beachWid>\n    <beachLen>300.000</beachLen>\n    <beachKnd>모래</beachKnd>\n    <linkAddr>http://www.jejutour.go.kr/contents/index.php?mid=TU&amp;cat=TU03&amp;dong=SG02&amp;act=view&amp;seq=248</linkAddr>\n    <linkNm>제주놀멍쉬멍</linkNm>\n    <beachImg/>\n    <linkTel>(가림)</linkTel>\n    <lat>33.4348090000</lat>\n    <lon>126.9230210000</lon>\n  </item>\n  <item>\n    <num>2</num>\n    <sidoNm>제주</sidoNm>\n    <gugunNm>서귀포시</gugunNm>\n    <staNm>중문색달</staNm>\n    <beachWid>70.000</beachWid>\n    <beachLen>560.000</beachLen>\n    <beachKnd>모래</beachKnd>\n    <linkAddr>http://www.jejutour.go.kr/contents/index.php?mid=TU&amp;cat=TU03&amp;dong=SG01&amp;act=view&amp;seq=295</linkAddr>\n    <linkNm>제주놀멍쉬멍</linkNm>\n    <beachImg/>\n    <linkTel>(가림)</linkTel>\n    <lat>33.2451250000</lat>\n    <lon>126.4114820000</lon>\n  </item>\n  <item>\n    <num>3</num>\n    <sidoNm>제주</sidoNm>\n    <gugunNm>서귀포시</gugunNm>\n    <staNm>표선해비치</staNm>\n    <beachWid>400.000</beachWid>\n    <beachLen>400.000</beachLen>\n    <beachKnd/>\n    <linkAddr>http://www.jejutour.go.kr/contents/index.php?mid=TU&amp;cat=TU03&amp;dong=SG02&amp;act=view&amp;seq=369</linkAddr>\n    <linkNm>제주놀멍쉬멍</linkNm>\n    <beachImg/>\n    <linkTel>(가림)</linkTel>\n    <lat>33.3279980000</lat>\n    <lon>126.8373550000</lon>\n  </item>\n</items>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>11</totalCount>\n  </body>\n</response>\n"
+}

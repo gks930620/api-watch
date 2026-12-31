@@ -1,0 +1,17 @@
+{
+  "api": "15129437",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1230000/ao/HrcspSsstndrdInfoService/getPublicPrcureThngInfoServc?serviceKey=***&pageNo=1&numOfRows=3&inqryDiv=1&type=json&bfSpecRgstNo=347525&inqryBgnDt=201604010000&inqryEndDt=201605052359",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/json",
+  "masked": [
+    "ofclNm",
+    "ofclTelNo"
+  ],
+  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\",\n      \"returnAuthMsg\": \"등록되지 않은 서비스키\",\n      \"returnReasonCode\": \"30\"\n    }\n  }\n}\n"
+}

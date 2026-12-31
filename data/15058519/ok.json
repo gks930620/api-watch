@@ -1,0 +1,17 @@
+{
+  "api": "15058519",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1192000/service/OceansBeachInfoService1/getOceansBeachInfo1?ServiceKey=***&pageNo=1&numOfRows=3&SIDO_NM=%EC%A0%9C%EC%A3%BC&resultType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/plain;charset=UTF-8",
+  "masked": [
+    "linkTel",
+    "link_tel"
+  ],
+  "body": "{\"getOceansBeachInfo\":{\"header\":{\"code\":\"00\",\"message\":\"NORMAL SERVIE\"},\"item\":[{\"num\":1,\"sido_nm\":\"제주\",\"gugun_nm\":\"서귀포시\",\"sta_nm\":\"신양섭지코지\",\"beach_wid\":80.000,\"beach_len\":300.000,\"beach_knd\":\"모래\",\"link_addr\":\"http://www.jejutour.go.kr/contents/index.php?mid=TU&cat=TU03&dong=SG02&act=view&seq=248\",\"link_nm\":\"제주놀멍쉬멍\",\"beach_img\":null,\"link_tel\":\"(가림)\",\"lat\":\"33.4348090000\",\"lon\":\"126.9230210000\"},{\"num\":2,\"sido_nm\":\"제주\",\"gugun_nm\":\"서귀포시\",\"sta_nm\":\"중문색달\",\"beach_wid\":70.000,\"beach_len\":560.000,\"beach_knd\":\"모래\",\"link_addr\":\"http://www.jejutour.go.kr/contents/index.php?mid=TU&cat=TU03&dong=SG01&act=view&seq=295\",\"link_nm\":\"제주놀멍쉬멍\",\"beach_img\":null,\"link_tel\":\"(가림)\",\"lat\":\"33.2451250000\",\"lon\":\"126.4114820000\"},{\"num\":3,\"sido_nm\":\"제주\",\"gugun_nm\":\"서귀포시\",\"sta_nm\":\"표선해비치\",\"beach_wid\":400.000,\"beach_len\":400.000,\"beach_knd\":null,\"link_addr\":\"http://www.jejutour.go.kr/contents/index.php?mid=TU&cat=TU03&dong=SG02&act=view&seq=369\",\"link_nm\":\"제주놀멍쉬멍\",\"beach_img\":null,\"link_tel\":\"(가림)\",\"lat\":\"33.3279980000\",\"lon\":\"126.8373550000\"}],\"rows\":null,\"numOfRows\":3,\"pageNo\":1,\"totalCount\":11}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15095149",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/ImpactInfoServiceV2/getHWCntrmsrMthdV2?serviceKey=***&numOfRows=3&pageNo=1&clsfc=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml; charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><dataType>XML</dataType><items><item><clsfc>보건(일반인)</clsfc><value>관심</value><cntrmsrCode>1101</cntrmsrCode><cntrmsrMthdShrt>물 충분히 섭취, 격렬한 야외활동 자제</cntrmsrMthdShrt><cntrmsrMthd>온열질환 발생 가능성이 있으니 물을 충분히 마시고, 낮에는 격렬한 야외 활동 가급적 자제</cntrmsrMthd></item><item><clsfc>보건(일반인)</clsfc><value>관심</value><cntrmsrCode>1102</cntrmsrCode><cntrmsrMthdShrt>가벼운 옷차림, 양산·모자·물병 지니기</cntrmsrMthdShrt><cntrmsrMthd>온열질환 발생 가능성이 있으니 외출할 때 가벼운 옷차림 하기, 양산·모자·물병 지니기</cntrmsrMthd></item><item><clsfc>보건(일반인)</clsfc><value>관심</value><cntrmsrCode>1103</cntrmsrCode><cntrmsrMthdShrt>음식은 10℃이하에서 보관</cntrmsrMthdShrt><cntrmsrMthd>식중독에 걸릴 수 있으니 음식은 완전히 익혀 먹고 10℃ 이하에서 보관</cntrmsrMthd></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>18</totalCount></body></response>\r\n"
+}

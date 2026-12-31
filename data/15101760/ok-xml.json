@@ -1,0 +1,16 @@
+{
+  "api": "15101760",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/JpnService2/locationBasedList2?serviceKey=***&numOfRows=3&pageNo=1&MobileOS=ETC&MobileApp=AppTest&arrange=C&mapX=126.981611&mapY=37.568477&radius=1000&contentTypeId=79&modifiedtime=20261220&lDongRegnCd=11&lDongSignguCd=110&lclsSystm1=SH&lclsSystm2=SH05&lclsSystm3=SH050200",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [
+    "tel"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header>\n  <resultCode>0000</resultCode>\n  <resultMsg>OK</resultMsg>\n</header><body><items>\n  <item>\n    <addr1>ソウル特別市チョンノ区チョンノ3ガ</addr1>\n    <addr2></addr2>\n    <areacode></areacode>\n    <cat1></cat1>\n    <cat2></cat2>\n    <cat3></cat3>\n    <contentid>292050</contentid>\n    <contenttypeid>79</contenttypeid>\n    <createdtime>20040319023437</createdtime>\n    <dist>926.6729820352163</dist>\n    <firstimage>https://tong.visitkorea.or.kr/cms/resource/58/3571858_image2_1.jpg</firstimage>\n    <firstimage2>https://tong.visitkorea.or.kr/cms/resource/58/3571858_image3_1.jpg</firstimage2>\n    <cpyrhtDivCd>Type1</cpyrhtDivCd>\n    <mapx>126.9917311536</mapx>\n    <mapy>37.5704772381</mapy>\n    <mlevel>6</mlevel>\n    <modifiedtime>20261220231524</modifiedtime>\n    <sigungucode></sigungucode>\n    <tel>(가림)</tel>\n    <title>鐘路3街貴金属専門商店街（종로3가 귀금속 전문상가）</title>\n    <lDongRegnCd>11</lDongRegnCd>\n    <lDongSignguCd>110</lDongSignguCd>\n    <lclsSystm1>SH</lclsSystm1>\n    <lclsSystm2>SH05</lclsSystm2>\n    <lclsSystm3>SH050200</lclsSystm3>\n    <zipcode>03139</zipcode>\n  </item>\n  <item>\n    <addr1>ソウル特別市 鐘路区 仁寺洞9キル7</addr1>\n    <addr2></addr2>\n    <areacode></areacode>\n    <cat1></cat1>\n    <cat2></cat2>\n    <cat3></cat3>\n    <contentid>988398</contentid>\n    <contenttypeid>79</contenttypeid>\n    <createdtime>20100330021856</createdtime>\n    <dist>580.3568004082339</dist>\n    <firstimage>https://tong.visitkorea.or.kr/cms/resource/60/3502260_image2_1.JPG</firstimage>\n    <firstimage2>https://tong.visitkorea.or.kr/cms/resource/60/3502260_image3_1.JPG</firstimage2>\n    <cpyrhtDivCd>Type3</cpyrhtDivCd>\n    <mapx>126.9841012615</mapx>\n    <mapy>37.5733100880</mapy>\n    <mlevel>6</mlevel>\n    <modifiedtime>20261220020242</modifiedtime>\n    <sigungucode></sigungucode>\n    <tel>(가림)</tel>\n    <title>ナイフギャラリー（나이프갤러리）</title>\n    <lDongRegnCd>11</lDongRegnCd>\n    <lDongSignguCd>110</lDongSignguCd>\n    <lclsSystm1>SH</lclsSystm1>\n    <lclsSystm2>SH05</lclsSystm2>\n    <lclsSystm3>SH050200</lclsSystm3>\n    <zipcode>03149</zipcode>\n  </item>\n</items>  <numOfRows>2</numOfRows>\n  <pageNo>1</pageNo>\n  <totalCount>2</totalCount>\n</body></response>"
+}

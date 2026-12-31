@@ -1,0 +1,14 @@
+{
+  "api": "15080346",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/6410000/busarrivalservice/v2/getBusArrivalItemv2?serviceKey=***&stationId=200000177&routeId=200000037&staOrder=19&format=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"comMsgHeader\":\"\",\"msgHeader\":{\"queryTime\":\"2026-12-27 20:44:52.673\",\"resultCode\":0,\"resultMessage\":\"정상적으로 처리되었습니다.\"},\"msgBody\":{\"busArrivalItem\":{\"crowded1\":1,\"crowded2\":1,\"flag\":\"PASS\",\"locationNo1\":12,\"locationNo2\":23,\"lowPlate1\":1,\"lowPlate2\":1,\"plateNo1\":\"경기70바1693\",\"plateNo2\":\"경기70바2335\",\"predictTime1\":11,\"predictTime2\":19,\"remainSeatCnt1\":0,\"remainSeatCnt2\":0,\"routeDestId\":201000302,\"routeDestName\":\"호매실버스충전소(종점)\",\"routeId\":200000037,\"routeName\":13,\"routeTypeCd\":13,\"staOrder\":57,\"stationId\":200000177,\"stationNm1\":\"용머리앞\",\"stationNm2\":\"용머리앞\",\"taglessCd1\":0,\"taglessCd2\":0,\"turnSeq\":39,\"vehId1\":200010795,\"vehId2\":200011171,\"predictTimeSec1\":673,\"predictTimeSec2\":1133}}}}"
+}

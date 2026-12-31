@@ -1,0 +1,16 @@
+{
+  "api": "15058665",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/FoodRwmatrInfoService01/getFoodRwmatrList01?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [
+    "RPRSNT_RAWMTRL_NM"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<response>\n<header>\n<resultCode>00</resultCode>\n<resultMsg>NORMAL SERVICE.</resultMsg>\n</header>\n<body>\n<numOfRows>3</numOfRows>\n<pageNo>1</pageNo>\n<totalCount>18658</totalCount>\n<items>\n<item>\n<LCLAS_NM>식품원료(A코드)</LCLAS_NM>\n<MLSFC_NM>식물</MLSFC_NM>\n<RPRSNT_RAWMTRL_NM>(가림)</RPRSNT_RAWMTRL_NM>\n<RAWMTRL_NCKNM/>\n<ENG_NM>Yellow star apple, Caimito, Caimo, Luma</ENG_NM>\n<SCNM>Pouteria caimito Radlk / Lucuma caimito Roem. &amp; Schult / Achras caimito Ruiz &amp; Pavon</SCNM>\n<REGN_CD_NM>열매</REGN_CD_NM>\n<RAWMTRL_STATS_CD_NM/>\n<USE_CND_NM>사용가능부위 : 열매</USE_CND_NM>\n</item>\n<item>\n<LCLAS_NM>식품원료(A코드)</LCLAS_NM>\n<MLSFC_NM>식물</MLSFC_NM>\n<RPRSNT_RAWMTRL_NM>(가림)</RPRSNT_RAWMTRL_NM>\n<RAWMTRL_NCKNM/>\n<ENG_NM>Yellow star apple, Caimito, Caimo, Luma</ENG_NM>\n<SCNM>Pouteria caimito Radlk / Lucuma caimito Roem. &amp; Schult / Achras caimito Ruiz &amp; Pavon</SCNM>\n<REGN_CD_NM>열매</REGN_CD_NM>\n<RAWMTRL_STATS_CD_NM/>\n<USE_CND_NM>사용가능부위 : 열매</USE_CND_NM>\n</item>\n<item>\n<LCLAS_NM>식품원료(A코드)</LCLAS_NM>\n<MLSFC_NM>식물</MLSFC_NM>\n<RPRSNT_RAWMTRL_NM>(가림)</RPRSNT_RAWMTRL_NM>\n<RAWMTRL_NCKNM/>\n<ENG_NM>Acham</ENG_NM>\n<SCNM>Sesbania grandiflora</SCNM>\n<REGN_CD_NM>꽃</REGN_CD_NM>\n<RAWMTRL_STATS_CD_NM/>\n<USE_CND_NM>사용가능부위 : 잎, 꽃</USE_CND_NM>\n</item>\n</items>\n</body>\n</response>\n"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15110302",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/FftcAreaIndutyAvrStatsService/getAreaIndutyAvrSrvcStats?serviceKey=***&pageNo=1&numOfRows=3&yr=2021",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<EgovMap><resultCode>00</resultCode><resultMsg>NORMAL SERVICE</resultMsg><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>374</totalCount><items><item><yr>2021</yr><indutyMlsfcNm>오락</indutyMlsfcNm><areaNm>서울</areaNm><frcsCnt>11836</frcsCnt><arUnitAvrgSlsAmt>123</arUnitAvrgSlsAmt><crrncyUnitCdNm>(단위 :천원)</crrncyUnitCdNm></item><item><yr>2021</yr><indutyMlsfcNm>오락</indutyMlsfcNm><areaNm>부산</areaNm><frcsCnt>12911</frcsCnt><arUnitAvrgSlsAmt>57</arUnitAvrgSlsAmt><crrncyUnitCdNm>(단위 :천원)</crrncyUnitCdNm></item><item><yr>2021</yr><indutyMlsfcNm>오락</indutyMlsfcNm><areaNm>대구</areaNm><frcsCnt>0</frcsCnt><arUnitAvrgSlsAmt>0</arUnitAvrgSlsAmt><crrncyUnitCdNm>(단위 :천원)</crrncyUnitCdNm></item></items></EgovMap>"
+}

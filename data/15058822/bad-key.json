@@ -1,0 +1,14 @@
+{
+  "api": "15058822",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "http://data.ekape.or.kr/openapi-data/service/user/grade/auct/cattle?serviceKey=***&startYmd=20100501&endYmd=20100530&breedCd=024001&sexCd=025001&qgradeYn=N&defectIncludeYn=Y&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":99,\"resultMsg\":\"등록되지 않은 서비스키\"}}}"
+}

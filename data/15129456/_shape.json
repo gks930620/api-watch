@@ -1,0 +1,1271 @@
+{
+  "api": "15129456",
+  "since": "2026-12-22",
+  "paths": {
+    "$": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.header": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.header.resultCode": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.header.resultMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.numOfRows": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.pageNo": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.totalCount": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.OpenAPI_ServiceResponse": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.errMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.returnAuthMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.returnReasonCode": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].bidNtceNo": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].bidNtceOrd": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].bidNtceClsfc": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].nticeDt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].refNo": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceDivNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceInsttNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].bidMethdNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].cntrctMthdNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].sucsfbidMthdNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].rbidDivNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].bidQlfctNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ofclNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ofclTelNo": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ofclEmail": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].bidBeginDt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].bidClseDt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].opengDt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].opengPlce": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].bidWgrnteeRcptClseDt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].sptDscrptDt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].sptDscrptPlce": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].vatInclsnYnNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].refAmtUseYn": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].refAmtOpenYn": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].refAmt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].asignBdgtAmt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].refAmtDscrpt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].rgnLmtDivNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].dtchacOpenDt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].dtchacBgnPrce": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].dtchacRmrk": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].bssAmtDtlScrnUrl": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].dtchacMinRdctnRt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].dtchacBidprcLmtNum": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].dtchacAutoEtTm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].dtchacBeforeBidDocClseDt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].dtchacEtBidDocClseDt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].prdctDtlList": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocUrl1": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocUrl2": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocUrl3": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocUrl4": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocUrl5": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocUrl6": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocUrl7": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocUrl8": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocUrl9": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocUrl10": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocNm1": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocNm2": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocNm3": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocNm4": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocNm5": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocNm6": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocNm7": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocNm8": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocNm9": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].ntceSpecDocNm10": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].aptHsmpNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].aptCeoAdrs": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].aptMngOfficeTelNo": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].aptHmpgUrl": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].aptTotar": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].aptMngcstLevyArea": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].aptHshldNum": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].aptCmplNum": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].aptHeatMethdNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].aptSubactLrgeNdCmpnintFclty": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.response.body.items[].rgstDt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-27",
+      "added": [
+        "$.response.body.items[]",
+        "$.response.body.items[].aptCeoAdrs",
+        "$.response.body.items[].aptCmplNum",
+        "$.response.body.items[].aptHeatMethdNm",
+        "$.response.body.items[].aptHmpgUrl",
+        "$.response.body.items[].aptHshldNum",
+        "$.response.body.items[].aptHsmpNm",
+        "$.response.body.items[].aptMngOfficeTelNo",
+        "$.response.body.items[].aptMngcstLevyArea",
+        "$.response.body.items[].aptSubactLrgeNdCmpnintFclty",
+        "$.response.body.items[].aptTotar",
+        "$.response.body.items[].asignBdgtAmt",
+        "$.response.body.items[].bidBeginDt",
+        "$.response.body.items[].bidClseDt",
+        "$.response.body.items[].bidMethdNm",
+        "$.response.body.items[].bidNtceClsfc",
+        "$.response.body.items[].bidNtceNo",
+        "$.response.body.items[].bidNtceOrd",
+        "$.response.body.items[].bidQlfctNm",
+        "$.response.body.items[].bidWgrnteeRcptClseDt",
+        "$.response.body.items[].bssAmtDtlScrnUrl",
+        "$.response.body.items[].cntrctMthdNm",
+        "$.response.body.items[].dtchacAutoEtTm",
+        "$.response.body.items[].dtchacBeforeBidDocClseDt",
+        "$.response.body.items[].dtchacBgnPrce",
+        "$.response.body.items[].dtchacBidprcLmtNum",
+        "$.response.body.items[].dtchacEtBidDocClseDt",
+        "$.response.body.items[].dtchacMinRdctnRt",
+        "$.response.body.items[].dtchacOpenDt",
+        "$.response.body.items[].dtchacRmrk",
+        "$.response.body.items[].ntceDivNm",
+        "$.response.body.items[].ntceInsttNm",
+        "$.response.body.items[].ntceNm",
+        "$.response.body.items[].ntceSpecDocNm1",
+        "$.response.body.items[].ntceSpecDocNm10",
+        "$.response.body.items[].ntceSpecDocNm2",
+        "$.response.body.items[].ntceSpecDocNm3",
+        "$.response.body.items[].ntceSpecDocNm4",
+        "$.response.body.items[].ntceSpecDocNm5",
+        "$.response.body.items[].ntceSpecDocNm6",
+        "$.response.body.items[].ntceSpecDocNm7",
+        "$.response.body.items[].ntceSpecDocNm8",
+        "$.response.body.items[].ntceSpecDocNm9",
+        "$.response.body.items[].ntceSpecDocUrl1",
+        "$.response.body.items[].ntceSpecDocUrl10",
+        "$.response.body.items[].ntceSpecDocUrl2",
+        "$.response.body.items[].ntceSpecDocUrl3",
+        "$.response.body.items[].ntceSpecDocUrl4",
+        "$.response.body.items[].ntceSpecDocUrl5",
+        "$.response.body.items[].ntceSpecDocUrl6",
+        "$.response.body.items[].ntceSpecDocUrl7",
+        "$.response.body.items[].ntceSpecDocUrl8",
+        "$.response.body.items[].ntceSpecDocUrl9",
+        "$.response.body.items[].nticeDt",
+        "$.response.body.items[].ofclEmail",
+        "$.response.body.items[].ofclNm",
+        "$.response.body.items[].ofclTelNo",
+        "$.response.body.items[].opengDt",
+        "$.response.body.items[].opengPlce",
+        "$.response.body.items[].prdctDtlList",
+        "$.response.body.items[].rbidDivNm",
+        "$.response.body.items[].refAmt",
+        "$.response.body.items[].refAmtDscrpt",
+        "$.response.body.items[].refAmtOpenYn",
+        "$.response.body.items[].refAmtUseYn",
+        "$.response.body.items[].refNo",
+        "$.response.body.items[].rgnLmtDivNm",
+        "$.response.body.items[].rgstDt",
+        "$.response.body.items[].sptDscrptDt",
+        "$.response.body.items[].sptDscrptPlce",
+        "$.response.body.items[].sucsfbidMthdNm",
+        "$.response.body.items[].vatInclsnYnNm"
+      ],
+      "typeChanges": [],
+      "samples": [
+        "ok"
+      ]
+    }
+  ],
+  "xml": {
+    "since": "2026-12-27",
+    "paths": {
+      "response": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/header": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/header/resultCode": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/header/resultMsg": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/bidNtceNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/bidNtceOrd": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/bidNtceClsfc": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/nticeDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/refNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceDivNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceInsttNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/bidMethdNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/cntrctMthdNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/sucsfbidMthdNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/rbidDivNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/bidQlfctNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ofclNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ofclTelNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ofclEmail": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/bidBeginDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/bidClseDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/opengDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/opengPlce": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/bidWgrnteeRcptClseDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/sptDscrptDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/sptDscrptPlce": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/vatInclsnYnNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/refAmtUseYn": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/refAmtOpenYn": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/refAmt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/asignBdgtAmt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/refAmtDscrpt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/rgnLmtDivNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/dtchacOpenDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/dtchacBgnPrce": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/dtchacRmrk": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/bssAmtDtlScrnUrl": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/dtchacMinRdctnRt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/dtchacBidprcLmtNum": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/dtchacAutoEtTm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/dtchacBeforeBidDocClseDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/dtchacEtBidDocClseDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/prdctDtlList": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocUrl1": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocUrl2": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocUrl3": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocUrl4": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocUrl5": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocUrl6": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocUrl7": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocUrl8": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocUrl9": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocUrl10": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocNm1": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocNm2": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocNm3": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocNm4": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocNm5": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocNm6": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocNm7": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocNm8": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocNm9": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ntceSpecDocNm10": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/aptHsmpNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/aptCeoAdrs": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/aptMngOfficeTelNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/aptHmpgUrl": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/aptTotar": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/aptMngcstLevyArea": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/aptHshldNum": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/aptCmplNum": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/aptHeatMethdNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/aptSubactLrgeNdCmpnintFclty": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/rgstDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/numOfRows": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/pageNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/totalCount": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      }
+    },
+    "events": []
+  }
+}

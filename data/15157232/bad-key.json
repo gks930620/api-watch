@@ -1,0 +1,21 @@
+{
+  "api": "15157232",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B010003/OnbidMvastListSrvc2/getMvastCltrList2?serviceKey=***&pageNo=1&numOfRows=3&resultType=json&prptDivCd=0007%2C0005&dspsMthodCd=0001&bidDivCd=0001&pvctTrgtYn=N",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/json",
+  "masked": [
+    "lctnEmdNm:3",
+    "lctnSdnm:3",
+    "lctnSggnm:3",
+    "ltnoPnu:3",
+    "onbidCltrNm:3",
+    "thnlImgUrlAdr:3"
+  ],
+  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\",\n      \"returnAuthMsg\": \"등록되지 않은 서비스키\",\n      \"returnReasonCode\": \"30\"\n    }\n  }\n}\n"
+}

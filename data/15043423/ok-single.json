@@ -1,0 +1,15 @@
+{
+  "api": "15043423",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T20:35:48.501Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetStocIssuInfoService_V3/getLockUpRetuInfo_V3?ServiceKey=***&pageNo=1&numOfRows=1&resultType=json&basDt=20231226",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\n  \"response\": {\n    \"body\": {\n      \"items\": {\n        \"item\": [\n          {\n            \"basDt\": \"…\",\n            \"crno\": \"…\",\n            \"isinCd\": \"…\",\n            \"stckIssuCmpyNm\": \"…\",\n            \"isinCdNm\": \"…\",\n            \"scrsItmsKcd\": \"…\",\n            \"scrsItmsKcdNm\": \"…\",\n            \"lstgDcd\": \"…\",\n            \"lstgDcdNm\": \"…\",\n            \"lkupRegDt\": \"…\",\n            \"lkupRegStckCnt\": \"…\",\n            \"rsrnDt\": \"…\",\n            \"rsrnStckCnt\": \"…\",\n            \"afrsRsqtCnt\": \"…\",\n            \"stckLblHoldRcd\": \"…\",\n            \"stckLblHoldRcdNm\": \"…\",\n            \"lblProtTsumIssuStckCnt\": \"…\",\n            \"itmsShrtnCd\": \"…\"\n          }\n        ]\n      },\n      \"numOfRows\": 1,\n      \"pageNo\": 1,\n      \"totalCount\": 10\n    },\n    \"header\": {\n      \"resultCode\": \"00\",\n      \"resultMsg\": \"NORMAL SERVICE.\"\n    }\n  }\n}",
+  "skeleton": true
+}

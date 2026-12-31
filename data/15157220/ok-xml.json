@@ -1,0 +1,17 @@
+{
+  "api": "15157220",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B010003/OnbidPbancCltrDtlSrvc2/getPbancCltrInf2?serviceKey=***&pageNo=1&numOfRows=3&pbancMngNo=202406-21411-00",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [
+    "cltrAdr:3",
+    "onbidCltrNm:3"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><response>\n  <header>\n    <resultCode>00</resultCode>\n    <resultMsg>NORMAL_CODE</resultMsg>\n  </header>\n  <body>\n    <items>\n      <item>\n        <onbidPbancNo>772231</onbidPbancNo>\n        <pbctCdtnNo>4828914</pbctCdtnNo>\n        <onbidCltrno>1758785</onbidCltrno>\n        <pbancMngNo>202406-21411-00</pbancMngNo>\n        <pbctNsq>1</pbctNsq>\n        <pbctsn>1</pbctsn>\n        <pbctNo>9821325</pbctNo>\n        <cltrMngNo>2024-0300-019937</cltrMngNo>\n        <onbidCltrNm>경기도 광주시 남종면 (이하 가림)</onbidCltrNm>\n        <prptDivCd>0005</prptDivCd>\n        <prptDivNm>기타일반재산</prptDivNm>\n        <dspsMthodCd>0001</dspsMthodCd>\n        <dspsMthodNm>매각</dspsMthodNm>\n        <cltrUsgLclsCtgrId>10000</cltrUsgLclsCtgrId>\n        <cltrUsgMclsCtgrId>10100</cltrUsgMclsCtgrId>\n        <cltrUsgSclsCtgrId>10102</cltrUsgSclsCtgrId>\n        <cltrUsgLclsCtgrNm>부동산</cltrUsgLclsCtgrNm>\n        <cltrUsgMclsCtgrNm>토지</cltrUsgMclsCtgrNm>\n        <cltrUsgSclsCtgrNm>임야</cltrUsgSclsCtgrNm>\n        <usbdNft>5</usbdNft>\n        <batcBidYn>N</batcBidYn>\n        <cltrAdr>경기도 광주시 남종면 (이하 가림)</cltrAdr>\n        <cltrBidBgngDt>202406041900</cltrBidBgngDt>\n        <cltrBidEndDt>202408051900</cltrBidEndDt>\n        <apslEvlAmt>287307650</apslEvlAmt>\n        <lowstBidPrcIndctCont>302872850</lowstBidPrcIndctCont>\n        <apslPrcCtrsLowstBidRto/>\n        <frstCtrsLowstBidPrcRto/>\n        <feeRate/>\n        <pbctStatCd>0010</pbctStatCd>\n        <pbctStatNm>낙찰</pbctStatNm>\n      </item>\n    </items>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>1</totalCount>\n  </body>\n</response>\n"
+}

@@ -1,0 +1,16 @@
+{
+  "api": "15101764",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/ChsService2/searchStay2?serviceKey=***&numOfRows=3&pageNo=1&MobileOS=ETC&MobileApp=AppTest&arrange=C&lDongRegnCd=26&lDongSignguCd=200&lclsSystm1=AC&lclsSystm2=AC04&lclsSystm3=AC040100",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [
+    "tel"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header>\n  <resultCode>0000</resultCode>\n  <resultMsg>OK</resultMsg>\n</header><body><items>\n  <item>\n    <addr1>釜山广域市 影岛区 下里海岸街10-9 10-9</addr1>\n    <addr2></addr2>\n    <areacode></areacode>\n    <sigungucode></sigungucode>\n    <cat1></cat1>\n    <cat2></cat2>\n    <cat3></cat3>\n    <contentid>2670806</contentid>\n    <contenttypeid>80</contenttypeid>\n    <createdtime>20200904190338</createdtime>\n    <firstimage>https://tong.visitkorea.or.kr/cms/resource/25/4141825_image2_1.jpg</firstimage>\n    <firstimage2>https://tong.visitkorea.or.kr/cms/resource/25/4141825_image3_1.jpg</firstimage2>\n    <cpyrhtDivCd>Type1</cpyrhtDivCd>\n    <mapx>129.0812995237</mapx>\n    <mapy>35.0692042294</mapy>\n    <mlevel>6</mlevel>\n    <modifiedtime>20261219193504</modifiedtime>\n    <tel>(가림)</tel>\n    <title>海滩宾馆（Beach motel）（비치모텔）</title>\n    <zipcode>49125</zipcode>\n    <lDongRegnCd>26</lDongRegnCd>\n    <lDongSignguCd>200</lDongSignguCd>\n    <lclsSystm1>AC</lclsSystm1>\n    <lclsSystm2>AC04</lclsSystm2>\n    <lclsSystm3>AC040100</lclsSystm3>\n  </item>\n</items>  <numOfRows>1</numOfRows>\n  <pageNo>1</pageNo>\n  <totalCount>1</totalCount>\n</body></response>"
+}

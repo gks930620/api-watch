@@ -1,0 +1,75 @@
+{
+  "api": "15000302",
+  "since": null,
+  "paths": {},
+  "events": [],
+  "xml": {
+    "since": "2026-12-27",
+    "paths": {
+      "AreaCodeInfoResponse": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "AreaCodeInfoResponse/cmmMsgHeader": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "AreaCodeInfoResponse/cmmMsgHeader/requestMsgId": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "AreaCodeInfoResponse/cmmMsgHeader/responseMsgId": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "AreaCodeInfoResponse/cmmMsgHeader/responseTime": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "AreaCodeInfoResponse/cmmMsgHeader/successYN": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "AreaCodeInfoResponse/cmmMsgHeader/returnCode": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "AreaCodeInfoResponse/cmmMsgHeader/errMsg": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "AreaCodeInfoResponse/file": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      }
+    },
+    "events": []
+  }
+}

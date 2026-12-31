@@ -1,0 +1,14 @@
+{
+  "api": "15058807",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/FoodAdtvInfoService01/getFoodAdtvInfoList01?ServiceKey=***&prdlst_cd=C0103010100000&pc_kor_nm=%EC%BD%94%EC%BD%94%EC%95%84%EB%A7%A4%EC%8A%A4&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<response>\n<header>\n<resultCode>00</resultCode>\n<resultMsg>NORMAL SERVICE.</resultMsg>\n</header>\n<body>\n<numOfRows>3</numOfRows>\n<pageNo>1</pageNo>\n<totalCount>2</totalCount>\n<items>\n<item>\n<PRDLST_CD>C0103010100000</PRDLST_CD>\n<PC_KOR_NM>코코아매스</PC_KOR_NM>\n<TESTITM_CD>A10029</TESTITM_CD>\n<T_KOR_NM>성상</T_KOR_NM>\n<FNPRT_ITM_NM/>\n<SPEC_VAL>적합</SPEC_VAL>\n<SPEC_VAL_SUMUP>고유의 향미를 가지고 이미․이취가 없어야 한다.</SPEC_VAL_SUMUP>\n<VALD_BEGN_DT>20140101</VALD_BEGN_DT>\n<VALD_END_DT>20171231</VALD_END_DT>\n<SORC/>\n<MXMM_VAL/>\n<MIMM_VAL/>\n<INJRY_YN>N</INJRY_YN>\n<UNIT_NM/>\n</item>\n<item>\n<PRDLST_CD>C0103010100000</PRDLST_CD>\n<PC_KOR_NM>코코아매스</PC_KOR_NM>\n<TESTITM_CD>C20005</TESTITM_CD>\n<T_KOR_NM>살모넬라</T_KOR_NM>\n<FNPRT_ITM_NM/>\n<SPEC_VAL>n=5, c=0, m=0/25g</SPEC_VAL>\n<SPEC_VAL_SUMUP>n=5, c=0, m=0/25g</SPEC_VAL_SUMUP>\n<VALD_BEGN_DT>20140101</VALD_BEGN_DT>\n<VALD_END_DT>20171231</VALD_END_DT>\n<SORC/>\n<MXMM_VAL/>\n<MIMM_VAL/>\n<INJRY_YN>N</INJRY_YN>\n<UNIT_NM>CFU/g</UNIT_NM>\n</item>\n</items>\n</body>\n</response>\n"
+}

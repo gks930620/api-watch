@@ -1,0 +1,14 @@
+{
+  "api": "15151365",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/AreaTarDivService/areaExpDivList?serviceKey=***&numOfRows=3&pageNo=1&MobileOS=ETC&MobileApp=AppTest&baseYm=202509&areaCd=11&signguCd=11530&expDivIxCd=3202&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\": {\"header\":{\"resultCode\":\"0000\",\"resultMsg\":\"OK\"},\"body\": {\"items\": {\"item\":[{\"baseYm\":\"202509\",\"areaCd\":\"11\",\"areaNm\":\"서울특별시\",\"signguCd\":\"11530\",\"signguNm\":\"구로구\",\"expDivIxCd\":\"3202\",\"expDivIxNm\":\"20대 소비액\",\"expDivIxVal\":\"75.33\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":1}}}"
+}

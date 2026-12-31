@@ -1,0 +1,1526 @@
+{
+  "api": "15157251",
+  "since": "2026-12-22",
+  "paths": {
+    "$": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.result": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.result.resultCode": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.result.resultMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.OpenAPI_ServiceResponse": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.errMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.returnAuthMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.returnReasonCode": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.header": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.header.resultCode": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.header.resultMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].onbidCltrno": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].cltrMngNo": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].pbctCdtnNo": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].pbctNo": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].pbctNsq": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].pbctsn": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].onbidCltrNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].onbidPbancNo": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].pbancMngNo": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].onbidPbancNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].cltrBidBgngDt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].cltrBidEndDt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].usbdNft": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].prcnNsqBidRsltNm": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].prcnNsqLowstBidPrc": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].collbBidPsblYn": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].subtBidPsblYn": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].eltrGrprUseYn": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].tdpsSbtnDcmtYn": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].nrnkAplyPsblYn": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].pbctTdpsCont": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].pcmtPayMtdCont": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].pcmtPayTermCont": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].bidPtctAplyYn": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].bidVldCrtrCont": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].twtmGthrBidPsblYn": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].smnsIpDpcnBidBlcktYn": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].tdpsSbtnDcmtCont": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].tdpsSbtnDcmtSbmsnTermNm": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].tdpsSbtnDcmtSbmsnMthodNm": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].bidPtctAplyDcmtCont": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].bidPtctAplyTermNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].bidPtctDcmtSbmsnMthodNm": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].bidRltnDcmtCont": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].bidRltnDcmtSbmsnTermNm": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].bidRltnDcmtSbmsnMthodNm": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].subtBidDcmtCont": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].subtBidDcmtSbmsnMthodNm": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].subtBidDcmtSbmsnTermNm": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].collbMthodDcmtCont": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].collbDcmtSbmsnMthodNm": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].collbDcmtSbmsnTermNm": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].qlfcLmtCdtnCont": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].rgnLmtCdtnCont": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].etcLmtCdtnCont": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].evlPtdbClgCont": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].bidPrcAsmcCalcwCont": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].pytnMtrsCont": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].evlPerdCont": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].minEsureAmt": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].minEsureRate": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].crtrAmt": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].crtrRate": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].rsvPrcRngCont": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].rsvPrcChcNum": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].rsvPrcEtmtNum": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].tplmCrrt": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].rsnbHghprcCfct": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].opsnCltrBidPsblYn": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].bidPsblCltrQnty": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].ptctCmsn": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].crtrAmtBidNm": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].prpslEvlItemClgList": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].prcnBidClgList": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].prcnBidClgList[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].prcnBidClgList[].pbctNsq": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].prcnBidClgList[].pbctsn": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].prcnBidClgList[].cltrOpbdDt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].prcnBidClgList[].pbctStatNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].prcnBidClgList[].lowstBidPrcIndctCont": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].prcnBidClgList[].scfbAmt": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].prcnBidClgList[].apslPrcCtrsLowstBidRto": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].prcnBidClgList[].frstCtrsLowstBidPrcRto": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].cseqBidInfClgList": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].cseqBidInfClgList[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].cseqBidInfClgList[].bidMngNo": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].cseqBidInfClgList[].pbctNsq": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].cseqBidInfClgList[].pbctsn": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].cseqBidInfClgList[].bidDivCd": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].cseqBidInfClgList[].bidDivNm": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].cseqBidInfClgList[].cltrBidBgngDt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].cseqBidInfClgList[].cltrBidEndDt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].cseqBidInfClgList[].cltrOpbdDt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].cseqBidInfClgList[].pbctOpbdPlcCont": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].cseqBidInfClgList[].lowstBidPrcIndctCont": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.items.item[].cseqBidInfClgList[].cltrDodispDt": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.numOfRows": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.pageNo": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$.body.totalCount": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-27",
+      "added": [
+        "$.body",
+        "$.body.items",
+        "$.body.items.item",
+        "$.body.items.item[]",
+        "$.body.items.item[].bidPrcAsmcCalcwCont",
+        "$.body.items.item[].bidPsblCltrQnty",
+        "$.body.items.item[].bidPtctAplyDcmtCont",
+        "$.body.items.item[].bidPtctAplyTermNm",
+        "$.body.items.item[].bidPtctAplyYn",
+        "$.body.items.item[].bidPtctDcmtSbmsnMthodNm",
+        "$.body.items.item[].bidRltnDcmtCont",
+        "$.body.items.item[].bidRltnDcmtSbmsnMthodNm",
+        "$.body.items.item[].bidRltnDcmtSbmsnTermNm",
+        "$.body.items.item[].bidVldCrtrCont",
+        "$.body.items.item[].cltrBidBgngDt",
+        "$.body.items.item[].cltrBidEndDt",
+        "$.body.items.item[].cltrMngNo",
+        "$.body.items.item[].collbBidPsblYn",
+        "$.body.items.item[].collbDcmtSbmsnMthodNm",
+        "$.body.items.item[].collbDcmtSbmsnTermNm",
+        "$.body.items.item[].collbMthodDcmtCont",
+        "$.body.items.item[].crtrAmt",
+        "$.body.items.item[].crtrAmtBidNm",
+        "$.body.items.item[].crtrRate",
+        "$.body.items.item[].cseqBidInfClgList",
+        "$.body.items.item[].cseqBidInfClgList[]",
+        "$.body.items.item[].cseqBidInfClgList[].bidDivCd",
+        "$.body.items.item[].cseqBidInfClgList[].bidDivNm",
+        "$.body.items.item[].cseqBidInfClgList[].bidMngNo",
+        "$.body.items.item[].cseqBidInfClgList[].cltrBidBgngDt",
+        "$.body.items.item[].cseqBidInfClgList[].cltrBidEndDt",
+        "$.body.items.item[].cseqBidInfClgList[].cltrDodispDt",
+        "$.body.items.item[].cseqBidInfClgList[].cltrOpbdDt",
+        "$.body.items.item[].cseqBidInfClgList[].lowstBidPrcIndctCont",
+        "$.body.items.item[].cseqBidInfClgList[].pbctNsq",
+        "$.body.items.item[].cseqBidInfClgList[].pbctOpbdPlcCont",
+        "$.body.items.item[].cseqBidInfClgList[].pbctsn",
+        "$.body.items.item[].eltrGrprUseYn",
+        "$.body.items.item[].etcLmtCdtnCont",
+        "$.body.items.item[].evlPerdCont",
+        "$.body.items.item[].evlPtdbClgCont",
+        "$.body.items.item[].minEsureAmt",
+        "$.body.items.item[].minEsureRate",
+        "$.body.items.item[].nrnkAplyPsblYn",
+        "$.body.items.item[].onbidCltrNm",
+        "$.body.items.item[].onbidCltrno",
+        "$.body.items.item[].onbidPbancNm",
+        "$.body.items.item[].onbidPbancNo",
+        "$.body.items.item[].opsnCltrBidPsblYn",
+        "$.body.items.item[].pbancMngNo",
+        "$.body.items.item[].pbctCdtnNo",
+        "$.body.items.item[].pbctNo",
+        "$.body.items.item[].pbctNsq",
+        "$.body.items.item[].pbctTdpsCont",
+        "$.body.items.item[].pbctsn",
+        "$.body.items.item[].pcmtPayMtdCont",
+        "$.body.items.item[].pcmtPayTermCont",
+        "$.body.items.item[].prcnBidClgList",
+        "$.body.items.item[].prcnBidClgList[]",
+        "$.body.items.item[].prcnBidClgList[].apslPrcCtrsLowstBidRto",
+        "$.body.items.item[].prcnBidClgList[].cltrOpbdDt",
+        "$.body.items.item[].prcnBidClgList[].frstCtrsLowstBidPrcRto",
+        "$.body.items.item[].prcnBidClgList[].lowstBidPrcIndctCont",
+        "$.body.items.item[].prcnBidClgList[].pbctNsq",
+        "$.body.items.item[].prcnBidClgList[].pbctStatNm",
+        "$.body.items.item[].prcnBidClgList[].pbctsn",
+        "$.body.items.item[].prcnBidClgList[].scfbAmt",
+        "$.body.items.item[].prcnNsqBidRsltNm",
+        "$.body.items.item[].prcnNsqLowstBidPrc",
+        "$.body.items.item[].prpslEvlItemClgList",
+        "$.body.items.item[].ptctCmsn",
+        "$.body.items.item[].pytnMtrsCont",
+        "$.body.items.item[].qlfcLmtCdtnCont",
+        "$.body.items.item[].rgnLmtCdtnCont",
+        "$.body.items.item[].rsnbHghprcCfct",
+        "$.body.items.item[].rsvPrcChcNum",
+        "$.body.items.item[].rsvPrcEtmtNum",
+        "$.body.items.item[].rsvPrcRngCont",
+        "$.body.items.item[].smnsIpDpcnBidBlcktYn",
+        "$.body.items.item[].subtBidDcmtCont",
+        "$.body.items.item[].subtBidDcmtSbmsnMthodNm",
+        "$.body.items.item[].subtBidDcmtSbmsnTermNm",
+        "$.body.items.item[].subtBidPsblYn",
+        "$.body.items.item[].tdpsSbtnDcmtCont",
+        "$.body.items.item[].tdpsSbtnDcmtSbmsnMthodNm",
+        "$.body.items.item[].tdpsSbtnDcmtSbmsnTermNm",
+        "$.body.items.item[].tdpsSbtnDcmtYn",
+        "$.body.items.item[].tplmCrrt",
+        "$.body.items.item[].twtmGthrBidPsblYn",
+        "$.body.items.item[].usbdNft",
+        "$.body.numOfRows",
+        "$.body.pageNo",
+        "$.body.totalCount",
+        "$.header",
+        "$.header.resultCode",
+        "$.header.resultMsg"
+      ],
+      "typeChanges": [],
+      "samples": [
+        "ok"
+      ]
+    }
+  ],
+  "xml": {
+    "since": "2026-12-27",
+    "paths": {
+      "response": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/header": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/header/resultCode": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/header/resultMsg": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/onbidCltrno": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/cltrMngNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/pbctCdtnNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/pbctNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/pbctNsq": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/pbctsn": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/onbidCltrNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/onbidPbancNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/pbancMngNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/onbidPbancNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/cltrBidBgngDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/cltrBidEndDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/usbdNft": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/prcnNsqBidRsltNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/prcnNsqLowstBidPrc": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/collbBidPsblYn": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/subtBidPsblYn": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/eltrGrprUseYn": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/tdpsSbtnDcmtYn": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/nrnkAplyPsblYn": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/pbctTdpsCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/pcmtPayMtdCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/pcmtPayTermCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/bidPtctAplyYn": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/bidVldCrtrCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/twtmGthrBidPsblYn": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/smnsIpDpcnBidBlcktYn": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/tdpsSbtnDcmtCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/tdpsSbtnDcmtSbmsnTermNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/tdpsSbtnDcmtSbmsnMthodNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/bidPtctAplyDcmtCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/bidPtctAplyTermNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/bidPtctDcmtSbmsnMthodNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/bidRltnDcmtCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/bidRltnDcmtSbmsnTermNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/bidRltnDcmtSbmsnMthodNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/subtBidDcmtCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/subtBidDcmtSbmsnMthodNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/subtBidDcmtSbmsnTermNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/collbMthodDcmtCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/collbDcmtSbmsnMthodNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/collbDcmtSbmsnTermNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/qlfcLmtCdtnCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/rgnLmtCdtnCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/etcLmtCdtnCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/evlPtdbClgCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/bidPrcAsmcCalcwCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/pytnMtrsCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/evlPerdCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/minEsureAmt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/minEsureRate": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/crtrAmt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/crtrRate": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/rsvPrcRngCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/rsvPrcChcNum": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/rsvPrcEtmtNum": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/tplmCrrt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/rsnbHghprcCfct": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/opsnCltrBidPsblYn": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/bidPsblCltrQnty": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/ptctCmsn": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/crtrAmtBidNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/prpslEvlItemClgList": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/prcnBidClgList": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/prcnBidClgList/listItem": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/prcnBidClgList/listItem/pbctNsq": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/prcnBidClgList/listItem/pbctsn": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/prcnBidClgList/listItem/cltrOpbdDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/prcnBidClgList/listItem/pbctStatNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/prcnBidClgList/listItem/lowstBidPrcIndctCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/prcnBidClgList/listItem/scfbAmt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/prcnBidClgList/listItem/apslPrcCtrsLowstBidRto": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/prcnBidClgList/listItem/frstCtrsLowstBidPrcRto": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/cseqBidInfClgList": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/cseqBidInfClgList/listItem": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/cseqBidInfClgList/listItem/bidMngNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/cseqBidInfClgList/listItem/pbctNsq": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/cseqBidInfClgList/listItem/pbctsn": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/cseqBidInfClgList/listItem/bidDivCd": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/cseqBidInfClgList/listItem/bidDivNm": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/cseqBidInfClgList/listItem/cltrBidBgngDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/cseqBidInfClgList/listItem/cltrBidEndDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/cseqBidInfClgList/listItem/cltrOpbdDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/cseqBidInfClgList/listItem/pbctOpbdPlcCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/cseqBidInfClgList/listItem/lowstBidPrcIndctCont": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/items/item/cseqBidInfClgList/listItem/cltrDodispDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/numOfRows": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/pageNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "response/body/totalCount": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      }
+    },
+    "events": []
+  }
+}

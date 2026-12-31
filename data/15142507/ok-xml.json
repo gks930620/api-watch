@@ -1,0 +1,14 @@
+{
+  "api": "15142507",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1192136/surveyTideLevel/GetSurveyTideLevelApiService?serviceKey=***&obsCode=DT_0001&reqDate=20261220&min=60&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><items><item><obsvtrNm>인천</obsvtrNm><lat>37.45194</lat><lot>126.59222</lot><obsrvnDt>2026-12-20 00:00</obsrvnDt><bscTdlvHgt>630.0</bscTdlvHgt><tdlvHgt>637.9</tdlvHgt></item><item><obsvtrNm>인천</obsvtrNm><lat>37.45194</lat><lot>126.59222</lot><obsrvnDt>2026-12-20 01:00</obsrvnDt><bscTdlvHgt>618.0</bscTdlvHgt><tdlvHgt>627.3</tdlvHgt></item><item><obsvtrNm>인천</obsvtrNm><lat>37.45194</lat><lot>126.59222</lot><obsrvnDt>2026-12-20 02:00</obsrvnDt><bscTdlvHgt>555.0</bscTdlvHgt><tdlvHgt>570.9</tdlvHgt></item></items><pageNo>1</pageNo><numOfRows>3</numOfRows><totalCount>24</totalCount><type>xml</type></body></response>"
+}

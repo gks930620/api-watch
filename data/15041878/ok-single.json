@@ -1,0 +1,14 @@
+{
+  "api": "15041878",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B490001/sjbPrecedentInfoService/getSjbSageonYuhyeongPstate?ServiceKey=***&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"kindb\":\"기타\"}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":12}}}"
+}

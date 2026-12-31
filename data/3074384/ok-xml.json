@@ -1,0 +1,14 @@
+{
+  "api": "3074384",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:57:50.456Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/mcatInfoService1.2/getPaymentNonPaymentList1.2?ServiceKey=***&numOfRows=3&pageNo=1&mcatCd=G8207118&itmNm=COROX%20OTW-S%20BP&impEntpNm=%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8A%B8%EB%A1%9C%EB%8B%89%EC%BD%94%EB%A6%AC%EC%95%84&mdivCd=078011",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><impEntpNm>바이오트로닉코리아</impEntpNm><itmNm>COROX OTW-S BP</itmNm><ldgrpCd>G</ldgrpCd><ldgrpCdNm>흉부외과용 군</ldgrpCdNm><ldivCd>G8</ldivCd><ldivCdNm>PACEMAKER, CRT, ICD &amp; LEAD 류</ldivCdNm><mcatCd>G8207118</mcatCd><mdivCd>078011</mdivCd><mdivCdNm>CRT용 LV LEAD(4극 미만)</mdivCdNm><mnfEntpNm>BIOTRONIK SE&amp;CO.KG</mnfEntpNm><mxUnprc>1322910</mxUnprc><nomNm>전규격</nomNm><payTpNm>급여중지</payTpNm><unit>1EA</unit></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>"
+}

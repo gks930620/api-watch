@@ -1,0 +1,15 @@
+{
+  "api": "15043421",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T20:35:48.501Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetBondTradInfoService_V2/getIssuIssuItemStat_V2?serviceKey=***&pageNo=1&numOfRows=1&resultType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\n  \"response\": {\n    \"body\": {\n      \"items\": {\n        \"item\": [\n          {\n            \"basDt\": \"…\",\n            \"crno\": \"…\",\n            \"scrsItmsKcd\": \"…\",\n            \"isinCd\": \"…\",\n            \"scrsItmsKcdNm\": \"…\",\n            \"bondIsurNm\": \"…\",\n            \"isinCdNm\": \"…\",\n            \"bondIssuDt\": \"…\",\n            \"bondIssuFrmtNm\": \"…\",\n            \"bondIssuAmt\": \"…\",\n            \"bondIssuCurCd\": \"…\",\n            \"bondIssuCurCdNm\": \"…\",\n            \"bondExprDt\": \"…\",\n            \"bondPymtAmt\": \"…\",\n            \"irtChngDcd\": \"…\",\n            \"irtChngDcdNm\": \"…\",\n            \"bondSrfcInrt\": \"…\",\n            \"bondIntTcd\": \"…\",\n            \"bondIntTcdNm\": \"…\"\n          }\n        ]\n      },\n      \"numOfRows\": 1,\n      \"pageNo\": 1,\n      \"totalCount\": 89414\n    },\n    \"header\": {\n      \"resultCode\": \"00\",\n      \"resultMsg\": \"NORMAL SERVICE.\"\n    }\n  }\n}",
+  "skeleton": true
+}

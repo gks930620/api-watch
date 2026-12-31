@@ -1,0 +1,243 @@
+{
+  "api": "15000908",
+  "since": null,
+  "paths": {},
+  "events": [],
+  "xml": {
+    "since": "2026-12-22",
+    "paths": {
+      "response": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/header": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/header/resultCode": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/header/resultMsg": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/num": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/sgId": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/sgTypecode": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/huboid": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/sggName": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/wiwName": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/sdName": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/giho": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/gihoSangse": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/jdName": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/name": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/hanjaName": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/gender": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/birthday": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/age": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/addr": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/jobId": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/job": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/eduId": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/edu": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/career1": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/career2": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/items/item/status": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/numOfRows": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/pageNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      },
+      "response/body/totalCount": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-22"
+      }
+    },
+    "events": []
+  }
+}

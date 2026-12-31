@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<response>
+  <header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header>
+  <body>
+    <items>
+      <item><id>2001</id><name>하나뿐</name></item>
+    </items>
+    <numOfRows>10</numOfRows><pageNo>3</pageNo><totalCount>21</totalCount>
+  </body>
+</response>

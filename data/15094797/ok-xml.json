@@ -1,0 +1,14 @@
+{
+  "api": "15094797",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/service/GetMedicalReimbursementInsuranceInfoService/getInsuranceInfo?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<response>\n    <header>\n        <resultCode>00</resultCode>\n        <resultMsg>NORMAL SERVICE.</resultMsg>\n    </header>\n    <body>\n        <numOfRows>3</numOfRows>\n        <pageNo>1</pageNo>\n        <totalCount>382891</totalCount>\n        <items>\n            <item>\n                <cmpyCd>N66</cmpyCd>\n                <cmpyNm>신한EZ손해보험</cmpyNm>\n                <ptrn>5세대 실손의료보험</ptrn>\n                <mog>(특약2)질병비급여</mog>\n                <prdNm>신한 SOL 처음실손의료보험(무배당)</prdNm>\n                <age>60</age>\n                <mlInsRt>4607</mlInsRt>\n                <fmlInsRt>5236</fmlInsRt>\n                <basDt>20261123</basDt>\n                <ofrInstNm>손해보험협회</ofrInstNm>\n            </item>\n            <item>\n                <cmpyCd>N66</cmpyCd>\n                <cmpyNm>신한EZ손해보험</cmpyNm>\n                <ptrn>5세대 실손의료보험</ptrn>\n                <mog>(기본형)질병급여</mog>\n                <prdNm>신한 SOL 처음실손의료보험(무배당)</prdNm>\n                <age>38</age>\n                <mlInsRt>5745</mlInsRt>\n                <fmlInsRt>7013</fmlInsRt>\n                <basDt>20261123</basDt>\n                <ofrInstNm>손해보험협회</ofrInstNm>\n            </item>\n            <item>\n                <cmpyCd>N66</cmpyCd>\n                <cmpyNm>신한EZ손해보험</cmpyNm>\n                <ptrn>5세대 실손의료보험</ptrn>\n                <mog>(특약2)질병비급여</mog>\n                <prdNm>신한 이지로운 실손의료보험(무배당)</prdNm>\n                <age>60</age>\n                <mlInsRt>4951</mlInsRt>\n                <fmlInsRt>5626</fmlInsRt>\n                <basDt>20261123</basDt>\n                <ofrInstNm>손해보험협회</ofrInstNm>\n            </item>\n        </items>\n    </body>\n</response>\n"
+}

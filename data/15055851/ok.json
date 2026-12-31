@@ -1,0 +1,14 @@
+{
+  "api": "15055851",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1192000/SicsVsslManp3/Info3?serviceKey=***&pageNo=1&numOfRows=3&vsslNm=%EC%BC%80%EB%AF%B8&clsgn=3EKR5&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><items><item><ibobprt>1[외항]</ibobprt><clsgn>3EKR5</clsgn><vsslNo></vsslNo><imoNo></imoNo><vsslKorNm>케미케리27</vsslKorNm><vsslEngNm>CHEMICARRY 27</vsslEngNm><vsslKnd>53[케미칼 운반선]</vsslKnd><vsslNlty>PA[파나마]</vsslNlty><tonEdycSe>2</tonEdycSe><tonEdycSeNm>국적증서</tonEdycSeNm><intrlGrtg>1003</intrlGrtg><grtg>702</grtg><ntng>530</ntng><vsslTotLt>68</vsslTotLt><shdth>11.4</shdth><vsslDrft>5.3</vsslDrft><vsslLt>68</vsslLt><vsslDp>5.3</vsslDp><brbtSe>9</brbtSe><brbtSeNm>기타용선</brbtSeNm><nvgShapCd>2</nvgShapCd><nvgShapNm>부정기선</nvgShapNm><vsslCnstrDt>1985-01-01T00:00:00+09:00</vsslCnstrDt><befClsgn></befClsgn><nwshipAt>N</nwshipAt></item></items><numOfRows>1</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>"
+}

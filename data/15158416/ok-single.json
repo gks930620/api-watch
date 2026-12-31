@@ -1,0 +1,14 @@
+{
+  "api": "15158416",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1690000/BidPblancInfoService/getDmstcCmpetBidPblancList?serviceKey=***&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"bidNm\":\"27년 분석실험실 운용시스템 유지관리\",\"bidPartcptRegistClosDt\":202612141100,\"bidStle\":\"전자입찰\",\"biddocPresentnClosDt\":202612151100,\"bsicExpt\":87828080,\"bsisPrdprcApplcAt\":\"적용\",\"bsisPrdprcOthbcAt\":\"공개\",\"busiDivs\":\"용역\",\"cntrctMth\":\"협상에의한계약(전자)\",\"dcsNo\":42334,\"demandYear\":2026,\"excutTy\":\"용역\",\"excutTyCode\":\"A\",\"g2bPblancNo\":\"2026MFL002642334\",\"g2bPblancOdr\":\"02\",\"opengDt\":202612211000,\"ornt\":\"합동참모본부\",\"orntCode\":\"MFL\",\"pblancDate\":20261202,\"pblancNo\":\"MFL0026\",\"pblancOdr\":2,\"pblancSe\":\"재공고\",\"pblancSeCode\":\"D\"}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":166}}}"
+}

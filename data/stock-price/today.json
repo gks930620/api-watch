@@ -1,0 +1,14 @@
+{
+  "api": "stock-price",
+  "sample": "today",
+  "fetchedAt": "2026-12-27T11:52:25.067Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V3/getStockPriceInfo_V3?serviceKey=***&numOfRows=3&pageNo=1&resultType=json&srtnCd=005930&basDt=20261227",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":3,\"pageNo\":1,\"totalCount\":0,\"items\":{\"item\":[]}}}}"
+}

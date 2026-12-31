@@ -1,0 +1,14 @@
+{
+  "api": "15000115",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1170000/law/lawSearchList.do?serviceKey=***&target=law&query=10&numOfRows=3&pageNo=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><LawSearch><target>law</target><키워드>10</키워드><section>lawNm</section><totalCnt>10</totalCnt><page>1</page><numOfRows>3</numOfRows><resultCode>00</resultCode><resultMsg>success</resultMsg><law id=\"1\"><법령일련번호>253527</법령일련번호><현행연혁코드>현행</현행연혁코드><법령명한글><![CDATA[10ㆍ27법난 피해자의 명예회복 등에 관한 법률]]></법령명한글><법령약칭명><![CDATA[10ㆍ27법난법]]></법령약칭명><법령ID>010719</법령ID><공포일자>20230808</공포일자><공포번호>19592</공포번호><제개정구분명>타법개정</제개정구분명><소관부처코드>1371000</소관부처코드><소관부처명>문화체육관광부</소관부처명><법령구분명>법률</법령구분명><공동부령정보></공동부령정보><시행일자>20230808</시행일자><자법타법여부></자법타법여부><법령상세링크>/DRF/lawService.do?OC=sapphire_5&amp;target=law&amp;MST=253527&amp;type=HTML&amp;mobileYn=&amp;efYd=20230808</법령상세링크></law><law id=\"2\"><법령일련번호>277805</법령일련번호><현행연혁코드>현행</현행연혁코드><법령명한글><![CDATA[10ㆍ27법난 피해자의 명예회복 등에 관한 법률 시행령]]></법령명한글><법령약칭명><![CDATA[10ㆍ27법난법 시행령]]></법령약칭명><법령ID>010831</법령ID><공포일자>20251001</공포일자><공포번호>35811</공포번호><제개정구분명>타법개정</제개정구분명><소관부처코드>1371000</소관부처코드><소관부처명>문화체육관광부</소관부처명><법령구분명>대통령령</법령구분명><공동부령정보></공동부령정보><시행일자>20251001</시행일자><자법타법여부></자법타법여부><법령상세링크>/DRF/lawService.do?OC=sapphire_5&amp;target=law&amp;MST=277805&amp;type=HTML&amp;mobileYn=&amp;efYd=20251001</법령상세링크></law><law id=\"3\"><법령일련번호>289579</법령일련번호><현행연혁코드>현행</현행연혁코드><법령명한글><![CDATA[10ㆍ29이태원참사 피해자 권리보장과 진상규명 및 재발방지를 위한 특별법]]></법령명한글><법령약칭명><![CDATA[이태원참사진상규명법]]></법령약칭명><법령ID>014656</법령ID><공포일자>20260915</공포일자><공포번호>21922</공포번호><제개정구분명>일부개정</제개정구분명><소관부처코드>1741000,1834600</소관부처코드><소관부처명>10·29이태원참사진상규명과재발방지를위한특별조사위원회,행정안전부</소관부처명><법령구분명>법률</법령구분명><공동부령정보></공동부령정보><시행일자>20260915</시행일자><자법타법여부></자법타법여부><법령상세링크>/DRF/lawService.do?OC=sapphire_5&amp;target=law&amp;MST=289579&amp;type=HTML&amp;mobileYn=&amp;efYd=20260915</법령상세링크></law></LawSearch>\n\r\n"
+}

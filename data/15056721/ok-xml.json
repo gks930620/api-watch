@@ -1,0 +1,14 @@
+{
+  "api": "15056721",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1320000/CrossRoadInfoService/getCrossRoadInfoList?ServiceKey=***&pageNo=1&numOfRows=3&srchCTid=L01&srchCRNm=%EC%8B%9C%EC%B2%AD",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<CrossRoadInfoResponse>\r\n  <Header>\r\n    <resultCode>0</resultCode>\r\n    <resultMsg>NORMAL_SERVICE</resultMsg>\r\n    <numOfRows>3</numOfRows>\r\n    <totPage>1</totPage>\r\n    <totalCount>1</totalCount>\r\n    <pageNo>1</pageNo>\r\n  </Header>\r\n  <CrossRoadInfoList>\r\n    <REGION_CD>L01</REGION_CD>\r\n    <INT_NO>2904</INT_NO>\r\n    <INT_NM>시청</INT_NM>\r\n    <X_COORD>1269769226</X_COORD>\r\n    <Y_COORD>375640221</Y_COORD>\r\n    <UPD_DTIME>2024-07-01 10:09:54</UPD_DTIME>\r\n  </CrossRoadInfoList>\r\n</CrossRoadInfoResponse>\r\n\r\n"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15021027",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T14:59:26.513Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/msupCmpnMeftInfoService/getMajorCmpnNmCdList?ServiceKey=***&numOfRows=3&pageNo=1&gnlNmCd=100101AGN&gnlNm=%EC%83%81%ED%99%A9%EA%B7%A0%EC%82%AC%EC%B2%B4%EC%97%91%EC%8A%A4&meftDivNo=421&divNm=%ED%95%AD%EC%95%85%EC%84%B1%EC%A2%85%EC%96%91%EC%A0%9C&_type=json",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\",\n      \"returnAuthMsg\": \"등록되지 않은 서비스키\",\n      \"returnReasonCode\": \"30\"\n    }\n  }\n}\n"
+}

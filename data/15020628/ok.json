@@ -1,0 +1,18 @@
+{
+  "api": "15020628",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/CsmtcsMfcrtrInfoService02/getCsmtcsMfcrtrInfoList02?serviceKey=***&pageNo=1&numOfRows=3&type=json&entp_name=%ED%95%84%EB%A7%81%EC%98%A4%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%94%84&entp_permit_date=20070323&bizrno=1020463371",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [
+    "BIZRNO",
+    "ENTP_NAME",
+    "FACTORY_ADDR"
+  ],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":1,\"numOfRows\":3,\"items\":[{\"INDUTY\":\"화장품제조\",\"ENTP_SEQ\":\"20070247\",\"ENTP_NAME\":\"(가림)\",\"ENTP_PERMIT_DATE\":\"20070323\",\"FACTORY_ADDR\":\"(가림)\",\"BIZRNO\":\"(가림)\"}]}}"
+}

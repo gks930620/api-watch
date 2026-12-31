@@ -1,0 +1,14 @@
+{
+  "api": "15098526",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/DmstcFlightNvgInfo/GetArprtList?serviceKey=***&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"airportId\":\"NAARKJJ\",\"airportNm\":\"광주공항\"},{\"airportId\":\"NAARKJK\",\"airportNm\":\"군산공항\"},{\"airportId\":\"NAARKSS\",\"airportNm\":\"김포국제공항\"},{\"airportId\":\"NAARKPK\",\"airportNm\":\"김해국제공항\"},{\"airportId\":\"NAARKTN\",\"airportNm\":\"대구국제공항\"},{\"airportId\":\"NAARKJB\",\"airportNm\":\"무안국제공항\"},{\"airportId\":\"NAARKPS\",\"airportNm\":\"사천공항\"},{\"airportId\":\"NAARKNY\",\"airportNm\":\"양양국제공항\"},{\"airportId\":\"NAARKJY\",\"airportNm\":\"여수공항\"},{\"airportId\":\"NAARKPU\",\"airportNm\":\"울산공항\"},{\"airportId\":\"NAARKNW\",\"airportNm\":\"원주공항\"},{\"airportId\":\"NAARKSI\",\"airportNm\":\"인천국제공항\"},{\"airportId\":\"NAARKPC\",\"airportNm\":\"제주국제공항\"},{\"airportId\":\"NAARKTU\",\"airportNm\":\"청주국제공항\"},{\"airportId\":\"NAARKTH\",\"airportNm\":\"포항경주공항\"}]}}}}"
+}

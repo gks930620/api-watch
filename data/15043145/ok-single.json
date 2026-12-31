@@ -1,0 +1,14 @@
+{
+  "api": "15043145",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1262000/SafetyNewsList/getCountrySafetyNewsList?serviceKey=***&numOfRows=1&pageNo=1&title1=%EC%9E%85%EA%B5%AD&title2=%EC%BD%94%EB%A1%9C%EB%82%98&title3=%EC%9A%B4%ED%95%AD&title4=%ED%95%AD%EA%B3%B5%EA%B6%8C&title5=%EA%B2%A9%EB%A6%AC&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"content\":\"파라과이를 출입하는 내외국인은 국내에서 서식하는 동식물 등을 국외 반출시 공항 및 국경도로 검색대에서 출입국이 제한되고 법적 처벌을 받을 수 있습니다.이와 관련된 파라과이 법률을 아래와 같이 안내해 드리니, 여행시 유의하시기 바랍니다.ㅇ 파라과이 법률 제716호. 환경에 반하는 불벌행위의 처벌에 관한 법*&nbsp; * 법령 원문 출처 : Ley N. 716 \\/ SANCIONA DELITOS CONTRA EL MEDIO AMBIENTE제5조, 다음과 같은 활동을 하는 자에게는 1년 이상 5년 이하의 징역 또는 일일 최저임금의 500배 이상 1,500배 이하*의 벌금에 처한다.&nbsp; * 2024.7월 기준 한화 약 1천만원 이상 3천만원 이하&nbsp; (a) 멸종 위기에 처한 야생 동물종을 파괴하는 자 또는 그 동물을 불법적으로 거래하거나 상품화하는 자&nbsp; (b) 관할 당국의 명시적인 허가 없이 유전자 조작을 하거나 전염병을 전파한 자&nbsp; (c) 식물위생 제한에 따른 종 및 해충을 국내에 반입 또는 판매하는 자제6조. 고유종 또는 멸종위기종으로 규정된 종의 서식지에서의 수렵, 어로, 채집 또는 그 보존에 관한 규정을 위반한 자는 1년 이상 5년 이하의 징역 , 목적에 사용된 종의 압수 및 일일 최저임금의 500배 이상 1,500배 이하의 벌금에 처한다.\",\"contentHtml\":\"<p>파라과이를 출입하는 내외국인은 국내에서 서식하는 동식물 등을 국외 반출시 공항 및 국경도로 검색대에서 출입국이 제한되고 법적 처벌을 받을 수 있습니다.<\\/p><p><br><\\/p><p>이와 관련된 파라과이 법률을 아래와 같이 안내해 드리니, 여행시 유의하시기 바랍니다.<\\/p><p><br><\\/p><p>ㅇ 파라과이 법률 제716호. 환경에 반하는 불벌행위의 처벌에 관한 법*<\\/p><p>&nbsp; * 법령 원문 출처 : Ley N. 716 \\/ SANCIONA DELITOS CONTRA EL MEDIO AMBIENTE<\\/p><p><br><\\/p><p>&nbsp;제5조, 다음과 같은 활동을 하는 자에게는 1년 이상 5년 이하의 징역 또는 일일 최저임금의 500배 이상 1,500배 이하*의 벌금에 처한다.<\\/p><p>&nbsp; &nbsp;* 2024.7월 기준 한화 약 1천만원 이상 3천만원 이하<br><\\/p><p><span style=\\\"font-size: 7pt;\\\">﻿<\\/span>&nbsp;<\\/p><p>&nbsp; &nbsp;(a) 멸종 위기에 처한 야생 동물종을 파괴하는 자 또는 그 동물을 불법적으로 거래하거나 상품화하는 자<\\/p><p>&nbsp; &nbsp;(b) 관할 당국의 명시적인 허가 없이 유전자 조작을 하거나 전염병을 전파한 자<\\/p><p style=\\\"margin-left: 0px;\\\">&nbsp; &nbsp;(c) 식물위생 제한에 따른 종 및 해충을 국내에 반입 또는 판매하는 자<\\/p><p><span style=\\\"font-size: 9pt;\\\">﻿<\\/span>&nbsp;<\\/p><p style=\\\"margin-left: 0px;\\\">&nbsp;제6조. 고유종 또는 멸종위기종으로 규정된 종의 서식지에서의 수렵, 어로, 채집 또는 그 보존에 관한 규정을 위반한 자는 1년 이상 5년 이하의 징역, 목적에 사용된 종의 압수 및 일일 최저임금의 500배 이상 1,500배 이하의 벌금에 처한다.<\\/p><div><br><\\/div>\",\"countryEnName\":\"Paraguay\",\"countryName\":\"파라과이\",\"fileUrl\":\"\",\"id\":\"ATC0000000009494    \",\"title\":\"파라과이 출입국시 동식물 등 반출 유의 안내\",\"wrtDt\":\"2024-07-15\"}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":139}}}"
+}

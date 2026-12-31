@@ -1,0 +1,14 @@
+{
+  "api": "15010381",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552015/NpsReciptInfoProvdServiceV2/getReciptSttusInfoSearchV2?serviceKey=***&pageNo=1&numOfRows=3&dataType=json&ldongAddrMgplDgCd=11&crtrAge=65",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\n  \"response\" : {\n    \"header\" : {\n      \"resultCode\" : \"00\",\n      \"resultMsg\" : \"NORMAL_CODE\"\n    },\n    \"body\" : {\n      \"items\" : {\n        \"item\" : [ {\n          \"avgFnlPrvsAmt\" : 819617,\n          \"avgPrvsPrdMcnt\" : 1,\n          \"avgTotPrvsAmt\" : 807976,\n          \"totPrsnCnt\" : 90943,\n          \"whlPymtCtstPrvsRate\" : 0.02\n        } ]\n      },\n      \"pageNo\" : 1,\n      \"numOfRows\" : 3,\n      \"totalCount\" : 1\n    }\n  }\n}"
+}

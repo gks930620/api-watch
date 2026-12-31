@@ -1,0 +1,14 @@
+{
+  "api": "15095679",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/QdrgPrdtPrmsnInfoService03/getQdrgPrdtPrmsnInfoInq03?serviceKey=***&pageNo=1&numOfRows=1&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":22739,\"numOfRows\":1,\"items\":[{\"item\":{\"ITEM_SEQ\":\"197100246\",\"ITEM_NAME\":\"반창고(수출용)\",\"ENTP_NAME\":\"신신제약(주)\",\"ITEM_PERMIT_DATE\":\"1971-09-14\",\"ITEM_NO\":\"2\",\"CANCEL_CODE_NAME\":\"취하\",\"CANCEL_DATE\":\"20260825\",\"MAIN_INGR\":null,\"ADIT_INGR\":\"Nonflex Alba,폴리이소부치렌(비스타넥스MML-80),에스텔껌(Hypale 30),텔핀레진(YㆍS레진),가소제(Polycizer Co-360),아연화,정제한 생고무,훽티이스,포리부텐(H.V-300),폴리이소부치렌(비스타넥스LMMH)\",\"CLASS_NO\":\"33800\",\"CLASS_NO_NAME\":\"[33800]반창고\",\"PERMIT_KIND_CODE_NM\":\"허가\",\"INDUTY_CODE\":\"제조\",\"MANUF_COUNTRY_NAMES\":null,\"EE_DOC_DATA\":\"\\n \\n   <DOC title=\\\"효능·효과\\\" type=\\\"EE\\\">\\n <SECTION title=\\\"\\\">\\n<ARTICLE title=\\\"\\\">\\n<PARAGRAPH tagName=\\\"p\\\" textIndent=\\\"0\\\" marginLeft=\\\"0\\\"><![CDATA[붕대, 거즈, 카테터 등의 고정]]><\\/PARAGRAPH>\\n  <\\/ARTICLE>\\n <\\/SECTION>\\n<\\/DOC>\\n\",\"UD_DOC_DATA\":\"\\n \\n<DOC title=\\\"용법용량\\\" type=\\\"UD\\\">\\n <SECTION title=\\\"\\\">\\n<ARTICLE title=\\\"\\\">\\n\\n<PARAGRAPH tagName=\\\"p\\\" textIndent=\\\"0\\\" marginLeft=\\\"0\\\"><![CDATA[적당한 크기로 잘라서 사용한다]]><\\/PARAGRAPH>\\n  <\\/ARTICLE>\\n <\\/SECTION>\\n<\\/DOC>\\n\",\"NB_DOC_DATA\":\"\\n \\n<DOC title=\\\"사용상주의사항\\\" type=\\\"NB\\\">\\n <SECTION title=\\\"\\\">\\n<ARTICLE title=\\\"\\\">\\n<PARAGRAPH tagName=\\\"p\\\" textIndent=\\\"0\\\" marginLeft=\\\"0\\\"><![CDATA[없음]]><\\/PARAGRAPH>\\n<\\/ARTICLE>\\n <\\/SECTION>\\n<\\/DOC>\\n\",\"ENTP_NO\":\"0476\",\"ENTP_SEQ\":\"19770006\",\"BIZRNO\":\"1188104136\"}}]}}"
+}

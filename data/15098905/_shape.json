@@ -1,0 +1,168 @@
+{
+  "api": "15098905",
+  "since": "2026-12-22",
+  "paths": {
+    "$": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.currentCount": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.data": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.data[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.data[].AVRG_SCORE": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.data[].CMPET_RATE": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.data[].HOUSE_MANAGE_NO": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.data[].HOUSE_TY": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.data[].LWET_SCORE": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.data[].MODEL_NO": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.data[].PBLANC_NO": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.data[].REQ_CNT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.data[].RESIDE_SECD": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.data[].RESIDE_SENM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.data[].SUBSCRPT_RANK_CODE": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.data[].SUPLY_HSHLDCO": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.data[].TOP_SCORE": {
+      "types": [
+        "null"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.matchCount": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.page": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.perPage": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.totalCount": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.code": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "$.msg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    }
+  },
+  "events": []
+}

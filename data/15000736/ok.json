@@ -1,0 +1,17 @@
+{
+  "api": "15000736",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:56:21.091Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552657/HsptlAsembySearchService/getHsptlMdcncListInfoInqire?serviceKey=***&pageNo=1&numOfRows=3&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [
+    "dutyTel1",
+    "dutyTel3"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"dutyAddr\":\"울산광역시 울주군 서생면 해맞이로 658-63  \",\"dutyDiv\":\"W\",\"dutyDivNam\":\"기타(구급차)\",\"dutyEmcls\":\"G099\",\"dutyEmclsName\":\"응급의료기관 이외\",\"dutyEryn\":2,\"dutyName\":\"\\t삼성물산(주)\",\"dutyTel1\":\"(가림)\",\"dutyTel3\":\"(가림)\",\"dutyTime1c\":1800,\"dutyTime1s\":\"0900\",\"dutyTime2c\":1800,\"dutyTime2s\":\"0900\",\"dutyTime3c\":1800,\"dutyTime3s\":\"0900\",\"dutyTime4c\":1800,\"dutyTime4s\":\"0900\",\"dutyTime5c\":1800,\"dutyTime5s\":\"0900\",\"hpid\":\"G1700006\",\"postCdn1\":450,\"postCdn2\":14,\"rnum\":1,\"wgs84Lat\":35.3367205518594,\"wgs84Lon\":129.30818145211},{\"dutyAddr\":\"대구광역시 동구 안심로 58, 3층 (율하동, 율하메디빌)\",\"dutyDiv\":\"C\",\"dutyDivNam\":\"의원\",\"dutyEmcls\":\"G099\",\"dutyEmclsName\":\"응급의료기관 이외\",\"dutyEryn\":2,\"dutyEtc\":\"점심 13:00~14:00\",\"dutyInf\":\"공휴일 점심시간 없음\",\"dutyName\":\"(VOM)봄안과의원\",\"dutyTel1\":\"(가림)\",\"dutyTel3\":\"(가림)\",\"dutyTime1c\":1900,\"dutyTime1s\":\"0900\",\"dutyTime2c\":1900,\"dutyTime2s\":\"0900\",\"dutyTime3c\":1900,\"dutyTime3s\":\"0900\",\"dutyTime4c\":1900,\"dutyTime4s\":\"0900\",\"dutyTime5c\":1900,\"dutyTime5s\":\"0900\",\"dutyTime6c\":1330,\"dutyTime6s\":\"0900\",\"dutyTime8c\":1400,\"dutyTime8s\":1000,\"hpid\":\"A1301591\",\"postCdn1\":411,\"postCdn2\":\"51 \",\"rnum\":2,\"wgs84Lat\":35.86993902090882,\"wgs84Lon\":128.69192818752236},{\"dutyAddr\":\"부산광역시 서구 옥천로130번길 38 (아미동2가)\",\"dutyDiv\":\"P\",\"dutyDivNam\":\"조산원\",\"dutyEmcls\":\"G099\",\"dutyEmclsName\":\"응급의료기관 이외\",\"dutyEryn\":2,\"dutyEtc\":\"점심 12:00-13:00\",\"dutyMapimg\":\"1호선 토성동역 6번 출구. 마을버스 2번- 감천문화마을 하차- 천마산쪽으로 도보 5분\",\"dutyName\":\"(복지)예사랑병원\",\"dutyTel1\":\"(가림)\",\"dutyTel3\":\"(가림)\",\"dutyTime1c\":1730,\"dutyTime1s\":\"0900\",\"dutyTime2c\":1730,\"dutyTime2s\":\"0900\",\"dutyTime3c\":1730,\"dutyTime3s\":\"0900\",\"dutyTime4c\":1730,\"dutyTime4s\":\"0900\",\"dutyTime5c\":1730,\"dutyTime5s\":\"0900\",\"hpid\":\"A1204832\",\"postCdn1\":492,\"postCdn2\":\"49 \",\"rnum\":3,\"wgs84Lat\":35.09731743229667,\"wgs84Lon\":129.01328806613628}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":79037}}}"
+}

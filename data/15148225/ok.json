@@ -1,0 +1,14 @@
+{
+  "api": "15148225",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551177/statusOfDepartureCongestion/getDepartureCongestion?serviceKey=***&pageNo=1&numOfRows=3&terminalId=P01&gateId=DG2_E&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":3,\"pageNo\":1,\"totalCount\":1,\"items\":[{\"gateId\":\"DG2_E\",\"terminalId\":\"P01\",\"waitTime\":\"6\",\"waitLength\":\"0\",\"occurtime\":\"20261221233000\",\"operatingTime\":\"06:00~19:00\",\"tmp1\":\" \",\"tmp2\":\" \",\"tmp3\":\" \"}]}}}"
+}

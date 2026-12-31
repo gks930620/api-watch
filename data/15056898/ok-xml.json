@@ -1,0 +1,18 @@
+{
+  "api": "15056898",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "http://data.ekape.or.kr/openapi-data/service/user/mtrace/breeding/cattle?serviceKey=***&cattleNo=410002046636437",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [
+    "farmNm",
+    "farmAddr",
+    "farmNo"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><abattCode>0323</abattCode><birthYmd>2010-02-16</birthYmd><butcheryPlaceAddr>경기도 부천시 오정구 삼정동 12-4번지</butcheryPlaceAddr><butcheryPlaceNm>농협 부천축산물공판장</butcheryPlaceNm><butcheryWeight>402</butcheryWeight><butcheryYmd>2012-05-15</butcheryYmd><cattleNo>410002046636437</cattleNo><farmAddr>(가림)</farmAddr><farmNm>(가림)</farmNm><farmNo>(가림)</farmNo><inspectPassNm>합격</inspectPassNm><lsTypeCd>701001</lsTypeCd><lsTypeNm>한우</lsTypeNm><processPlaceNm>농협부천(경기도 부천시 오정구 송내대로)</processPlaceNm><qgradeNm>1</qgradeNm><sexCd>408003</sexCd><sexNm>거세</sexNm><vaccineLastinjectionOrder>4 차</vaccineLastinjectionOrder><vaccineLastinjectionYmd>2011-12-13</vaccineLastinjectionYmd></item></items></body></response>"
+}

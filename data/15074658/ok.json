@@ -1,0 +1,14 @@
+{
+  "api": "15074658",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552584/cleansys/rltmMesureResult?serviceKey=***&areaNm=%EC%84%9C%EC%9A%B8&factManageNm=%EB%85%B8%EC%9B%90%EC%9E%90%EC%9B%90%ED%9A%8C%EC%88%98%EC%8B%9C%EC%84%A4&stackCode=1&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"0\",\"totalCount\":1,\"resultMsg\":\"NORMAL_CODE\"},\"body\":{\"items\":[{\"nh3_mesure_value\":null,\"mesure_dt\":\"2026-12-21 22:00\",\"nox_exhst_perm_stdr_value\":\"42.5\",\"sox_mesure_value\":\"0.00\",\"hf_mesure_value\":null,\"sox_exhst_perm_stdr_value\":\"16\",\"nox_mesure_value\":\"15.18\",\"hcl_exhst_perm_stdr_value\":\"12\",\"tsp_exhst_perm_stdr_value\":\"12\",\"area_nm\":\"서울특별시\",\"nh3_exhst_perm_stdr_value\":null,\"hf_exhst_perm_stdr_value\":null,\"co_mesure_value\":\"1.06\",\"fact_manage_nm\":\"노원자원회수시설\",\"tsp_mesure_value\":\"1.15\",\"stack_code\":\"1\",\"hcl_mesure_value\":\"0.00\",\"co_exhst_perm_stdr_value\":\"45\"}]}}}"
+}

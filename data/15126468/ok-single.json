@@ -1,0 +1,14 @@
+{
+  "api": "15126468",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev?serviceKey=***&LAWD_CD=11110&DEAL_YMD=201512&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"000\",\"resultMsg\":\"OK\"},\"body\":{\"items\":{\"item\":{\"aptDong\":\" \",\"aptNm\":\"인왕산2차아이파크\",\"aptSeq\":\"11110-2417\",\"bonbun\":\"0088\",\"bubun\":\"0000\",\"buildYear\":2015,\"buyerGbn\":\" \",\"cdealDay\":\" \",\"cdealType\":\" \",\"dealAmount\":\"63,400\",\"dealDay\":22,\"dealMonth\":12,\"dealYear\":2015,\"dealingGbn\":\" \",\"estateAgentSggNm\":\" \",\"excluUseAr\":84.0284,\"floor\":10,\"jibun\":88,\"landCd\":1,\"landLeaseholdGbn\":\"N\",\"rgstDate\":\" \",\"roadNm\":\"통일로18길\",\"roadNmBonbun\":\"00034\",\"roadNmBubun\":\"00000\",\"roadNmCd\":4100482,\"roadNmSeq\":\"01\",\"roadNmSggCd\":11110,\"roadNmbCd\":0,\"sggCd\":11110,\"slerGbn\":\" \",\"umdCd\":18700,\"umdNm\":\"무악동\"}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":49}}}"
+}

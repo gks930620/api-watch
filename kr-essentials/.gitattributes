@@ -1,0 +1,6 @@
+# Windows에서 만들어도 리눅스(JitPack, CI, Docker)에서 돌도록 줄바꿈을 고정한다
+* text=auto
+gradlew text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.jar binary

@@ -1,0 +1,15 @@
+{
+  "api": "15073877",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552584/MsrstnInfoInqireSvc/getMsrstnList?serviceKey=***&returnType=json&numOfRows=1&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\n  \"response\": {\n    \"body\": {\n      \"totalCount\": 674,\n      \"items\": [\n        {\n          \"dmX\": \"…\",\n          \"item\": \"…\",\n          \"mangName\": \"…\",\n          \"year\": \"…\",\n          \"addr\": \"…\",\n          \"stationName\": \"…\",\n          \"dmY\": \"…\"\n        }\n      ],\n      \"pageNo\": 1,\n      \"numOfRows\": 1\n    },\n    \"header\": {\n      \"resultMsg\": \"NORMAL_CODE\",\n      \"resultCode\": \"00\"\n    }\n  }\n}",
+  "skeleton": true
+}

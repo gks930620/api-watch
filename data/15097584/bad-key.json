@@ -1,0 +1,14 @@
+{
+  "api": "15097584",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1051000/MoefOpenAPI/T_OPD_PRMSCT_SBBGST?serviceKey=***&pageNo=1&numOfRows=3&resultType=json&bsnsyear=2021&realm_nm=%EC%9D%BC%EB%B0%98%C2%B7%EC%A7%80%EB%B0%A9%ED%96%89%EC%A0%95",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\",\n      \"returnAuthMsg\": \"등록되지 않은 서비스키\",\n      \"returnReasonCode\": \"30\"\n    }\n  }\n}\n"
+}

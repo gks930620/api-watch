@@ -1,0 +1,16 @@
+{
+  "api": "15004683",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/6260000/BusanPblcPrkngInfoService/getPblcPrkngInfo?ServiceKey=***&pageNo=1&numOfRows=3&resultType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [
+    "tponNum"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultMsg\":\"NORMAL_CODE\",\"resultCode\":\"00\"},\"body\":{\"totalCount\":\"615\",\"items\":{\"item\":[{\"oprt_fm\":null,\"guNm\":\"부산광역시 사하구청\",\"pkNam\":\"감천2동천마산산복도로\",\"mgntNum\":\"2009000012\",\"doroAddr\":\"-\",\"jibunAddr\":\"사하구 감천2동 13-1114\",\"tponNum\":\"(가림)\",\"pkFm\":\"노상\",\"pkCnt\":\"77\",\"svcSrtTe\":\"-\",\"svcEndTe\":\"-\",\"satSrtTe\":\"-\",\"satEndTe\":\"-\",\"hldSrtTe\":\"-\",\"hldEndTe\":\"-\",\"ldRtg\":\"기타\",\"tenMin\":\"0\",\"ftDay\":\"0\",\"ftMon\":\"0\",\"xCdnt\":\"35.093\",\"yCdnt\":\"129.011\",\"fnlDt\":\"08/24/2009\",\"pkGubun\":\"공영\",\"bujeGubun\":\"-\",\"oprDay\":\"-\",\"feeInfo\":\"-\",\"pkBascTime\":\"10\",\"pkAddTime\":\"10\",\"feeAdd\":\"0\",\"ftDayApplytime\":\"-\",\"payMtd\":\"-\",\"spclNote\":\"-\",\"currava\":\"-\"},{\"oprt_fm\":null,\"guNm\":\"부산광역시 사하구청\",\"pkNam\":\"당리동 소규모공동\",\"mgntNum\":\"2009000014\",\"doroAddr\":\"-\",\"jibunAddr\":\"사하구 당리동 78-1\",\"tponNum\":\"(가림)\",\"pkFm\":\"노외\",\"pkCnt\":\"20\",\"svcSrtTe\":\"00:00\",\"svcEndTe\":\"24:00\",\"satSrtTe\":\"-\",\"satEndTe\":\"-\",\"hldSrtTe\":\"-\",\"hldEndTe\":\"-\",\"ldRtg\":\"4\",\"tenMin\":\"0\",\"ftDay\":\"0\",\"ftMon\":\"40000\",\"xCdnt\":\"35.105\",\"yCdnt\":\"128.976\",\"fnlDt\":\"01/03/2010\",\"pkGubun\":\"공영\",\"bujeGubun\":\"-\",\"oprDay\":\"-\",\"feeInfo\":\"-\",\"pkBascTime\":\"10\",\"pkAddTime\":\"10\",\"feeAdd\":\"0\",\"ftDayApplytime\":\"-\",\"payMtd\":\"-\",\"spclNote\":\"-\",\"currava\":\"-\"},{\"oprt_fm\":null,\"guNm\":\"부산광역시 사하구청\",\"pkNam\":\"신평1동 백남탕옆 소규모공동주차장\",\"mgntNum\":\"2009000015\",\"doroAddr\":\"-\",\"jibunAddr\":\"사하구 신평1동 84-11\",\"tponNum\":\"(가림)\",\"pkFm\":\"노외\",\"pkCnt\":\"20\",\"svcSrtTe\":\"00:00\",\"svcEndTe\":\"24:00\",\"satSrtTe\":\"-\",\"satEndTe\":\"-\",\"hldSrtTe\":\"-\",\"hldEndTe\":\"-\",\"ldRtg\":\"4\",\"tenMin\":\"0\",\"ftDay\":\"0\",\"ftMon\":\"40000\",\"xCdnt\":\"35.091\",\"yCdnt\":\"128.976\",\"fnlDt\":\"01/03/2010\",\"pkGubun\":\"공영\",\"bujeGubun\":\"-\",\"oprDay\":\"-\",\"feeInfo\":\"-\",\"pkBascTime\":\"10\",\"pkAddTime\":\"10\",\"feeAdd\":\"0\",\"ftDayApplytime\":\"-\",\"payMtd\":\"-\",\"spclNote\":\"-\",\"currava\":\"-\"}]},\"pageNo\":\"1\",\"numOfRows\":\"3\"}}}"
+}

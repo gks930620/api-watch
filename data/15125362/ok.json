@@ -1,0 +1,18 @@
+{
+  "api": "15125362",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552735/kisedCertService01/getProductInformation01?serviceKey=***&page=1&perPage=3&returnType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [
+    "ntrp_nm",
+    "brno",
+    "hmpg"
+  ],
+  "body": "{\"currentCount\":3,\"data\":[{\"brno\":\"(가림)\",\"confmdoc_expr_dt\":\"20291224\",\"confmdoc_isu_dt\":\"20261224\",\"confmdoc_isu_no\":\"202612264210100280\",\"hmpg\":null,\"lwdg_nm\":\"경기도\",\"manu_nm\":\"정보통신 공사업\",\"ntrp_nm\":\"(가림)\"},{\"brno\":\"(가림)\",\"confmdoc_expr_dt\":\"20291223\",\"confmdoc_isu_dt\":\"20261223\",\"confmdoc_isu_no\":\"202612103090100221\",\"hmpg\":null,\"lwdg_nm\":\"경상북도\",\"manu_nm\":\"구증구포 구기자차\",\"ntrp_nm\":\"(가림)\"},{\"brno\":\"(가림)\",\"confmdoc_expr_dt\":\"20291223\",\"confmdoc_isu_dt\":\"20261223\",\"confmdoc_isu_no\":\"202612204230100179\",\"hmpg\":\"(가림)\",\"lwdg_nm\":\"경기도\",\"manu_nm\":\"핑키 사르르 밤팩트\",\"ntrp_nm\":\"(가림)\"}],\"matchCount\":6694,\"page\":1,\"perPage\":3,\"totalCount\":6694}\n"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15098522",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/ExpBusInfo/GetExpBusTrminlList?serviceKey=***&pageNo=1&numOfRows=3&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"terminalId\":\"NAEK010\",\"terminalNm\":\"서울경부\"},{\"terminalId\":\"NAEK020\",\"terminalNm\":\"센트럴시티(서울)\"},{\"terminalId\":\"NAEK021\",\"terminalNm\":\"센트럴시티(서울)\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":459}}}"
+}

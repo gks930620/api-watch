@@ -1,0 +1,14 @@
+{
+  "api": "15156780",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1760000/PblJobService/getList?serviceKey=***&pageNo=1&numOfRows=3&Pblanc_ty=e01&Instt_se=g01&Instt_nm=%EC%A0%84%EB%9D%BC%EB%B6%81%EB%8F%84&Begin_de=2010-01-01&End_de=2015-02-01&Kwrd=%EC%A7%80%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90&Sort_order=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><areacode>00000</areacode><enddate>20110331</enddate><idx>12315</idx><insttname>전라북도 군산시 자치행정국 총무과</insttname><moddate>20110318</moddate><readnum>2393</readnum><regdate>20110318</regdate><title>군산시 지방계약직 공무원 채용계획 공고</title><type01>e01</type01><type02>g01</type02></item><item><areacode>45000</areacode><enddate>20120801</enddate><idx>19540</idx><insttname>전라북도 익산시</insttname><moddate>20120718</moddate><readnum>2487</readnum><regdate>20120718</regdate><title>지방계약직공무원 채용계획 재공고</title><type01>e01</type01><type02>g01</type02></item><item><areacode>45000</areacode><enddate>20131024</enddate><idx>26830</idx><insttname>전라북도 남원시 총무국 총무과</insttname><moddate>20131011</moddate><readnum>3506</readnum><regdate>20131011</regdate><title>남원시 지방기능직공무원 경력경쟁채용시험 시행계획 공고</title><type01>e01</type01><type02>g01</type02></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>9</totalCount></body></response>"
+}

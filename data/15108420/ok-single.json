@@ -1,0 +1,14 @@
+{
+  "api": "15108420",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/HWSPR02/ltRsdtRcritNtcList?serviceKey=***&numOfRows=1&pageNo=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\n  \"response\": {\n    \"header\": {\n      \"resultCode\": \"00\",\n      \"resultMsg\": \"NORMAL SERVICE\"\n    },\n    \"body\": {\n      \"totalCount\": \"71\",\n      \"numOfRows\": \"1\",\n      \"pageNo\": \"1\",\n      \"item\": [\n        {\n          \"pblancId\": \"1452\",\n          \"houseSn\": 1,\n          \"sttusNm\": \"정정공고\",\n          \"pblancNm\": \"[정정공고](계약금 1,000만원)청주지북B1블록 공공분양 잔여세대 추가 입주자모집(선착순 동호지정)\",\n          \"suplyInsttNm\": \"LH\",\n          \"houseTyNm\": \"아파트\",\n          \"beforePblancId\": \"1451\",\n          \"rcritPblancDe\": \"20260716\",\n          \"przwnerPresnatnDe\": \"20270715\",\n          \"refrnc\": \"LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)\",\n          \"url\": \"https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061143&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027\",\n          \"pcUrl\": \"https://www.myhome.go.kr/hws/portal/sch/selectLttotHouseDetailView.do?pblancId=1452&houseSn=1\",\n          \"mobileUrl\": \"https://m.myhome.go.kr/hws/portal/sch/selectLttotHouseDetailView.do?pblancId=1452&houseSn=1\",\n          \"hsmpNm\": \"청주지북 B1블록\",\n          \"brtcNm\": \"충청북도\",\n          \"signguNm\": \"청주시 상당구\",\n          \"fullAdres\": \"충청북도 청주시 상당구 지북동 401 \",\n          \"rnCodeNm\": \"\",\n          \"refrnLegaldongNm\": \"지북동\",\n          \"pnu\": \"4311112800104010000\",\n          \"heatMthdNm\": \"개별난방\",\n          \"sumSuplyCo\": 648,\n          \"enty\": 10000000,\n          \"prtpay\": 0,\n          \"surlus\": 212580000,\n          \"beginDe\": \"20260723\",\n          \"endDe\": \"20270715\"\n        }\n      ]\n    }\n  }\n}"
+}

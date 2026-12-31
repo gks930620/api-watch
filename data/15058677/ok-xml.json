@@ -1,0 +1,23 @@
+{
+  "api": "15058677",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551015/API26_2/entrySheet_2?ServiceKey=***&pageNo=1&numOfRows=3&meet=1&rc_date=20220903&rc_month=202209",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [
+    "owName",
+    "owNameEn",
+    "jkName",
+    "jkNameEn",
+    "trName",
+    "trNameEn",
+    "brNm",
+    "brPoNm"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><age>2</age><ageCond>2세</ageCond><budam>별정A</budam><chaksun1>33000000</chaksun1><chaksun2>13200000</chaksun2><chaksun3>8400000</chaksun3><chaksun4>3000000</chaksun4><chaksun5>2400000</chaksun5><chaksunT>0</chaksunT><chaksunY>0</chaksunY><chaksun_6m>0</chaksun_6m><chulNo>1</chulNo><dusu>11</dusu><hrName>인생의감동</hrName><hrNameEn>INSAENGUI GAMDONG</hrNameEn><hrNo>0046350</hrNo><ilsu>65</ilsu><jkName>(가림)</jkName><jkNameEn>(가림)</jkNameEn><jkNo>080515</jkNo><meet>서울</meet><ord1CntT>0</ord1CntT><ord1CntY>0</ord1CntY><ord2CntT>0</ord2CntT><ord2CntY>0</ord2CntY><ord3CntT>0</ord3CntT><ord3CntY>0</ord3CntY><owName>(가림)</owName><owNameEn>(가림)</owNameEn><owNo>121024</owNo><prd>한국</prd><prizeCond>R0~0</prizeCond><rank>국6등급</rank><rating>-</rating><rcCntT>2</rcCntT><rcCntY>0</rcCntY><rcDate>20220903</rcDate><rcDay>토요일</rcDay><rcDist>1000</rcDist><rcName>일반</rcName><rcNo>1</rcNo><sex>암</sex><sexCond>오픈</sexCond><stTime>출발 :10:45</stTime><trName>(가림)</trName><trNameEn>(가림)</trNameEn><trNo>070170</trNo><wgBudam>53</wgBudam></item><item><age>2</age><ageCond>2세</ageCond><budam>별정A</budam><chaksun1>33000000</chaksun1><chaksun2>13200000</chaksun2><chaksun3>8400000</chaksun3><chaksun4>3000000</chaksun4><chaksun5>2400000</chaksun5><chaksunT>52500000</chaksunT><chaksunY>0</chaksunY><chaksun_6m>0</chaksun_6m><chulNo>10</chulNo><dusu>11</dusu><hrName>스트롱참</hrName><hrNameEn>STRONG CHARM</hrNameEn><hrNo>0046601</hrNo><ilsu>65</ilsu><jkName>(가림)</jkName><jkNameEn>(가림)</jkNameEn><jkNo>080476</jkNo><meet>서울</meet><ord1CntT>1</ord1CntT><ord1CntY>0</ord1CntY><ord2CntT>1</ord2CntT><ord2CntY>0</ord2CntY><ord3CntT>2</ord3CntT><ord3CntY>0</ord3CntY><owName>(가림)</owName><owNameEn>(가림)</owNameEn><owNo>065160</owNo><prd>한국</prd><prizeCond>R0~0</prizeCond><rank>국6등급</rank><rating>0</rating><rcCntT>14</rcCntT><rcCntY>0</rcCntY><rcDate>20220903</rcDate><rcDay>토요일</rcDay><rcDist>1000</rcDist><rcName>일반</rcName><rcNo>1</rcNo><sex>수</sex><sexCond>오픈</sexCond><stTime>출발 :10:45</stTime><trName>(가림)</trName><trNameEn>(가림)</trNameEn><trNo>070177</trNo><wgBudam>55</wgBudam></item><item><age>2</age><ageCond>2세</ageCond><budam>별정A</budam><chaksun1>33000000</chaksun1><chaksun2>13200000</chaksun2><chaksun3>8400000</chaksun3><chaksun4>3000000</chaksun4><chaksun5>2400000</chaksun5><chaksunT>0</chaksunT><chaksunY>0</chaksunY><chaksun_6m>0</chaksun_6m><chulNo>11</chulNo><dusu>11</dusu><hrName>라온슈퍼킹</hrName><hrNameEn>RAON SUPER KING</hrNameEn><hrNo>0045280</hrNo><ilsu>65</ilsu><jkName>(가림)</jkName><jkNameEn>(가림)</jkNameEn><jkNo>080487</jkNo><meet>서울</meet><ord1CntT>0</ord1CntT><ord1CntY>0</ord1CntY><ord2CntT>0</ord2CntT><ord2CntY>0</ord2CntY><ord3CntT>0</ord3CntT><ord3CntY>0</ord3CntY><owName>(가림)</owName><owNameEn>(가림)</owNameEn><owNo>121049</owNo><prd>한국</prd><prizeCond>R0~0</prizeCond><rank>국6등급</rank><rating>-</rating><rcCntT>5</rcCntT><rcCntY>0</rcCntY><rcDate>20220903</rcDate><rcDay>토요일</rcDay><rcDist>1000</rcDist><rcName>일반</rcName><rcNo>1</rcNo><sex>수</sex><sexCond>오픈</sexCond><stTime>출발 :10:45</stTime><trName>(가림)</trName><trNameEn>(가림)</trNameEn><trNo>070095</trNo><wgBudam>55</wgBudam></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>117</totalCount></body></response>"
+}

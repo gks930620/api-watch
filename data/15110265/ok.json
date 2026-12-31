@@ -1,0 +1,14 @@
+{
+  "api": "15110265",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/FftcBrandFntnStatsService/getBrandFntnStats?serviceKey=***&pageNo=1&numOfRows=3&resultType=json&yr=2021",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE\",\"numOfRows\":\"3\",\"pageNo\":\"1\",\"totalCount\":10242,\"items\":[{\"yr\":\"2021\",\"indutyLclasNm\":\"외식\",\"indutyMlsfcNm\":\"한식\",\"brandNm\":\"사계진미 숯불닭갈비\",\"corpNm\":\"(주)준인터(JunInter)\",\"jngBzmnJngAmt\":6600,\"jngBzmnEduAmt\":3300,\"jngBzmnAssrncAmt\":0,\"jngBzmnEtcAmt\":94300,\"smtnAmt\":104200},{\"yr\":\"2021\",\"indutyLclasNm\":\"외식\",\"indutyMlsfcNm\":\"한식\",\"brandNm\":\"사골먹은감자탕\",\"corpNm\":\"(주)비에프리테일\",\"jngBzmnJngAmt\":5500,\"jngBzmnEduAmt\":3300,\"jngBzmnAssrncAmt\":2000,\"jngBzmnEtcAmt\":46750,\"smtnAmt\":57550},{\"yr\":\"2021\",\"indutyLclasNm\":\"외식\",\"indutyMlsfcNm\":\"한식\",\"brandNm\":\"사람사는고깃집김일도\",\"corpNm\":\"(주)고릴라에프앤디\",\"jngBzmnJngAmt\":11000,\"jngBzmnEduAmt\":3300,\"jngBzmnAssrncAmt\":5000,\"jngBzmnEtcAmt\":115225,\"smtnAmt\":134525}]}"
+}

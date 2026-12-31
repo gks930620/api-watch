@@ -1,0 +1,21 @@
+{
+  "api": "15155090",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1741000/tourist_accommodations/history?serviceKey=***&pageNo=1&numOfRows=1&returnType=json&cond%5BOPN_ATMY_GRP_CD%3A%3AEQ%5D=3000000&cond%5BBASE_DATE%3A%3AEQ%5D=20261224",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [
+    "TELNO",
+    "BPLC_NM",
+    "LOTNO_ADDR",
+    "ROAD_NM_ADDR",
+    "CRD_INFO_X",
+    "CRD_INFO_Y"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"},\"body\":{\"dataType\":\"json\",\"numOfRows\":1,\"pageNo\":1,\"totalCount\":243,\"items\":{\"item\":[{\"CLSBIZ_YMD\":null,\"TCBIZ_END_YMD\":null,\"MNG_NO\":\"CDFI2260032026000150\",\"TCBIZ_BGNG_YMD\":null,\"CFRM_PER_CNCR_ACTC_PERNE\":null,\"SALS_STTS_CD\":\"01\",\"VSL_TOTAL_TON\":null,\"ROAD_NM_ZIP\":\"03190\",\"FCAR\":75.64,\"LAST_MDFCN_PNT\":\"2026-12-22 17:06:08\",\"FCLT_SCL\":76,\"ROAD_NM_ADDR\":\"(가림)\",\"BLDG_USG_NM\":null,\"RGN_SE_NM\":\"일반상업지역\",\"INSRNC_END_YMD\":null,\"VSL_SPEC\":null,\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"I\",\"TOTAL_NOFL\":null,\"VSL_SCNT_CNT\":null,\"FBCTN_HNDL_ITEM_CN\":null,\"CULTR_SPTS_TPBIZ_NM\":\"관광숙박업\",\"STAGE_AREA\":null,\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"ENG_CONM_ADDR\":\"Tourist Accommodation Business(Hostel)\",\"CRD_INFO_Y\":\"(가림)\",\"CRD_INFO_X\":\"(가림)\",\"DTL_SALS_STTS_CD\":\"13\",\"UDGD_NOFL\":null,\"CPTL\":20000000,\"TELNO\":null,\"DAT_UPDT_PNT\":\"2026-12-23 22:38:41\",\"LOTNO_ADDR\":\"(가림)\",\"ARCH_TFA\":null,\"INSRNC_INST_NM\":null,\"SEAT_CNT\":null,\"SVNR_KND\":null,\"GRND_NOFL\":null,\"BPLC_NM\":\"(가림)\",\"DTL_SALS_STTS_NM\":\"영업중\",\"CULTR_BZMN_SE_NM\":null,\"ENG_CONM_NM\":\"The Doa Stay Jonggak 2\",\"GSRM_CNT\":null,\"INSRNC_BGNG_YMD\":null,\"SURRND_ENVRNMNT_NM\":null,\"LCPMT_YMD\":\"2026-12-22\",\"LCPMT_RTRCN_YMD\":null,\"TOUR_LDGBIZ_DTL_NM\":\"호스텔업\"}]}}}}"
+}

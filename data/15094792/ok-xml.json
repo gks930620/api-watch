@@ -1,0 +1,14 @@
+{
+  "api": "15094792",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/service/GetFundProductInfoService/getStandardCodeInfo?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<response>\n    <header>\n        <resultCode>00</resultCode>\n        <resultMsg>NORMAL SERVICE.</resultMsg>\n    </header>\n    <body>\n        <numOfRows>3</numOfRows>\n        <pageNo>1</pageNo>\n        <totalCount>184235</totalCount>\n        <items>\n            <item>\n                <basDt>20261221</basDt>\n                <srtnCd>B8918</srtnCd>\n                <fndNm>신영마라톤지주회사증권모투자신탁(주식)</fndNm>\n                <ctg>자산운용</ctg>\n                <setpDt>20151130</setpDt>\n                <fndTp>주식형</fndTp>\n                <prdClsfCd>12112Z12001011211111</prdClsfCd>\n                <asoStdCd>K55209B89189</asoStdCd>\n            </item>\n            <item>\n                <basDt>20261221</basDt>\n                <srtnCd>B8920</srtnCd>\n                <fndNm>신영밸류고배당증권모투자신탁(주식)</fndNm>\n                <ctg>자산운용</ctg>\n                <setpDt>20151130</setpDt>\n                <fndTp>주식형</fndTp>\n                <prdClsfCd>12112Z12001011411111</prdClsfCd>\n                <asoStdCd>K55209B89205</asoStdCd>\n            </item>\n            <item>\n                <basDt>20261221</basDt>\n                <srtnCd>EL064</srtnCd>\n                <fndNm>마이다스 초단기채 프리미엄 증권 투자신탁(채권)C-F</fndNm>\n                <ctg>자산운용</ctg>\n                <setpDt>20250619</setpDt>\n                <fndTp>채권형</fndTp>\n                <prdClsfCd>11111712001013321266</prdClsfCd>\n                <asoStdCd>K55303EL0641</asoStdCd>\n            </item>\n        </items>\n    </body>\n</response>\n"
+}

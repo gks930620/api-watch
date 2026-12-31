@@ -1,0 +1,14 @@
+{
+  "api": "15136267",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/ArchPmsHubService/getApHsTpInfo?serviceKey=***&sigunguCd=11680&bjdongCd=10300&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE</resultMsg></header><body><items><item><rnum>1</rnum><platPlc>서울특별시 강남구 개포동 14-1번지</platPlc><sigunguCd>11680</sigunguCd><bjdongCd>10300</bjdongCd><platGbCd>0</platGbCd><bun>0014</bun><ji>0001</ji><mgmPmsrgstPk>1000000000000000021869</mgmPmsrgstPk><bldNm> </bldNm><splotNm> </splotNm><block> </block><lot> </lot><hstpGbCd>2</hstpGbCd><hstpGbCdNm>준주택(오피스텔)</hstpGbCdNm><silHoHhldArea>81.29</silHoHhldArea><silHoHhldCnt>12</silHoHhldCnt><crtnDay>20220825</crtnDay></item><item><rnum>2</rnum><platPlc>서울특별시 강남구 개포동 14-1번지</platPlc><sigunguCd>11680</sigunguCd><bjdongCd>10300</bjdongCd><platGbCd>0</platGbCd><bun>0014</bun><ji>0001</ji><mgmPmsrgstPk>1000000000000000021869</mgmPmsrgstPk><bldNm> </bldNm><splotNm> </splotNm><block> </block><lot> </lot><hstpGbCd>2</hstpGbCd><hstpGbCdNm>준주택(오피스텔)</hstpGbCdNm><silHoHhldArea>103.81</silHoHhldArea><silHoHhldCnt>12</silHoHhldCnt><crtnDay>20220825</crtnDay></item><item><rnum>3</rnum><platPlc>서울특별시 강남구 개포동 14-1번지</platPlc><sigunguCd>11680</sigunguCd><bjdongCd>10300</bjdongCd><platGbCd>0</platGbCd><bun>0014</bun><ji>0001</ji><mgmPmsrgstPk>1000000000000000021869</mgmPmsrgstPk><bldNm> </bldNm><splotNm> </splotNm><block> </block><lot> </lot><hstpGbCd>2</hstpGbCd><hstpGbCdNm>준주택(오피스텔)</hstpGbCdNm><silHoHhldArea>78.3</silHoHhldArea><silHoHhldCnt>12</silHoHhldCnt><crtnDay>20220825</crtnDay></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>436</totalCount></body></response>"
+}

@@ -1,0 +1,16 @@
+{
+  "api": "15091895",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/financeCompSttusList/financeCompSttusListApi?ServiceKey=***&pageNo=1&numOfRows=3&presentnYear=202105&unityGrupCode=K1000032&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [
+    "rprsntvNm"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><financeCompSttusList><numOfRows>3</numOfRows><pageNo>1</pageNo><resultCode>00</resultCode><resultMsg>SUCCESS</resultMsg><totalCount>59</totalCount><financeCompSttus><entrprsNm>(주)멀티캠퍼스</entrprsNm><jurirno>1101111960792</jurirno><bizrno>1048153114</bizrno><rprsntvNm>(가림)</rprsntvNm><beforeBsnsStacntDe>20210317</beforeBsnsStacntDe><stacntDudt>20201231</stacntDudt><assetsTotamt>183523000000</assetsTotamt><caplAmount>2963000000</caplAmount><caplTotamt>112488000000</caplTotamt><debtTotamt>71035000000</debtTotamt><selngAmount>250841000000</selngAmount><thstrmNtpfAmount>10599000000</thstrmNtpfAmount><entrprsOthbcDe>20061116</entrprsOthbcDe></financeCompSttus><financeCompSttus><entrprsNm>(주)미라콤아이앤씨</entrprsNm><jurirno>1101111617533</jurirno><bizrno>1208184846</bizrno><rprsntvNm>(가림)</rprsntvNm><beforeBsnsStacntDe>20210317</beforeBsnsStacntDe><stacntDudt>20201231</stacntDudt><assetsTotamt>116385000000</assetsTotamt><caplAmount>3146000000</caplAmount><caplTotamt>73672000000</caplTotamt><debtTotamt>42713000000</debtTotamt><selngAmount>304630000000</selngAmount><thstrmNtpfAmount>8968000000</thstrmNtpfAmount><entrprsOthbcDe></entrprsOthbcDe></financeCompSttus><financeCompSttus><entrprsNm>(주)삼성경제연구소</entrprsNm><jurirno>1101110766670</jurirno><bizrno>1068162787</bizrno><rprsntvNm>(가림)</rprsntvNm><beforeBsnsStacntDe>20210319</beforeBsnsStacntDe><stacntDudt>20201231</stacntDudt><assetsTotamt>144572000000</assetsTotamt><caplAmount>60000000000</caplAmount><caplTotamt>79830000000</caplTotamt><debtTotamt>64742000000</debtTotamt><selngAmount>163938000000</selngAmount><thstrmNtpfAmount>430000000</thstrmNtpfAmount><entrprsOthbcDe></entrprsOthbcDe></financeCompSttus></financeCompSttusList>"
+}

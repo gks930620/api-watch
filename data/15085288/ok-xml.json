@@ -1,0 +1,14 @@
+{
+  "api": "15085288",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/LivingWthrIdxServiceV5/getAirDiffusionIdxV5?ServiceKey=***&pageNo=10&numOfRows=3&areaNo=1100000000&time=2026122100",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml; charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><dataType>XML</dataType><items><item><code>A09</code><areaNo>1100000000</areaNo><date>2026122100</date><h3>100</h3><h6>100</h6><h9>75</h9><h12>75</h12><h15>50</h15><h18>75</h18><h21>100</h21><h24>100</h24><h27>100</h27><h30>100</h30><h33>100</h33><h36>100</h36><h39>100</h39><h42>100</h42><h45>100</h45><h48>100</h48><h51>100</h51><h54>100</h54><h57>100</h57><h60>100</h60><h63>100</h63><h66>100</h66><h69>100</h69><h72>75</h72><h75></h75><h78></h78></item></items><numOfRows>3</numOfRows><pageNo>10</pageNo><totalCount>1</totalCount></body></response>\r\n"
+}

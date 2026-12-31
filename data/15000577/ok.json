@@ -1,0 +1,14 @@
+{
+  "api": "15000577",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "http://data.ekape.or.kr/openapi-data/service/user/grade/LPStock?serviceKey=***&standYyyy=2023&standMm=8&judgeKind=4301&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"judgeKind\":4301,\"judgeKindNm\":\"소\",\"livestockPart_1\":98785,\"livestockPart_10\":623960,\"livestockPart_11\":199214,\"livestockPart_12\":705844,\"livestockPart_2\":643605,\"livestockPart_3\":180571,\"livestockPart_4\":563644,\"livestockPart_5\":573272,\"livestockPart_6\":401799,\"livestockPart_7\":750443,\"livestockPart_8\":543302,\"livestockPart_9\":2143224,\"standYm\":\"2023년08월\",\"totStock\":7427663,\"unit\":\"kg\"}}}}}"
+}

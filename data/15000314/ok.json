@@ -1,0 +1,14 @@
+{
+  "api": "15000314",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:55:16.004Z",
+  "request": {
+    "method": "GET",
+    "url": "http://ws.bus.go.kr/api/rest/arrive/getArrInfoByRoute?serviceKey=***&stId=124000414&busRouteId=100100578&ord=29&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><ServiceResult><comMsgHeader/><msgHeader><headerCd>0</headerCd><headerMsg>정상적으로 처리되었습니다.</headerMsg><itemCount>0</itemCount></msgHeader><msgBody><itemList><arrmsg1>5분15초후[3번째 전]</arrmsg1><arrmsg2>18분32초후[15번째 전]</arrmsg2><arsId>25361</arsId><avgCf1>0</avgCf1><avgCf2>0</avgCf2><brdrde_Num1>3</brdrde_Num1><brdrde_Num2>0</brdrde_Num2><brerde_Div1>4</brerde_Div1><brerde_Div2>0</brerde_Div2><busRouteAbrv>3321</busRouteAbrv><busRouteId>100100578</busRouteId><busType1>1</busType1><busType2>1</busType2><deTourAt>00</deTourAt><dir> </dir><expCf1>1</expCf1><expCf2>1</expCf2><exps1>336</exps1><exps2>1149</exps2><firstTm>20261222050400</firstTm><full1>0</full1><full2>0</full2><goal1>3544</goal1><goal2>4373</goal2><isArrive1>0</isArrive1><isArrive2>0</isArrive2><isLast1>0</isLast1><isLast2>0</isLast2><kalCf1>0</kalCf1><kalCf2>0</kalCf2><kals1>313</kals1><kals2>1099</kals2><lastTm>20261223001000</lastTm><mkTm>2026-12-22 05:55:05.0</mkTm><namin2Sec1>584</namin2Sec1><namin2Sec2>0</namin2Sec2><neuCf1>0</neuCf1><neuCf2>0</neuCf2><neus1>313</neus1><neus2>1107</neus2><nextBus> </nextBus><nmain2Ord1>84</nmain2Ord1><nmain2Ord2>0</nmain2Ord2><nmain2Stnid1>124000124</nmain2Stnid1><nmain2Stnid2>0</nmain2Stnid2><nmain3Ord1>84</nmain3Ord1><nmain3Ord2>0</nmain3Ord2><nmain3Sec1>1082</nmain3Sec1><nmain3Sec2>0</nmain3Sec2><nmain3Stnid1>124000124</nmain3Stnid1><nmain3Stnid2>0</nmain3Stnid2><nmainOrd1>84</nmainOrd1><nmainOrd2>0</nmainOrd2><nmainSec1>45</nmainSec1><nmainSec2>0</nmainSec2><nmainStnid1>124000124</nmainStnid1><nmainStnid2>0</nmainStnid2><nstnId1>124000111</nstnId1><nstnId2>124000033</nstnId2><nstnOrd1>26</nstnOrd1><nstnOrd2>14</nstnOrd2><nstnSec1>88</nstnSec1><nstnSec2>108</nstnSec2><nstnSpd1>16</nstnSpd1><nstnSpd2>8</nstnSpd2><plainNo1>서울70사6368</plainNo1><plainNo2>서울74사6360</plainNo2><repTm1>2021-12-26 20:05:58.0</repTm1><rerdie_Div1>4</rerdie_Div1><rerdie_Div2>4</rerdie_Div2><reride_Num1>3</reride_Num1><reride_Num2>3</reride_Num2><routeType>4</routeType><rtNm>3321</rtNm><sectOrd1>26</sectOrd1><sectOrd2>14</sectOrd2><stId>124000414</stId><stNm>천일초교사거리</stNm><staOrd>29</staOrd><stationNm1>참잘함한방병원</stationNm1><stationNm2>상일동역1번출구</stationNm2><term>14</term><traSpd1>14</traSpd1><traSpd2>16</traSpd2><traTime1>315</traTime1><traTime2>1112</traTime2><vehId1>124031148</vehId1><vehId2>124031048</vehId2></itemList></msgBody></ServiceResult>"
+}

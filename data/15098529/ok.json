@@ -1,0 +1,14 @@
+{
+  "api": "15098529",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/BusRouteInfoInqireService/getRouteInfoIem?serviceKey=***&_type=json&cityCode=25&routeId=DJB30300004",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"endnodenm\":\"목련아파트\",\"endvehicletime\":2235,\"intervalsattime\":25,\"intervalsuntime\":40,\"intervaltime\":25,\"routeid\":\"DJB30300004\",\"routeno\":5,\"routetp\":\"마을버스\",\"startnodenm\":\"봉산동기점\",\"startvehicletime\":\"0600\"}}}}}"
+}

@@ -1,0 +1,16 @@
+{
+  "api": "15108168",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/service/GetSBProfileInfoService/getCsdoStatus?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [
+    "rprSexNm"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<response>\n    <header>\n        <resultCode>00</resultCode>\n        <resultMsg>NORMAL SERVICE.</resultMsg>\n    </header>\n    <body>\n        <numOfRows>3</numOfRows>\n        <pageNo>1</pageNo>\n        <totalCount>2396</totalCount>\n        <items>\n            <item>\n                <basYm>202606</basYm>\n                <rprSexNm>(가림)</rprSexNm>\n                <rprAggrNm>30세 미만</rprAggrNm>\n                <estbYr>2018</estbYr>\n                <bizAreaNm>강원특별자치도 원주시</bizAreaNm>\n                <bizBzcCd>49</bizBzcCd>\n                <bizBzcCdNm>육상 운송 및 파이프라인 운송업</bizBzcCdNm>\n                <empeCntNm>0명</empeCntNm>\n                <csdoClsfNm>휴폐업</csdoClsfNm>\n            </item>\n            <item>\n                <basYm>202606</basYm>\n                <rprSexNm>(가림)</rprSexNm>\n                <rprAggrNm>30세 미만</rprAggrNm>\n                <estbYr>2019</estbYr>\n                <bizAreaNm>강원특별자치도 원주시</bizAreaNm>\n                <bizBzcCd>49</bizBzcCd>\n                <bizBzcCdNm>육상 운송 및 파이프라인 운송업</bizBzcCdNm>\n                <empeCntNm>0명</empeCntNm>\n                <csdoClsfNm>휴폐업</csdoClsfNm>\n            </item>\n            <item>\n                <basYm>202606</basYm>\n                <rprSexNm>(가림)</rprSexNm>\n                <rprAggrNm>30세 미만</rprAggrNm>\n                <estbYr>2017</estbYr>\n                <bizAreaNm>강원특별자치도 원주시</bizAreaNm>\n                <bizBzcCd>49</bizBzcCd>\n                <bizBzcCdNm>육상 운송 및 파이프라인 운송업</bizBzcCdNm>\n                <empeCntNm>0명</empeCntNm>\n                <csdoClsfNm>휴폐업</csdoClsfNm>\n            </item>\n        </items>\n    </body>\n</response>\n"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15084696",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1400377/mtweather/mountListSearch?ServiceKey=***&pageNo=1&numOfRows=3&localArea=1&obsid=1910&tm=202106301809",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><cprn>10.4</cprn><hm10m>67.5</hm10m><hm2m>71.5</hm2m><localarea>1</localarea><obsid>1910</obsid><obsname>홍릉수목원임외</obsname><pa>1000.7</pa><rn>10.5</rn><tm>2021-06-30 18:09</tm><tm10m>26.7</tm10m><tm2m>25.3</tm2m><ts>26.8</ts><wd10m>358.5</wd10m><wd10mstr>N</wd10mstr><wd2m>57.1</wd2m><wd2mstr>ENE</wd2mstr><ws10m>0.7</ws10m><ws2m>0.0</ws2m></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15106744",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552115/PvAmountByPwrGen/getPvAmountByPwrGen?serviceKey=***&pageNo=1&numOfRows=1&dataType=json&tradeYmd=20220904",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/json;charset=UTF-8",
+  "masked": [],
+  "body": "{  \"response\" : {    \"header\" : {      \"resultCode\" : \"00\",      \"resultMsg\" : \"OK\"    },    \"body\" : {      \"dataType\" : \"JSON\",      \"totalCount\" : \"192\",      \"numOfRows\" : \"1\",      \"pageNo\" : \"1\",      \"items\" : {        \"item\" : [ {          \"tradeNo\" : \"01\",          \"fuelTpCd\" : \"유전\",          \"tradeYmd\" : \"20220904\",          \"amgo\" : 224.30900,          \"rn\" : 1        } ]      }    }  }}"
+}

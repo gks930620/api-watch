@@ -1,0 +1,517 @@
+{
+ "3039508": {
+  "note": "암호화된 요양기호(ykiho, 80자 안팎)가 있어야 데이터가 온다. 값이 키처럼 보여 이 사이트의 검사에 걸리므로 싣지 않는다. 요양기호는 병원정보서비스(15001698)의 목록에서 얻는다"
+ },
+ "15000193": {
+  "opIndex": 3,
+  "query": {
+   "strSrch": "271"
+  }
+ },
+ "15000390": {
+  "note": "실제 우편물의 등기번호가 있어야 데이터가 온다. 남의 우편물 정보라 불러 보지 않았다"
+ },
+ "15000420": {
+  "opIndex": 0,
+  "query": {
+   "fromTmFc": "{today-3}",
+   "toTmFc": "{today}"
+  }
+ },
+ "15001673": {
+  "opIndex": 0,
+  "only": true,
+  "query": {
+   "pageNo": "1",
+   "numOfRows": "3",
+   "_type": "json"
+  }
+ },
+ "15001698": {
+  "opIndex": 0,
+  "only": true,
+  "query": {
+   "pageNo": "1",
+   "numOfRows": "3",
+   "_type": "json"
+  }
+ },
+ "15001699": {
+  "note": "암호화된 요양기호(ykiho, 80자 안팎)가 있어야 데이터가 온다. 값이 키처럼 보여 이 사이트의 검사에 걸리므로 싣지 않는다. 요양기호는 병원정보서비스(15001698)의 목록에서 얻는다"
+ },
+ "15003027": {
+  "opIndex": 0,
+  "query": {
+   "seriesCd": "03"
+  }
+ },
+ "15005710": {
+  "opIndex": 0,
+  "query": {
+   "ldongAddrMgplDgCd": "11",
+   "jnngpAge": "40"
+  }
+ },
+ "15010381": {
+  "opIndex": 0,
+  "query": {
+   "ldongAddrMgplDgCd": "11",
+   "crtrAge": "65"
+  }
+ },
+ "15035122": {
+  "note": "실제 우편물의 등기번호가 있어야 데이터가 온다. 남의 우편물 정보라 불러 보지 않았다"
+ },
+ "15040587": {
+  "opIndex": 0,
+  "query": {
+   "sgId": "20231011",
+   "sgTypecode": "4",
+   "cnddtId": "100150999"
+  }
+ },
+ "15043565": {
+  "note": "발표된 태풍이 있을 때만 데이터가 온다. 최근 3일까지만 조회된다(\"최대 조회 기간은 오늘 기준으로 3일 전까지입니다\")"
+ },
+ "15056611": {
+  "opIndex": 0,
+  "only": true,
+  "query": {
+   "registYy": "2025",
+   "registMt": "06"
+  }
+ },
+ "15056765": {
+  "opIndex": 0,
+  "query": {
+   "SPL_INF_TP_CD": "063",
+   "CCR_CNNT_SYS_DS_CD": "03",
+   "PAN_ID": "2015122300021142",
+   "UPP_AIS_TP_CD": "06",
+   "AIS_TP_CD": "10"
+  }
+ },
+ "15056828": {
+  "opIndex": 0,
+  "query": {
+   "jk_name": null,
+   "jk_no": null
+  }
+ },
+ "15057999": {
+  "opIndex": 0,
+  "query": {
+   "SPL_INF_TP_CD": "063",
+   "CCR_CNNT_SYS_DS_CD": "03",
+   "PAN_ID": "2015122300021142",
+   "UPP_AIS_TP_CD": "06",
+   "AIS_TP_CD": "10"
+  }
+ },
+ "15058530": {
+  "opIndex": 0,
+  "query": {
+   "PAN_NM": null,
+   "CNP_CD": null,
+   "PAN_SS": null,
+   "UPP_AIS_TP_CD": "06",
+   "PAN_NT_ST_DT": "{dotdate-60}",
+   "CLSG_DT": "{dotdate+60}"
+  }
+ },
+ "15058925": {
+  "opIndex": 0,
+  "query": {
+   "searchYearCd": "2022",
+   "guGun": "680"
+  }
+ },
+ "15059401": {
+  "opIndex": 0,
+  "only": true,
+  "query": {
+   "registYy": "2025",
+   "registMt": "06",
+   "registGrcCode": "1"
+  }
+ },
+ "15059468": {
+  "opIndex": 0,
+  "query": {
+   "stnId": "109",
+   "tmFc": "{midfcst}"
+  }
+ },
+ "15059597": {
+  "opIndex": 0,
+  "only": true,
+  "query": {
+   "numOfRows": "3",
+   "pageNo": "1",
+   "resultType": "json"
+  }
+ },
+ "15074408": {
+  "opIndex": 0,
+  "query": {
+   "implYy": "{year}",
+   "jmCd": null
+  }
+ },
+ "15080336": {
+  "note": "조건 없이 불러도 0건이 온다(2026-12-27). 코로나19 안전소식이라 더는 새 자료가 없는 것으로 보인다"
+ },
+ "15085289": {
+  "note": "3월~6월에만 자료를 준다(\"해당지수자료 제공기간이 아닙니다! [자료제공기간 3월 ~ 6월]\")"
+ },
+ "15094277": {
+  "opIndex": 0,
+  "query": {
+   "answer": "json",
+   "_type": null
+  }
+ },
+ "15095149": {
+  "opIndex": 2,
+  "query": {
+   "clsfc": "1"
+  }
+ },
+ "15098547": {
+  "opIndex": 0,
+  "query": {}
+ },
+ "15098557": {
+  "opIndex": 2,
+  "query": {
+   "latitude": "37.5665",
+   "longitude": "126.978"
+  }
+ },
+ "15099883": {
+  "opIndex": 0,
+  "query": {
+   "format": "2"
+  }
+ },
+ "15101578": {
+  "opIndex": 0,
+  "query": {
+   "MobileOS": "ETC",
+   "MobileApp": "AppTest",
+   "mapX": "126.981611",
+   "mapY": "37.568477",
+   "radius": "1000"
+  }
+ },
+ "15101753": {
+  "opIndex": 9,
+  "query": {
+   "MobileOS": "ETC",
+   "MobileApp": "AppTest"
+  }
+ },
+ "15117668": {
+  "opIndex": 1,
+  "query": {}
+ },
+ "15119539": {
+  "opIndex": 0,
+  "only": true,
+  "query": {
+   "page": "1",
+   "perPage": "3",
+   "returnType": "JSON"
+  }
+ },
+ "15125273": {
+  "opIndex": 1,
+  "query": {}
+ },
+ "15125362": {
+  "opIndex": 0,
+  "only": true,
+  "query": {
+   "page": "1",
+   "perPage": "3",
+   "returnType": "json"
+  }
+ },
+ "15125364": {
+  "opIndex": 0,
+  "only": true,
+  "query": {
+   "page": "1",
+   "perPage": "3",
+   "returnType": "json"
+  }
+ },
+ "15125762": {
+  "opIndex": 0,
+  "only": true,
+  "query": {
+   "pageNo": "1",
+   "numOfRows": "3",
+   "returnType": "JSON",
+   "cond[run_ymd::GTE]": "{today-7}",
+   "cond[run_ymd::LTE]": "{today-1}"
+  }
+ },
+ "15129397": {
+  "opIndex": 1,
+  "query": {
+   "inqryDiv": "1",
+   "inqryBgnDt": "{today-7}0000",
+   "inqryEndDt": "{today-1}2359"
+  }
+ },
+ "15129412": {
+  "note": "기능 5개를 2016년과 2023~2026년으로 불러도 모두 0건이 온다(2026-12-27)"
+ },
+ "15129427": {
+  "opIndex": 1,
+  "query": {
+   "inqryDiv": "1",
+   "inqryBgnDt": "{today-7}0000",
+   "inqryEndDt": "{today-1}2359"
+  }
+ },
+ "15129456": {
+  "opIndex": 2,
+  "query": {
+   "inqryDiv": "1",
+   "inqryBgnDt": "{today-7}0000",
+   "inqryEndDt": "{today-1}2359"
+  }
+ },
+ "15129466": {
+  "opIndex": 1,
+  "query": {
+   "inqryDiv": "1",
+   "inqryBgnDt": "{today-7}0000",
+   "inqryEndDt": "{today-1}2359"
+  }
+ },
+ "15129468": {
+  "opIndex": 1,
+  "query": {
+   "inqryDiv": "1",
+   "inqryBgnDt": "{today-7}0000",
+   "inqryEndDt": "{today-1}2359"
+  }
+ },
+ "15129469": {
+  "opIndex": 1,
+  "query": {
+   "inqryDiv": "1",
+   "inqryBgnDt": "{today-7}0000",
+   "inqryEndDt": "{today-1}2359"
+  }
+ },
+ "15141808": {
+  "opIndex": 0,
+  "only": true,
+  "query": {
+   "pageNo": "1",
+   "numOfRows": "3",
+   "returnType": "json",
+   "cond[trd_clcln_ymd::EQ]": "{isodate-3}",
+   "cond[scsbd_dt::LIKE]": "{isodate-3}"
+  }
+ },
+ "15144030": {
+  "opIndex": 2,
+  "query": {
+   "MobileOS": "ETC",
+   "MobileApp": "AppTest",
+   "langDivCd": "KOR"
+  }
+ },
+ "15154458": {
+  "opIndex": 0,
+  "query": {
+   "cond[OPN_ATMY_GRP_CD::EQ]": "3000000",
+   "cond[BASE_DATE::EQ]": "{today-3}"
+  }
+ },
+ "15154822": {
+  "opIndex": 0,
+  "query": {
+   "cond[OPN_ATMY_GRP_CD::EQ]": "3000000",
+   "cond[BASE_DATE::EQ]": "{today-3}"
+  }
+ },
+ "15154874": {
+  "opIndex": 0,
+  "query": {
+   "cond[OPN_ATMY_GRP_CD::EQ]": "3000000",
+   "cond[BASE_DATE::EQ]": "{today-3}"
+  }
+ },
+ "15154916": {
+  "opIndex": 0,
+  "query": {
+   "cond[OPN_ATMY_GRP_CD::EQ]": "3000000",
+   "cond[BASE_DATE::EQ]": "{today-3}"
+  }
+ },
+ "15154918": {
+  "opIndex": 0,
+  "query": {
+   "cond[OPN_ATMY_GRP_CD::EQ]": "3000000",
+   "cond[BASE_DATE::EQ]": "{today-3}"
+  }
+ },
+ "15154921": {
+  "opIndex": 0,
+  "query": {
+   "cond[OPN_ATMY_GRP_CD::EQ]": "3000000",
+   "cond[BASE_DATE::EQ]": "{today-3}"
+  }
+ },
+ "15154927": {
+  "opIndex": 0,
+  "query": {
+   "cond[OPN_ATMY_GRP_CD::EQ]": "3000000",
+   "cond[BASE_DATE::EQ]": "{today-3}"
+  }
+ },
+ "15154944": {
+  "opIndex": 0,
+  "query": {
+   "cond[OPN_ATMY_GRP_CD::EQ]": "3000000",
+   "cond[BASE_DATE::EQ]": "{today-3}"
+  }
+ },
+ "15154948": {
+  "opIndex": 0,
+  "query": {
+   "cond[OPN_ATMY_GRP_CD::EQ]": "3000000",
+   "cond[BASE_DATE::EQ]": "{today-3}"
+  }
+ },
+ "15154952": {
+  "opIndex": 0,
+  "query": {
+   "cond[OPN_ATMY_GRP_CD::EQ]": "3000000",
+   "cond[BASE_DATE::EQ]": "{today-3}"
+  }
+ },
+ "15155031": {
+  "opIndex": 0,
+  "query": {
+   "cond[OPN_ATMY_GRP_CD::EQ]": "3000000",
+   "cond[BASE_DATE::EQ]": "{today-3}"
+  }
+ },
+ "15155058": {
+  "opIndex": 0,
+  "query": {
+   "cond[OPN_ATMY_GRP_CD::EQ]": "3000000",
+   "cond[BASE_DATE::EQ]": "{today-3}"
+  }
+ },
+ "15155077": {
+  "opIndex": 0,
+  "query": {
+   "cond[OPN_ATMY_GRP_CD::EQ]": "3000000",
+   "cond[BASE_DATE::EQ]": "{today-3}"
+  }
+ },
+ "15155090": {
+  "opIndex": 0,
+  "query": {
+   "cond[OPN_ATMY_GRP_CD::EQ]": "3000000",
+   "cond[BASE_DATE::EQ]": "{today-3}"
+  }
+ },
+ "15155113": {
+  "opIndex": 0,
+  "query": {
+   "cond[OPN_ATMY_GRP_CD::EQ]": "3000000",
+   "cond[BASE_DATE::EQ]": "{today-3}"
+  }
+ },
+ "15155124": {
+  "opIndex": 0,
+  "query": {
+   "cond[OPN_ATMY_GRP_CD::EQ]": "3000000",
+   "cond[BASE_DATE::EQ]": "{today-3}"
+  }
+ },
+ "15155135": {
+  "opIndex": 0,
+  "query": {
+   "cond[OPN_ATMY_GRP_CD::EQ]": "3000000",
+   "cond[BASE_DATE::EQ]": "{today-3}"
+  }
+ },
+ "15155139": {
+  "opIndex": 0,
+  "query": {
+   "cond[OPN_ATMY_GRP_CD::EQ]": "3000000",
+   "cond[BASE_DATE::EQ]": "{today-3}"
+  }
+ },
+ "15155252": {
+  "opIndex": 0,
+  "query": {
+   "cond[OPN_ATMY_GRP_CD::EQ]": "3000000",
+   "cond[BASE_DATE::EQ]": "{today-3}"
+  }
+ },
+ "15157218": {
+  "opIndex": 0,
+  "query": {
+   "pbancMngNo": "202611-38858-00"
+  }
+ },
+ "15157232": {
+  "opIndex": 0,
+  "only": true,
+  "query": {
+   "pageNo": "1",
+   "numOfRows": "3",
+   "resultType": "json",
+   "prptDivCd": "0007,0005",
+   "dspsMthodCd": "0001",
+   "bidDivCd": "0001",
+   "pvctTrgtYn": "N"
+  }
+ },
+ "15157233": {
+  "opIndex": 0,
+  "only": true,
+  "query": {
+   "pageNo": "1",
+   "numOfRows": "3",
+   "resultType": "json",
+   "prptDivCd": "0007,0005",
+   "dspsMthodCd": "0001",
+   "bidDivCd": "0001",
+   "pvctTrgtYn": "N",
+   "returnType": "json"
+  }
+ },
+ "15157247": {
+  "opIndex": 0,
+  "query": {
+   "cltrMngNo": "2026-14712-004",
+   "pbctCdtnNo": null
+  }
+ },
+ "15157251": {
+  "opIndex": 0,
+  "query": {
+   "cltrMngNo": "2026-0700-038821",
+   "pbctCdtnNo": "6324302"
+  }
+ },
+ "15157254": {
+  "opIndex": 0,
+  "query": {
+   "cltrMngNo": "2026-14712-004",
+   "pbctCdtnNo": "6209333"
+  }
+ }
+}

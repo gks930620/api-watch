@@ -1,0 +1,14 @@
+{
+  "api": "15126470",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/RTMSDataSvcInduTrade/getRTMSDataSvcInduTrade?serviceKey=***&LAWD_CD=11110&DEAL_YMD=201512&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"000\",\"resultMsg\":\"OK\"},\"body\":{\"items\":{\"item\":{\"buildYear\":2005,\"buildingAr\":30.08,\"buildingType\":\"일반\",\"buildingUse\":\"위험물 저장 및 처리시설\",\"buyerGbn\":\" \",\"cdealDay\":\" \",\"cdealType\":\" \",\"dealAmount\":\"55,500\",\"dealDay\":16,\"dealMonth\":12,\"dealYear\":2015,\"dealingGbn\":\" \",\"estateAgentSggNm\":\" \",\"floor\":\" \",\"jibun\":\"2*\",\"landUse\":\"제2종일반주거\",\"plottageAr\":43.88,\"sggCd\":11110,\"sggNm\":\"종로구\",\"shareDealingType\":\"지분\",\"slerGbn\":\" \",\"umdNm\":\"누하동\"}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":1}}}"
+}

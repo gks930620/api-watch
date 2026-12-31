@@ -1,0 +1,14 @@
+{
+  "api": "15000827",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1262000/TravelWarningServiceV3/getTravelWarningListV3?serviceKey=***&pageNo=1&numOfRows=1&returnType=JSON",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"attention\":null,\"attention_note\":\"\",\"attention_partial\":null,\"ban_note\":\"전 지역\",\"ban_yn_partial\":null,\"ban_yna\":\"여행금지\",\"continent\":\"아주\",\"control\":null,\"control_note\":\"\",\"control_partial\":null,\"country_en_name\":\"Afghanistan\",\"country_name\":\"아프가니스탄\",\"id\":\"4\",\"img_url\":\"https://opendata.mofa.go.kr:8444/fileDownload/images/country_images/flags/142/20220318_154306906.gif\",\"img_url_2\":\"https://www.0404.go.kr/files/image/COUNTRY_284/3\",\"iso_code\":\"AF\",\"limita\":null,\"limita_note\":\"\",\"limita_partial\":null,\"wrt_dt\":null}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":197},\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"}}}\n"
+}

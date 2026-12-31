@@ -1,0 +1,14 @@
+{
+  "api": "15143798",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/FoodQrInfoService02/getFoodQrAutoRecipe02?serviceKey=***&pageNo=1&numOfRows=3&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":1686,\"numOfRows\":3,\"items\":[{\"ELB_MNG_NO\":\"202601231000002842\",\"CKG_STD_SN\":\"19014\",\"HSAP_ISTR_CD\":\"004\",\"CKG_MTHD_SEQ\":\"0\",\"PRDCT_NM\":\"NEW정성가득비빔밥\",\"BRCD_NO\":\"02008033622837\",\"VER_NO\":\"5\",\"VLD_BGNG_YMD\":\"202601230000\",\"VLD_END_YMD\":\"999912312359\",\"HSAP_ISTR_CD_NM\":\"냉장고\",\"ACKG_NM\":null,\"CKG_HR_NM\":null,\"CKG_STP_CD_NM\":null,\"CKG_TP\":null,\"STG_TP_MINVL\":\"0.00000\",\"STG_TP_MAXVL\":\"10.00000\",\"OTPT_WTTV\":null,\"CKG_TL_PSTS_NM\":null,\"STMT_CD_NM\":\"냉장\",\"RMRK_CN\":null,\"LAST_MDFCN_DT\":\"2026-07-30 19:06:48\"},{\"ELB_MNG_NO\":\"202610191000014294\",\"CKG_STD_SN\":\"30450\",\"HSAP_ISTR_CD\":\"004\",\"CKG_MTHD_SEQ\":\"0\",\"PRDCT_NM\":\"곱창김참치마요\",\"BRCD_NO\":\"02700038885737\",\"VER_NO\":\"2\",\"VLD_BGNG_YMD\":\"202610190000\",\"VLD_END_YMD\":\"999912312359\",\"HSAP_ISTR_CD_NM\":\"냉장고\",\"ACKG_NM\":null,\"CKG_HR_NM\":null,\"CKG_STP_CD_NM\":null,\"CKG_TP\":null,\"STG_TP_MINVL\":\"0.00000\",\"STG_TP_MAXVL\":\"10.00000\",\"OTPT_WTTV\":null,\"CKG_TL_PSTS_NM\":null,\"STMT_CD_NM\":\"냉장\",\"RMRK_CN\":null,\"LAST_MDFCN_DT\":\"2026-11-19 22:00:01\"},{\"ELB_MNG_NO\":\"202610081000013690\",\"CKG_STD_SN\":\"29262\",\"HSAP_ISTR_CD\":\"004\",\"CKG_MTHD_SEQ\":\"0\",\"PRDCT_NM\":\"요리하다 야키니쿠식 우삼겹구이\",\"BRCD_NO\":\"08809206484674\",\"VER_NO\":\"7\",\"VLD_BGNG_YMD\":\"202610080000\",\"VLD_END_YMD\":\"999912312359\",\"HSAP_ISTR_CD_NM\":\"냉장고\",\"ACKG_NM\":null,\"CKG_HR_NM\":null,\"CKG_STP_CD_NM\":null,\"CKG_TP\":null,\"STG_TP_MINVL\":\"-2.00000\",\"STG_TP_MAXVL\":\"10.00000\",\"OTPT_WTTV\":null,\"CKG_TL_PSTS_NM\":null,\"STMT_CD_NM\":\"냉장\",\"RMRK_CN\":null,\"LAST_MDFCN_DT\":\"2026-10-08 10:44:01\"}]}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15128555",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/TatsCnctrRateService/tatsCnctrRatedList?serviceKey=***&pageNo=1&numOfRows=1&MobileOS=ETC&MobileApp=AppTest&areaCd=51&signguCd=51130&tAtsNm=%EA%B0%84%ED%98%84%EA%B4%80%EA%B4%91%EC%A7%80&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\": {\"header\":{\"resultCode\":\"0000\",\"resultMsg\":\"OK\"},\"body\": {\"items\": {\"item\":[{\"baseYmd\":\"20261221\",\"areaCd\":\"51\",\"areaNm\":\"강원특별자치도\",\"signguCd\":\"51130\",\"signguNm\":\"원주시\",\"tAtsNm\":\"간현관광지\",\"cnctrRate\":\"17.32\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":30}}}"
+}

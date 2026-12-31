@@ -1,0 +1,16 @@
+{
+  "api": "15155139",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1741000/foreigner_city_homestays/history?serviceKey=***&pageNo=1&numOfRows=3&returnType=json&cond%5BOPN_ATMY_GRP_CD%3A%3AEQ%5D=3000000&cond%5BBASE_DATE%3A%3AEQ%5D=20261224",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/json",
+  "masked": [
+    "TELNO"
+  ],
+  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\",\n      \"returnAuthMsg\": \"등록되지 않은 서비스키\",\n      \"returnReasonCode\": \"30\"\n    }\n  }\n}\n"
+}

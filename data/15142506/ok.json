@@ -1,0 +1,14 @@
+{
+  "api": "15142506",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1192136/surveyWaterTemp/GetSurveyWaterTempApiService?serviceKey=***&type=json&obsCode=DT_0001&reqDate=20261220&min=60&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"items\":{\"item\":[{\"obsvtrNm\":\"인천\",\"lat\":37.45194,\"lot\":126.59222,\"obsrvnDt\":\"2026-12-20 00:00:00\",\"wtem\":8.8},{\"obsvtrNm\":\"인천\",\"lat\":37.45194,\"lot\":126.59222,\"obsrvnDt\":\"2026-12-20 01:00:00\",\"wtem\":8.8},{\"obsvtrNm\":\"인천\",\"lat\":37.45194,\"lot\":126.59222,\"obsrvnDt\":\"2026-12-20 02:00:00\",\"wtem\":8.8}]},\"pageNo\":1,\"numOfRows\":3,\"totalCount\":24,\"type\":\"json\"}}"
+}

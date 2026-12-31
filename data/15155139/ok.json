@@ -1,0 +1,21 @@
+{
+  "api": "15155139",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1741000/foreigner_city_homestays/history?serviceKey=***&pageNo=1&numOfRows=3&returnType=json&cond%5BOPN_ATMY_GRP_CD%3A%3AEQ%5D=3000000&cond%5BBASE_DATE%3A%3AEQ%5D=20261224",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [
+    "TELNO",
+    "BPLC_NM",
+    "LOTNO_ADDR",
+    "ROAD_NM_ADDR",
+    "CRD_INFO_X",
+    "CRD_INFO_Y"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"},\"body\":{\"dataType\":\"json\",\"numOfRows\":3,\"pageNo\":1,\"totalCount\":650,\"items\":{\"item\":[{\"CLSBIZ_YMD\":null,\"TCBIZ_END_YMD\":null,\"MNG_NO\":\"CDFI2262212026000180\",\"TCBIZ_BGNG_YMD\":null,\"CFRM_PER_CNCR_ACTC_PERNE\":null,\"SALS_STTS_CD\":\"01\",\"VSL_TOTAL_TON\":null,\"ROAD_NM_ZIP\":\"03109\",\"FCAR\":96.04,\"LAST_MDFCN_PNT\":\"2026-12-22 18:29:39\",\"FCLT_SCL\":96,\"ROAD_NM_ADDR\":\"(가림)\",\"BLDG_USG_NM\":\"다가구용 주택(공동주택적용)\",\"RGN_SE_NM\":null,\"INSRNC_END_YMD\":null,\"VSL_SPEC\":null,\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"I\",\"TOTAL_NOFL\":4,\"VSL_SCNT_CNT\":null,\"FBCTN_HNDL_ITEM_CN\":null,\"CULTR_SPTS_TPBIZ_NM\":\"외국인관광 도시민박업\",\"STAGE_AREA\":null,\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"ENG_CONM_ADDR\":null,\"CRD_INFO_Y\":\"(가림)\",\"CRD_INFO_X\":\"(가림)\",\"DTL_SALS_STTS_CD\":\"13\",\"UDGD_NOFL\":1,\"CPTL\":null,\"TELNO\":null,\"DAT_UPDT_PNT\":\"2026-12-23 22:39:11\",\"LOTNO_ADDR\":\"(가림)\",\"ARCH_TFA\":null,\"INSRNC_INST_NM\":null,\"SEAT_CNT\":null,\"SVNR_KND\":null,\"GRND_NOFL\":3,\"BPLC_NM\":\"(가림)\",\"DTL_SALS_STTS_NM\":\"영업중\",\"CULTR_BZMN_SE_NM\":null,\"ENG_CONM_NM\":null,\"GSRM_CNT\":null,\"INSRNC_BGNG_YMD\":null,\"SURRND_ENVRNMNT_NM\":\"주택가주변\",\"LCPMT_YMD\":\"2026-12-22\",\"LCPMT_RTRCN_YMD\":null},{\"CLSBIZ_YMD\":null,\"TCBIZ_END_YMD\":null,\"MNG_NO\":\"CDFI2262212026000177\",\"TCBIZ_BGNG_YMD\":null,\"CFRM_PER_CNCR_ACTC_PERNE\":null,\"SALS_STTS_CD\":\"01\",\"VSL_TOTAL_TON\":null,\"ROAD_NM_ZIP\":\"03082\",\"FCAR\":41.58,\"LAST_MDFCN_PNT\":\"2026-12-21 11:04:06\",\"FCLT_SCL\":42,\"ROAD_NM_ADDR\":\"(가림)\",\"BLDG_USG_NM\":\"다세대주택\",\"RGN_SE_NM\":null,\"INSRNC_END_YMD\":null,\"VSL_SPEC\":null,\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"I\",\"TOTAL_NOFL\":4,\"VSL_SCNT_CNT\":null,\"FBCTN_HNDL_ITEM_CN\":null,\"CULTR_SPTS_TPBIZ_NM\":\"외국인관광 도시민박업\",\"STAGE_AREA\":null,\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"ENG_CONM_ADDR\":null,\"CRD_INFO_Y\":\"(가림)\",\"CRD_INFO_X\":\"(가림)\",\"DTL_SALS_STTS_CD\":\"13\",\"UDGD_NOFL\":0,\"CPTL\":null,\"TELNO\":null,\"DAT_UPDT_PNT\":\"2026-12-22 22:39:11\",\"LOTNO_ADDR\":\"(가림)\",\"ARCH_TFA\":null,\"INSRNC_INST_NM\":null,\"SEAT_CNT\":null,\"SVNR_KND\":null,\"GRND_NOFL\":4,\"BPLC_NM\":\"(가림)\",\"DTL_SALS_STTS_NM\":\"영업중\",\"CULTR_BZMN_SE_NM\":null,\"ENG_CONM_NM\":null,\"GSRM_CNT\":null,\"INSRNC_BGNG_YMD\":null,\"SURRND_ENVRNMNT_NM\":\"주택가주변\",\"LCPMT_YMD\":\"2026-12-21\",\"LCPMT_RTRCN_YMD\":null},{\"CLSBIZ_YMD\":null,\"TCBIZ_END_YMD\":null,\"MNG_NO\":\"CDFI2262212026000178\",\"TCBIZ_BGNG_YMD\":null,\"CFRM_PER_CNCR_ACTC_PERNE\":null,\"SALS_STTS_CD\":\"01\",\"VSL_TOTAL_TON\":null,\"ROAD_NM_ZIP\":\"03051\",\"FCAR\":43.25,\"LAST_MDFCN_PNT\":\"2026-12-21 11:19:05\",\"FCLT_SCL\":43,\"ROAD_NM_ADDR\":\"(가림)\",\"BLDG_USG_NM\":\"다세대주택\",\"RGN_SE_NM\":null,\"INSRNC_END_YMD\":null,\"VSL_SPEC\":null,\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"I\",\"TOTAL_NOFL\":5,\"VSL_SCNT_CNT\":null,\"FBCTN_HNDL_ITEM_CN\":null,\"CULTR_SPTS_TPBIZ_NM\":\"외국인관광 도시민박업\",\"STAGE_AREA\":null,\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"ENG_CONM_ADDR\":null,\"CRD_INFO_Y\":\"(가림)\",\"CRD_INFO_X\":\"(가림)\",\"DTL_SALS_STTS_CD\":\"13\",\"UDGD_NOFL\":1,\"CPTL\":null,\"TELNO\":null,\"DAT_UPDT_PNT\":\"2026-12-22 22:39:11\",\"LOTNO_ADDR\":\"(가림)\",\"ARCH_TFA\":null,\"INSRNC_INST_NM\":null,\"SEAT_CNT\":null,\"SVNR_KND\":null,\"GRND_NOFL\":4,\"BPLC_NM\":\"(가림)\",\"DTL_SALS_STTS_NM\":\"영업중\",\"CULTR_BZMN_SE_NM\":null,\"ENG_CONM_NM\":null,\"GSRM_CNT\":null,\"INSRNC_BGNG_YMD\":null,\"SURRND_ENVRNMNT_NM\":\"주택가주변\",\"LCPMT_YMD\":\"2026-12-21\",\"LCPMT_RTRCN_YMD\":null}]}}}}"
+}

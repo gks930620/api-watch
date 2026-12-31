@@ -1,0 +1,14 @@
+{
+  "api": "15099883",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B553881/Parking_v1/PrkSttusInfo_v1?serviceKey=***&pageNo=1&numOfRows=1&sidoCd=11&sigunguCd=11110&format=2",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"PrkSttusInfo\":[{\"prk_manage_agent\":\"1\",\"prk_plce_adres_sido\":\"서울특별시\",\"prk_manage_agent_nm\":\"공영\",\"parkng_chrge_se\":\"2\",\"parkng_chrge_se_nm\":\"유료\",\"prk_cmprt_co\":\"40\",\"prk_center_id\":\"03001-11191-00001-00-1\",\"prk_plce_entrc_lo\":\"126.9559177094\",\"prk_plce_entrc_la\":\"37.6142383841\",\"prk_plce_adres_sigungu\":\"종로구\",\"prk_plce_nm\":\"구기동139-9\",\"prk_plce_adres\":\"서울특별시 종로구 비봉길 64\"}],\"pageNo\":\"1\",\"resultCode\":\"0\",\"totalCount\":\"5847\",\"numOfRows\":\"1\",\"resultMsg\":\"SUCCESS\"}"
+}

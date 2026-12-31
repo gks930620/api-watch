@@ -1,0 +1,14 @@
+{
+  "api": "15095066",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551177/passgrAnncmt/getPassgrAnncmt?serviceKey=***&selectdate=0&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><adate>20261221</adate><atime>00_01</atime><t1dg1>0.0</t1dg1><t1dg2>0.0</t1dg2><t1dg3>905.0</t1dg3><t1dg4>0.0</t1dg4><t1dg5>0.0</t1dg5><t1dg6>0.0</t1dg6><t1dgsum1>905.0</t1dgsum1><t1eg1>575.0</t1eg1><t1eg2>0.0</t1eg2><t1eg3>402.0</t1eg3><t1eg4>0.0</t1eg4><t1egsum1>977.0</t1egsum1><t2dg1>0.0</t2dg1><t2dg2>0.0</t2dg2><t2dgsum2>0.0</t2dgsum2><t2eg1>180.0</t2eg1><t2eg2>0.0</t2eg2><t2egsum1>180.0</t2egsum1><tmp1></tmp1><tmp2></tmp2></item><item><adate>20261221</adate><atime>01_02</atime><t1dg1>0.0</t1dg1><t1dg2>0.0</t1dg2><t1dg3>438.0</t1dg3><t1dg4>0.0</t1dg4><t1dg5>0.0</t1dg5><t1dg6>0.0</t1dg6><t1dgsum1>438.0</t1dgsum1><t1eg1>976.0</t1eg1><t1eg2>0.0</t1eg2><t1eg3>238.0</t1eg3><t1eg4>0.0</t1eg4><t1egsum1>1214.0</t1egsum1><t2dg1>0.0</t2dg1><t2dg2>0.0</t2dg2><t2dgsum2>0.0</t2dgsum2><t2eg1>151.0</t2eg1><t2eg2>0.0</t2eg2><t2egsum1>151.0</t2egsum1><tmp1></tmp1><tmp2></tmp2></item><item><adate>20261221</adate><atime>02_03</atime><t1dg1>0.0</t1dg1><t1dg2>0.0</t1dg2><t1dg3>60.0</t1dg3><t1dg4>0.0</t1dg4><t1dg5>0.0</t1dg5><t1dg6>0.0</t1dg6><t1dgsum1>60.0</t1dgsum1><t1eg1>696.0</t1eg1><t1eg2>0.0</t1eg2><t1eg3>0.0</t1eg3><t1eg4>0.0</t1eg4><t1egsum1>696.0</t1egsum1><t2dg1>7.0</t2dg1><t2dg2>0.0</t2dg2><t2dgsum2>7.0</t2dgsum2><t2eg1>208.0</t2eg1><t2eg2>0.0</t2eg2><t2egsum1>208.0</t2egsum1><tmp1></tmp1><tmp2></tmp2></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>25</totalCount></body></response>"
+}

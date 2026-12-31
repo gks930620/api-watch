@@ -1,0 +1,14 @@
+{
+  "api": "15056835",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/MdcinClincTestInfoService02/getMdcinClincTestInfoList02?serviceKey=***&pageNo=1&numOfRows=3&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":7130,\"numOfRows\":3,\"items\":[{\"APPLY_ENTP_NAME\":\"(주)안트로젠\",\"APPROVAL_TIME\":\"20120625\",\"LAB_NAME\":\"삼성서울병원 :서울대학교병원 :재단법인아산사회복지재단서울아산병원 :연세대학교의과대학세브란스병원\",\"GOODS_NAME\":\"큐피스템주(아디포플러스주(ANTG-ASC))\",\"CLINIC_EXAM_TITLE\":\"크론병으로 인한 누공 환자에게 ASC(자가 지방유래 중간엽 줄기세포)와 피브린글루 또는 피브린글루만 주사한 후 효과와 안전성을 비교 평가하는 무작위배정 제 3상 임상시험\",\"CLINIC_STEP_NAME\":\"3상\",\"CLNC_TEST_SN\":\"201003833\"},{\"APPLY_ENTP_NAME\":\"재단법인아산사회복지재단서울아산병원\",\"APPROVAL_TIME\":\"20130724\",\"LAB_NAME\":\"경희대학교병원 :고려대학교 의과대학 부속 구로병원 :인제대학교 해운대백병원 :칠곡경북대학교병원 :재단법인아산사회복지재단서울아산병원 :아주대학교병원 :연세대학교의과대학 강남세브란스병원 :의료법인 길의료재단 길병원 :의료법인 삼성의료재단 강북삼성병원 :중앙대학교병원 :서울특별시보라매병원 :한림대학교 성심병원 :학교법인울산공업학원 울산대학교병원 :분당서울대학교병원\",\"GOODS_NAME\":\"젤로다정 150 밀리그람, 500 밀리그람\",\"CLINIC_EXAM_TITLE\":\"근치적으로 절제한 IB기 (AJCC 제 6판 기준) 위암을 대상으로 하는 수술 후 보조요법 capecitabinevs 관찰 단독의 제 III상 임상시험\",\"CLINIC_STEP_NAME\":\"연구자 임상시험\",\"CLNC_TEST_SN\":\"201300354\"},{\"APPLY_ENTP_NAME\":\"한국아스트라제네카(주)\",\"APPROVAL_TIME\":\"20140207\",\"LAB_NAME\":\"삼성서울병원 :서울대학교병원 :칠곡경북대학교병원 :국립암센터 :재단법인아산사회복지재단서울아산병원 :연세대학교의과대학세브란스병원 :의료법인 길의료재단 길병원 :이화여자대학교의과대학부속목동병원\",\"GOODS_NAME\":\"올라파립(AZD2281)\",\"CLINIC_EXAM_TITLE\":\"근치적 국소 치료와 신보조 또는 보조 화학요법을 완료한 배선 BRCA1/2 변이, 고위험 HER2 음성 원발성 유방암 환자를 대상으로 보조 치료로서 올라파립의 유효성과 안전성을 위약과 비교하여 평가하기 위한 무작위배정, 이중 눈가림, 평행군, 위약대조, 다기관, 제III상 임상시험\",\"CLINIC_STEP_NAME\":\"3상\",\"CLNC_TEST_SN\":\"201400060\"}]}}"
+}

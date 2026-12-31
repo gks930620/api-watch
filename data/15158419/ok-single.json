@@ -1,0 +1,14 @@
+{
+  "api": "15158419",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1690000/CntrctInfoService/getFcltyCntrctInfoList?serviceKey=***&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"bidMth\":\"총액제\",\"cntrctAmnt\":127950000,\"cntrctBidnRate\":78.07,\"cntrctBidxDate\":20230516,\"cntrctCmptDate\":20270630,\"cntrctContCldt\":20270630,\"cntrctContGrntAmnt\":99788000,\"cntrctContStdt\":20230605,\"cntrctDate\":20261121,\"cntrctDelyaCmpsRate\":0.125,\"cntrctDivs\":\"용역\",\"cntrctEntrpsNm\":\"주식회사 무영종합건축사사무소\",\"cntrctLtmDegr\":2,\"cntrctMth\":\"일반경쟁\",\"cntrctNm\":\"23-D-00부대 설계용역(B583)\",\"cntrctNo\":\"2023UMMA322\",\"cntrctPlanaAmnt\":1278176126,\"cntrctSbdrStlmDate\":20230520,\"cntrctSccsBidAmnt\":997880000,\"cntrctStrtCstrDate\":20261121,\"cntrctSttus\":\"계약완료\",\"cntrctTotlCsrtBokpAmnt\":997880000,\"cntrwkNo\":\"2023-04530\",\"csrtDivs\":\"설계용역\",\"ornt\":\"국군재정관리단\"}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":3144}}}"
+}

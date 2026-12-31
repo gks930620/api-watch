@@ -1,0 +1,38 @@
+{
+  "api": "15157247",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B010003/OnbidRlstDtlSrvc2/getRlstDtlInf2?serviceKey=***&pageNo=1&numOfRows=1&resultType=json&cltrMngNo=2026-14712-004",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "acpmPrptOcpyIrpsFlnm",
+    "cltrInprNm",
+    "cltrRadr:3",
+    "lctnEmdNm:3",
+    "lctnSdnm:3",
+    "lctnSggnm:3",
+    "ltnoPnu:3",
+    "onbidCltrNm:3",
+    "zadr:3",
+    "zadrNm:3",
+    "locVntyPscdCont",
+    "utlzPscdCont",
+    "icdlCdtnCont",
+    "pytnMtrsCont",
+    "purrQlfcCont",
+    "urlAdr",
+    "lrmUrlAdrList",
+    "ltnoPnu",
+    "rdnmPnu",
+    "thnlImgUrlAdr",
+    "prptNm:3",
+    "mvastCmdtyNm:3",
+    "dtlCltrNm:3"
+  ],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_CODE\"},\"body\":{\"items\":{\"item\":[{\"cltrMngNo\":\"2026-14712-004\",\"pbctCdtnNo\":6209373,\"onbidCltrno\":2042994,\"onbidPbancNo\":905855,\"pbctNo\":10101575,\"pbctNsq\":\"001\",\"pbctsn\":null,\"prptDivCd\":\"0007\",\"prptDivNm\":\"압류재산\",\"dspsMthodCd\":\"0001\",\"dspsMthodNm\":\"매각\",\"bidDivCd\":\"0001\",\"bidDivNm\":\"전자입찰\",\"bidMthodCd\":\"0001\",\"bidMthodNm\":\"최고가방식\",\"cptnMthodCd\":\"0001\",\"cptnMthodNm\":\"일반경쟁\",\"totalamtUnpcDivCd\":\"0001\",\"totalamtUnpcDivNm\":\"총액\",\"cltrUsgLclsCtgrId\":\"10000\",\"cltrUsgMclsCtgrId\":\"10100\",\"cltrUsgSclsCtgrId\":\"10104\",\"cltrUsgLclsCtgrNm\":\"부동산\",\"cltrUsgMclsCtgrNm\":\"토지\",\"cltrUsgSclsCtgrNm\":\"답\",\"onbidCltrNm\":\"경상북도 예천군 용문면 (이하 가림)\",\"usbdNft\":3,\"bidPrgnNft\":0,\"pvctTrgtYn\":\"N\",\"batcBidYn\":null,\"cltrBidBgngDt\":\"202701041400\",\"cltrBidEndDt\":\"202701061700\",\"apslEvlAmt\":21372000,\"lowstBidPrcIndctCont\":\"6412000\",\"frstBidPrc\":0,\"apslPrcCtrsLowstBidRto\":null,\"frstCtrsLowstBidPrcRto\":null,\"feeRate\":null,\"ltnoPnu\":\"(가림)\",\"rdnmPnu\":null,\"lctnSdnm\":\"경상북도\",\"lctnSggnm\":\"예천군\",\"lctnEmdNm\":\"용문면\",\"rqstOrgNm\":\"중랑세무서\",\"orgNm\":\"한국자산관리공사\",\"eltrGrprUseYn\":\"N\",\"collbBidPsblYn\":\"Y\",\"twtmGthrBidPsblYn\":\"Y\",\"subtBidPsblYn\":\"Y\",\"evcRsbyTrgtCont\":\"매수자\",\"landSqms\":822,\"bldSqms\":0,\"alcYn\":\"Y\",\"dtbtRqrEdtmCont\":\"2026/10/26\",\"rentMthodNm\":null,\"rentPerdCont\":\"-\",\"mdfcnDt\":\"20261013000000\",\"crtnYn\":\"Y\",\"zadrNm\":\"경상북도 예천군 용문면 (이하 가림)\",\"cltrRadr\":\" \",\"cltrEtcCont\":null,\"icdlCdtnCont\":\"(가림)\",\"locVntyPscdCont\":\"(가림)\",\"utlzPscdCont\":\"(가림)\",\"dsplVldCont\":null,\"purrQlfcCont\":\"(가림)\",\"pytnMtrsCont\":\"(가림)\",\"frstPbancYmd\":\"20260916\",\"potoUrlList\":[{\"urlAdr\":\"(가림)\"},{\"urlAdr\":\"(가림)\"},{\"urlAdr\":\"(가림)\"},{\"urlAdr\":\"(가림)\"},{\"urlAdr\":\"(가림)\"},{\"urlAdr\":\"(가림)\"},{\"urlAdr\":\"(가림)\"}],\"poto360DgrUrlList\":null,\"vdoUrlAdrList\":null,\"lrmUrlAdrList\":\"(가림)\",\"lmapUrlAdrList\":null,\"batcBidCltrClgList\":[],\"crtnLstClgList\":[],\"sqmsList\":[{\"clandCont\":\"토지>답\",\"sqmsCont\":\"822㎡\",\"pursAlcCont\":null,\"dtlCltrNm\":\"지분(총면적 2,466㎡ 6분의2 (이하 가림)\"}],\"apslEvlClgList\":[{\"apslEvlYmd\":\"20260807\",\"apslEvlOrgNm\":\"(주)명문감정평가법인\",\"apslApprNm\":null,\"apslEvlAmt\":21372000,\"urlAdr\":\"(가림)\"}],\"leasInfList\":[],\"rgstPrmrInfList\":[{\"irstDivNm\":\"위임기관\",\"cltrInprNm\":\"(가림)\",\"rgstYmd\":\"20251208\",\"inprStngAmt\":null},{\"irstDivNm\":\"가압류\",\"cltrInprNm\":\"(가림)\",\"rgstYmd\":\"20251022\",\"inprStngAmt\":172954726},{\"irstDivNm\":\"가압류\",\"cltrInprNm\":\"(가림)\",\"rgstYmd\":\"20251230\",\"inprStngAmt\":64396276},{\"irstDivNm\":\"공유자\",\"cltrInprNm\":\"(가림)\",\"rgstYmd\":null,\"inprStngAmt\":null},{\"irstDivNm\":\"공유자\",\"cltrInprNm\":\"(가림)\",\"rgstYmd\":null,\"inprStngAmt\":null},{\"irstDivNm\":\"공유자\",\"cltrInprNm\":\"(가림)\",\"rgstYmd\":null,\"inprStngAmt\":null},{\"irstDivNm\":\"공유자\",\"cltrInprNm\":\"(가림)\",\"rgstYmd\":null,\"inprStngAmt\":null},{\"irstDivNm\":\"공유자\",\"cltrInprNm\":\"(가림)\",\"rgstYmd\":null,\"inprStngAmt\":null},{\"irstDivNm\":\"공유자\",\"cltrInprNm\":\"(가림)\",\"rgstYmd\":null,\"inprStngAmt\":null},{\"irstDivNm\":\"공유자\",\"cltrInprNm\":\"(가림)\",\"rgstYmd\":null,\"inprStngAmt\":null},{\"irstDivNm\":\"공유자\",\"cltrInprNm\":\"(가림)\",\"rgstYmd\":null,\"inprStngAmt\":null},{\"irstDivNm\":\"공유자\",\"cltrInprNm\":\"(가림)\",\"rgstYmd\":null,\"inprStngAmt\":null}],\"dtbtRqrMtrsList\":[],\"ocpyRelList\":[],\"papsInf\":[],\"pbctStatCd\":\"0001\",\"pbctStatNm\":\"0001\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":3}}"
+}

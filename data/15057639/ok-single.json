@@ -1,0 +1,14 @@
+{
+  "api": "15057639",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/MdcinGrnIdntfcInfoService03/getMdcinGrnIdntfcInfoList03?serviceKey=***&pageNo=1&numOfRows=1&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":25557,\"numOfRows\":1,\"items\":[{\"ITEM_SEQ\":\"200808877\",\"ITEM_NAME\":\"페라트라정2.5밀리그램(레트로졸)\",\"ENTP_SEQ\":\"19560004\",\"ENTP_NAME\":\"(주)유한양행\",\"CHART\":\"어두운 황색의 원형 필름코팅정\",\"ITEM_IMAGE\":\"https://nedrug.mfds.go.kr/pbp/cmn/itemImageDownload/147426403087300107\",\"PRINT_FRONT\":\"YH\",\"PRINT_BACK\":\"LT\",\"DRUG_SHAPE\":\"원형\",\"COLOR_CLASS1\":\"노랑\",\"COLOR_CLASS2\":null,\"LINE_FRONT\":null,\"LINE_BACK\":null,\"LENG_LONG\":\"6.1\",\"LENG_SHORT\":\"6.1\",\"THICK\":\"3.5\",\"IMG_REGIST_TS\":\"20100429\",\"CLASS_NO\":\"04210\",\"CLASS_NAME\":\"항악성종양제\",\"ETC_OTC_NAME\":\"전문의약품\",\"ITEM_PERMIT_DATE\":\"20080820\",\"FORM_CODE_NAME\":\"필름코팅정\",\"MARK_CODE_FRONT_ANAL\":\"\",\"MARK_CODE_BACK_ANAL\":\"\",\"MARK_CODE_FRONT_IMG\":\"\",\"MARK_CODE_BACK_IMG\":\"\",\"ITEM_ENG_NAME\":null,\"CHANGE_DATE\":\"20140130\",\"MARK_CODE_FRONT\":null,\"MARK_CODE_BACK\":null,\"EDI_CODE\":null,\"BIZRNO\":\"1188100601\",\"STD_CD\":\"8806421038804,8806421038811,8806421038828\"}]}}"
+}

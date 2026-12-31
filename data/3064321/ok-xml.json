@@ -1,0 +1,14 @@
+{
+  "api": "3064321",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1300000/jBGSSCJeongBo2/getlist?serviceKey=***&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><birth>2007</birth><bmi>20.7</bmi><geomsaDt>2026</geomsaDt><height>174.8</height><jbceong>충북</jbceong><leftSight>0.5</leftSight><rightSight>0.6</rightSight><rnum>1</rnum><weight>63.3</weight></item><item><birth>2007</birth><bmi>26</bmi><geomsaDt>2026</geomsaDt><height>179.4</height><jbceong>충북</jbceong><leftSight>0.7</leftSight><rightSight>1</rightSight><rnum>2</rnum><weight>83.8</weight></item><item><birth>2007</birth><bmi>22.9</bmi><geomsaDt>2026</geomsaDt><height>182.9</height><jbceong>충북</jbceong><leftSight>0.4</leftSight><rightSight>0.3</rightSight><rnum>3</rnum><weight>76.7</weight></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>202770</totalCount></body></response>"
+}

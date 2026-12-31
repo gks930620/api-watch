@@ -1,0 +1,14 @@
+{
+  "api": "nts-business-status",
+  "sample": "no-key",
+  "fetchedAt": "2026-12-27T11:52:25.067Z",
+  "request": {
+    "method": "POST",
+    "url": "https://api.odcloud.kr/api/nts-businessman/v1/status?returnType=JSON",
+    "body": "{\"b_no\":[\"1248100998\"]}"
+  },
+  "status": 401,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"code\":-401,\"msg\":\"인증키는 필수 항목 입니다.\"}\n"
+}

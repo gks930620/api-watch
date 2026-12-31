@@ -1,0 +1,18 @@
+{
+  "api": "15043184",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:56:21.091Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/service/GetCorpBasicInfoService_V2/getCorpOutline_V2?ServiceKey=***&pageNo=1&numOfRows=1&resultType=json&crno=1101113892240&corpNm=%EB%A9%94%EB%A6%AC%EC%B8%A0%EC%9E%90%EC%82%B0%EC%9A%B4%EC%9A%A9",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [
+    "enpRprFnm",
+    "enpFxno",
+    "enpTlno"
+  ],
+  "body": "{\"response\":{\"body\":{\"items\":{\"item\":[{\"crno\":\"1101113892240\",\"corpNm\":\"메리츠자산운용\",\"corpEnsnNm\":\"Meritz Asset Management\",\"enpPbanCmpyNm\":\"메리츠자산운용\",\"enpRprFnm\":\"(가림)\",\"corpRegMrktDcd\":\"E\",\"corpRegMrktDcdNm\":\"기타\",\"corpDcd\":\"\",\"corpDcdNm\":\"\",\"bzno\":\"1078708658\",\"enpOzpno\":\"03051\",\"enpBsadr\":\"서울특별시 종로구 북촌로 104 계동빌딩\",\"enpDtadr\":\"\",\"enpHmpgUrl\":\"\",\"enpTlno\":\"(가림)\",\"enpFxno\":\"(가림)\",\"sicNm\":\"\",\"enpEstbDt\":\"20080506\",\"enpStacMm\":\"12\",\"enpXchgLstgDt\":\"\",\"enpXchgLstgAbolDt\":\"\",\"enpKosdaqLstgDt\":\"\",\"enpKosdaqLstgAbolDt\":\"\",\"enpKrxLstgDt\":\"\",\"enpKrxLstgAbolDt\":\"\",\"smenpYn\":\"\",\"enpMntrBnkNm\":\"\",\"enpEmpeCnt\":\"0\",\"empeAvgCnwkTermCtt\":\"\",\"enpPn1AvgSlryAmt\":\"0\",\"actnAudpnNm\":\"\",\"audtRptOpnnCtt\":\"\",\"enpMainBizNm\":\"\",\"fssCorpUnqNo\":\"00685935\",\"fssCorpChgDtm\":\"2023/03/20\",\"fstOpegDt\":\"20230320\",\"lastOpegDt\":\"20230822\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":2},\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"}}}"
+}

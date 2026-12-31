@@ -1,0 +1,13 @@
+# 이미지에 넣지 않는 것. Dockerfile 이 필요한 폴더만 COPY 하지만 빌드에 보내는 양도 줄인다.
+site/
+.cache/
+kr-essentials/
+test/
+node_modules/
+사용자_문서/
+작업자(AI)_문서/
+CLAUDE.md
+.env
+.env.*
+.git
+.github/

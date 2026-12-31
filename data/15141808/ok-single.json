@@ -1,0 +1,16 @@
+{
+  "api": "15141808",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552845/katRealTime2/trades2?serviceKey=***&pageNo=1&numOfRows=1&returnType=json&cond%5Btrd_clcln_ymd%3A%3AEQ%5D=2026-12-24&cond%5Bscsbd_dt%3A%3ALIKE%5D=2026-12-24",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [
+    "pageNo:3"
+  ],
+  "body": "{\"response\":{\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"auctn_seq\":\"800200\",\"corp_cd\":\"11000101\",\"corp_gds_cd\":\"20416\",\"corp_gds_item_nm\":\"딸기\",\"corp_gds_vrty_nm\":\"설향\",\"corp_nm\":\"서울청과㈜\",\"gds_lclsf_cd\":\"08\",\"gds_lclsf_nm\":\"과일과채류\",\"gds_mclsf_cd\":\"04\",\"gds_mclsf_nm\":\"딸기\",\"gds_sclsf_cd\":\"13\",\"gds_sclsf_nm\":\"설향\",\"mdfcn_dt\":\"2026-12-24 15:42:43\",\"pkg_cd\":\"107\",\"pkg_nm\":\"파렛트\",\"plor_cd\":\"320000\",\"plor_nm\":\"충청남도 논산시\",\"qty\":\"228.000\",\"scsbd_dt\":\"2026-12-24 14:57:32\",\"scsbd_prc\":\"42000.000\",\"spm_no\":\"11837\",\"trd_clcln_ymd\":\"2026-12-24\",\"trd_se\":\"전자거래\",\"unit_cd\":\"12\",\"unit_nm\":\"kg\",\"unit_qty\":\"3.000\",\"whsl_mrkt_cd\":\"110001\",\"whsl_mrkt_nm\":\"서울가락\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":72575},\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"}}}\n"
+}

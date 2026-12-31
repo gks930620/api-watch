@@ -1,0 +1,14 @@
+{
+  "api": "15043565",
+  "sample": "attempt",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/TyphoonInfoService/getTyphoonInfo?ServiceKey=***&pageNo=1&numOfRows=3&dataType=JSON&fromTmFc=20120928&toTmFc=20120928",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"99\",\"resultMsg\":\"최대 조회 기간은 오늘 기준으로 3일 전까지입니다.\"}}}"
+}

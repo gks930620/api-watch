@@ -1,0 +1,14 @@
+{
+  "api": "15156018",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1192136/tideFcstHghLw/GetTideFcstHghLwApiService?serviceKey=***&pageNo=1&numOfRows=3&obsCode=DT_0018&reqDate=20250809&include=lot%2C%20lat&exclude=lot%2C%20lat",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><items><item><lot>126.56305</lot><lat>35.97555</lat></item><item><lot>126.56305</lot><lat>35.97555</lat></item><item><lot>126.56305</lot><lat>35.97555</lat></item></items><pageNo>1</pageNo><numOfRows>3</numOfRows><totalCount>4</totalCount><type>xml</type></body></response>"
+}

@@ -1,0 +1,19 @@
+{
+  "api": "15087611",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T20:57:50.519Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B550624/fctryRegistInfo/getFctryByFctryManageNoService_v2?serviceKey=***&pageNo=1&numOfRows=1&fctryManageNo=130111000624600&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [
+    "cmpnyFxnum",
+    "cmpnyTelno",
+    "rprsntvIndutyCode",
+    "rprsntvNm"
+  ],
+  "body": "<response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><items><item><fctryManageNo>130111000624600</fctryManageNo><cmpnyNm>삼성전자(주) 온양사업장</cmpnyNm><rnAdres>충청남도 아산시 배방읍 배방로 158</rnAdres><rprsntvNm>(가림)</rprsntvNm><cvplChrgOrgnztNm>충청남도 아산시</cvplChrgOrgnztNm><cmpnyTelno>(가림)</cmpnyTelno><cmpnyFxnum>(가림)</cmpnyFxnum><allEmplyCo>5705</allEmplyCo><frstFctryRegistDe>19941109</frstFctryRegistDe><rprsntvIndutyCode>(가림)</rprsntvIndutyCode><indutyCodes>26111, 26112</indutyCodes><indutyNm>메모리용 전자집적회로 제조업 외 1 종</indutyNm><mainProductCn>반도체 pkg, 반도체 pkg</mainProductCn><hmpadr></hmpadr><irsttNm/></item></items><numOfRows>1</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>"
+}

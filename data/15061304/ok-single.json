@@ -1,0 +1,14 @@
+{
+  "api": "15061304",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/service/GetDomeBankInfoService/getDomeBankGeneInfo?serviceKey=***&numOfRows=1&pageNo=1&resultType=json&title=%EC%9D%80%ED%96%89_%EC%9D%BC%EB%B0%98%ED%98%84%ED%99%A9_%EC%9E%84%EC%A7%81%EC%9B%90%ED%98%84%ED%99%A9(18.12%EC%9B%94%EC%9D%B4%ED%9B%84)&basYm=201909",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/plain;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"body\":{\"tableList\":[{\"items\":{\"item\":[{\"basYm\":\"201909\",\"crno\":\"1101110023393\",\"fncoCd\":\"0010001\",\"fncoNm\":\"우리은행\",\"xcsmCnt\":\"31\",\"xcsmDcd\":\"A\",\"xcsmDcdNm\":\"임원\"}]},\"title\":\"은행_일반현황_임직원현황(18.12월이후)\",\"totalCount\":210}]},\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\",\"pageNo\":\"1\",\"numOfRows\":\"1\"}}}"
+}

@@ -1,0 +1,16 @@
+{
+  "api": "15000576",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:56:21.091Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552657/ErmctInsttInfoInqireService/getParmacyListInfoInqire?serviceKey=***&Q0=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C&Q1=%EA%B0%95%EB%82%A8%EA%B5%AC&QT=1&QN=%EC%82%BC%EC%84%B1%EC%95%BD%EA%B5%AD&ORD=NAME&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [
+    "dutyTel1"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><dutyAddr>서울특별시 강남구 일원로 53 (일원동) </dutyAddr><dutyMapimg>소림빌딩 1층</dutyMapimg><dutyName>E-삼성약국</dutyName><dutyTel1>(가림)</dutyTel1><dutyTime1c>1900</dutyTime1c><dutyTime1s>0900</dutyTime1s><dutyTime2c>1900</dutyTime2c><dutyTime2s>0900</dutyTime2s><dutyTime3c>1900</dutyTime3c><dutyTime3s>0900</dutyTime3s><dutyTime4c>1900</dutyTime4c><dutyTime4s>0900</dutyTime4s><dutyTime5c>1900</dutyTime5c><dutyTime5s>0900</dutyTime5s><dutyTime6c>1300</dutyTime6c><dutyTime6s>0900</dutyTime6s><hpid>C1104799</hpid><postCdn1>063</postCdn1><postCdn2>43 </postCdn2><rnum>1</rnum><wgs84Lat>37.4892626357407</wgs84Lat><wgs84Lon>127.081809638604</wgs84Lon></item><item><dutyAddr>서울특별시 강남구 일원로 45, 대훈빌딩 1층 (일원동)</dutyAddr><dutyMapimg>대청역 4번 출구에서 423m</dutyMapimg><dutyName>무지개삼성약국</dutyName><dutyTel1>(가림)</dutyTel1><dutyTime1c>1900</dutyTime1c><dutyTime1s>0900</dutyTime1s><dutyTime2c>1900</dutyTime2c><dutyTime2s>0900</dutyTime2s><dutyTime3c>1900</dutyTime3c><dutyTime3s>0900</dutyTime3s><dutyTime4c>1900</dutyTime4c><dutyTime4s>0900</dutyTime4s><dutyTime5c>1900</dutyTime5c><dutyTime5s>0900</dutyTime5s><dutyTime6c>1300</dutyTime6c><dutyTime6s>0900</dutyTime6s><hpid>C1109561</hpid><postCdn1>063</postCdn1><postCdn2>43 </postCdn2><rnum>2</rnum><wgs84Lat>37.489904628125</wgs84Lat><wgs84Lon>127.08151340546</wgs84Lon></item><item><dutyAddr>서울특별시 강남구 광평로19길 10, 101호 (수서동, 까치마을아파트상가)</dutyAddr><dutyMapimg>삼성의료원10번출근처/까치마을아파트상가 101호</dutyMapimg><dutyName>삼성약국</dutyName><dutyTel1>(가림)</dutyTel1><dutyTime1c>2000</dutyTime1c><dutyTime1s>0900</dutyTime1s><dutyTime2c>2000</dutyTime2c><dutyTime2s>0900</dutyTime2s><dutyTime3c>2000</dutyTime3c><dutyTime3s>0900</dutyTime3s><dutyTime4c>2000</dutyTime4c><dutyTime4s>0900</dutyTime4s><dutyTime5c>2000</dutyTime5c><dutyTime5s>0900</dutyTime5s><dutyTime6c>1700</dutyTime6c><dutyTime6s>0900</dutyTime6s><hpid>C1101446</hpid><postCdn1>063</postCdn1><postCdn2>54 </postCdn2><rnum>3</rnum><wgs84Lat>37.485485349127</wgs84Lat><wgs84Lon>127.086601738647</wgs84Lon></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>4</totalCount></body></response>"
+}

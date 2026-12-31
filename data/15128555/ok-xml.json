@@ -1,0 +1,14 @@
+{
+  "api": "15128555",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/TatsCnctrRateService/tatsCnctrRatedList?serviceKey=***&pageNo=1&numOfRows=3&MobileOS=ETC&MobileApp=AppTest&areaCd=51&signguCd=51130&tAtsNm=%EA%B0%84%ED%98%84%EA%B4%80%EA%B4%91%EC%A7%80",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header>\n  <resultCode>0000</resultCode>\n  <resultMsg>OK</resultMsg>\n</header><body><items>\n  <item>\n    <baseYmd>20261221</baseYmd>\n    <areaCd>51</areaCd>\n    <areaNm>강원특별자치도</areaNm>\n    <signguCd>51130</signguCd>\n    <signguNm>원주시</signguNm>\n    <tAtsNm>간현관광지</tAtsNm>\n    <cnctrRate>17.32</cnctrRate>\n  </item>\n  <item>\n    <baseYmd>20261222</baseYmd>\n    <areaCd>51</areaCd>\n    <areaNm>강원특별자치도</areaNm>\n    <signguCd>51130</signguCd>\n    <signguNm>원주시</signguNm>\n    <tAtsNm>간현관광지</tAtsNm>\n    <cnctrRate>31.91</cnctrRate>\n  </item>\n  <item>\n    <baseYmd>20261223</baseYmd>\n    <areaCd>51</areaCd>\n    <areaNm>강원특별자치도</areaNm>\n    <signguCd>51130</signguCd>\n    <signguNm>원주시</signguNm>\n    <tAtsNm>간현관광지</tAtsNm>\n    <cnctrRate>38.22</cnctrRate>\n  </item>\n</items>  <numOfRows>3</numOfRows>\n  <pageNo>1</pageNo>\n  <totalCount>30</totalCount>\n</body></response>"
+}

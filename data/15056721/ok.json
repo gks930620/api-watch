@@ -1,0 +1,14 @@
+{
+  "api": "15056721",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1320000/CrossRoadInfoService/getCrossRoadInfoList?ServiceKey=***&pageNo=1&numOfRows=3&type=json&srchCTid=L01&srchCRNm=%EC%8B%9C%EC%B2%AD",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "[{\"pageNo\":\"1\",\"resultCode\":\"0\",\"totalCount\":\"1\",\"numOfRows\":\"3\",\"totPage\":\"1\",\"resultMsg\":\"NORMAL_SERVICE\"},{\"Y_COORD\":\"375640221\",\"INT_NO\":\"2904\",\"X_COORD\":\"1269769226\",\"REGION_CD\":\"L01\",\"INT_NM\":\"시청\",\"UPD_DTIME\":\"2024-07-01 10:09:54\"}]"
+}

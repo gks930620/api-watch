@@ -1,0 +1,14 @@
+{
+  "api": "15158625",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551178/flight-status/depart?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<response>\n  <header>\n    <resultCode>00</resultCode>\n    <resultMsg>NORMAL SERVICE.</resultMsg>\n  </header>\n  <body>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>7914</totalCount>\n    <items>\n      <item>\n        <airline>에어서울</airline>\n        <arrAirport>제주</arrAirport>\n        <arrAirportEng>JEJU</arrAirportEng>\n        <codeshare>N</codeshare>\n        <depAirport>서울/김포</depAirport>\n        <depAirportEng>GIMPO</depAirportEng>\n        <estimateddatetime>202612180622</estimateddatetime>\n        <fid>0000000000000013536206</fid>\n        <flightid>RS6347</flightid>\n        <io>O</io>\n        <line>국내</line>\n        <masterflightid></masterflightid>\n        <rmkKor>출발</rmkKor>\n        <scheduledatetime>202612180600</scheduledatetime>\n        <searchday>20261218</searchday>\n        <arrvAirportCode>CJU</arrvAirportCode>\n        <depAirportCode>GMP</depAirportCode>\n        <fgenTime>20261218235906</fgenTime>\n      </item>\n      <item>\n        <airline>진에어</airline>\n        <arrAirport>제주</arrAirport>\n        <arrAirportEng>JEJU</arrAirportEng>\n        <codeshare>N</codeshare>\n        <depAirport>서울/김포</depAirport>\n        <depAirportEng>GIMPO</depAirportEng>\n        <estimateddatetime>202612180620</estimateddatetime>\n        <fid>0000000000000013491801</fid>\n        <flightid>LJ6301</flightid>\n        <io>O</io>\n        <line>국내</line>\n        <masterflightid></masterflightid>\n        <rmkKor>출발</rmkKor>\n        <scheduledatetime>202612180605</scheduledatetime>\n        <searchday>20261218</searchday>\n        <arrvAirportCode>CJU</arrvAirportCode>\n        <depAirportCode>GMP</depAirportCode>\n        <fgenTime>20261218235904</fgenTime>\n      </item>\n      <item>\n        <airline>파라타항공</airline>\n        <arrAirport>제주</arrAirport>\n        <arrAirportEng>JEJU</arrAirportEng>\n        <codeshare>N</codeshare>\n        <depAirport>서울/김포</depAirport>\n        <depAirportEng>GIMPO</depAirportEng>\n        <estimateddatetime>202612180610</estimateddatetime>\n        <fid>0000000000000013524167</fid>\n        <flightid>WE6501</flightid>\n        <io>O</io>\n        <line>국내</line>\n        <masterflightid></masterflightid>\n        <rmkKor>사전결항</rmkKor>\n        <scheduledatetime>202612180610</scheduledatetime>\n        <searchday>20261218</searchday>\n        <arrvAirportCode>CJU</arrvAirportCode>\n        <depAirportCode>GMP</depAirportCode>\n        <fgenTime>20261218235908</fgenTime>\n      </item>\n    </items>\n  </body>\n</response>"
+}

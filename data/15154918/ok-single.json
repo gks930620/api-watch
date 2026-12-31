@@ -1,0 +1,16 @@
+{
+  "api": "15154918",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1741000/beauty_salons/history?serviceKey=***&pageNo=1&numOfRows=1&returnType=json&cond%5BOPN_ATMY_GRP_CD%3A%3AEQ%5D=3000000&cond%5BBASE_DATE%3A%3AEQ%5D=20261224",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [
+    "TELNO"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"},\"body\":{\"dataType\":\"json\",\"numOfRows\":1,\"pageNo\":1,\"totalCount\":1581,\"items\":{\"item\":[{\"DAT_UPDT_PNT\":\"2026-06-05 22:42:20\",\"CLSBIZ_YMD\":null,\"LOTNO_ADDR\":null,\"BZSTAT_SE_NM\":null,\"CNDNAL_PRMSN_BGNG_YMD\":null,\"MNG_NO\":\"3000000-218-2016-00002\",\"USE_ED_UDGD_FLR\":0,\"ML_PRCTR_CNT\":0,\"SALS_STTS_CD\":\"05\",\"BLDG_PSN_SE_NM\":null,\"ROAD_NM_ZIP\":null,\"LAST_MDFCN_PNT\":\"2026-06-04 00:00:00\",\"CNDNAL_PRMSN_DCLR_RSN\":null,\"BLDG_GRND_FLR_CNT\":0,\"ROAD_NM_ADDR\":null,\"BPLC_NM\":null,\"DTL_SALS_STTS_NM\":\"삭제\",\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"D\",\"BLDG_UDGD_FLR_CNT\":0,\"CNDNAL_PRMSN_END_YMD\":null,\"FML_PRCTR_CNT\":0,\"CHAI_CNT\":2,\"USE_BGNG_UDGD_FLR\":0,\"LCTN_AREA\":null,\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"제외/삭제/전출\",\"USE_BGNG_GRND_FLR\":5,\"BED_CNT\":1,\"MLT_UTZTN_BSNSSP_YN\":\"N\",\"CRD_INFO_Y\":null,\"LCPMT_YMD\":null,\"SNTTN_BZSTAT_NM\":\"피부미용업, 네일미용업\",\"CRD_INFO_X\":null,\"USE_ED_GRND_FLR\":5,\"DTL_SALS_STTS_CD\":\"DDDD\",\"TELNO\":null}]}}}}"
+}

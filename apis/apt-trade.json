@@ -1,0 +1,317 @@
+{
+  "id": "apt-trade",
+  "order": 6,
+  "name": "아파트 매매 실거래가",
+  "portalName": "국토교통부_아파트 매매 실거래가 자료",
+  "provider": "국토교통부",
+  "category": "부동산",
+  "summary": "시군구 코드와 계약 연월을 넣으면 그 달에 신고된 아파트 매매 거래(단지, 면적, 층, 금액)를 준다.",
+  "portalUrl": "https://www.data.go.kr/data/15126469/openapi.do",
+  "approval": "자동승인 (개발·운영 모두)",
+  "dailyLimit": "개발계정 하루 10,000건",
+  "updateCycle": "실시간 (포털 표기)",
+  "license": "이용허락범위 제한 없음",
+  "portalCheckedAt": "2026-12-21",
+  "style": "traditional",
+  "watchId": "datagokr-15126469",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/RTMSDataSvcAptTrade/getRTMSDataSvcAptTrade",
+    "keyParam": "serviceKey",
+    "params": [
+      {
+        "name": "LAWD_CD",
+        "required": true,
+        "example": "11110",
+        "desc": "지역코드. 법정동코드 10자리 중 앞 5자리(시군구). 11110은 서울 종로구"
+      },
+      {
+        "name": "DEAL_YMD",
+        "required": true,
+        "example": "{ym-1}",
+        "desc": "계약 연월 6자리 (YYYYMM)"
+      },
+      {
+        "name": "pageNo",
+        "required": false,
+        "example": "1",
+        "desc": "쪽 번호"
+      },
+      {
+        "name": "numOfRows",
+        "required": false,
+        "example": "5",
+        "desc": "한 쪽에 받을 건수. 빼면 10"
+      },
+      {
+        "name": "_type",
+        "required": false,
+        "example": "json",
+        "desc": "json을 넣으면 JSON. 빼면 XML. 포털 문서에는 없는 변수다"
+      }
+    ]
+  },
+  "samples": [
+    {
+      "id": "ok-json",
+      "label": "종로구 지난달 5건",
+      "kind": "success",
+      "format": "json",
+      "expect": "\"resultCode\"\\s*:\\s*\"000\"[\\s\\S]*\"item\"\\s*:\\s*\\["
+    },
+    {
+      "id": "ok-json-single",
+      "label": "1건만 요청",
+      "kind": "success",
+      "format": "json",
+      "params": {
+        "numOfRows": "1"
+      },
+      "expect": "\"resultCode\"\\s*:\\s*\"000\"[\\s\\S]*\"item\"\\s*:\\s*\\{"
+    },
+    {
+      "id": "ok-xml",
+      "label": "종로구 지난달 2건",
+      "kind": "success",
+      "format": "xml",
+      "params": {
+        "numOfRows": "2",
+        "_type": null
+      },
+      "expect": "<resultCode>000</resultCode>[\\s\\S]*<item>"
+    },
+    {
+      "id": "empty-json",
+      "label": "0건 (1990년 1월)",
+      "kind": "empty",
+      "format": "json",
+      "params": {
+        "DEAL_YMD": "199001"
+      },
+      "expect": "\"resultCode\"\\s*:\\s*\"000\"[\\s\\S]*\"totalCount\"\\s*:\\s*0"
+    },
+    {
+      "id": "empty-xml",
+      "label": "0건 (1990년 1월)",
+      "kind": "empty",
+      "format": "xml",
+      "params": {
+        "DEAL_YMD": "199001",
+        "_type": null
+      },
+      "expect": "<resultCode>000</resultCode>[\\s\\S]*<totalCount>0</totalCount>"
+    },
+    {
+      "id": "missing-param",
+      "label": "필수 변수(LAWD_CD) 빠짐",
+      "kind": "error",
+      "format": "json",
+      "params": {
+        "LAWD_CD": null
+      },
+      "expect": "\"resultCode\"\\s*:\\s*\"000\"[\\s\\S]*\"totalCount\"\\s*:\\s*0"
+    },
+    {
+      "id": "bad-code",
+      "label": "지역코드를 10자리로 넣음",
+      "kind": "error",
+      "format": "json",
+      "params": {
+        "LAWD_CD": "1111010100"
+      },
+      "expect": "\"resultCode\"\\s*:\\s*\"000\"[\\s\\S]*\"totalCount\"\\s*:\\s*0"
+    },
+    {
+      "id": "bad-key",
+      "label": "틀린 키",
+      "kind": "error",
+      "format": "json",
+      "fakeKey": true,
+      "expect": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR"
+    },
+    {
+      "id": "bad-key-xml",
+      "label": "틀린 키",
+      "kind": "error",
+      "format": "xml",
+      "fakeKey": true,
+      "params": {
+        "_type": null
+      },
+      "expect": "<errMsg>SERVICE_KEY_IS_NOT_REGISTERED_ERROR</errMsg>"
+    }
+  ],
+  "fields": [
+    {
+      "name": "response.header.resultCode",
+      "meaning": "결과 코드. \"000\"이면 정상",
+      "note": "0이 세 개다. 다른 전통형 API의 \"00\"과 다르다"
+    },
+    {
+      "name": "response.header.resultMsg",
+      "meaning": "결과 설명",
+      "note": "정상일 때 \"OK\""
+    },
+    {
+      "name": "response.body.items.item",
+      "meaning": "거래 목록",
+      "note": "여러 건이면 배열, 1건이면 객체, 0건이면 items가 빈 글자(\"\")"
+    },
+    {
+      "name": "sggCd",
+      "meaning": "지역코드 (요청한 LAWD_CD)",
+      "note": "JSON에서는 숫자(11110)"
+    },
+    {
+      "name": "umdNm",
+      "meaning": "법정동 이름"
+    },
+    {
+      "name": "aptNm",
+      "meaning": "단지 이름"
+    },
+    {
+      "name": "aptDong",
+      "meaning": "아파트 동 이름",
+      "note": "받은 응답에서는 값이 없을 때 빈 칸 한 글자(\" \")로 왔다"
+    },
+    {
+      "name": "jibun",
+      "meaning": "지번",
+      "note": "같은 응답 안에서 타입이 섞인다. 숫자뿐이면 숫자(82), 부번이 있으면 글자(\"30-6\")로 왔다"
+    },
+    {
+      "name": "excluUseAr",
+      "meaning": "전용면적 (㎡)",
+      "note": "JSON에서는 숫자. 소수 넷째 자리까지 온 것이 있다(59.8547)"
+    },
+    {
+      "name": "dealYear / dealMonth / dealDay",
+      "meaning": "계약 연, 월, 일",
+      "note": "세 필드로 나뉘어 숫자로 온다. 월과 일은 앞에 0이 없다(11, 5)"
+    },
+    {
+      "name": "dealAmount",
+      "meaning": "거래금액 (만원)",
+      "note": "쉼표가 든 글자다(\"128,990\"). 단위는 만원이므로 128,990은 12억 8,990만 원"
+    },
+    {
+      "name": "floor",
+      "meaning": "층",
+      "note": "JSON에서는 숫자"
+    },
+    {
+      "name": "buildYear",
+      "meaning": "건축 연도",
+      "note": "JSON에서는 숫자"
+    },
+    {
+      "name": "cdealType",
+      "meaning": "해제 여부",
+      "note": "계약이 해제된 거래는 \"O\", 아니면 빈 칸 한 글자(\" \")"
+    },
+    {
+      "name": "cdealDay",
+      "meaning": "해제 사유가 생긴 날",
+      "note": "\"26.12.11\"처럼 연도 두 자리와 점으로 온다. 해제되지 않았으면 빈 칸 한 글자"
+    },
+    {
+      "name": "dealingGbn",
+      "meaning": "거래 유형 (중개거래 / 직거래)"
+    },
+    {
+      "name": "estateAgentSggNm",
+      "meaning": "중개사 소재지 (시군구)",
+      "note": "\"서울 서초구\"처럼 온다. 물건이 있는 곳과 다를 수 있다"
+    },
+    {
+      "name": "rgstDate",
+      "meaning": "등기 일자",
+      "note": "받은 응답에서는 빈 칸 한 글자(\" \")였다"
+    },
+    {
+      "name": "slerGbn / buyerGbn",
+      "meaning": "매도자 / 매수자 구분 (개인, 법인, 공공기관, 기타)",
+      "note": "이름은 오지 않고 구분만 온다"
+    },
+    {
+      "name": "landLeaseholdGbn",
+      "meaning": "토지임대부 아파트 여부",
+      "note": "받은 응답에서는 \"N\""
+    },
+    {
+      "name": "response.body.numOfRows",
+      "meaning": "한 쪽 건수 (요청한 값)"
+    },
+    {
+      "name": "response.body.pageNo",
+      "meaning": "쪽 번호"
+    },
+    {
+      "name": "response.body.totalCount",
+      "meaning": "조건에 맞는 전체 건수",
+      "note": "받은 건수와 다르면 다음 쪽이 있다"
+    }
+  ],
+  "pitfalls": [
+    {
+      "title": "정상 코드가 \"00\"이 아니라 \"000\"이다",
+      "body": "resultCode가 0 세 개로 온다. 다른 전통형 API에 맞춰 resultCode === \"00\" 으로 성공을 판정하는 공통 코드는 이 API의 정상 응답을 전부 실패로 처리한다. resultMsg도 \"NORMAL SERVICE.\"가 아니라 \"OK\"다.",
+      "source": "실제 호출",
+      "evidence": "\"종로구 지난달 5건\" 응답과 그 밖의 모든 성공·0건 응답 (2026-12-21)"
+    },
+    {
+      "title": "변수가 틀려도 오류가 아니라 0건이 온다",
+      "body": "필수 변수 LAWD_CD를 빼도, 5자리가 아니라 법정동코드 10자리를 통째로 넣어도 HTTP 200에 resultCode \"000\", totalCount 0이 온다. 오류 코드가 없으므로 \"그 달에 거래가 없다\"와 \"내 요청이 틀렸다\"를 응답만으로는 구분할 수 없다. 보내기 전에 지역코드가 5자리 숫자인지, 연월이 6자리 숫자인지 직접 검사한다.",
+      "source": "실제 호출",
+      "evidence": "\"필수 변수(LAWD_CD) 빠짐\", \"지역코드를 10자리로 넣음\" 응답. DEAL_YMD를 2026-11처럼 하이픈을 넣어 불렀을 때도 0건이 왔다 (2026-12-21)"
+    },
+    {
+      "title": "거래금액은 쉼표가 든 글자이고 단위가 만원이다",
+      "body": "dealAmount가 \"128,990\"처럼 온다. 숫자로 바로 바꾸면 실패하거나 128이 된다. 쉼표를 지우고 숫자로 바꾼 다음 10,000을 곱해야 원 단위다. 같은 응답의 면적, 층, 연도는 숫자로 온다.",
+      "source": "실제 호출",
+      "evidence": "\"종로구 지난달 5건\" 응답. 단위(만원)는 포털 상세 페이지의 응답 명세"
+    },
+    {
+      "title": "지번은 숫자로도 글자로도 온다",
+      "body": "JSON에서 jibun이 본번만 있으면 숫자(82), 부번이 있으면 글자(\"30-6\")로 온다. 한 응답 안에서 섞인다. 타입이 정해진 객체로 바로 읽으면(Java의 int, TypeScript의 number) 부번이 있는 줄에서 깨진다. 항상 글자로 읽는다.",
+      "source": "실제 호출",
+      "evidence": "\"종로구 지난달 5건\" 응답 (2026-12-21): jibun 82, 199, 171, \"30-6\", \"296-19\""
+    },
+    {
+      "title": "값이 없으면 null이나 빈 글자가 아니라 빈 칸 한 글자다",
+      "body": "aptDong, rgstDate, cdealType, cdealDay는 값이 없을 때 \" \"(빈 칸 하나)로 온다. 빈 글자인지(=== \"\")나 null인지로 검사하면 값이 있는 것으로 처리된다. 앞뒤 공백을 지운 다음 비었는지 본다. XML에서도 <aptDong> </aptDong> 으로 온다.",
+      "source": "실제 호출",
+      "evidence": "\"종로구 지난달 5건\" JSON 응답과 \"종로구 지난달 2건\" XML 응답"
+    },
+    {
+      "title": "해제된 계약도 목록에 그대로 들어 있다",
+      "body": "계약이 해제된 거래는 목록에서 빠지지 않고 cdealType \"O\", cdealDay에 날짜가 붙어서 온다. 평균 가격이나 거래 건수를 낼 때 걸러 내지 않으면 취소된 거래가 섞인다. cdealDay는 \"26.12.11\"처럼 연도 두 자리와 점으로 오므로 다른 날짜 필드와 같은 방법으로 읽을 수 없다.",
+      "source": "실제 호출",
+      "evidence": "2026-12-21에 받은 종로구 2026년 11월 응답의 첫 거래: cdealType \"O\", cdealDay \"26.12.11\""
+    },
+    {
+      "title": "1건이면 객체, 0건이면 빈 글자다",
+      "body": "특일 API와 같다. 거래가 1건이면 items.item이 배열이 아니라 객체로 오고, 0건이면 items가 \"\"다. 거래가 적은 군 지역이나 달 초에는 1건인 응답이 실제로 나온다.",
+      "source": "실제 호출",
+      "evidence": "\"1건만 요청\", \"0건 (1990년 1월)\" 응답"
+    },
+    {
+      "title": "문서에는 XML만 나오지만 _type=json이 된다",
+      "body": "포털 상세 페이지의 명세에는 응답 형식이 application/xml 뿐이고 _type 변수가 없다. 실제로는 _type=json을 붙이면 JSON이 온다. 문서에 없는 동작이므로 언제까지 되는지는 알 수 없다. JSON과 XML은 값의 타입이 다르다(JSON은 면적·층·연도가 숫자).",
+      "source": "실제 호출",
+      "evidence": "포털 상세 페이지 명세(2026-12-21에 읽음)의 produces 값과 \"종로구 지난달 5건\" JSON 응답"
+    },
+    {
+      "title": "키 오류는 달라고 한 형식을 따라온다",
+      "body": "틀린 키로 부르면 HTTP 403에 OpenAPI_ServiceResponse 봉투가 온다. _type=json을 붙였으면 JSON으로, 안 붙였으면 XML로 온다. 정상일 때 JSON을 받던 코드라도 변수를 빠뜨린 요청의 키 오류는 XML로 받게 된다.",
+      "source": "실제 호출",
+      "evidence": "\"틀린 키\" JSON·XML 응답"
+    }
+  ],
+  "demo": {
+    "type": "trade-table",
+    "sample": "ok-json",
+    "caption": "실거래 표"
+  }
+}

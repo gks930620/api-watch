@@ -1,0 +1,17 @@
+{
+  "api": "apt-basic",
+  "sample": "two-codes",
+  "fetchedAt": "2026-12-27T11:52:25.067Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/AptBasisInfoServiceV6/getAphusBassInfoV6?serviceKey=***&kaptCode=A15876402%2CA10027953",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [
+    "kaptTel",
+    "kaptFax"
+  ],
+  "body": "{\"response\":{\"body\":{\"item\":{\"kaptCode\":null,\"kaptName\":null,\"kaptAddr\":null,\"codeSaleNm\":null,\"codeHeatNm\":null,\"kaptTarea\":null,\"kaptDongCnt\":null,\"kaptdaCnt\":null,\"kaptBcompany\":null,\"kaptAcompany\":null,\"kaptTel\":null,\"kaptUrl\":null,\"codeAptNm\":null,\"doroJuso\":null,\"codeMgrNm\":null,\"codeHallNm\":null,\"kaptUsedate\":null,\"kaptFax\":null,\"hoCnt\":null,\"kaptMarea\":null,\"kaptMparea60\":null,\"kaptMparea85\":null,\"kaptMparea135\":null,\"kaptMparea136\":null,\"privArea\":null,\"bjdCode\":null,\"kaptTopFloor\":null,\"ktownFlrNo\":null,\"kaptBaseFloor\":null,\"kaptdEcntp\":null,\"zipcode\":null}},\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"}}}"
+}

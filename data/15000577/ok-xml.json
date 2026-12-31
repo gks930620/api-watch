@@ -1,0 +1,14 @@
+{
+  "api": "15000577",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "http://data.ekape.or.kr/openapi-data/service/user/grade/LPStock?serviceKey=***&standYyyy=2023&standMm=8&judgeKind=4301",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><judgeKind>4301</judgeKind><judgeKindNm>소</judgeKindNm><livestockPart_1>98785</livestockPart_1><livestockPart_10>623960</livestockPart_10><livestockPart_11>199214</livestockPart_11><livestockPart_12>705844</livestockPart_12><livestockPart_2>643605</livestockPart_2><livestockPart_3>180571</livestockPart_3><livestockPart_4>563644</livestockPart_4><livestockPart_5>573272</livestockPart_5><livestockPart_6>401799</livestockPart_6><livestockPart_7>750443</livestockPart_7><livestockPart_8>543302</livestockPart_8><livestockPart_9>2143224</livestockPart_9><standYm>2023년08월</standYm><totStock>7427663</totStock><unit>kg</unit></item></items></body></response>"
+}

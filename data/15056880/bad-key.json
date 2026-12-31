@@ -1,0 +1,14 @@
+{
+  "api": "15056880",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/MdcinPrdctnImportAcmsltService02/getMdcinPrdctnImportrstList02?serviceKey=***&pageNo=1&numOfRows=3&type=json&result_part=%EC%83%9D%EC%82%B0&date_year=2021&item_name=%EC%8E%88%EB%B9%84%EB%B0%B1%EC%A0%95&entp_name=%ED%95%9C%EA%B5%AD%EC%BD%94%EB%9F%AC%EC%8A%A4(%EC%A3%BC)",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\",\n      \"returnAuthMsg\": \"등록되지 않은 서비스키\",\n      \"returnReasonCode\": \"30\"\n    }\n  }\n}\n"
+}

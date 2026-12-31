@@ -1,0 +1,14 @@
+{
+  "api": "15094797",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/service/GetMedicalReimbursementInsuranceInfoService/getInsuranceInfo?serviceKey=***&resultType=json&pageNo=1&numOfRows=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":1,\"pageNo\":1,\"totalCount\":382891,\"items\":{\"item\":[{\"cmpyCd\":\"N66\",\"cmpyNm\":\"신한EZ손해보험\",\"ptrn\":\"5세대 실손의료보험\",\"mog\":\"(특약2)질병비급여\",\"prdNm\":\"신한 SOL 처음실손의료보험(무배당)\",\"age\":\"60\",\"mlInsRt\":\"4607\",\"fmlInsRt\":\"5236\",\"basDt\":\"20261123\",\"ofrInstNm\":\"손해보험협회\"}]}}}}"
+}

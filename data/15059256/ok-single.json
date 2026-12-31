@@ -1,0 +1,14 @@
+{
+  "api": "15059256",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B490001/gySjbPstateInfoService/getGySjBoheomBsshItem?serviceKey=***&pageNo=1&numOfRows=1&v_saeopjaDrno=1234567890&opaBoheomFg=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"addr\":\"전북 완주군 화산면 운곡로  172-94\",\"opaBoheomFg\":1,\"post\":55304,\"saeopFg\":1,\"saeopjaDrno\":1234567890,\"saeopjangNm\":\"김명목벌목\\/노무제공자\",\"sangsiInwonCnt\":0,\"seongripDt\":20251105,\"sjEopjongCd\":50106,\"sjEopjongNm\":\"구역화물운수업\"}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":1}}}"
+}

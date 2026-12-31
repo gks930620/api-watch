@@ -1,0 +1,14 @@
+{
+  "api": "15056912",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/TourStnInfoService1/getCityTourClmIdx1?ServiceKey=***&pageNo=1&numOfRows=3&CURRENT_DATE=2018123110&DAY=3&CITY_AREA_ID=5013000000",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml; charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><dataType>XML</dataType><items><item><tm>2019-01-03 00:00</tm><totalCityName>제주 서귀포시</totalCityName><doName>제주</doName><cityName>서귀포시</cityName><cityAreaId>5013000000</cityAreaId><kmaTci>57.3</kmaTci><TCI_GRADE>보통</TCI_GRADE></item><item><tm>2019-01-02 00:00</tm><totalCityName>제주 서귀포시</totalCityName><doName>제주</doName><cityName>서귀포시</cityName><cityAreaId>5013000000</cityAreaId><kmaTci>50.06</kmaTci><TCI_GRADE>보통</TCI_GRADE></item><item><tm>2019-01-01 00:00</tm><totalCityName>제주 서귀포시</totalCityName><doName>제주</doName><cityName>서귀포시</cityName><cityAreaId>5013000000</cityAreaId><kmaTci>43.88</kmaTci><TCI_GRADE>보통</TCI_GRADE></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>3</totalCount></body></response>\r\n"
+}

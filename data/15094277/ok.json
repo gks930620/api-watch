@@ -1,0 +1,17 @@
+{
+  "api": "15094277",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551505/whois/domain_name?serviceKey=***&query=kisa.or.kr&answer=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "adminEmail",
+    "adminPhone"
+  ],
+  "body": "{\"response\":{\"result\":{\"result_code\":\"10000\", \"result_msg\":\"정상 응답 입니다.\" },  \"whois\":{\"krdomain\":{\"name\":\"kisa.or.kr\",\"regName\":\"한국인터넷진흥원\",\"addr\":\"전라남도 나주시 진흥길 9(빛가람동) 한국인터넷진흥원\",\"post\":\"58324\",\"adminName\":\"도메인관리자\",\"adminEmail\":\"(가림)\",\"adminPhone\":\"(가림)\",\"lastUpdatedDate\":\"2025. 05. 09.\",\"regDate\":\"1996. 07. 20.\",\"endDate\":\"9999. 12. 31.\",\"infoYN\":\"Y\",\"agency\":\"한국인터넷진흥원\",\"agency_url\":\"http://www.kisa.or.kr\",\"e_regName\":\"Korea Internet \\u0026amp; Security Agency\",\"e_addr\":\"KISA, 9, Jinheung-gil, Naju-si, Jeollanam-do\",\"e_adminName\":\"Domain Manager\",\"e_agency\":\"KISA\",\"dnssec\":\"signed\",\"domainStatus\":[\"serverDeleteProhibited\",\"serverTransferProhibited\",\"serverUpdateProhibited\"],\"ns\":[\"center.kisa.or.kr\",\"hera.kisa.or.kr\",\"rhea.kisa.or.kr\"],\"ip\":[\"211.252.150.11\",\"211.252.150.20\",\"114.108.133.98\"]}}}\n}\n"
+}

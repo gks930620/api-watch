@@ -1,0 +1,14 @@
+{
+  "api": "15059081",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "http://openapi.epost.go.kr/postal/retrieveNewZipCdService/retrieveNewZipCdService/getNewZipCdList?serviceKey=***&srchwrd=%EC%84%B8%EC%A2%85%EB%A1%9C%2017&countPerPage=10&currentPage=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?><NewZipCdListResponse><cmmMsgHeader><requestMsgId></requestMsgId><responseMsgId></responseMsgId><responseTime>20261222:052831668</responseTime><successYN>Y</successYN><returnCode>00</returnCode><errMsg></errMsg><totalCount>42</totalCount><countPerPage>10</countPerPage><totalPage>5</totalPage><currentPage>1</currentPage></cmmMsgHeader><newZipCdList><zipNo>12621</zipNo><address>경기도 여주시 세종로 17 (홍문동)</address><rangeKind></rangeKind></newZipCdList><newZipCdList><zipNo>12621</zipNo><address>경기도 여주시 세종로 17-1 (홍문동)</address><rangeKind></rangeKind></newZipCdList><newZipCdList><zipNo>12621</zipNo><address>경기도 여주시 세종로 7~23</address><rangeKind>홀수</rangeKind></newZipCdList><newZipCdList><zipNo>12633</zipNo><address>경기도 여주시 세종로113번길 17-1 (홍문동)</address><rangeKind></rangeKind></newZipCdList><newZipCdList><zipNo>12633</zipNo><address>경기도 여주시 세종로113번길 17-3 (홍문동)</address><rangeKind></rangeKind></newZipCdList><newZipCdList><zipNo>12633</zipNo><address>경기도 여주시 세종로113번길 17-5 (홍문동)</address><rangeKind></rangeKind></newZipCdList><newZipCdList><zipNo>12633</zipNo><address>경기도 여주시 세종로113번길 17-8 (홍문동)</address><rangeKind></rangeKind></newZipCdList><newZipCdList><zipNo>12621</zipNo><address>경기도 여주시 세종로13번길 17 (상동)</address><rangeKind></rangeKind></newZipCdList><newZipCdList><zipNo>12622</zipNo><address>경기도 여주시 세종로14번길 17 (창동)</address><rangeKind></rangeKind></newZipCdList><newZipCdList><zipNo>12622</zipNo><address>경기도 여주시 세종로14번길 17-1 (창동)</address><rangeKind></rangeKind></newZipCdList></NewZipCdListResponse>"
+}

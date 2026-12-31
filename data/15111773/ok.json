@@ -1,0 +1,14 @@
+{
+  "api": "15111773",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/CsmtcsReglMaterialInfoService/getCsmtcsReglMaterialInfoService?serviceKey=***&pageNo=1&numOfRows=3&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":7524,\"numOfRows\":3,\"items\":[{\"INGR_STD_NAME\":\"2,4,5-트라이메틸아닐린\",\"INGR_ENG_NAME\":\"2,4,5-Trimethylaniline\",\"PROH_NATIONAL\":\"EU,대만,아세안,중국,한국\",\"LIMIT_NATIONAL\":null},{\"INGR_STD_NAME\":\"p-하이드록시벤조익애씨드, 그 염류 및 에스텔류 (다만, 에스텔류 중 페닐은 제외)\",\"INGR_ENG_NAME\":\"4-hydroxybenzoic acid and its salts and esters\",\"PROH_NATIONAL\":null,\"LIMIT_NATIONAL\":\"한국\"},{\"INGR_STD_NAME\":\"코코트라이모늄클로라이드\",\"INGR_ENG_NAME\":\"Cocotrimonium Chloride\",\"PROH_NATIONAL\":null,\"LIMIT_NATIONAL\":\"EU,브라질,아르헨티나,아세안,중국,한국\"}]}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15075346",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1262000/CountryCodeService3/getCountryCodeList3?serviceKey=***&returnType=JSON&numOfRows=1&pageNo=1&cond%5Bcountry_nm%3A%3AEQ%5D=%EA%B0%80%EB%82%98&cond%5Bcountry_iso_alp2%3A%3AEQ%5D=GH",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"country_eng_nm\":\"Ghana\",\"country_iso_alp2\":\"GH\",\"country_nm\":\"가나\",\"id\":\"1\",\"iso_alp3\":\"GHA\",\"iso_num\":\"288\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":1},\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"}}}\n"
+}

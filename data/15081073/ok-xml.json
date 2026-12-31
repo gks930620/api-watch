@@ -1,0 +1,14 @@
+{
+  "api": "15081073",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1480523/WaterQualityService/getRadioActiveMaterList?ServiceKey=***&pageNo=1&numOfRows=3&ptNoList=1003A05%2C1003A74&from_wmyr=2014&to_wmyr=2015&from_wmwk=1&to_wmwk=2&wmyrList=2014%2C2015&wmwkList=1%2C2",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<response>\n  <header>\n    <resultCode>00</resultCode>\n    <resultMsg>NORMAL SERVICE</resultMsg>\n  </header>\n  <body>\n    <items>\n  <item>\n    <rn>1</rn>\n    <ptNo>1003A05</ptNo>\n    <ptNm>영월2</ptNm>\n    <wmcymd>2014.09.15</wmcymd>\n    <act1>불검출</act1>\n    <act2>불검출</act2>\n    <act3>불검출</act3>\n  </item>\n  <item>\n    <rn>2</rn>\n    <ptNo>1003A05</ptNo>\n    <ptNm>영월2</ptNm>\n    <wmcymd>2015.04.20</wmcymd>\n    <act1>불검출</act1>\n    <act2>불검출</act2>\n    <act3>불검출</act3>\n  </item>\n  <item>\n    <rn>3</rn>\n    <ptNo>1003A05</ptNo>\n    <ptNm>영월2</ptNm>\n    <wmcymd>2015.10.30</wmcymd>\n    <act1>불검출</act1>\n    <act2>불검출</act2>\n    <act3>불검출</act3>\n  </item>\n</items>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>6</totalCount>\n  </body>\n</response>\n"
+}

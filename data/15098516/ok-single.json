@@ -1,0 +1,14 @@
+{
+  "api": "15098516",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/ExpBusArrInfo/GetExpBusTmnList?serviceKey=***&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"tmnCd\":\"010\",\"tmnNm\":\"서울경부\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":252}}}"
+}

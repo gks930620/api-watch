@@ -1,0 +1,14 @@
+{
+  "api": "15058807",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/FoodAdtvInfoService01/getFoodAdtvInfoList01?ServiceKey=***&prdlst_cd=C0103010100000&pc_kor_nm=%EC%BD%94%EC%BD%94%EC%95%84%EB%A7%A4%EC%8A%A4&pageNo=1&numOfRows=1&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":2,\"numOfRows\":1,\"items\":[{\"PRDLST_CD\":\"C0103010100000\",\"PC_KOR_NM\":\"코코아매스\",\"TESTITM_CD\":\"A10029\",\"T_KOR_NM\":\"성상\",\"FNPRT_ITM_NM\":null,\"SPEC_VAL\":\"적합\",\"SPEC_VAL_SUMUP\":\"고유의 향미를 가지고 이미․이취가 없어야 한다.\",\"VALD_BEGN_DT\":\"20140101\",\"VALD_END_DT\":\"20171231\",\"SORC\":null,\"MXMM_VAL\":null,\"MIMM_VAL\":null,\"INJRY_YN\":\"N\",\"UNIT_NM\":null}]}}"
+}

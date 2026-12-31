@@ -1,0 +1,14 @@
+{
+  "api": "15057075",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/MdcDmfInfoService02/getMdcDmfList02?serviceKey=***&pageNo=1&numOfRows=3&entp_name=%EC%97%90%EC%9D%B4%EC%B9%98%EC%BC%80%EC%9D%B4%EC%9D%B4%EB%85%B8%EC%97%94(%EC%A3%BC)&ingr_kor_name=%EA%B5%AC%ED%98%95%ED%9D%A1%EC%B0%A9%ED%83%84",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<response>\n<header>\n<resultCode>00</resultCode>\n<resultMsg>NORMAL SERVICE.</resultMsg>\n</header>\n<body>\n<numOfRows>3</numOfRows>\n<pageNo>1</pageNo>\n<totalCount>1</totalCount>\n<items>\n<item>\n<DMF_PERMIT_NO>116-1-ND</DMF_PERMIT_NO>\n<INGR_KOR_NAME>구형흡착탄</INGR_KOR_NAME>\n<ENTP_NAME>에이치케이이노엔(주)</ENTP_NAME>\n<MNFCTR_NAME>KUREHA CORPORATION</MNFCTR_NAME>\n<MNFCTR_PLACE>Ochiai16, Nishiki-machi, Iwaki-shi, Fukushima 974-8686, Japan</MNFCTR_PLACE>\n<MANUF_COUNTRY_CODE_NM>일본</MANUF_COUNTRY_CODE_NM>\n<DMF_PERMIT_DATE>2004-03-25</DMF_PERMIT_DATE>\n<BIZRNO>2018638914</BIZRNO>\n<NOTICE_CODE>신물질</NOTICE_CODE>\n</item>\n</items>\n</body>\n</response>\n"
+}

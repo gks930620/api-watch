@@ -1,0 +1,14 @@
+{
+  "api": "15000827",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1262000/TravelWarningServiceV3/getTravelWarningListV3?serviceKey=***&pageNo=1&numOfRows=3&returnType=JSON",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"attention\":null,\"attention_note\":\"\",\"attention_partial\":null,\"ban_note\":\"전 지역\",\"ban_yn_partial\":null,\"ban_yna\":\"여행금지\",\"continent\":\"아주\",\"control\":null,\"control_note\":\"\",\"control_partial\":null,\"country_en_name\":\"Afghanistan\",\"country_name\":\"아프가니스탄\",\"id\":\"4\",\"img_url\":\"https://opendata.mofa.go.kr:8444/fileDownload/images/country_images/flags/142/20220318_154306906.gif\",\"img_url_2\":\"https://www.0404.go.kr/files/image/COUNTRY_284/3\",\"iso_code\":\"AF\",\"limita\":null,\"limita_note\":\"\",\"limita_partial\":null,\"wrt_dt\":null},{\"attention\":null,\"attention_note\":\"\",\"attention_partial\":null,\"ban_note\":\"\",\"ban_yn_partial\":null,\"ban_yna\":null,\"continent\":\"유럽\",\"control\":\"여행자제\",\"control_note\":\"전 지역\",\"control_partial\":null,\"country_en_name\":\"Albania\",\"country_name\":\"알바니아\",\"id\":\"8\",\"img_url\":\"https://opendata.mofa.go.kr:8444/fileDownload/images/country_images/flags/144/20220322_100356049.gif\",\"img_url_2\":\"https://www.0404.go.kr/files/image/COUNTRY_300/3\",\"iso_code\":\"AL\",\"limita\":null,\"limita_note\":\"\",\"limita_partial\":null,\"wrt_dt\":null},{\"attention\":null,\"attention_note\":\"알제주\",\"attention_partial\":\"여행유의(일부)\",\"ban_note\":\"\",\"ban_yn_partial\":null,\"ban_yna\":null,\"continent\":\"중동\",\"control\":null,\"control_note\":\"카빌리 지역 6개주 산악지역(부메르데스, 부아라, 티지 우주, 베자이아, 보르즈부아레리즈, 지젤) 포함 3단계 지정 지역을 제외한 지역\",\"control_partial\":\"여행자제(일부)\",\"country_en_name\":\"Algeria\",\"country_name\":\"알제리\",\"id\":\"12\",\"img_url\":\"https://opendata.mofa.go.kr:8444/fileDownload/images/country_images/flags/145/20241010_172610036.png\",\"img_url_2\":\"https://www.0404.go.kr/files/image/COUNTRY_150/3\",\"iso_code\":\"DZ\",\"limita\":null,\"limita_note\":\"국경지역(튀니지(테베사, 엘웨드 동부, 오아글라 동부), 리비아(일리지 동부), 니제르ㆍ말리ㆍ모리타니(타만라셋 남부, 아드라르 남서부, 틴두프 남서부))\",\"limita_partial\":\"철수권고(일부)\",\"wrt_dt\":null}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":197},\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"}}}\n"
+}

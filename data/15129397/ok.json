@@ -1,0 +1,20 @@
+{
+  "api": "15129397",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1230000/as/ScsbidInfoService/getScsbidListSttusThng?serviceKey=***&pageNo=1&numOfRows=3&type=json&inqryDiv=1&inqryBgnDt=202612200000&inqryEndDt=202612262359",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "bidwinnrAdrs",
+    "bidwinnrBizno",
+    "bidwinnrNm",
+    "bidwinnrTelNo",
+    "bidwinnrCeoNm"
+  ],
+  "body": "{\"response\": {\n  \"header\": {\n    \"resultCode\": \"00\",\n    \"resultMsg\": \"정상\"\n  },\n  \"body\": {\n    \"items\": [\n      {\n        \"bidNtceNo\": \"R26BK01891753\",\n        \"bidNtceOrd\": \"000\",\n        \"bidClsfcNo\": \"1\",\n        \"rbidNo\": \"000\",\n        \"ntceDivCd\": \"통050001\",\n        \"bidNtceNm\": \"2027년 KSI연수원 1분기 식자재 구매(단가계약)\",\n        \"prtcptCnum\": \"28\",\n        \"bidwinnrNm\": \"(가림)\",\n        \"bidwinnrBizno\": \"(가림)\",\n        \"bidwinnrCeoNm\": \"(가림)\",\n        \"bidwinnrAdrs\": \"(가림)\",\n        \"bidwinnrTelNo\": \"(가림)\",\n        \"sucsfbidAmt\": \"2154020\",\n        \"sucsfbidRate\": \"88\",\n        \"rlOpengDt\": \"2026-12-16 13:47:59\",\n        \"dminsttCd\": \"Z001808\",\n        \"dminsttNm\": \"재단법인 한국국학진흥원\",\n        \"rgstDt\": \"2026-12-20 10:34:21\",\n        \"fnlSucsfDate\": \"2026-12-20\",\n        \"fnlSucsfCorpOfcl\": \"\"\n      },\n      {\n        \"bidNtceNo\": \"R26BK01844799\",\n        \"bidNtceOrd\": \"000\",\n        \"bidClsfcNo\": \"1\",\n        \"rbidNo\": \"000\",\n        \"ntceDivCd\": \"통050001\",\n        \"bidNtceNm\": \"2027년 상반기 유기고분자응집제(액상) 구매[단가계약](2권역)\",\n        \"prtcptCnum\": \"493\",\n        \"bidwinnrNm\": \"(가림)\",\n        \"bidwinnrBizno\": \"(가림)\",\n        \"bidwinnrCeoNm\": \"(가림)\",\n        \"bidwinnrAdrs\": \"(가림)\",\n        \"bidwinnrTelNo\": \"(가림)\",\n        \"sucsfbidAmt\": \"3137.16\",\n        \"sucsfbidRate\": \"80.495\",\n        \"rlOpengDt\": \"2026-11-30 14:06:02\",\n        \"dminsttCd\": \"B551973\",\n        \"dminsttNm\": \"인천환경공단\",\n        \"rgstDt\": \"2026-12-20 11:21:56\",\n        \"fnlSucsfDate\": \"2026-12-20\",\n        \"fnlSucsfCorpOfcl\": \"\"\n      },\n      {\n        \"bidNtceNo\": \"R26BK01874254\",\n        \"bidNtceOrd\": \"000\",\n        \"bidClsfcNo\": \"1\",\n        \"rbidNo\": \"000\",\n        \"ntceDivCd\": \"통050001\",\n        \"bidNtceNm\": \"치천 지방하천 정비사업 가동보 관급자재 구입\",\n        \"prtcptCnum\": \"14\",\n        \"bidwinnrNm\": \"(가림)\",\n        \"bidwinnrBizno\": \"(가림)\",\n        \"bidwinnrCeoNm\": \"(가림)\",\n        \"bidwinnrAdrs\": \"(가림)\",\n        \"bidwinnrTelNo\": \"(가림)\",\n        \"sucsfbidAmt\": \"312485000\",\n        \"sucsfbidRate\": \"90.001\",\n        \"rlOpengDt\": \"2026-12-10 11:35:32\",\n        \"dminsttCd\": \"4771000\",\n        \"dminsttNm\": \"전북특별자치도 순창군\",\n        \"rgstDt\": \"2026-12-20 11:28:27\",\n        \"fnlSucsfDate\": \"2026-12-20\",\n        \"fnlSucsfCorpOfcl\": \"\"\n      }\n    ],\n    \"numOfRows\": 3,\n    \"pageNo\": 1,\n    \"totalCount\": 1837\n  }\n}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15073906",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/MdeqPrdlstInfoService02/getMdeqPrdlstInfoInq02?serviceKey=***&pageNo=1&numOfRows=1&type=json&PRDLST_NM=%ED%8A%B9%EC%88%98%EC%9E%AC%EC%A7%88%EC%9D%B8%EA%B3%B5%EC%97%89%EB%8D%A9%EC%9D%B4%EA%B4%80%EC%A0%88",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":28,\"numOfRows\":1,\"items\":[{\"item\":{\"MDEQ_PRDLST_SN\":\"14\",\"SIZE_INFO\":\"별첨\",\"CHRTR_INFO\":\"별첨\",\"MNFT_MTH_CONT\":\"별첨\",\"USE_PURPS_CONT\":\"엉덩이관절을 대체하는 임플란트.\",\"USE_MTH_CONT\":\"별첨\",\"ATTN_MTTR_CONT\":\"별첨\",\"VLD_PRD_INFO\":\"별첨\",\"TEST_STND_CONT\":\"별첨\",\"INST_AREA_DIVS_NM\":\"식약처\",\"INDT_NM\":\"수입업\",\"PRMSN_DCLR_DIVS_NM\":\"허가\",\"MEDDEV_ITEM_NO\":\"수허 06-1135 호\",\"PRDLST_NM\":\"특수재질인공엉덩이관절\",\"PRMSN_YMD\":\"2006-11-06\",\"RTRCN_DSCTN_DIVS_CD\":\"2\",\"RTRCN_DSCTN_DT\":\"2025-08-05\",\"PRDT_NM_INFO\":null,\"MDEQ_CLSF_NO\":\"B03040.02\",\"TYPE_INFO\":\"Cepthar Biolox forte liner 02802237외 6건\",\"CLSF_NO_GRAD_CD\":\"4\",\"MNFT_CLNT_NM\":null,\"MNSC_NM\":\"implantcast GmbH\",\"MNSC_NATN_CD\":\"독일\"}}]}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15057173",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/6260000/AirQualityInfoService/getAirQualityInfoClassifiedByStation?serviceKey=***&pageNo=1&numOfRows=3&resultType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultMsg\":\"NORMAL_CODE\",\"resultCode\":\"00\"},\"body\":{\"totalCount\":\"1440\",\"items\":{\"item\":[{\"site\":\"삼락동\",\"areaIndex\":\"221184\",\"controlnumber\":\"2026122101\",\"repItem\":\"O3\",\"repVal\":\"38\",\"repCai\":\"1\",\"so2\":\"0.0031\",\"so2Cai\":\"1\",\"no2\":\"0.0068\",\"no2Cai\":\"1\",\"o3\":\"0.0233\",\"o3Cai\":\"1\",\"co\":\"0.3\",\"coCai\":\"1\",\"pm25\":\"11.0\",\"pm25Cai\":\"1\",\"pm10\":\"12.0\",\"pm10Cai\":\"1\"},{\"site\":\"명장동\",\"areaIndex\":\"221163\",\"controlnumber\":\"2026122101\",\"repItem\":\"O3\",\"repVal\":\"48\",\"repCai\":\"1\",\"so2\":\"0.0015\",\"so2Cai\":\"1\",\"no2\":\"0.0051\",\"no2Cai\":\"1\",\"o3\":\"0.0288\",\"o3Cai\":\"1\",\"co\":\"0.53\",\"coCai\":\"1\",\"pm25\":\"4.0\",\"pm25Cai\":\"1\",\"pm10\":\"4.0\",\"pm10Cai\":\"1\"},{\"site\":\"우동\",\"areaIndex\":\"221185\",\"controlnumber\":\"2026122101\",\"repItem\":\"O3\",\"repVal\":\"30\",\"repCai\":\"1\",\"so2\":\"0.0023\",\"so2Cai\":\"1\",\"no2\":\"0.0058\",\"no2Cai\":\"1\",\"o3\":\"0.0177\",\"o3Cai\":\"1\",\"co\":\"0.26\",\"coCai\":\"1\",\"pm25\":\"2.0\",\"pm25Cai\":\"1\",\"pm10\":\"7.0\",\"pm10Cai\":\"1\"}]},\"pageNo\":\"1\",\"numOfRows\":\"3\"}}}"
+}

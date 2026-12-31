@@ -1,0 +1,16 @@
+{
+  "api": "15101764",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/ChsService2/searchStay2?serviceKey=***&numOfRows=3&pageNo=1&MobileOS=ETC&MobileApp=AppTest&arrange=C&_type=json&lDongRegnCd=26&lDongSignguCd=200&lclsSystm1=AC&lclsSystm2=AC04&lclsSystm3=AC040100",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [
+    "tel"
+  ],
+  "body": "{\"response\": {\"header\":{\"resultCode\":\"0000\",\"resultMsg\":\"OK\"},\"body\": {\"items\": {\"item\":[{\"addr1\":\"釜山广域市 影岛区 下里海岸街10-9 10-9\",\"addr2\":\"\",\"areacode\":\"\",\"sigungucode\":\"\",\"cat1\":\"\",\"cat2\":\"\",\"cat3\":\"\",\"contentid\":\"2670806\",\"contenttypeid\":\"80\",\"createdtime\":\"20200904190338\",\"firstimage\":\"https://tong.visitkorea.or.kr/cms/resource/25/4141825_image2_1.jpg\",\"firstimage2\":\"https://tong.visitkorea.or.kr/cms/resource/25/4141825_image3_1.jpg\",\"cpyrhtDivCd\":\"Type1\",\"mapx\":\"129.0812995237\",\"mapy\":\"35.0692042294\",\"mlevel\":\"6\",\"modifiedtime\":\"20261219193504\",\"tel\":\"(가림)\",\"title\":\"海滩宾馆（Beach motel）（비치모텔）\",\"zipcode\":\"49125\",\"lDongRegnCd\":\"26\",\"lDongSignguCd\":\"200\",\"lclsSystm1\":\"AC\",\"lclsSystm2\":\"AC04\",\"lclsSystm3\":\"AC040100\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":1}}}"
+}

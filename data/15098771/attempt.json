@@ -1,0 +1,14 @@
+{
+  "api": "15098771",
+  "sample": "attempt",
+  "fetchedAt": "2026-12-21T20:35:48.501Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1352000/ODMS_COVID_05/callCovid05Api?serviceKey=***&pageNo=1&numOfRows=3&apiType=xml&create_dt=2022-01-08&_type=json",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<OpenAPI_ServiceResponse>\n<cmmMsgHeader>\n  <errMsg>SERVICE_KEY_IS_NOT_REGISTERED_ERROR</errMsg>\n  <returnAuthMsg>등록되지 않은 서비스키</returnAuthMsg>\n  <returnReasonCode>30</returnReasonCode>\n</cmmMsgHeader>\n</OpenAPI_ServiceResponse>\n"
+}

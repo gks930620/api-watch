@@ -1,0 +1,14 @@
+{
+  "api": "15059518",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/FmlandWthrInfoService/getDayStatistics?ServiceKey=***&pageNo=1&numOfRows=3&ST_YMD=20161201&ED_YMD=20161201&AREA_ID=4122000000&PA_CROP_SPE_ID=PA130201",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml; charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><dataType>XML</dataType><items><item><areaId>4122000000</areaId><areaName>평택</areaName><dayAvgRhm>59</dayAvgRhm><dayAvgTa>5</dayAvgTa><dayAvgWs>3</dayAvgWs><dayMaxTa>9</dayMaxTa><dayMinRhm>19</dayMinRhm><dayMinTa>0</dayMinTa><daySumRn>0</daySumRn><daySumSs>0</daySumSs><paCropName>무</paCropName><paCropSpeId>PA130201</paCropSpeId><paCropSpeName>봄</paCropSpeName><wrnCd></wrnCd><wrnCount>0</wrnCount><ymd>2016-12-01 00:00:00</ymd></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>\r\n"
+}

@@ -1,0 +1,16 @@
+{
+  "api": "15141809",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552845/katSale/trades?serviceKey=***&pageNo=1&numOfRows=3&returnType=json&cond%5Btrd_clcln_ymd%3A%3AEQ%5D=2025-02-10&cond%5Bwhsl_mrkt_cd%3A%3AEQ%5D=110001&cond%5Bcorp_cd%3A%3AEQ%5D=11000101&cond%5Bgds_lclsf_cd%3A%3AEQ%5D=05&cond%5Bgds_mclsf_cd%3A%3AEQ%5D=01&cond%5Bgds_sclsf_cd%3A%3AEQ%5D=99&selectable=corp_cd",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/json",
+  "masked": [
+    "pageNo:3"
+  ],
+  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\",\n      \"returnAuthMsg\": \"등록되지 않은 서비스키\",\n      \"returnReasonCode\": \"30\"\n    }\n  }\n}\n"
+}

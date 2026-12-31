@@ -1,0 +1,26 @@
+{
+  "api": "15157254",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B010003/OnbidCltrBidRsltDtlSrvc2/getCltrBidRsltDtl2?serviceKey=***&pageNo=1&numOfRows=3&cltrMngNo=2026-14712-004&pbctCdtnNo=6209333",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [
+    "onbidCltrNm:3",
+    "onbidPbancNm:3",
+    "urlAdr",
+    "lrmUrlAdrList",
+    "ltnoPnu",
+    "rdnmPnu",
+    "thnlImgUrlAdr",
+    "prptNm:3",
+    "mvastCmdtyNm:3",
+    "zadrNm:3",
+    "dtlCltrNm:3"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><response>\n  <header>\n    <resultCode>00</resultCode>\n    <resultMsg>NORMAL_CODE</resultMsg>\n  </header>\n  <body>\n    <items>\n      <item>\n        <onbidCltrno>2042994</onbidCltrno>\n        <cltrMngNo>2026-14712-004</cltrMngNo>\n        <pbctCdtnNo>6209333</pbctCdtnNo>\n        <onbidPbancNo>905855</onbidPbancNo>\n        <pbctNo>10101574</pbctNo>\n        <prptDivCd>0007</prptDivCd>\n        <prptDivNm>압류재산</prptDivNm>\n        <dspsMthodCd>0001</dspsMthodCd>\n        <dspsMthodNm>매각</dspsMthodNm>\n        <cltrUsgLclsCtgrId>10000</cltrUsgLclsCtgrId>\n        <cltrUsgMclsCtgrId>10100</cltrUsgMclsCtgrId>\n        <cltrUsgSclsCtgrId>10104</cltrUsgSclsCtgrId>\n        <cltrUsgLclsCtgrNm>부동산</cltrUsgLclsCtgrNm>\n        <cltrUsgMclsCtgrNm>토지</cltrUsgMclsCtgrNm>\n        <cltrUsgSclsCtgrNm>답</cltrUsgSclsCtgrNm>\n        <onbidCltrNm>경상북도 예천군 용문면 (이하 가림)</onbidCltrNm>\n        <usbdNft>7</usbdNft>\n        <pbctNsq>046</pbctNsq>\n        <pbctsn/>\n        <apslEvlAmt>21372000</apslEvlAmt>\n        <lowstBidPrcIndctCont>8549000</lowstBidPrcIndctCont>\n        <apslPrcCtrsLowstBidRto>40</apslPrcCtrsLowstBidRto>\n        <frstCtrsLowstBidPrcRto/>\n        <feeRate>60</feeRate>\n        <cltrOpbdDt>202612241100</cltrOpbdDt>\n        <pbctStatCd>0011</pbctStatCd>\n        <pbctStatNm>유찰</pbctStatNm>\n        <scfbAmt/>\n        <vldBddrNope>0</vldBddrNope>\n        <nfctBddrNope>0</nfctBddrNope>\n        <orgNm>한국자산관리공사</orgNm>\n        <pbancMngNo>202609-32167-00</pbancMngNo>\n        <onbidPbancNm>(대구경북지역본부) 2026년 제062차 (이하 가림)</onbidPbancNm>\n        <bidMthodCd>0001</bidMthodCd>\n        <bidMthodNm>최고가방식</bidMthodNm>\n        <cptnMthodCd>0001</cptnMthodCd>\n        <cptnMthodNm>일반경쟁</cptnMthodNm>\n        <totalamtUnpcDivCd>0001</totalamtUnpcDivCd>\n        <totalamtUnpcDivNm>총액</totalamtUnpcDivNm>\n        <cltrBidBgngDt>202612211400</cltrBidBgngDt>\n        <cltrBidEndDt>202612231700</cltrBidEndDt>\n        <opbdBgngDt>202612241101</opbdBgngDt>\n        <opbdCmptnDt>202612241104</opbdCmptnDt>\n        <apslPrcCtrsScfbPrcRto>0</apslPrcCtrsScfbPrcRto>\n        <lowstBidCtrsScfbPrcRto>0</lowstBidCtrsScfbPrcRto>\n        <pbctTdpsCont>입찰가격*10%</pbctTdpsCont>\n        <bidDivCd>0001</bidDivCd>\n        <bidDivNm>전자입찰</bidDivNm>\n        <bidAmtClgCont/>\n        <afsbRtrcnRsnCont/>\n        <rtrcnRsnCont>유효한 입찰자 없음</rtrcnRsnCont>\n      </item>\n    </items>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>1</totalCount>\n  </body>\n</response>\n"
+}

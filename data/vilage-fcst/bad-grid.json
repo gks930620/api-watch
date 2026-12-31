@@ -1,0 +1,14 @@
+{
+  "api": "vilage-fcst",
+  "sample": "bad-grid",
+  "fetchedAt": "2026-12-27T11:52:25.067Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=***&pageNo=1&numOfRows=3&dataType=JSON&base_date=20261226&base_time=2300&nx=999&ny=999",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"baseDate\":\"20261226\",\"baseTime\":\"2300\",\"category\":\"TMP\",\"fcstDate\":\"20261227\",\"fcstTime\":\"0000\",\"fcstValue\":\"-999\",\"nx\":999,\"ny\":999},{\"baseDate\":\"20261226\",\"baseTime\":\"2300\",\"category\":\"UUU\",\"fcstDate\":\"20261227\",\"fcstTime\":\"0000\",\"fcstValue\":\"-998.9\",\"nx\":999,\"ny\":999},{\"baseDate\":\"20261226\",\"baseTime\":\"2300\",\"category\":\"VVV\",\"fcstDate\":\"20261227\",\"fcstTime\":\"0000\",\"fcstValue\":\"-999\",\"nx\":999,\"ny\":999}]},\"pageNo\":1,\"numOfRows\":3,\"totalCount\":980}}}"
+}

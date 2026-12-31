@@ -1,0 +1,14 @@
+{
+  "api": "15140153",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551177/statusOfAllFltDeOdp/getFltDeparturesDeOdp?serviceKey=***&pageNo=1&numOfRows=3&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":3,\"pageNo\":1,\"totalCount\":10107,\"items\":[{\"fid\":\"2026121100000008034542\",\"codeshare\":\"Master\",\"masterFlightId\":null,\"flightId\":\"VJ861Y\",\"airline\":\"비엣젯항공\",\"airport\":\"호찌민\",\"airportCode\":\"SGN\",\"passengerOrCargo\":\"Passenger\",\"scheduleDatetime\":\"202612180005\",\"estimatedDatetime\":\"202612180011\",\"chkinRange\":\"E12-E18\",\"fstandPosition\":\"106\",\"gateNumber\":\"106\",\"terminalId\":\"P02\",\"remark\":\"출발\",\"typeOfFlight\":\"I\",\"aircraftSubtype\":\"321\",\"aircraftRegNo\":\"VNA532\",\"tmp1\":null,\"tmp2\":null},{\"fid\":\"2026121200000008036800\",\"codeshare\":\"Master\",\"masterFlightId\":null,\"flightId\":\"9G401\",\"airline\":\"썬푸꾸옥항공\",\"airport\":\"호찌민\",\"airportCode\":\"SGN\",\"passengerOrCargo\":\"Passenger\",\"scheduleDatetime\":\"202612180010\",\"estimatedDatetime\":\"202612180009\",\"chkinRange\":\"E01-E11\",\"fstandPosition\":\"114\",\"gateNumber\":\"114\",\"terminalId\":\"P02\",\"remark\":\"출발\",\"typeOfFlight\":\"I\",\"aircraftSubtype\":\"32Q\",\"aircraftRegNo\":\"VNA920\",\"tmp1\":null,\"tmp2\":null},{\"fid\":\"2026121200000008037345\",\"codeshare\":\"Master\",\"masterFlightId\":null,\"flightId\":\"ET673\",\"airline\":\"에티오피아항공\",\"airport\":\"아디스아바바/볼레\",\"airportCode\":\"ADD\",\"passengerOrCargo\":\"Passenger\",\"scheduleDatetime\":\"202612180010\",\"estimatedDatetime\":\"202612180052\",\"chkinRange\":\"D26-D34\",\"fstandPosition\":\"14\",\"gateNumber\":\"14\",\"terminalId\":\"P01\",\"remark\":\"출발\",\"typeOfFlight\":\"I\",\"aircraftSubtype\":\"359\",\"aircraftRegNo\":\"ETBCE\",\"tmp1\":null,\"tmp2\":null}]}}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15058166",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/ApHusBidPblAncInfoOfferServiceV3/getHsmpCdSearchV3?serviceKey=***&kaptCode=A54032023&regDate=20180101&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"response\":{\"body\":{\"items\":[{\"bidNum\":\"20140303151412984\",\"aptCode\":\"A54032023\",\"bidArea\":12,\"bidTitle\":\"주택화재보험 선정\",\"bidContent\":\"순천조례대주아파트 아파트화재보험업체선정  입찰공고중입니다.\\r\\n많은 응찰바랍니다.\",\"bidRegDate\":\"2018-03-08\",\"bidDeadline\":\"2018-03-20 18:00:00\",\"bidKaptname\":\"조례대주아파트\",\"bidState\":\"1\",\"codeAuth\":\"01\",\"codeKind\":\"01\",\"codeClassifyType1\":\"02\",\"codeClassifyType2\":\"03\",\"codeClassifyType3\":\"12\",\"bidEmrgYn\":\"N\",\"codeWay\":\"00\",\"codeSucWay\":\"02\",\"bidCreditConfYn\":\"Y\",\"bidFieldDesDate\":null,\"bidFieldDesLoc\":null,\"bidMngCertYn\":\"N\",\"bidReqDocs\":null,\"bidDocsDeadline\":null,\"bidGuaranteeYn\":\"N\",\"bidTermsOfPayment\":\" \",\"bidReason\":\" \",\"bidFileSeq\":\"1381392\"},{\"bidNum\":\"20180206163319946\",\"aptCode\":\"A54032023\",\"bidArea\":12,\"bidTitle\":\"소방시설 작동기능점검 업체선정\",\"bidContent\":\" 현장을 직접 방문하시어 확인하여 주시기 바랍니다. \\r\\n\\r\\n많은 참여 바랍니다.\",\"bidRegDate\":\"2018-02-06\",\"bidDeadline\":\"2018-02-19 18:00:00\",\"bidKaptname\":\"조례대주아파트\",\"bidState\":\"1\",\"codeAuth\":\"01\",\"codeKind\":\"01\",\"codeClassifyType1\":\"02\",\"codeClassifyType2\":\"03\",\"codeClassifyType3\":\"12\",\"bidEmrgYn\":\"N\",\"codeWay\":\"00\",\"codeSucWay\":\"02\",\"bidCreditConfYn\":\"Y\",\"bidFieldDesDate\":null,\"bidFieldDesLoc\":null,\"bidMngCertYn\":\"Y\",\"bidReqDocs\":\"공고문 참조\",\"bidDocsDeadline\":\"2018-02-19 18:00:00\",\"bidGuaranteeYn\":\"Y\",\"bidTermsOfPayment\":\" \",\"bidReason\":\" \",\"bidFileSeq\":\"1348831\"},{\"bidNum\":\"20180308151708269\",\"aptCode\":\"A54032023\",\"bidArea\":12,\"bidTitle\":\"물탱크 청소업체 선정\",\"bidContent\":\"많은 참여 바랍니다. \",\"bidRegDate\":\"2018-03-08\",\"bidDeadline\":\"2018-03-20 18:00:00\",\"bidKaptname\":\"조례대주아파트\",\"bidState\":\"1\",\"codeAuth\":\"01\",\"codeKind\":\"01\",\"codeClassifyType1\":\"02\",\"codeClassifyType2\":\"03\",\"codeClassifyType3\":\"10\",\"bidEmrgYn\":\"N\",\"codeWay\":\"00\",\"codeSucWay\":\"02\",\"bidCreditConfYn\":\"N\",\"bidFieldDesDate\":null,\"bidFieldDesLoc\":null,\"bidMngCertYn\":\"Y\",\"bidReqDocs\":\"입찰 공고문 참고\",\"bidDocsDeadline\":\"2018-03-20 18:00:00\",\"bidGuaranteeYn\":\"Y\",\"bidTermsOfPayment\":\" \",\"bidReason\":\" \",\"bidFileSeq\":\"1380891\"}],\"numOfRows\":3,\"pageNo\":1,\"totalCount\":9},\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"}}}"
+}

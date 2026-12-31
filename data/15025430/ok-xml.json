@@ -1,0 +1,14 @@
+{
+  "api": "15025430",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1262000/TravelSpecialWarningServiceV3/getTravelSpecialWarningListV3?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"continent\":\"미주\",\"country_en_name\":\"Bolivia\",\"country_name\":\"볼리비아\",\"id\":\"68\",\"img_url\":\"https://opendata.mofa.go.kr:8444/fileDownload/images/country_images/flags/98/20241007_155421689.png\",\"img_url_2\":\"https://www.0404.go.kr/files/image/COUNTRY_92/3\",\"iso_code\":\"BO\",\"spban_note\":null,\"spban_yn_partial\":null,\"spban_yna\":null,\"splimit\":null,\"splimit_note\":\"3단계를 제외한 전지역\",\"splimit_partial\":\"특별여행주의보(일부)\",\"wrt_dt\":null},{\"continent\":\"아주\",\"country_en_name\":\"China\",\"country_name\":\"중국\",\"id\":\"156\",\"img_url\":\"https://opendata.mofa.go.kr:8444/fileDownload/images/country_images/flags/182/20241007_182058339.jpeg\",\"img_url_2\":\"https://www.0404.go.kr/files/image/COUNTRY_189/3\",\"iso_code\":\"CN\",\"spban_note\":null,\"spban_yn_partial\":null,\"spban_yna\":null,\"splimit\":null,\"splimit_note\":\"티베트 및 신장위구르자치구 지역\",\"splimit_partial\":\"특별여행주의보(일부)\",\"wrt_dt\":null},{\"continent\":\"미주\",\"country_en_name\":\"Cuba\",\"country_name\":\"쿠바\",\"id\":\"192\",\"img_url\":\"https://opendata.mofa.go.kr:8444/fileDownload/images/country_images/flags/205/20220318_160637411.gif\",\"img_url_2\":\"https://www.0404.go.kr/files/image/COUNTRY_327/3\",\"iso_code\":\"CU\",\"spban_note\":null,\"spban_yn_partial\":null,\"spban_yna\":null,\"splimit\":\"특별여행주의보\",\"splimit_note\":\"전지역 전 지역\",\"splimit_partial\":null,\"wrt_dt\":null}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":10},\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"}}}\n"
+}

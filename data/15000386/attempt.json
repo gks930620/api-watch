@@ -1,0 +1,14 @@
+{
+  "api": "15000386",
+  "sample": "attempt",
+  "fetchedAt": "2026-12-21T20:35:48.501Z",
+  "request": {
+    "method": "GET",
+    "url": "http://openapi.changwon.go.kr/rest/bis/ArriveInfo/?serviceKey=***&station=379000814&Route=379000100&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": ""
+}

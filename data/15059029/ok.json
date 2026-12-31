@@ -1,0 +1,14 @@
+{
+  "api": "15059029",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B550928/searchLtcInsttService02/getLtcInsttSeachList02?serviceKey=***&siDoCd=11&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"adminNm\":\"소망노인복지센터\",\"adminPttnCd\":\"C01\",\"longTermAdminSym\":31123000220,\"longTermPeribRgtDt\":20160219,\"siDoCd\":11,\"siGunGuCd\":230,\"stpRptDt\":20160219},{\"adminNm\":\"소망노인복지센터\",\"adminPttnCd\":\"C02\",\"longTermAdminSym\":31123000220,\"longTermPeribRgtDt\":20160219,\"siDoCd\":11,\"siGunGuCd\":230,\"stpRptDt\":20160219},{\"adminNm\":\"경동복지상사\",\"adminPttnCd\":\"C06\",\"longTermAdminSym\":31123000222,\"longTermPeribRgtDt\":20160302,\"siDoCd\":11,\"siGunGuCd\":230,\"stpRptDt\":20160302},{\"adminNm\":\"한울재가복지센터\",\"adminPttnCd\":\"C01\",\"longTermAdminSym\":31123000228,\"longTermPeribRgtDt\":20160429,\"siDoCd\":11,\"siGunGuCd\":230,\"stpRptDt\":20160429},{\"adminNm\":\"한울재가복지센터\",\"adminPttnCd\":\"C02\",\"longTermAdminSym\":31123000228,\"longTermPeribRgtDt\":20160429,\"siDoCd\":11,\"siGunGuCd\":230,\"stpRptDt\":20160429},{\"adminNm\":\"백합재가노인복지센터\",\"adminPttnCd\":\"C01\",\"longTermAdminSym\":31123000231,\"longTermPeribRgtDt\":20160608,\"siDoCd\":11,\"siGunGuCd\":230,\"stpRptDt\":20160608},{\"adminNm\":\"백합재가노인복지센터\",\"adminPttnCd\":\"C02\",\"longTermAdminSym\":31123000231,\"longTermPeribRgtDt\":20160608,\"siDoCd\":11,\"siGunGuCd\":230,\"stpRptDt\":20160608},{\"adminNm\":\"힐링소사이어티주식회사(효케어)\",\"adminPttnCd\":\"C01\",\"longTermAdminSym\":31123000234,\"longTermPeribRgtDt\":20160707,\"siDoCd\":11,\"siGunGuCd\":230,\"stpRptDt\":20160707},{\"adminNm\":\"다솜데이케어센터\",\"adminPttnCd\":\"C01\",\"longTermAdminSym\":31123000235,\"longTermPeribRgtDt\":20160718,\"siDoCd\":11,\"siGunGuCd\":230,\"stpRptDt\":20160718},{\"adminNm\":\"다솜데이케어센터\",\"adminPttnCd\":\"C02\",\"longTermAdminSym\":31123000235,\"longTermPeribRgtDt\":20160718,\"siDoCd\":11,\"siGunGuCd\":230,\"stpRptDt\":20160718}]},\"numOfRows\":10,\"pageNo\":1,\"totalCount\":6079}}}"
+}

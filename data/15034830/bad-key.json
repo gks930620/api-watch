@@ -1,0 +1,30 @@
+{
+  "api": "15034830",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T20:55:16.004Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B410001/kotra_nationalInformation/natnInfo/natnInfo?serviceKey=***&type=json&isoWd2CntCd=VN",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/json",
+  "masked": [
+    "acplcRstrtTelno",
+    "bizHotel",
+    "bizHotelTelno",
+    "cmpnyEmail",
+    "cmpnyTelno",
+    "compEmail",
+    "compTelno",
+    "gsthsTelno",
+    "gvrnInsttTelno",
+    "hsptlTelno",
+    "insttTelno",
+    "krppRstrtTelno",
+    "ptitmTaxexLmtCntnt",
+    "telInstlMthCntnt",
+    "usimRmnPcsCntnt"
+  ],
+  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\",\n      \"returnAuthMsg\": \"등록되지 않은 서비스키\",\n      \"returnReasonCode\": \"30\"\n    }\n  }\n}\n"
+}

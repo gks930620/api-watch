@@ -1,0 +1,14 @@
+{
+  "api": "15016368",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1480523/MetalMeasuringResultService/MetalService?ServiceKey=***&pageNo=1&numOfRows=3&date=20171208&stationcode=1&itemcode=90303&timecode=RH02",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<response>\n  <header>\n    <resultCode>00</resultCode>\n    <resultMsg>NORMAL SERVICE</resultMsg>\n  </header>\n  <body>\n    <items>\n  <item>\n    <sdate>20171208000000</sdate>\n    <stationcode>1</stationcode>\n    <itemcode>90303</itemcode>\n    <timecode>RH02</timecode>\n    <value>24.125</value>\n  </item>\n  <item>\n    <sdate>20171208020000</sdate>\n    <stationcode>1</stationcode>\n    <itemcode>90303</itemcode>\n    <timecode>RH02</timecode>\n    <value>26.973</value>\n  </item>\n  <item>\n    <sdate>20171208040000</sdate>\n    <stationcode>1</stationcode>\n    <itemcode>90303</itemcode>\n    <timecode>RH02</timecode>\n    <value>25.986</value>\n  </item>\n</items>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>12</totalCount>\n  </body>\n</response>\n"
+}

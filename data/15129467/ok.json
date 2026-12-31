@@ -1,0 +1,14 @@
+{
+  "api": "15129467",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1230000/ao/IndstrytyBaseLawrgltInfoService/getIndstrytyBaseLawrgltInfoList?serviceKey=***&pageNo=1&numOfRows=3&indstrytyClsfcCd=41&indstrytyNm=%EB%82%98%EB%AC%B4%EB%B3%91%EC%9B%90(1%EC%A2%85)&indstrytyCd=4161&inqryBgnDt=201801010000&inqryEndDt=201807312359&type=json&indstrytyUseYn=Y",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\": {\n  \"header\": {\n    \"resultCode\": \"00\",\n    \"resultMsg\": \"정상\"\n  },\n  \"body\": {\n    \"items\": [\n      {\n        \"indstrytyClsfcCd\": \"41\",\n        \"indstrytyClsfcNm\": \"산림\",\n        \"indstrytyCd\": \"4161\",\n        \"indstrytyNm\": \"나무병원(1종)\",\n        \"baseLawordNm\": \"산림보호법\",\n        \"baseLawordArtclClauseNm\": \"제21조의9\",\n        \"baseLawordUrl\": \"\",\n        \"rltnRgltCntnts\": \"\",\n        \"inclsnLcns\": \"\",\n        \"indstrytyUseYn\": \"Y\",\n        \"indstrytyRgstDt\": \"2018-06-29 17:22:43\",\n        \"indstrytyChgDt\": \"2024-05-02 11:00:48\"\n      }\n    ],\n    \"numOfRows\": 3,\n    \"pageNo\": 1,\n    \"totalCount\": 1\n  }\n}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15094807",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetMarketIndexInfoService_V3/getDerivationProductMarketIndex_V3?serviceKey=***&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<response>\n    <header>\n        <resultCode>00</resultCode>\n        <resultMsg>NORMAL SERVICE.</resultMsg>\n    </header>\n    <body>\n        <numOfRows>3</numOfRows>\n        <pageNo>1</pageNo>\n        <totalCount>380643</totalCount>\n        <items>\n            <item>\n                <basDt>20261218</basDt>\n                <idxNm>10년국채선물 레버리지지수</idxNm>\n                <clpr>1911.82</clpr>\n                <vs>-10.57</vs>\n                <fltRt>-.55</fltRt>\n                <mkp>1909.36</mkp>\n                <hipr>1914.24</hipr>\n                <lopr>1905.56</lopr>\n                <trqu>0</trqu>\n                <trPrc>0</trPrc>\n            </item>\n            <item>\n                <basDt>20261218</basDt>\n                <idxNm>10년국채선물 인버스 레버리지지수</idxNm>\n                <clpr>870.69</clpr>\n                <vs>4.91</vs>\n                <fltRt>.57</fltRt>\n                <mkp>871.8</mkp>\n                <hipr>873.51</hipr>\n                <lopr>869.61</lopr>\n                <trqu>0</trqu>\n                <trPrc>0</trPrc>\n            </item>\n            <item>\n                <basDt>20261218</basDt>\n                <idxNm>10년국채선물 인버스지수</idxNm>\n                <clpr>1265.72</clpr>\n                <vs>3.64</vs>\n                <fltRt>.29</fltRt>\n                <mkp>1266.52</mkp>\n                <hipr>1267.77</hipr>\n                <lopr>1264.92</lopr>\n                <trqu>0</trqu>\n                <trPrc>0</trPrc>\n            </item>\n        </items>\n    </body>\n</response>\n"
+}

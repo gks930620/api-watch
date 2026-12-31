@@ -1,0 +1,14 @@
+{
+  "api": "15128560",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/TarRlteTarService1/searchKeyword1?serviceKey=***&pageNo=1&numOfRows=3&MobileOS=ETC&MobileApp=AppTest&baseYm=202503&areaCd=51&signguCd=51130&keyword=%EB%AE%A4%EC%A7%80%EC%97%84%EC%82%B0",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header>\n  <resultCode>0000</resultCode>\n  <resultMsg>OK</resultMsg>\n</header><body><items>\n  <item>\n    <baseYm>202503</baseYm>\n    <tAtsCd>0bfeca2105aa7bf8d83e4622e5da19ec</tAtsCd>\n    <tAtsNm>뮤지엄산</tAtsNm>\n    <areaCd>51</areaCd>\n    <areaNm>강원특별자치도</areaNm>\n    <signguCd>51130</signguCd>\n    <signguNm>원주시</signguNm>\n    <rlteTatsCd>85f72636fc5aa3de9bcabe7b39daa546</rlteTatsCd>\n    <rlteTatsNm>스톤크릭</rlteTatsNm>\n    <rlteRegnCd>51</rlteRegnCd>\n    <rlteRegnNm>강원특별자치도</rlteRegnNm>\n    <rlteSignguCd>51130</rlteSignguCd>\n    <rlteSignguNm>원주시</rlteSignguNm>\n    <rlteCtgryLclsNm>음식</rlteCtgryLclsNm>\n    <rlteCtgryMclsNm>음식</rlteCtgryMclsNm>\n    <rlteCtgrySclsNm>카페/찻집</rlteCtgrySclsNm>\n    <rlteRank>1</rlteRank>\n  </item>\n  <item>\n    <baseYm>202503</baseYm>\n    <tAtsCd>0bfeca2105aa7bf8d83e4622e5da19ec</tAtsCd>\n    <tAtsNm>뮤지엄산</tAtsNm>\n    <areaCd>51</areaCd>\n    <areaNm>강원특별자치도</areaNm>\n    <signguCd>51130</signguCd>\n    <signguNm>원주시</signguNm>\n    <rlteTatsCd>31c13fce36918d9c6bab361f0fd20cc7</rlteTatsCd>\n    <rlteTatsNm>황금들밥/오크밸리월송점</rlteTatsNm>\n    <rlteRegnCd>51</rlteRegnCd>\n    <rlteRegnNm>강원특별자치도</rlteRegnNm>\n    <rlteSignguCd>51130</rlteSignguCd>\n    <rlteSignguNm>원주시</rlteSignguNm>\n    <rlteCtgryLclsNm>음식</rlteCtgryLclsNm>\n    <rlteCtgryMclsNm>음식</rlteCtgryMclsNm>\n    <rlteCtgrySclsNm>한식</rlteCtgrySclsNm>\n    <rlteRank>2</rlteRank>\n  </item>\n  <item>\n    <baseYm>202503</baseYm>\n    <tAtsCd>0bfeca2105aa7bf8d83e4622e5da19ec</tAtsCd>\n    <tAtsNm>뮤지엄산</tAtsNm>\n    <areaCd>51</areaCd>\n    <areaNm>강원특별자치도</areaNm>\n    <signguCd>51130</signguCd>\n    <signguNm>원주시</signguNm>\n    <rlteTatsCd>3816e6ec41e2c0ccbb821954d69a1e95</rlteTatsCd>\n    <rlteTatsNm>오크밸리리조트/빌리지센터</rlteTatsNm>\n    <rlteRegnCd>51</rlteRegnCd>\n    <rlteRegnNm>강원특별자치도</rlteRegnNm>\n    <rlteSignguCd>51130</rlteSignguCd>\n    <rlteSignguNm>원주시</rlteSignguNm>\n    <rlteCtgryLclsNm>관광지</rlteCtgryLclsNm>\n    <rlteCtgryMclsNm>문화관광</rlteCtgryMclsNm>\n    <rlteCtgrySclsNm>복합관광시설</rlteCtgrySclsNm>\n    <rlteRank>3</rlteRank>\n  </item>\n</items>  <numOfRows>3</numOfRows>\n  <pageNo>1</pageNo>\n  <totalCount>50</totalCount>\n</body></response>"
+}

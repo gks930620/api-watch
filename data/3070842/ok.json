@@ -1,0 +1,14 @@
+{
+  "api": "3070842",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1400000/forestStusService/getfirestatsservice?ServiceKey=***&numOfRows=3&pageNo=1&searchStDt=20160101&searchEdDt=20160825&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"damagearea\":0.1,\"endday\":25,\"endmonth\":\"08\",\"endtime\":\"18:10:00\",\"endyear\":2016,\"firecause\":\"기타\",\"locbunji\":\"산163\",\"locdong\":\"운룡\",\"locgungu\":\"순천\",\"locmenu\":\"주암\",\"locsi\":\"전남\",\"startday\":25,\"startdayofweek\":\"목요일\",\"startmonth\":\"08\",\"starttime\":\"13:25:00\",\"startyear\":2016},{\"damagearea\":0.03,\"endday\":25,\"endmonth\":\"08\",\"endtime\":\"14:00:00\",\"endyear\":2016,\"firecause\":\"기타\",\"locbunji\":\"산12\",\"locdong\":\"오설\",\"locgungu\":\"달성\",\"locmenu\":\"구지\",\"locsi\":\"대구\",\"startday\":25,\"startdayofweek\":\"목요일\",\"startmonth\":\"08\",\"starttime\":\"12:40:00\",\"startyear\":2016},{\"damagearea\":0.05,\"endday\":24,\"endmonth\":\"08\",\"endtime\":\"18:00:00\",\"endyear\":2016,\"firecause\":\"입산자실화\",\"locbunji\":\"산67\",\"locgungu\":\"북\",\"locmenu\":\"팔달\",\"locsi\":\"대구\",\"startday\":24,\"startdayofweek\":\"수요일\",\"startmonth\":\"08\",\"starttime\":\"16:54:00\",\"startyear\":2016}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":361}}}"
+}

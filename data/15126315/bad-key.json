@@ -1,0 +1,20 @@
+{
+  "api": "15126315",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/MllBsDtl_4Service/getMllBsInfoDetail_4?serviceKey=***&pageNo=1&numOfRows=3&resultType=json&opnSn=878675976369799584&prmmiMnno=2021-%EC%84%9C%EC%9A%B8%EA%B0%95%EB%8F%99-0422&brno=1198288946",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/json",
+  "masked": [
+    "chrgDeptTelno",
+    "fxno",
+    "rprsvEmladr",
+    "rprsvNm",
+    "telno"
+  ],
+  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\",\n      \"returnAuthMsg\": \"등록되지 않은 서비스키\",\n      \"returnReasonCode\": \"30\"\n    }\n  }\n}\n"
+}

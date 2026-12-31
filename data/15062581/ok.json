@@ -1,0 +1,14 @@
+{
+  "api": "15062581",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B550598/smppCertInfo/getDPrductList?ServiceKey=***&stdrDate=20190131&bsnmNo=3808100318&detailPrdnmNo=8111189901&numOfRows=3&pageNo=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>\n<response>\n    <HeaderValueList>\n        <resultCode>00</resultCode>\n        <resultMsg>성공</resultMsg>\n    </HeaderValueList>\n    <body>\n        <items>\n            <item>\n                <certSeCode>01</certSeCode>\n                <validPdBeginDe>20170220</validPdBeginDe>\n                <validPdEndDe>20190219</validPdEndDe>\n                <certfcDe>20170220</certfcDe>\n                <detailPrdnmNo>8111189901</detailPrdnmNo>\n            </item>\n            <item>\n                <certSeCode>01</certSeCode>\n                <validPdBeginDe>20170220</validPdBeginDe>\n                <validPdEndDe>20190219</validPdEndDe>\n                <certfcDe>20170220</certfcDe>\n                <detailPrdnmNo>8111189901</detailPrdnmNo>\n            </item>\n        </items>\n    </body>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>2</totalCount>\n</response>\n"
+}

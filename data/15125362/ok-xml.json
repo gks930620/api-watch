@@ -1,0 +1,18 @@
+{
+  "api": "15125362",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552735/kisedCertService01/getProductInformation01?serviceKey=***&page=1&perPage=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml; charset=UTF-8",
+  "masked": [
+    "ntrp_nm",
+    "brno",
+    "hmpg"
+  ],
+  "body": "<results><currentCount>3</currentCount><data><item><col name=\"manu_nm\">정보통신 공사업</col><col name=\"ntrp_nm\">(가림)</col><col name=\"brno\">(가림)</col><col name=\"confmdoc_expr_dt\">20291224</col><col name=\"confmdoc_isu_dt\">20261224</col><col name=\"confmdoc_isu_no\">202612264210100280</col><col name=\"hmpg\"></col><col name=\"lwdg_nm\">경기도</col></item><item><col name=\"ntrp_nm\">(가림)</col><col name=\"brno\">(가림)</col><col name=\"confmdoc_expr_dt\">20291223</col><col name=\"confmdoc_isu_dt\">20261223</col><col name=\"confmdoc_isu_no\">202612103090100221</col><col name=\"hmpg\"></col><col name=\"lwdg_nm\">경상북도</col><col name=\"manu_nm\">구증구포 구기자차</col></item><item><col name=\"manu_nm\">핑키 사르르 밤팩트</col><col name=\"ntrp_nm\">(가림)</col><col name=\"brno\">(가림)</col><col name=\"confmdoc_expr_dt\">20291223</col><col name=\"confmdoc_isu_dt\">20261223</col><col name=\"confmdoc_isu_no\">202612204230100179</col><col name=\"hmpg\">(가림)</col><col name=\"lwdg_nm\">경기도</col></item></data><matchCount>6694</matchCount><page>1</page><perPage>3</perPage><totalCount>6694</totalCount></results>"
+}

@@ -1,0 +1,16 @@
+{
+  "api": "15108168",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/service/GetSBProfileInfoService/getCsdoStatus?serviceKey=***&pageNo=1&numOfRows=3&resultType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [
+    "rprSexNm"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":3,\"pageNo\":1,\"totalCount\":2396,\"items\":{\"item\":[{\"basYm\":\"202606\",\"rprSexNm\":\"(가림)\",\"rprAggrNm\":\"30세 미만\",\"estbYr\":\"2018\",\"bizAreaNm\":\"강원특별자치도 원주시\",\"bizBzcCd\":\"49\",\"bizBzcCdNm\":\"육상 운송 및 파이프라인 운송업\",\"empeCntNm\":\"0명\",\"csdoClsfNm\":\"휴폐업\"},{\"basYm\":\"202606\",\"rprSexNm\":\"(가림)\",\"rprAggrNm\":\"30세 미만\",\"estbYr\":\"2019\",\"bizAreaNm\":\"강원특별자치도 원주시\",\"bizBzcCd\":\"49\",\"bizBzcCdNm\":\"육상 운송 및 파이프라인 운송업\",\"empeCntNm\":\"0명\",\"csdoClsfNm\":\"휴폐업\"},{\"basYm\":\"202606\",\"rprSexNm\":\"(가림)\",\"rprAggrNm\":\"30세 미만\",\"estbYr\":\"2017\",\"bizAreaNm\":\"강원특별자치도 원주시\",\"bizBzcCd\":\"49\",\"bizBzcCdNm\":\"육상 운송 및 파이프라인 운송업\",\"empeCntNm\":\"0명\",\"csdoClsfNm\":\"휴폐업\"}]}}}}"
+}

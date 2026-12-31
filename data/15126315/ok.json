@@ -1,0 +1,26 @@
+{
+  "api": "15126315",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/MllBsDtl_4Service/getMllBsInfoDetail_4?serviceKey=***&pageNo=1&numOfRows=3&resultType=json&opnSn=878675976369799584&prmmiMnno=2021-%EC%84%9C%EC%9A%B8%EA%B0%95%EB%8F%99-0422&brno=1198288946",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "chrgDeptTelno",
+    "fxno",
+    "rprsvEmladr",
+    "rprsvNm",
+    "telno",
+    "bzmnNm",
+    "brno",
+    "rnAddr",
+    "lctnAddr",
+    "lctnRnAddr",
+    "domnCn"
+  ],
+  "body": "{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE\",\"numOfRows\":\"3\",\"pageNo\":\"1\",\"totalCount\":1,\"items\":[{\"opnSn\":\"878675976369799584\",\"prmmiYr\":\"2021\",\"prmmiMnno\":\"2021-서울강동-0422\",\"ctpvNm\":\"서울특별시\",\"dclrInstNm\":\"서울특별시 강동구\",\"operSttusCdNm\":\"정상영업\",\"smtxTrgtYnCn\":\"비대상\",\"corpYnNm\":\"법인\",\"bzmnNm\":\"(가림)\",\"bzmnRgsSttusSeNm\":\"계속사업자\",\"crno\":\"1101111111111\",\"brno\":\"(가림)\",\"telno\":\"(가림)\",\"fxno\":\"(가림)\",\"lctnRnAddr\":\"(가림)\",\"lctnAddr\":\"(가림)\",\"domnCn\":\"(가림)\",\"opnServerPlaceAladr\":\"N/A\",\"ntslMthdNm\":\"02\",\"ntslMthdCn\":\"인터넷\",\"trtmntPrdlstNm\":\"08\",\"ntslPrdlstCn\":\"건강/식품\",\"dclrCn\":\"N/A\",\"chgCn\":\"N/A\",\"chgRsnCn\":\"N/A\",\"tcbizBgngDate\":\"N/A\",\"tcbizEndDate\":\"N/A\",\"clsbizDate\":\"N/A\",\"bsnResmptDate\":\"N/A\",\"spcssRsnCn\":\"N/A\",\"dclrDate\":\"20210201\",\"lctnRnOzip\":\"05235\",\"rnAddr\":\"(가림)\",\"opnMdfcnDt\":\"20210201000000\",\"prcsDeptDtlNm\":\"서울특별시 강동구 기획경제국 일자리창출과\",\"prcsDeptAreaNm\":\"서울특별시 강동구\",\"prcsDeptNm\":\"일자리창출과\",\"chrgDeptTelno\":\"(가림)\",\"rprsvNm\":\"(가림)\",\"rprsvEmladr\":\"(가림)\",\"txtnTypeSeCd\":\"MAR0001\",\"txtnTypeSeNm\":\"일반과세자\"}]}"
+}

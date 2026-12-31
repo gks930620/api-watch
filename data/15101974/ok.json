@@ -1,0 +1,14 @@
+{
+  "api": "15101974",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/Durunubi/routeList?serviceKey=***&numOfRows=3&pageNo=1&MobileOS=ETC&MobileApp=AppTest&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\": {\"header\":{\"resultCode\":\"0000\",\"resultMsg\":\"OK\"},\"body\": {\"items\": {\"item\":[{\"routeIdx\":\"T_ROUTE_MNG0000000001\",\"themeNm\":\"남파랑길\",\"linemsg\":\"남쪽의 쪽빛 바다와 함께 걷는 길\",\"themedescs\":\"\\u003cp\\u003e\\u003cspan style\\u003dfont-size: 11pt; font-family: 굴림, gulim;\\u003e\\u0027남파랑길\\u0027은 \\u0027남쪽의 쪽빛 바다와 함께 걷는 길\\u0027이라는 뜻으로,부산 오륙도 해맞이 공원에서 전남 해남 땅끝마을까지 남해안을 따라 연결된 총 90개 코스, 1,470km의 걷기 여행이다.\\t\\t\\t\\t\\t\\t\\t \\u003c/span\\u003e\\u003cbr\\u003e\\u003cspan style\\u003dfont-size: 11pt; font-family: 굴림, gulim;\\u003e남해의 수려한 해안경관과 대도시의 화려함,\\u0026nbsp;농촌어촌마을의 소박함을 모두 체험할 수 있는 길이다. \\u0026nbsp;\\u003c/span\\u003e\\u003c/p\\u003e\",\"brdDiv\":\"DNWW\",\"createdtime\":\"20210308064716\",\"modifiedtime\":\"20210507030000\"},{\"routeIdx\":\"T_ROUTE_MNG0000000043\",\"themeNm\":\"서해랑길\",\"linemsg\":\"서쪽의 바다와 함께 걷는길\",\"themedescs\":\"\\u003cp style\\u003dmargin-left: 40px;\\u003e\\u0026nbsp;\\u003c/p\\u003e\\u003cp\\u003e서해랑길은 전남 해남 땅끝탑에서 인천 강화를 연결하는 109개 코스, 1,800km의 걷기여행길로, 서쪽(西)의 바다(파도)와 함께(랑) 걷는 길을 의미합니다.\\u003cbr\\u003e                        서해랑길 을 따라 천천히 걷다보면 유네스코 세계유산으로 지정된 드넓은 갯벌과 황홀한 일몰, 종교와 문물교류의 역사를 만나게 됩니다.                    \\u003c/p\\u003e\",\"brdDiv\":\"DNWW\",\"createdtime\":\"20220623060800\",\"modifiedtime\":\"20220623060800\"},{\"routeIdx\":\"T_ROUTE_MNG0000000047\",\"themeNm\":\"DMZ 평화의 길\",\"linemsg\":\"평화와 통일의 의미를 되새기는 길\",\"themedescs\":\"\\u003cp\\u003e‘DMZ 평화의 길’은 한반도의 마지막 청정 자연환경을 자랑하는 DMZ 일대를 따라 구축한 총 35개 코스, 510km의 걷기여행길입니다.\\u003cbr\\u003eDMZ 초입인 민간인통제선 인근에 자리한 최전방 마을, 전적지, 평야와 강, 산악 지형을 지나며 한반도 중부의 아름다운 풍경을 감상하고,\\u003cbr\\u003e평화와 통일의 의미를 되새길 수 있는 길입니다. \\u0026nbsp;\\u003c/p\\u003e\",\"brdDiv\":\"DNWW\",\"createdtime\":\"20240918085625\",\"modifiedtime\":\"20240918085625\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":4}}}"
+}

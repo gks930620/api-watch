@@ -1,0 +1,18 @@
+{
+  "api": "15059114",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/MdcinRtrvlSleStpgeInfoService05/getMdcinRtrvlSleStpgeItem05?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [
+    "BIZRNO",
+    "ENTRPS",
+    "ENTRPS_ADRES"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<response>\n<header>\n<resultCode>00</resultCode>\n<resultMsg>NORMAL SERVICE.</resultMsg>\n</header>\n<body>\n<numOfRows>3</numOfRows>\n<pageNo>1</pageNo>\n<totalCount>958</totalCount>\n<items>\n<item>\n<ENTRPS>(가림)</ENTRPS>\n<ENTRPS_ADRES>(가림)</ENTRPS_ADRES>\n<PRDUCT>드림아이트래블액(폴리헥사메틸렌비구아니드염산염 액 20%)</PRDUCT>\n<RTRVL_RESN>품질부적합 우려로 사전예방적 조치의 영업자 자진 회수</RTRVL_RESN>\n<MNFCTUR_NO>L026360930,L026360719,L026360718,L026360617,L026360616,L026360615,L026360614,L026360613,L026360512,L026360511,L026360510,L026360929,L026360409,L026360408,L026360407,L026360406,L026360305,L026360304,L026360303,L026360202,L026360101,L025361007,L026360927,L025360706,L025360705,L025360704,L025360703,L025360702,L025360601,L026360826,L026360825,L026360823,L026360822,L026360821,L026360820</MNFCTUR_NO>\n<MNFCTUR_DT/>\n<USGPD>제조일로부터 36개월</USGPD>\n<PACKNG_UNIT>자사포장단위</PACKNG_UNIT>\n<RTRVL_CMMND_DT/>\n<RM/>\n<RECALL_COMMAND_DATE>20261218</RECALL_COMMAND_DATE>\n<OPEN_END_DATE>20291217</OPEN_END_DATE>\n<BIZRNO>(가림)</BIZRNO>\n<STD_CD/>\n<ITEM_SEQ>201405959</ITEM_SEQ>\n</item>\n<item>\n<ENTRPS>(가림)</ENTRPS>\n<ENTRPS_ADRES>(가림)</ENTRPS_ADRES>\n<PRDUCT>유렌즈드롭액(폴리헥사메틸렌비구아니드염산염 액 20%)</PRDUCT>\n<RTRVL_RESN>품질부적합 우려로 사전예방적 조치의 영업자 자진 회수</RTRVL_RESN>\n<MNFCTUR_NO>L026330401</MNFCTUR_NO>\n<MNFCTUR_DT/>\n<USGPD>제조일로부터 36개월</USGPD>\n<PACKNG_UNIT>자사포장단위</PACKNG_UNIT>\n<RTRVL_CMMND_DT/>\n<RM/>\n<RECALL_COMMAND_DATE>20261218</RECALL_COMMAND_DATE>\n<OPEN_END_DATE>20291217</OPEN_END_DATE>\n<BIZRNO>(가림)</BIZRNO>\n<STD_CD/>\n<ITEM_SEQ>201310669</ITEM_SEQ>\n</item>\n<item>\n<ENTRPS>(가림)</ENTRPS>\n<ENTRPS_ADRES>(가림)</ENTRPS_ADRES>\n<PRDUCT>좋은날황사방역마스크(KF94)(대형)(흰색,검정색,분홍색,노란색,회색,진한녹색,연한황색,진한분홍색,상아색,보라색)</PRDUCT>\n<RTRVL_RESN>품질부적합(형상_끈)</RTRVL_RESN>\n<MNFCTUR_NO>D25</MNFCTUR_NO>\n<MNFCTUR_DT/>\n<USGPD/>\n<PACKNG_UNIT/>\n<RTRVL_CMMND_DT/>\n<RM/>\n<RECALL_COMMAND_DATE>20261218</RECALL_COMMAND_DATE>\n<OPEN_END_DATE>20291217</OPEN_END_DATE>\n<BIZRNO>(가림)</BIZRNO>\n<STD_CD/>\n<ITEM_SEQ>202201793</ITEM_SEQ>\n</item>\n</items>\n</body>\n</response>\n"
+}

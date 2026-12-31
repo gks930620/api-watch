@@ -1,0 +1,14 @@
+{
+  "api": "15059081",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "http://openapi.epost.go.kr/postal/retrieveNewZipCdService/retrieveNewZipCdService/getNewZipCdList?serviceKey=***&srchwrd=%EC%84%B8%EC%A2%85%EB%A1%9C%2017&countPerPage=10&currentPage=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?><NewZipCdListResponse><cmmMsgHeader><requestMsgId></requestMsgId><responseMsgId></responseMsgId><responseTime>20261222:052831898</responseTime><successYN>N</successYN><returnCode>30</returnCode><errMsg>등록되지 않은 서비스키</errMsg></cmmMsgHeader></NewZipCdListResponse>"
+}

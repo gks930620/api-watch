@@ -1,0 +1,17 @@
+{
+  "api": "15143913",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/MdclTursmService/detailCommon?serviceKey=***&numOfRows=1&pageNo=1&MobileOS=ETC&MobileApp=AppTest&langDivCd=ENG&contentId=3364920&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [
+    "tel",
+    "telname"
+  ],
+  "body": "{\"response\": {\"header\":{\"resultCode\":\"0000\",\"resultMsg\":\"OK\"},\"body\": {\"items\": {\"item\":[{\"contentId\":\"3364920\",\"title\":\"Woo Joo Yon Clinic (우주연한의원)\",\"regDt\":\"20240911111340\",\"mdfcnDt\":\"20251023143000\",\"tel\":\"(가림)\",\"telname\":\"(가림)\",\"homepage\":\"\",\"orgImage\":\"\",\"thumbImage\":\"\",\"cpyrhtDivCd\":\"\",\"lDongRegnCd\":\"11\",\"lDongSignguCd\":\"110\",\"baseAddr\":\"(2nd Floor, Hanok), 41 Bukchon-ro 12-gil, Jongno-gu, Seoul\",\"detailAddr\":\"\",\"zipCd\":\"03056\",\"mapX\":\"126.9863503920\",\"mapY\":\"37.5830941296\",\"mlevel\":\"6\",\"overview\":\"Woojooyon Clinic takes an integrative approach considering the patient\\u0027s overall health. Rather than merely treating the affected area, we listen to the patient\\u0027s story, understand their daily life, and focus on identifying and correcting the root causes of imbalances in the body. Our goal is to pursue true healing and happiness by treating with a delicate touch that connects with the patient\\u0027s soul. We aim to restore the body to its original state, ensuring a holistic examination of both body and mind, as well as habits and personality. Woojooyon Clinic is committed to helping patients regain a healthy life by applying the wisdom of traditional Korean medicine. We value our relationships with patients and strive to always do our best.\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":1}}}"
+}

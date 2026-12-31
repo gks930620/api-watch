@@ -1,0 +1,14 @@
+{
+  "api": "15000420",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/EqkInfoService/getEqkMsg?ServiceKey=***&pageNo=1&numOfRows=1&dataType=JSON&fromTmFc=20261224&toTmFc=20261227",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"cnt\":1,\"fcTp\":3,\"img\":\"http://www.weather.go.kr/w/repositary/image/eqk/img/eqk_img_3_20261227164638.png\",\"inT\":\"최대진도 Ⅰ\",\"lat\":35.6,\"loc\":\"울산 동구 동쪽 83km 해역\",\"lon\":130.33,\"mt\":2.1,\"rem\":\"지진피해 없을 것으로 예상됨\",\"stnId\":108,\"tmEqk\":20261227164638,\"tmFc\":202612271650,\"tmSeq\":1496,\"dep\":28}]},\"pageNo\":1,\"numOfRows\":1,\"totalCount\":1}}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15057623",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/MdcinPatentInfoService2/getMdcinPatentInfoList2?serviceKey=***&pageNo=1&numOfRows=3&type=json&ingr_eng_name=Valsartan%2FAmlodipine%20Orotate&ingr_name=%EB%B0%9C%EC%82%AC%EB%A5%B4%ED%83%84%2F%EC%95%94%EB%A1%9C%EB%94%94%ED%95%80%EC%98%A4%EB%A1%9C%ED%8A%B8%EC%82%B0%EC%97%BC&item_eng_name=Orosartan%20tablet%2010%2F160mg&item_name=%EC%98%A4%EB%A1%9C%EC%82%B4%ED%83%84%EC%A0%9510%2F160%EB%B0%80%EB%A6%AC%EA%B7%B8%EB%9E%A8",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":131,\"numOfRows\":3,\"items\":[{\"INGR_ENG_NAME\":\"Valsartan/Amlodipine Orotate\",\"INGR_NAME\":\"발사르탄/암로디핀오로트산염\",\"ITEM_ENG_NAME\":\"Orosartan tablet 10/160mg\",\"ITEM_NAME\":\"오로살탄정10/160밀리그램\",\"ENTP_NAME\":\"동아에스티(주)\",\"SHAPE\":\"필름코팅정\",\"CONT_QY\":\"160.0/13.82mg\",\"CLASS_NO\":\"214\",\"PMS_END_DATE\":\"-\",\"DOMESTIC_LWST_YN\":\"\",\"ITEM_SEQ\":\"201308524\",\"PAGE_GB_NM\":\"기타특허\",\"PATENT_GB_CODE\":\"물질조성\",\"DOMESTIC_INVN_NM\":\"폐동맥 고혈압 및 폐 손상의 치료에 이용하기 위한 1,3-디히드로이미다졸-2-티온 유도체\",\"PATENTEE\":\"바이알 - 포르텔라 앤드 씨에이 에스에이\",\"DOMESTIC_PATENT_NO\":\"10-2259938\",\"DOMESTIC_PATENT_STATUS\":\"소멸\",\"DOMESTIC_END_DATE\":\"2033-11-14\"},{\"INGR_ENG_NAME\":\"Valsartan/Amlodipine Orotate\",\"INGR_NAME\":\"발사르탄/암로디핀오로트산염\",\"ITEM_ENG_NAME\":\"Orosartan tablet 10/160mg\",\"ITEM_NAME\":\"오로살탄정10/160밀리그램\",\"ENTP_NAME\":\"동아에스티(주)\",\"SHAPE\":\"필름코팅정\",\"CONT_QY\":\"160.0/13.82mg\",\"CLASS_NO\":\"214\",\"PMS_END_DATE\":\"-\",\"DOMESTIC_LWST_YN\":\"\",\"ITEM_SEQ\":\"201308524\",\"PAGE_GB_NM\":\"기타특허\",\"PATENT_GB_CODE\":\"물질조성\",\"DOMESTIC_INVN_NM\":\"발사르탄을 이용한 당뇨성 신장해의 치료 방법\",\"PATENTEE\":null,\"DOMESTIC_PATENT_NO\":null,\"DOMESTIC_PATENT_STATUS\":\"취하\",\"DOMESTIC_END_DATE\":null},{\"INGR_ENG_NAME\":\"Valsartan/Amlodipine Orotate\",\"INGR_NAME\":\"발사르탄/암로디핀오로트산염\",\"ITEM_ENG_NAME\":\"Orosartan tablet 10/160mg\",\"ITEM_NAME\":\"오로살탄정10/160밀리그램\",\"ENTP_NAME\":\"동아에스티(주)\",\"SHAPE\":\"필름코팅정\",\"CONT_QY\":\"160.0/13.82mg\",\"CLASS_NO\":\"214\",\"PMS_END_DATE\":\"-\",\"DOMESTIC_LWST_YN\":\"\",\"ITEM_SEQ\":\"201308524\",\"PAGE_GB_NM\":\"기타특허\",\"PATENT_GB_CODE\":\"조성\",\"DOMESTIC_INVN_NM\":\"베나제프릴 또는 베나제프릴라트 및 발사르탄을 함유하는조성물\",\"PATENTEE\":null,\"DOMESTIC_PATENT_NO\":null,\"DOMESTIC_PATENT_STATUS\":\"취하\",\"DOMESTIC_END_DATE\":null}]}}"
+}

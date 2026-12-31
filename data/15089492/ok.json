@@ -1,0 +1,23 @@
+{
+  "api": "15089492",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551015/racedetailresult/getracedetailresult?ServiceKey=***&pageNo=1&numOfRows=3&meet=1&rc_date=20210905&rc_no=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "owName",
+    "owNameEn",
+    "jkName",
+    "jkNameEn",
+    "trName",
+    "trNameEn",
+    "brNm",
+    "brPoNm"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"age\":\"3세\",\"chulNo\":1,\"chulYn\":0,\"df\":2,\"differ\":\"¾\",\"hrName\":\"인빅터스\",\"hrNo\":\"0042806\",\"hrRating\":0,\"hrTool\":\"계란형큰, 망사\",\"jkMeet\":1,\"jkName\":\"(가림)\",\"jkNo\":\"080603\",\"jkSymbol\":\"(-4)\",\"meet\":\"서울\",\"owCloth\":\"♠\",\"owName\":\"(가림)\",\"owNo\":\"065122\",\"plc\":9999.9,\"prdCtyNm\":\"한\",\"rcDate\":20210905,\"rcNo\":1,\"rcTime\":\"1:18.4\",\"sex\":\"암\",\"stOrd\":8,\"trMeet\":1,\"trName\":\"(가림)\",\"trNo\":\"070200\",\"wgBudam\":50,\"wgHr\":486,\"win\":9999.9},{\"age\":\"3세\",\"chulNo\":2,\"chulYn\":0,\"df\":3,\"differ\":\"1¼\",\"hrName\":\"빅터웨이\",\"hrNo\":\"0043029\",\"hrRating\":0,\"hrTool\":\"계란형큰\",\"jkMeet\":1,\"jkName\":\"(가림)\",\"jkNo\":\"080342\",\"jkSymbol\":\"-\",\"meet\":\"서울\",\"owCloth\":\"♠\",\"owName\":\"(가림)\",\"owNo\":106198,\"plc\":1,\"prdCtyNm\":\"한\",\"rcDate\":20210905,\"rcNo\":1,\"rcTime\":\"1:18.7\",\"sex\":\"암\",\"stOrd\":10,\"trMeet\":1,\"trName\":\"(가림)\",\"trNo\":\"070094\",\"wgBudam\":54,\"wgHr\":423,\"win\":9999.9},{\"age\":\"3세\",\"chulNo\":3,\"chulYn\":0,\"df\":10,\"differ\":\"½\",\"hrName\":\"지산꽃\",\"hrNo\":\"0042981\",\"hrRating\":0,\"hrTool\":\"망사\",\"jkMeet\":1,\"jkName\":\"(가림)\",\"jkNo\":\"080576\",\"jkSymbol\":\"-\",\"meet\":\"서울\",\"owCloth\":\"♠\",\"owName\":\"(가림)\",\"owNo\":\"010516\",\"plc\":1,\"prdCtyNm\":\"한\",\"rcDate\":20210905,\"rcNo\":1,\"rcTime\":\"1:18.4\",\"sex\":\"암\",\"stOrd\":9,\"trMeet\":1,\"trName\":\"(가림)\",\"trNo\":\"070244\",\"wgBudam\":54,\"wgHr\":434,\"win\":9999.9}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":12}}}"
+}

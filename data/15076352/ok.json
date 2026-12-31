@@ -1,0 +1,14 @@
+{
+  "api": "15076352",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552584/EvCharger/getChargerStatus?ServiceKey=***&pageNo=1&numOfRows=3&period=5&zcode=11&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg><totalCount>428</totalCount><pageNo>1</pageNo><numOfRows>10</numOfRows></header><body><items><item><busiId>ME</busiId><statId>ME174013</statId><chgerId>01</chgerId><stat>2</stat><statUpdDt>20261221232439</statUpdDt><lastTsdt>20261221201440</lastTsdt><lastTedt>20261221205529</lastTedt><nowTsdt></nowTsdt></item><item><busiId>ME</busiId><statId>ME174027</statId><chgerId>01</chgerId><stat>2</stat><statUpdDt>20261221232445</statUpdDt><lastTsdt>20261221152336</lastTsdt><lastTedt>20261221160658</lastTedt><nowTsdt></nowTsdt></item><item><busiId>ME</busiId><statId>ME174039</statId><chgerId>01</chgerId><stat>2</stat><statUpdDt>20261221232450</statUpdDt><lastTsdt>20261220184913</lastTsdt><lastTedt>20261220191222</lastTedt><nowTsdt></nowTsdt></item><item><busiId>ME</busiId><statId>ME178009</statId><chgerId>01</chgerId><stat>2</stat><statUpdDt>20261221232456</statUpdDt><lastTsdt>20261221194242</lastTsdt><lastTedt>20261221200012</lastTedt><nowTsdt></nowTsdt></item><item><busiId>ME</busiId><statId>ME178009</statId><chgerId>02</chgerId><stat>5</stat><statUpdDt>20261221232500</statUpdDt><lastTsdt>20261221230758</lastTsdt><lastTedt>20261221231232</lastTedt><nowTsdt></nowTsdt></item><item><busiId>ME</busiId><statId>ME181150</statId><chgerId>12</chgerId><stat>2</stat><statUpdDt>20261221232502</statUpdDt><lastTsdt>20261220163738</lastTsdt><lastTedt>20261220172404</lastTedt><nowTsdt></nowTsdt></item><item><busiId>ME</busiId><statId>ME181150</statId><chgerId>13</chgerId><stat>2</stat><statUpdDt>20261221232504</statUpdDt><lastTsdt>20261221183619</lastTsdt><lastTedt>20261221184040</lastTedt><nowTsdt></nowTsdt></item><item><busiId>ME</busiId><statId>ME183004</statId><chgerId>01</chgerId><stat>3</stat><statUpdDt>20261221232312</statUpdDt><lastTsdt>20261221214548</lastTsdt><lastTedt>20261221221625</lastTedt><nowTsdt>20261221230310</nowTsdt></item><item><busiId>ME</busiId><statId>ME183219</statId><chgerId>02</chgerId><stat>3</stat><statUpdDt>20261221232503</statUpdDt><lastTsdt>20261221173454</lastTsdt><lastTedt>20261221180530</lastTedt><nowTsdt>20261221225456</nowTsdt></item><item><busiId>ME</busiId><statId>ME18B164</statId><chgerId>01</chgerId><stat>2</stat><statUpdDt>20261221232410</statUpdDt><lastTsdt>20261221222256</lastTsdt><lastTedt>20261221230905</lastTedt><nowTsdt></nowTsdt></item></items></body></response>"
+}

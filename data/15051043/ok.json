@@ -1,0 +1,17 @@
+{
+  "api": "15051043",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:53:18.692Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/yadmOpCloInfoService2/getHospPharmacyOpCloList1?ServiceKey=***&numOfRows=3&pageNo=1&crtrYm=202611&yadmTp=0&opCloTp=0&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [
+    "telno",
+    "ykiho"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"addr\":\"경기도 고양시 일산동구 정발산로 27, 진원프라자 501, 502, 503호 (장항동)\",\"clCdNm\":\"의원\",\"crtrYm\":202604,\"estbCnclTp\":\"개업\",\"estbDd\":20260401,\"shwSbjtCdNm\":\"일반의\",\"sidoCd\":310000,\"sidoCdNm\":\"경기\",\"telno\":\"(가림)\",\"yadmNm\":\"더봄의원\",\"ykiho\":\"(가림)\"},{\"addr\":\"전남광주통합특별시 동구 갈마로 48, 1층 (산수동)\",\"clCdNm\":\"약국\",\"crtrYm\":202602,\"estbCnclTp\":\"개업\",\"estbDd\":20260223,\"sidoCd\":360000,\"sidoCdNm\":\"전남광주\",\"telno\":\"(가림)\",\"yadmNm\":\"우주약국\",\"ykiho\":\"(가림)\"},{\"addr\":\"경기도 과천시 별양상가1로 15, 과천청사역 한양수자인 오피스텔 1층 105~106호 (별양동)\",\"clCdNm\":\"약국\",\"crtrYm\":202608,\"estbCnclTp\":\"개업\",\"estbDd\":20260811,\"sidoCd\":310000,\"sidoCdNm\":\"경기\",\"telno\":\"(가림)\",\"yadmNm\":\"과천중앙약국\",\"ykiho\":\"(가림)\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":7971}}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15056765",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552555/lhLeaseNoticeSplInfo1/getLeaseNoticeSplInfo1?ServiceKey=***&SPL_INF_TP_CD=063&CCR_CNNT_SYS_DS_CD=03&PAN_ID=2015122300021142&UPP_AIS_TP_CD=06&AIS_TP_CD=10",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "\r\n\r\n[{\"dsSch\":[{\"PAN_ID\":\"2015122300021142\",\"CCR_CNNT_SYS_DS_CD\":\"03\",\"SPL_INF_TP_CD\":\"063\",\"UPP_AIS_TP_CD\":\"06\",\"AIS_TP_CD\":\"10\"}]},{\"dsList01Nm\":[{\"RFE\":\"월임대료(원)\",\"NOW_HSH_CNT\":\"금회공급 세대수\",\"HSH_CNT\":\"세대수\",\"HTY_NNA\":\"주택형\",\"LS_GMY\":\"임대보증금(원)\",\"SBD_LGO_NM\":\"단지명\",\"DDO_AR\":\"전용면적(㎡)\",\"SPL_AR\":\"공급면적\"}],\"resHeader\":[{\"RS_DTTM\":\"20261227084456\",\"SS_CODE\":\"Y\"}],\"dsList01\":[{\"RFE\":\"공고문 참조\",\"NOW_HSH_CNT\":\"11\",\"HSH_CNT\":\"35\",\"HTY_NNA\":\"16형(대학생/청년)\",\"LS_GMY\":\"공고문 참조\",\"SBD_LGO_NM\":\"서울공릉 행복주택\",\"DDO_AR\":\"16.77\",\"SPL_AR\":\"26.2476\"},{\"RFE\":\"공고문 참조\",\"NOW_HSH_CNT\":\"6\",\"HSH_CNT\":\"8\",\"HTY_NNA\":\"19형(대학생/청년)\",\"LS_GMY\":\"공고문 참조\",\"SBD_LGO_NM\":\"서울공릉 행복주택\",\"DDO_AR\":\"19.38\",\"SPL_AR\":\"30.3327\"},{\"RFE\":\"공고문 참조\",\"NOW_HSH_CNT\":\"3\",\"HSH_CNT\":\"8\",\"HTY_NNA\":\"29형(고령자)\",\"LS_GMY\":\"공고문 참조\",\"SBD_LGO_NM\":\"서울공릉 행복주택\",\"DDO_AR\":\"29.38\",\"SPL_AR\":\"45.9843\"},{\"RFE\":\"공고문 참조\",\"NOW_HSH_CNT\":\"12\",\"HSH_CNT\":\"10\",\"HTY_NNA\":\"36형(신혼부부)\",\"LS_GMY\":\"공고문 참조\",\"SBD_LGO_NM\":\"서울공릉 행복주택\",\"DDO_AR\":\"36.48\",\"SPL_AR\":\"57.0969\"},{\"RFE\":\"공고문 참조\",\"NOW_HSH_CNT\":\"5\",\"HSH_CNT\":\"10\",\"HTY_NNA\":\"40형(신혼부부)\",\"LS_GMY\":\"공고문 참조\",\"SBD_LGO_NM\":\"서울공릉 행복주택\",\"DDO_AR\":\"40.32\",\"SPL_AR\":\"63.1071\"},{\"RFE\":\"공고문 참조\",\"NOW_HSH_CNT\":\"160\",\"HSH_CNT\":\"490\",\"HTY_NNA\":\"14형 대학생/청년\",\"LS_GMY\":\"공고문 참조\",\"SBD_LGO_NM\":\"서울양원 S1BL 행복주택\",\"DDO_AR\":\"14.96\",\"SPL_AR\":\"24.1261\"},{\"RFE\":\"공고문 참조\",\"NOW_HSH_CNT\":\"7\",\"HSH_CNT\":\"80\",\"HTY_NNA\":\"26형 고령자(주거약자형)\",\"LS_GMY\":\"공고문 참조\",\"SBD_LGO_NM\":\"서울양원 S1BL 행복주택\",\"DDO_AR\":\"26.75\",\"SPL_AR\":\"43.1399\"},{\"RFE\":\"공고문 참조\",\"NOW_HSH_CNT\":\"7\",\"HSH_CNT\":\"16\",\"HTY_NNA\":\"26형 대학생/청년\",\"LS_GMY\":\"공고문 참조\",\"SBD_LGO_NM\":\"서울양원 S1BL 행복주택\",\"DDO_AR\":\"26.75\",\"SPL_AR\":\"43.1399\"},{\"RFE\":\"공고문 참조\",\"NOW_HSH_CNT\":\"17\",\"HSH_CNT\":\"96\",\"HTY_NNA\":\"26형 주거급여수급자\",\"LS_GMY\":\"공고문 참조\",\"SBD_LGO_NM\":\"서울양원 S1BL 행복주택\",\"DDO_AR\":\"26.75\",\"SPL_AR\":\"43.1399\"}]}]\r\n\r\n"
+}

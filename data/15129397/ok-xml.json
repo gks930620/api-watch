@@ -1,0 +1,20 @@
+{
+  "api": "15129397",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1230000/as/ScsbidInfoService/getScsbidListSttusThng?serviceKey=***&pageNo=1&numOfRows=3&inqryDiv=1&inqryBgnDt=202612200000&inqryEndDt=202612262359",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/xml;charset=UTF-8",
+  "masked": [
+    "bidwinnrAdrs",
+    "bidwinnrBizno",
+    "bidwinnrNm",
+    "bidwinnrTelNo",
+    "bidwinnrCeoNm"
+  ],
+  "body": "<response>\n  <header>\n    <resultCode>00</resultCode>\n    <resultMsg>정상</resultMsg>\n  </header>\n  <body>\n    <items>\n      <item>\n        <bidNtceNo>R26BK01891753</bidNtceNo>\n        <bidNtceOrd>000</bidNtceOrd>\n        <bidClsfcNo>1</bidClsfcNo>\n        <rbidNo>000</rbidNo>\n        <ntceDivCd>통050001</ntceDivCd>\n        <bidNtceNm>2027년 KSI연수원 1분기 식자재 구매(단가계약)</bidNtceNm>\n        <prtcptCnum>28</prtcptCnum>\n        <bidwinnrNm>(가림)</bidwinnrNm>\n        <bidwinnrBizno>(가림)</bidwinnrBizno>\n        <bidwinnrCeoNm>(가림)</bidwinnrCeoNm>\n        <bidwinnrAdrs>(가림)</bidwinnrAdrs>\n        <bidwinnrTelNo>(가림)</bidwinnrTelNo>\n        <sucsfbidAmt>2154020</sucsfbidAmt>\n        <sucsfbidRate>88</sucsfbidRate>\n        <rlOpengDt>2026-12-16 13:47:59</rlOpengDt>\n        <dminsttCd>Z001808</dminsttCd>\n        <dminsttNm>재단법인 한국국학진흥원</dminsttNm>\n        <rgstDt>2026-12-20 10:34:21</rgstDt>\n        <fnlSucsfDate>2026-12-20</fnlSucsfDate>\n        <fnlSucsfCorpOfcl></fnlSucsfCorpOfcl>\n      </item>\n      <item>\n        <bidNtceNo>R26BK01844799</bidNtceNo>\n        <bidNtceOrd>000</bidNtceOrd>\n        <bidClsfcNo>1</bidClsfcNo>\n        <rbidNo>000</rbidNo>\n        <ntceDivCd>통050001</ntceDivCd>\n        <bidNtceNm>2027년 상반기 유기고분자응집제(액상) 구매[단가계약](2권역)</bidNtceNm>\n        <prtcptCnum>493</prtcptCnum>\n        <bidwinnrNm>(가림)</bidwinnrNm>\n        <bidwinnrBizno>(가림)</bidwinnrBizno>\n        <bidwinnrCeoNm>(가림)</bidwinnrCeoNm>\n        <bidwinnrAdrs>(가림)</bidwinnrAdrs>\n        <bidwinnrTelNo>(가림)</bidwinnrTelNo>\n        <sucsfbidAmt>3137.16</sucsfbidAmt>\n        <sucsfbidRate>80.495</sucsfbidRate>\n        <rlOpengDt>2026-11-30 14:06:02</rlOpengDt>\n        <dminsttCd>B551973</dminsttCd>\n        <dminsttNm>인천환경공단</dminsttNm>\n        <rgstDt>2026-12-20 11:21:56</rgstDt>\n        <fnlSucsfDate>2026-12-20</fnlSucsfDate>\n        <fnlSucsfCorpOfcl></fnlSucsfCorpOfcl>\n      </item>\n      <item>\n        <bidNtceNo>R26BK01874254</bidNtceNo>\n        <bidNtceOrd>000</bidNtceOrd>\n        <bidClsfcNo>1</bidClsfcNo>\n        <rbidNo>000</rbidNo>\n        <ntceDivCd>통050001</ntceDivCd>\n        <bidNtceNm>치천 지방하천 정비사업 가동보 관급자재 구입</bidNtceNm>\n        <prtcptCnum>14</prtcptCnum>\n        <bidwinnrNm>(가림)</bidwinnrNm>\n        <bidwinnrBizno>(가림)</bidwinnrBizno>\n        <bidwinnrCeoNm>(가림)</bidwinnrCeoNm>\n        <bidwinnrAdrs>(가림)</bidwinnrAdrs>\n        <bidwinnrTelNo>(가림)</bidwinnrTelNo>\n        <sucsfbidAmt>312485000</sucsfbidAmt>\n        <sucsfbidRate>90.001</sucsfbidRate>\n        <rlOpengDt>2026-12-10 11:35:32</rlOpengDt>\n        <dminsttCd>4771000</dminsttCd>\n        <dminsttNm>전북특별자치도 순창군</dminsttNm>\n        <rgstDt>2026-12-20 11:28:27</rgstDt>\n        <fnlSucsfDate>2026-12-20</fnlSucsfDate>\n        <fnlSucsfCorpOfcl></fnlSucsfCorpOfcl>\n      </item>\n    </items>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>1837</totalCount>\n  </body>\n</response>"
+}

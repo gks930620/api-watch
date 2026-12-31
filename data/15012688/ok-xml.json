@@ -1,0 +1,14 @@
+{
+  "api": "15012688",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B090041/openapi/service/RiseSetInfoService/getAreaRiseSetInfo?serviceKey=***&locdate=20150101&location=%EC%84%9C%EC%9A%B8",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><aste>1858  </aste><astm>0613  </astm><civile>1753  </civile><civilm>0718  </civilm><latitude>3733</latitude><latitudeNum>37.5500000</latitudeNum><location>서울    </location><locdate>20150101</locdate><longitude>12658</longitude><longitudeNum>126.9666660</longitudeNum><moonrise>1429  </moonrise><moonset>0341  </moonset><moontransit>213246</moontransit><naute>1826  </naute><nautm>0645  </nautm><sunrise>0747  </sunrise><sunset>1724  </sunset><suntransit>123519</suntransit></item></items><numOfRows>10</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "holiday",
+  "sample": "empty-xml",
+  "fetchedAt": "2026-12-21T10:07:03.886Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B090041/openapi/service/SpcdeInfoService/getRestDeInfo?serviceKey=***&solYear=2026&solMonth=11&numOfRows=50&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items/><numOfRows>50</numOfRows><pageNo>1</pageNo><totalCount>0</totalCount></body></response>"
+}

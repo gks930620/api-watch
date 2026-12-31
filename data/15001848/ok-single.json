@@ -1,0 +1,14 @@
+{
+  "api": "15001848",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B554287/sclWlfrFcltInfoInqirService2/getNFcltBizInqire2?serviceKey=***&pageNo=1&numOfRows=1&fcltBiz=2048208589&srvInstId=C0000007634&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>SUCCESS</resultMsg></header><body><items><item><fcltCd>A0001</fcltCd><fcltNm>서울꽃동네신내노인요양원</fcltNm><fcltKindNm>노인의료복지시설</fcltKindNm><fcltKindCd>010201</fcltKindCd><fcltStatus>1</fcltStatus><srvInstId>C0000007489</srvInstId></item></items><numOfRows>1</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>"
+}

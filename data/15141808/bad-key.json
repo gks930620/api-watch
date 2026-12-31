@@ -1,0 +1,16 @@
+{
+  "api": "15141808",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552845/katRealTime2/trades2?serviceKey=***&pageNo=1&numOfRows=3&returnType=json&cond%5Btrd_clcln_ymd%3A%3AEQ%5D=2026-12-24&cond%5Bscsbd_dt%3A%3ALIKE%5D=2026-12-24",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/json",
+  "masked": [
+    "pageNo:3"
+  ],
+  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\",\n      \"returnAuthMsg\": \"등록되지 않은 서비스키\",\n      \"returnReasonCode\": \"30\"\n    }\n  }\n}\n"
+}

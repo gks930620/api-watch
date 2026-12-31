@@ -1,0 +1,6 @@
+# JitPack(https://jitpack.io)이 이 저장소를 빌드할 때 쓰는 설정. 라이브러리 모듈만 빌드한다.
+jdk:
+  - openjdk17
+install:
+  - chmod +x gradlew
+  - ./gradlew :portal-normalize:publishToMavenLocal

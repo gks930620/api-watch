@@ -1,0 +1,16 @@
+{
+  "api": "15129458",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1230000/ao/PrvtScsbidInfoService/getPrvtOpengResultListInfoRebid?serviceKey=***&pageNo=1&numOfRows=3&bidNtceNo=20150121234&bidNtceOrd=000&rbidNo=001",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/xml;charset=UTF-8",
+  "masked": [
+    "prcbdrCeoNm"
+  ],
+  "body": "<response>\n  <header>\n    <resultCode>00</resultCode>\n    <resultMsg>정상</resultMsg>\n  </header>\n  <body>\n    <items>\n      <item>\n        <opengRsltDivNm>재입찰</opengRsltDivNm>\n        <bidNtceNo>20150121234</bidNtceNo>\n        <bidNtceOrd>000</bidNtceOrd>\n        <rbidNo>001</rbidNo>\n        <opengDt>2015-02-23 15:00:00</opengDt>\n        <rbidRsn>서류 부적격으로 재입찰</rbidRsn>\n      </item>\n    </items>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>1</totalCount>\n  </body>\n</response>"
+}

@@ -1,0 +1,16 @@
+{
+  "api": "15125467",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/FftcBrandRlsInfo2_Service/getBrandinfo?serviceKey=***&pageNo=1&numOfRows=3&resultType=json&jngBizCrtraYr=2017",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/json",
+  "masked": [
+    "jnghdqrtrsRprsvNm"
+  ],
+  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\",\n      \"returnAuthMsg\": \"등록되지 않은 서비스키\",\n      \"returnReasonCode\": \"30\"\n    }\n  }\n}\n"
+}

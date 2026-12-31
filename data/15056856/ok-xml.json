@@ -1,0 +1,14 @@
+{
+  "api": "15056856",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1192000/select0040List/getselect0040List?serviceKey=***&numOfRows=3&pageNo=1&baseDt=20210101",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><responseXml><header><title>위판장별 위탁 판매 현황</title><resultCode>00</resultCode><resultMsg>정상</resultMsg><pageNo>1</pageNo><numOfRows>3</numOfRows><totalCount>10978</totalCount></header><body><item><csmtDe>20210101</csmtDe><mxtrCode>353</mxtrCode><mxtrNm>거제수산업협동조합</mxtrNm><csmtmktCode>353005</csmtmktCode><csmtmktNm>성포 위판장</csmtmktNm><fshrCode>212</fshrCode><fshrNm>연안통발어업</fshrNm><prchasNo>1</prchasNo><prchasSn>1</prchasSn><mprcStdCode>629900</mprcStdCode><mprcStdCodeNm>기타해면패류</mprcStdCodeNm><csmtQy>1</csmtQy><csmtWt>5</csmtWt><csmtUnqt>5</csmtUnqt><csmtUntpc>33000</csmtUntpc><csmtAmount>33000</csmtAmount><kdfshSttusCode>10</kdfshSttusCode><kdfshSttusNm>활어</kdfshSttusNm><goodsStndrdCode>002</goodsStndrdCode><goodsStndrdNm>대</goodsStndrdNm><goodsUnitCode>001</goodsUnitCode><goodsUnitNm>상자(C/S)</goodsUnitNm><orgplceSeCode>970000</orgplceSeCode><orgplceSeNm>경상남도</orgplceSeNm></item><item><csmtDe>20210101</csmtDe><mxtrCode>353</mxtrCode><mxtrNm>거제수산업협동조합</mxtrNm><csmtmktCode>353005</csmtmktCode><csmtmktNm>성포 위판장</csmtmktNm><fshrCode>212</fshrCode><fshrNm>연안통발어업</fshrNm><prchasNo>1</prchasNo><prchasSn>2</prchasSn><mprcStdCode>629900</mprcStdCode><mprcStdCodeNm>기타해면패류</mprcStdCodeNm><csmtQy>1</csmtQy><csmtWt>10</csmtWt><csmtUnqt>10</csmtUnqt><csmtUntpc>70000</csmtUntpc><csmtAmount>70000</csmtAmount><kdfshSttusCode>10</kdfshSttusCode><kdfshSttusNm>활어</kdfshSttusNm><goodsStndrdCode>002</goodsStndrdCode><goodsStndrdNm>대</goodsStndrdNm><goodsUnitCode>001</goodsUnitCode><goodsUnitNm>상자(C/S)</goodsUnitNm><orgplceSeCode>970000</orgplceSeCode><orgplceSeNm>경상남도</orgplceSeNm></item><item><csmtDe>20210101</csmtDe><mxtrCode>353</mxtrCode><mxtrNm>거제수산업협동조합</mxtrNm><csmtmktCode>353005</csmtmktCode><csmtmktNm>성포 위판장</csmtmktNm><fshrCode>212</fshrCode><fshrNm>연안통발어업</fshrNm><prchasNo>1</prchasNo><prchasSn>3</prchasSn><mprcStdCode>629900</mprcStdCode><mprcStdCodeNm>기타해면패류</mprcStdCodeNm><csmtQy>1</csmtQy><csmtWt>10</csmtWt><csmtUnqt>10</csmtUnqt><csmtUntpc>70000</csmtUntpc><csmtAmount>70000</csmtAmount><kdfshSttusCode>10</kdfshSttusCode><kdfshSttusNm>활어</kdfshSttusNm><goodsStndrdCode>002</goodsStndrdCode><goodsStndrdNm>대</goodsStndrdNm><goodsUnitCode>001</goodsUnitCode><goodsUnitNm>상자(C/S)</goodsUnitNm><orgplceSeCode>970000</orgplceSeCode><orgplceSeNm>경상남도</orgplceSeNm></item></body></responseXml>"
+}

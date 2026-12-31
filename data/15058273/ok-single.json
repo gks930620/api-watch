@@ -1,0 +1,14 @@
+{
+  "api": "15058273",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/ImportFoodPrmisnInfoService05/getImrtsYearStatsList05?serviceKey=***&pageNo=1&numOfRows=1&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":4,\"numOfRows\":1,\"items\":[{\"IFD_YEAR\":\"2024\",\"NOTICE_QUANTITY_SUM\":\"3716771032\",\"NOTICE_QUANTITY_ACCEPT\":\"3715173412\",\"NOTICE_QUANTITY_FAIL\":\"1597620\",\"NOTICE_WEIGHT_SUM\":\"19219364625\",\"NOTICE_WEIGHT_ACCEPT\":\"19212073127\",\"NOTICE_WEIGHT_FAIL\":\"7291497\",\"NOTICE_AMOUNT_SUM\":\"35609745926\",\"NOTICE_AMOUNT_ACCEPT\":\"35590070354\",\"NOTICE_AMOUNT_FAIL\":\"19675572\"}]}}"
+}

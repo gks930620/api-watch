@@ -1,0 +1,16 @@
+{
+  "api": "15101635",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B500001/ebid/tndr3/dmscptList?serviceKey=***&pageNo=1&numOfRows=1&_type=json&searchDt=202205",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "intnChargerNm"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"cntrctDeptNm\":\"연구관리처\",\"cntrctDivNm\":\"내자\",\"ctrmthdCdNm\":\"제한경쟁\",\"tndrPartcptEntrpsCo\":5,\"tndrPbanno\":\"B1202202186\",\"tndrPblancDe\":20220531,\"tndrPblancEnddt\":20220613,\"tndrPblancNm\":\"농축수 순환형 역삼투 시스템 시작품 제조구매\",\"tndrPlnprc\":140614688,\"tndrPrqudoCo\":3,\"tndrStat\":\"입찰완료\"}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":120}}}"
+}

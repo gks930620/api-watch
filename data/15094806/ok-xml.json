@@ -1,0 +1,14 @@
+{
+  "api": "15094806",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetSecuritiesProductInfoService_V3/getELWPriceInfo_V3?serviceKey=***&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<response>\n    <header>\n        <resultCode>00</resultCode>\n        <resultMsg>NORMAL SERVICE.</resultMsg>\n    </header>\n    <body>\n        <numOfRows>3</numOfRows>\n        <pageNo>1</pageNo>\n        <totalCount>5459043</totalCount>\n        <items>\n            <item>\n                <basDt>20261218</basDt>\n                <srtnCd>52MC74</srtnCd>\n                <isinCd>KRA521101GC7</isinCd>\n                <itmsNm>미래MC74삼성전자콜</itmsNm>\n                <clpr>55</clpr>\n                <vs>-5</vs>\n                <mkp>60</mkp>\n                <hipr>60</hipr>\n                <lopr>55</lopr>\n                <trqu>1484000</trqu>\n                <trPrc>88775000</trPrc>\n                <mrktTotAmt>643500000</mrktTotAmt>\n                <lstgScrtCnt>11700000</lstgScrtCnt>\n                <udasAstNm>삼성전자</udasAstNm>\n                <udasAstClpr>178100</udasAstClpr>\n            </item>\n            <item>\n                <basDt>20261218</basDt>\n                <srtnCd>52M574</srtnCd>\n                <isinCd>KRA521102G64</isinCd>\n                <itmsNm>미래M574네이버콜</itmsNm>\n                <clpr>10</clpr>\n                <vs>0</vs>\n                <mkp>0</mkp>\n                <hipr>0</hipr>\n                <lopr>0</lopr>\n                <trqu>0</trqu>\n                <trPrc>0</trPrc>\n                <mrktTotAmt>136000000</mrktTotAmt>\n                <lstgScrtCnt>13600000</lstgScrtCnt>\n                <udasAstNm>NAVER</udasAstNm>\n                <udasAstClpr>150900</udasAstClpr>\n            </item>\n            <item>\n                <basDt>20261218</basDt>\n                <srtnCd>52MB81</srtnCd>\n                <isinCd>KRA521102GB7</isinCd>\n                <itmsNm>미래MB81삼성전자콜</itmsNm>\n                <clpr>20</clpr>\n                <vs>0</vs>\n                <mkp>0</mkp>\n                <hipr>0</hipr>\n                <lopr>0</lopr>\n                <trqu>0</trqu>\n                <trPrc>0</trPrc>\n                <mrktTotAmt>124000000</mrktTotAmt>\n                <lstgScrtCnt>6200000</lstgScrtCnt>\n                <udasAstNm>삼성전자</udasAstNm>\n                <udasAstClpr>178100</udasAstClpr>\n            </item>\n        </items>\n    </body>\n</response>\n"
+}

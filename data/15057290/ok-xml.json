@@ -1,0 +1,14 @@
+{
+  "api": "15057290",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B500001/rwis/waterQuality/list?serviceKey=***&stDt=2015-11-18&stTm=00&edDt=2015-11-18&edTm=24&fcltyMngNo=4824012333&sujCode=333&liIndDiv=1&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><clUnit>mg/L</clUnit><clVal>0.8111</clVal><fcltyAddr>경남 사천시 축동면</fcltyAddr><fcltyMngNm>사천정수장</fcltyMngNm><fcltyMngNo>4824012333</fcltyMngNo><liIndDivName>생활정수</liIndDivName><no>24</no><occrrncDt>2015111824</occrrncDt><phUnit>pH</phUnit><phVal>6.9923</phVal><tbUnit>NTU</tbUnit><tbVal>0.0631</tbVal></item><item><clUnit>mg/L</clUnit><clVal>0.8218</clVal><fcltyAddr>경남 사천시 축동면</fcltyAddr><fcltyMngNm>사천정수장</fcltyMngNm><fcltyMngNo>4824012333</fcltyMngNo><liIndDivName>생활정수</liIndDivName><no>23</no><occrrncDt>2015111823</occrrncDt><phUnit>pH</phUnit><phVal>6.9831</phVal><tbUnit>NTU</tbUnit><tbVal>0.0613</tbVal></item><item><clUnit>mg/L</clUnit><clVal>0.8224</clVal><fcltyAddr>경남 사천시 축동면</fcltyAddr><fcltyMngNm>사천정수장</fcltyMngNm><fcltyMngNo>4824012333</fcltyMngNo><liIndDivName>생활정수</liIndDivName><no>22</no><occrrncDt>2015111822</occrrncDt><phUnit>pH</phUnit><phVal>6.9783</phVal><tbUnit>NTU</tbUnit><tbVal>0.0603</tbVal></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>24</totalCount></body></response>"
+}

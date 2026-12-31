@@ -1,0 +1,14 @@
+{
+  "api": "15047819",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:55:16.004Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/msupUserInfoService1.2/getMeftDivClList1.2?ServiceKey=***&numOfRows=3&pageNo=1&diagYm=202001&meftDivNo=111&insupTp=0&cpmdPrscTp=01&sidoCd=110000&sgguCd=110001&clCd=01&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"clCdNm\":\"상급종합병원\",\"diagYm\":202001,\"insupTpCd\":4,\"meftDivNo\":111,\"meftDivNoNm\":\"전신마취제\",\"msupUseAmt\":123943400,\"sgguCd\":110001,\"sgguCdNm\":\"강남구\",\"sidoCd\":110000,\"sidoCdNm\":\"서울\",\"totUseQty\":8886},{\"clCdNm\":\"상급종합병원\",\"diagYm\":202001,\"insupTpCd\":5,\"meftDivNo\":111,\"meftDivNoNm\":\"전신마취제\",\"msupUseAmt\":2057746,\"sgguCd\":110001,\"sgguCdNm\":\"강남구\",\"sidoCd\":110000,\"sidoCdNm\":\"서울\",\"totUseQty\":155}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":2}}}"
+}

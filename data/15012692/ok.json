@@ -1,0 +1,14 @@
+{
+  "api": "15012692",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B090041/openapi/service/SrAltudeInfoService/getAreaSrAltudeInfo?serviceKey=***&location=%EC%84%9C%EC%9A%B8&locdate=20150101&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"altitudeMeridian\":\"29˚ 24´\",\"altitude_09\":\"11˚ 04´\",\"altitude_12\":\"28˚ 50´\",\"altitude_15\":\"20˚ 31´\",\"altitude_18\":\"-07˚ 14´\",\"azimuth_09\":\"130˚ 49´\",\"azimuth_12\":\"170˚ 43´\",\"azimuth_15\":\"215˚ 26´\",\"azimuth_18\":\"246˚ 27´\",\"latitude\":3733,\"latitudeNum\":\"37.5500000\",\"location\":\"서울\",\"locdate\":20150101,\"longitude\":12658,\"longitudeNum\":\"126.9666660\"}},\"numOfRows\":10,\"pageNo\":1,\"totalCount\":1}}}"
+}

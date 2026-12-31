@@ -1,0 +1,14 @@
+{
+  "api": "15000900",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/9760000/VoteXmntckInfoInqireService2/getVoteSttusInfoInqire?ServiceKey=***&pageNo=1&numOfRows=3&sgId=20231011&sgTypecode=4&sdName=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C&wiwName=%EA%B0%95%EC%84%9C%EA%B5%AC&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><response>\n<header>\n<resultCode>INFO-00</resultCode>\n<resultMsg>NORMAL SERVICE</resultMsg>\n</header>\n<body>\n<items>\n  <item>\n    <num>1</num>\n    <sgId>20231011</sgId>\n    <sgTypecode>4</sgTypecode>\n    <sdName>서울특별시</sdName>\n    <wiwName>강서구</wiwName>\n    <totSunsu>500603</totSunsu>\n    <psSunsu>385686</psSunsu>\n    <psEtcSunsu>114917</psEtcSunsu>\n    <totTusu>243664</totTusu>\n    <psTusu>128949</psTusu>\n    <psEtcTusu>114715</psEtcTusu>\n    <turnout>48.7</turnout>\n    <vrOrder>3</vrOrder>\n  </item>\n</items>\n<numOfRows>3</numOfRows>\n<pageNo>1</pageNo>\n<totalCount>1</totalCount>\n</body>\n</response>\n"
+}

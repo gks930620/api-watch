@@ -1,0 +1,16 @@
+{
+  "api": "15108171",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/service/GetSBFinanceInfoService/getDbtInfo?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [
+    "rprSexNm"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<response>\n    <header>\n        <resultCode>00</resultCode>\n        <resultMsg>NORMAL SERVICE.</resultMsg>\n    </header>\n    <body>\n        <numOfRows>3</numOfRows>\n        <pageNo>1</pageNo>\n        <totalCount>1097397</totalCount>\n        <items>\n            <item>\n                <basYm>202208</basYm>\n                <rprSexNm>(가림)</rprSexNm>\n                <rprAggrNm>50대</rprAggrNm>\n                <estbYr>2012</estbYr>\n                <bizAreaNm>강원도 강릉시</bizAreaNm>\n                <bizBzcCd>96</bizBzcCd>\n                <bizBzcCdNm>기타 개인 서비스업</bizBzcCdNm>\n                <empeCntNm>0명</empeCntNm>\n                <fnafBasYr>2013</fnafBasYr>\n                <debtTsumAmt>37000000</debtTsumAmt>\n            </item>\n            <item>\n                <basYm>202208</basYm>\n                <rprSexNm>(가림)</rprSexNm>\n                <rprAggrNm>30대</rprAggrNm>\n                <estbYr>2015</estbYr>\n                <bizAreaNm>강원도 강릉시</bizAreaNm>\n                <bizBzcCd>45</bizBzcCd>\n                <bizBzcCdNm>자동차 및 부품 판매업</bizBzcCdNm>\n                <empeCntNm>0명</empeCntNm>\n                <fnafBasYr>2016</fnafBasYr>\n                <debtTsumAmt>128000000</debtTsumAmt>\n            </item>\n            <item>\n                <basYm>202208</basYm>\n                <rprSexNm>(가림)</rprSexNm>\n                <rprAggrNm>60대</rprAggrNm>\n                <estbYr>2017</estbYr>\n                <bizAreaNm>강원도 강릉시</bizAreaNm>\n                <bizBzcCd>56</bizBzcCd>\n                <bizBzcCdNm>음식점 및 주점업</bizBzcCdNm>\n                <empeCntNm>0명</empeCntNm>\n                <fnafBasYr>2018</fnafBasYr>\n                <debtTsumAmt>4000000</debtTsumAmt>\n            </item>\n        </items>\n    </body>\n</response>\n"
+}

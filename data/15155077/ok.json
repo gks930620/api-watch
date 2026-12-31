@@ -1,0 +1,21 @@
+{
+  "api": "15155077",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1741000/fitness_centers/history?serviceKey=***&pageNo=1&numOfRows=3&returnType=json&cond%5BOPN_ATMY_GRP_CD%3A%3AEQ%5D=3000000&cond%5BBASE_DATE%3A%3AEQ%5D=20261224",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [
+    "TELNO",
+    "BPLC_NM",
+    "LOTNO_ADDR",
+    "ROAD_NM_ADDR",
+    "CRD_INFO_X",
+    "CRD_INFO_Y"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"},\"body\":{\"dataType\":\"json\",\"numOfRows\":3,\"pageNo\":1,\"totalCount\":160,\"items\":{\"item\":[{\"LDER_CNT\":null,\"DAT_UPDT_PNT\":\"2026-09-08 22:56:05\",\"CLSBIZ_YMD\":null,\"LOTNO_ADDR\":\"(가림)\",\"TCBIZ_END_YMD\":null,\"MNG_NO\":\"CDFH3301062026000004\",\"TCBIZ_BGNG_YMD\":null,\"INSRNC_JOIN_YN_CD\":null,\"SALS_STTS_CD\":\"01\",\"CORP_NM\":null,\"ROAD_NM_ZIP\":\"03040\",\"LAST_MDFCN_PNT\":\"2026-09-07 14:19:21\",\"BDST_TFA\":null,\"LNGE_AREA\":0,\"ROAD_NM_ADDR\":\"(가림)\",\"BPLC_NM\":\"(가림)\",\"DTL_SALS_STTS_NM\":\"영업중\",\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"I\",\"PBP_SE_NM\":\"사립\",\"MBR_RCRT_TOTAL_PERNE\":null,\"LCTN_AREA\":null,\"CULTR_SPTS_TPBIZ_NM\":\"체력단련장업\",\"BDST_BICOU\":null,\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"CRD_INFO_Y\":\"(가림)\",\"LCPMT_YMD\":\"2026-09-07\",\"CRD_INFO_X\":\"(가림)\",\"CHARM_AREA\":0,\"DTL_SALS_STTS_CD\":\"13\",\"LCPMT_RTRCN_YMD\":null,\"TELNO\":null,\"OFC_AREA\":0},{\"LDER_CNT\":null,\"DAT_UPDT_PNT\":\"2026-07-15 22:56:05\",\"CLSBIZ_YMD\":null,\"LOTNO_ADDR\":\"(가림)\",\"TCBIZ_END_YMD\":null,\"MNG_NO\":\"CDFH3301062026000003\",\"TCBIZ_BGNG_YMD\":null,\"INSRNC_JOIN_YN_CD\":null,\"SALS_STTS_CD\":\"01\",\"CORP_NM\":null,\"ROAD_NM_ZIP\":\"03116\",\"LAST_MDFCN_PNT\":\"2026-07-14 17:57:30\",\"BDST_TFA\":null,\"LNGE_AREA\":0,\"ROAD_NM_ADDR\":\"(가림)\",\"BPLC_NM\":\"(가림)\",\"DTL_SALS_STTS_NM\":\"영업중\",\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"I\",\"PBP_SE_NM\":\"사립\",\"MBR_RCRT_TOTAL_PERNE\":null,\"LCTN_AREA\":null,\"CULTR_SPTS_TPBIZ_NM\":\"체력단련장업\",\"BDST_BICOU\":null,\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"CRD_INFO_Y\":\"(가림)\",\"LCPMT_YMD\":\"2026-07-14\",\"CRD_INFO_X\":\"(가림)\",\"CHARM_AREA\":0,\"DTL_SALS_STTS_CD\":\"13\",\"LCPMT_RTRCN_YMD\":null,\"TELNO\":null,\"OFC_AREA\":0},{\"LDER_CNT\":null,\"DAT_UPDT_PNT\":\"2026-06-06 22:56:05\",\"CLSBIZ_YMD\":null,\"LOTNO_ADDR\":\"(가림)\",\"TCBIZ_END_YMD\":null,\"MNG_NO\":\"CDFH3301062026000002\",\"TCBIZ_BGNG_YMD\":null,\"INSRNC_JOIN_YN_CD\":null,\"SALS_STTS_CD\":\"01\",\"CORP_NM\":null,\"ROAD_NM_ZIP\":\"03081\",\"LAST_MDFCN_PNT\":\"2026-06-05 09:51:00\",\"BDST_TFA\":null,\"LNGE_AREA\":0,\"ROAD_NM_ADDR\":\"(가림)\",\"BPLC_NM\":\"(가림)\",\"DTL_SALS_STTS_NM\":\"영업중\",\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"I\",\"PBP_SE_NM\":\"사립\",\"MBR_RCRT_TOTAL_PERNE\":null,\"LCTN_AREA\":\"378.9\",\"CULTR_SPTS_TPBIZ_NM\":\"체력단련장업\",\"BDST_BICOU\":null,\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"CRD_INFO_Y\":\"(가림)\",\"LCPMT_YMD\":\"2026-06-05\",\"CRD_INFO_X\":\"(가림)\",\"CHARM_AREA\":0,\"DTL_SALS_STTS_CD\":\"13\",\"LCPMT_RTRCN_YMD\":null,\"TELNO\":null,\"OFC_AREA\":0}]}}}}"
+}

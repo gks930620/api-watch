@@ -1,0 +1,14 @@
+{
+  "api": "15099919",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552149/reserviorWaterLevel/reservoirlevel/?serviceKey=***&pageNo=1&numOfRows=1&fac_code=4423010045&date_s=20210301&date_e=20210315&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><body><item><check_date>20210301</check_date><county>충청남도 논산시 </county><fac_code>4423010045</fac_code><fac_name>탑정</fac_name><rate>93.6</rate><water_level>29.59</water_level></item><numOfRows>1</numOfRows><pageNo>1</pageNo><totalCount>15</totalCount></body><header><returnAuthMsg>NORMAL SERVICE</returnAuthMsg><returnReasonCode>00</returnReasonCode></header></response>"
+}

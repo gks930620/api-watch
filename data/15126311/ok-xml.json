@@ -1,0 +1,24 @@
+{
+  "api": "15126311",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/MllBs_2Service/getMllBsInfo_2?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [
+    "chrgDeptTelno",
+    "rprsvEmladr",
+    "rprsvNm",
+    "bzmnNm",
+    "brno",
+    "rnAddr",
+    "lctnAddr",
+    "lctnRnAddr",
+    "domnCn"
+  ],
+  "body": "<EgovMap><resultCode>00</resultCode><resultMsg>NORMAL SERVICE</resultMsg><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>2787635</totalCount><items><item><opnSn>1889428981669799998</opnSn><prmmiYr>2020</prmmiYr><prmmiMnno>2020-충북청주-2475</prmmiMnno><ctpvNm>충청북도</ctpvNm><dclrInstNm>충청북도 청주시</dclrInstNm><operSttusCdNm>정상영업</operSttusCdNm><bzmnNm>(가림)</bzmnNm><crno>N/A</crno><brno>(가림)</brno><rnAddr>(가림)</rnAddr><lctnAddr>(가림)</lctnAddr><dclrDate>20201019</dclrDate><prcsDeptDtlNm>충청북도 청주시 재정경제국 경제정책과</prcsDeptDtlNm><prcsDeptAreaNm>충청북도 청주시</prcsDeptAreaNm><prcsDeptNm>경제정책과</prcsDeptNm><chrgDeptTelno>(가림)</chrgDeptTelno><rprsvNm>(가림)</rprsvNm><rprsvEmladr>(가림)</rprsvEmladr></item><item><opnSn>1899348993769799999</opnSn><prmmiYr>2002</prmmiYr><prmmiMnno>2002-제주도두-125</prmmiMnno><ctpvNm>제주특별자치도</ctpvNm><dclrInstNm>제주특별자치도 제주시</dclrInstNm><operSttusCdNm>정상영업</operSttusCdNm><bzmnNm>(가림)</bzmnNm><crno>2201710001845</crno><brno>(가림)</brno><rnAddr>(가림)</rnAddr><lctnAddr>(가림)</lctnAddr><dclrDate>20020415</dclrDate><prcsDeptDtlNm>제주특별자치도 제주시 도두동</prcsDeptDtlNm><prcsDeptAreaNm>제주특별자치도 제주시</prcsDeptAreaNm><prcsDeptNm>도두동</prcsDeptNm><chrgDeptTelno>(가림)</chrgDeptTelno><rprsvNm>(가림)</rprsvNm><rprsvEmladr>(가림)</rprsvEmladr></item><item><opnSn>2599624996769799998</opnSn><prmmiYr>2022</prmmiYr><prmmiMnno>2022-수원장안-0151</prmmiMnno><ctpvNm>경기도</ctpvNm><dclrInstNm>경기도 수원시 장안구</dclrInstNm><operSttusCdNm>폐업처리</operSttusCdNm><bzmnNm>(가림)</bzmnNm><crno>N/A</crno><brno>(가림)</brno><rnAddr>(가림)</rnAddr><lctnAddr>(가림)</lctnAddr><dclrDate>20220214</dclrDate><prcsDeptDtlNm>경기도 수원시 장안구 경제교통과</prcsDeptDtlNm><prcsDeptAreaNm>경기도 수원시</prcsDeptAreaNm><prcsDeptNm>경제교통과</prcsDeptNm><chrgDeptTelno>(가림)</chrgDeptTelno><rprsvNm>(가림)</rprsvNm><rprsvEmladr>(가림)</rprsvEmladr></item></items></EgovMap>"
+}

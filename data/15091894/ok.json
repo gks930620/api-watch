@@ -1,0 +1,16 @@
+{
+  "api": "15091894",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/affiliationCompSttusList/affiliationCompSttusListApi?ServiceKey=***&pageNo=1&numOfRows=3&presentnYear=202105&unityGrupCode=K1000032&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [
+    "rprsntvNm"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><affiliationCompSttusList><numOfRows>3</numOfRows><pageNo>1</pageNo><resultCode>00</resultCode><resultMsg>SUCCESS</resultMsg><totalCount>59</totalCount><affiliationCompSttus><entrprsNm>(주)멀티캠퍼스</entrprsNm><jurirno>1101111960792</jurirno><bizrno>1048153114</bizrno><rprsntvNm>(가림)</rprsntvNm><fondDe>20000504</fondDe><grinil>20000701</grinil><indutyNm>교육 서비스업</indutyNm><indutyCode>P85</indutyCode><ordtmEmplyCo>834</ordtmEmplyCo></affiliationCompSttus><affiliationCompSttus><entrprsNm>(주)미라콤아이앤씨</entrprsNm><jurirno>1101111617533</jurirno><bizrno>1208184846</bizrno><rprsntvNm>(가림)</rprsntvNm><fondDe>19981208</fondDe><grinil>20110405</grinil><indutyNm>컴퓨터 프로그래밍, 시스템 통합 및 관리업</indutyNm><indutyCode>J62</indutyCode><ordtmEmplyCo>2066</ordtmEmplyCo></affiliationCompSttus><affiliationCompSttus><entrprsNm>(주)삼성경제연구소</entrprsNm><jurirno>1101110766670</jurirno><bizrno>1068162787</bizrno><rprsntvNm>(가림)</rprsntvNm><fondDe>19910330</fondDe><grinil>19910501</grinil><indutyNm>기타 전문, 과학 및 기술 서비스업</indutyNm><indutyCode>M73</indutyCode><ordtmEmplyCo>284</ordtmEmplyCo></affiliationCompSttus></affiliationCompSttusList>"
+}

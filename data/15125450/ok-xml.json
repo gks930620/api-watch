@@ -1,0 +1,18 @@
+{
+  "api": "15125450",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/FftcJnghdqrtrsGnrlDtl3_Service/getjnghdqrtrsGnlinfo2?serviceKey=***&pageNo=1&numOfRows=3&jngBizCrtraYr=2017&jnghdqrtrsMnno=JNG_000001",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [
+    "jnghdqrtrsRprsFxno",
+    "jnghdqrtrsRprsTelno",
+    "jnghdqrtrsRprsvNm"
+  ],
+  "body": "<EgovMap><resultCode>00</resultCode><resultMsg>NORMAL SERVICE</resultMsg><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount><items><item><jngBizCrtraYr>2017</jngBizCrtraYr><jnghdqrtrsMnno>JNG_000001</jnghdqrtrsMnno><jnghdqrtrsConmNm>(주)잉글리쉬 무무</jnghdqrtrsConmNm><brno>1208677976</brno><crno>1101113166570</crno><indvdlCorpSeCd>11</indvdlCorpSeCd><bzmnRgsDate>20050216</bzmnRgsDate><corpRgDate>20050204</corpRgDate><jnghdqrtrsRprsTelno>(가림)</jnghdqrtrsRprsTelno><jnghdqrtrsRprsFxno>(가림)</jnghdqrtrsRprsFxno><jnghdqrtrsRprsvNm>(가림)</jnghdqrtrsRprsvNm><jnghdqrtrsOzip>05338</jnghdqrtrsOzip><lctnAddr>서울특별시 강동구 성안로 163</lctnAddr><lctnDaddr>6층 (천호동, 상정빌딩)</lctnDaddr><brandCnt>1</brandCnt><affltsCnt>0</affltsCnt><jngInstNm>서울시</jngInstNm><entScaleNm>중소기업</entScaleNm><hmpgUrladr>www.moumou.co.kr</hmpgUrladr><areaNm>서울</areaNm></item></items></EgovMap>"
+}

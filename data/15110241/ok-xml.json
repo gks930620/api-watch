@@ -1,0 +1,14 @@
+{
+  "api": "15110241",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/FftcBrandFrcsStatsService/getBrandFrcsStats?serviceKey=***&pageNo=1&numOfRows=3&yr=2021",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<EgovMap><resultCode>00</resultCode><resultMsg>NORMAL SERVICE</resultMsg><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>10242</totalCount><items><item><yr>2021</yr><indutyLclasNm>외식</indutyLclasNm><indutyMlsfcNm>한식</indutyMlsfcNm><corpNm>브라더푸드</corpNm><brandNm>브라더직화배달삼겹</brandNm><frcsCnt>6</frcsCnt><newFrcsRgsCnt>6</newFrcsRgsCnt><ctrtEndCnt>0</ctrtEndCnt><ctrtCncltnCnt>0</ctrtCncltnCnt><nmChgCnt>0</nmChgCnt><avrgSlsAmt>0</avrgSlsAmt><arUnitAvrgSlsAmt>0</arUnitAvrgSlsAmt></item><item><yr>2021</yr><indutyLclasNm>외식</indutyLclasNm><indutyMlsfcNm>한식</indutyMlsfcNm><corpNm>(주)남도가</corpNm><brandNm>남도복국</brandNm><frcsCnt>24</frcsCnt><newFrcsRgsCnt>13</newFrcsRgsCnt><ctrtEndCnt>2</ctrtEndCnt><ctrtCncltnCnt>0</ctrtCncltnCnt><nmChgCnt>0</nmChgCnt><avrgSlsAmt>305126</avrgSlsAmt><arUnitAvrgSlsAmt>8103</arUnitAvrgSlsAmt></item><item><yr>2021</yr><indutyLclasNm>외식</indutyLclasNm><indutyMlsfcNm>한식</indutyMlsfcNm><corpNm>(주)남도푸드</corpNm><brandNm>남도연</brandNm><frcsCnt>4</frcsCnt><newFrcsRgsCnt>0</newFrcsRgsCnt><ctrtEndCnt>0</ctrtEndCnt><ctrtCncltnCnt>0</ctrtCncltnCnt><nmChgCnt>0</nmChgCnt><avrgSlsAmt>0</avrgSlsAmt><arUnitAvrgSlsAmt>0</arUnitAvrgSlsAmt></item></items></EgovMap>"
+}

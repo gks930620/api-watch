@@ -1,0 +1,14 @@
+{
+  "api": "15101974",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/Durunubi/routeList?serviceKey=***&numOfRows=1&pageNo=1&MobileOS=ETC&MobileApp=AppTest&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\": {\"header\":{\"resultCode\":\"0000\",\"resultMsg\":\"OK\"},\"body\": {\"items\": {\"item\":[{\"routeIdx\":\"T_ROUTE_MNG0000000001\",\"themeNm\":\"남파랑길\",\"linemsg\":\"남쪽의 쪽빛 바다와 함께 걷는 길\",\"themedescs\":\"\\u003cp\\u003e\\u003cspan style\\u003dfont-size: 11pt; font-family: 굴림, gulim;\\u003e\\u0027남파랑길\\u0027은 \\u0027남쪽의 쪽빛 바다와 함께 걷는 길\\u0027이라는 뜻으로,부산 오륙도 해맞이 공원에서 전남 해남 땅끝마을까지 남해안을 따라 연결된 총 90개 코스, 1,470km의 걷기 여행이다.\\t\\t\\t\\t\\t\\t\\t \\u003c/span\\u003e\\u003cbr\\u003e\\u003cspan style\\u003dfont-size: 11pt; font-family: 굴림, gulim;\\u003e남해의 수려한 해안경관과 대도시의 화려함,\\u0026nbsp;농촌어촌마을의 소박함을 모두 체험할 수 있는 길이다. \\u0026nbsp;\\u003c/span\\u003e\\u003c/p\\u003e\",\"brdDiv\":\"DNWW\",\"createdtime\":\"20210308064716\",\"modifiedtime\":\"20210507030000\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":4}}}"
+}

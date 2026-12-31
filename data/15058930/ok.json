@@ -1,0 +1,14 @@
+{
+  "api": "15058930",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/MdlpGmpAppnSttusInfoService03/getCompanyNameList03?serviceKey=***&pageNo=1&numOfRows=3&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":49171,\"numOfRows\":3,\"items\":[{\"EXAM_APPLY_SEQ\":\"2011001747\",\"MEDDEV_ENTP_SEQ\":\"2009000263\",\"COB_FLAG_CODE\":\"2\",\"COB_FLAG_NAME\":\"수입업\",\"MEDDEV_ENTP_NO\":\"1821\",\"ENTP_NAME\":\"(주)메디팁\",\"ENTP_ADDR1\":\"서울 강남구 일원1동\",\"ENTP_ADDR2\":\"624-3 4층\",\"APPLY_BASIS_FLAG_CODE\":\"1\",\"APPLY_BASIS_FLAG_NAME\":\"GMP\",\"CHARGE_APPROVAL_YN\":\"Y\",\"PROGRESS_STATUS_CODE\":\"10\",\"FIT_CERTF_NO\":null,\"FIT_CERTF_DATE\":null,\"FIT_CERTF_VALID_TERM\":\"20150118\",\"PERMIT_DATE\":null,\"BRNO\":\"1208713630\"},{\"EXAM_APPLY_SEQ\":\"2011001757\",\"MEDDEV_ENTP_SEQ\":\"200400074\",\"COB_FLAG_CODE\":\"1\",\"COB_FLAG_NAME\":\"제조업\",\"MEDDEV_ENTP_NO\":\"2084\",\"ENTP_NAME\":\"(주)한일의수족\",\"ENTP_ADDR1\":\"광주 동구 남동\",\"ENTP_ADDR2\":\"112-5, 1층,지하1층\",\"APPLY_BASIS_FLAG_CODE\":\"1\",\"APPLY_BASIS_FLAG_NAME\":\"GMP\",\"CHARGE_APPROVAL_YN\":\"Y\",\"PROGRESS_STATUS_CODE\":\"10\",\"FIT_CERTF_NO\":null,\"FIT_CERTF_DATE\":null,\"FIT_CERTF_VALID_TERM\":null,\"PERMIT_DATE\":null,\"BRNO\":\"4088174200\"},{\"EXAM_APPLY_SEQ\":\"2011001758\",\"MEDDEV_ENTP_SEQ\":\"2008000245\",\"COB_FLAG_CODE\":\"1\",\"COB_FLAG_NAME\":\"제조업\",\"MEDDEV_ENTP_NO\":\"2721\",\"ENTP_NAME\":\"(주)알로텍\",\"ENTP_ADDR1\":\"경기 남양주시 오남읍 오남리\",\"ENTP_ADDR2\":\"580-10\",\"APPLY_BASIS_FLAG_CODE\":\"1\",\"APPLY_BASIS_FLAG_NAME\":\"GMP\",\"CHARGE_APPROVAL_YN\":\"Y\",\"PROGRESS_STATUS_CODE\":\"10\",\"FIT_CERTF_NO\":null,\"FIT_CERTF_DATE\":null,\"FIT_CERTF_VALID_TERM\":null,\"PERMIT_DATE\":null,\"BRNO\":\"1208674800\"}]}}"
+}

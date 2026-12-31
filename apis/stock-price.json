@@ -1,0 +1,245 @@
+{
+  "id": "stock-price",
+  "order": 9,
+  "name": "주식 시세 (하루 단위)",
+  "portalName": "금융위원회_주식시세정보",
+  "provider": "금융위원회",
+  "category": "금융",
+  "summary": "종목 코드나 이름을 넣으면 날짜별 종가, 등락, 거래량, 시가총액을 준다. 실시간 시세가 아니라 며칠 지난 하루 단위 자료다.",
+  "portalUrl": "https://www.data.go.kr/data/15094808/openapi.do",
+  "approval": "자동승인 (개발·운영 모두)",
+  "dailyLimit": "개발계정 하루 10,000건",
+  "updateCycle": "일간 (포털 표기)",
+  "license": "공공누리 제1유형 (출처표시)",
+  "portalCheckedAt": "2026-12-21",
+  "style": "traditional",
+  "watchId": "datagokr-15094808",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V3/getStockPriceInfo_V3",
+    "keyParam": "serviceKey",
+    "params": [
+      {
+        "name": "numOfRows",
+        "required": false,
+        "example": "3",
+        "desc": "한 쪽에 받을 건수"
+      },
+      {
+        "name": "pageNo",
+        "required": false,
+        "example": "1",
+        "desc": "쪽 번호"
+      },
+      {
+        "name": "resultType",
+        "required": false,
+        "example": "json",
+        "desc": "json을 넣으면 JSON. 빼면 XML"
+      },
+      {
+        "name": "srtnCd",
+        "required": false,
+        "example": "005930",
+        "desc": "종목 단축 코드 6자리와 정확히 같은 것 (예시는 삼성전자)"
+      },
+      {
+        "name": "likeSrtnCd",
+        "required": false,
+        "desc": "단축 코드에 이 값이 들어 있는 것"
+      },
+      {
+        "name": "itmsNm",
+        "required": false,
+        "desc": "종목 이름과 정확히 같은 것"
+      },
+      {
+        "name": "likeItmsNm",
+        "required": false,
+        "desc": "종목 이름에 이 값이 들어 있는 것"
+      },
+      {
+        "name": "basDt",
+        "required": false,
+        "desc": "기준 날짜 (YYYYMMDD)"
+      },
+      {
+        "name": "beginBasDt",
+        "required": false,
+        "example": "{today-14}",
+        "desc": "이 날짜부터 (YYYYMMDD)"
+      },
+      {
+        "name": "endBasDt",
+        "required": false,
+        "desc": "이 날짜 전까지 (YYYYMMDD)"
+      }
+    ]
+  },
+  "samples": [
+    {
+      "id": "ok-json",
+      "label": "한 종목, 최근 2주 (3건)",
+      "kind": "success",
+      "format": "json",
+      "params": {},
+      "expect": "\"srtnCd\"\\s*:\\s*\"005930\""
+    },
+    {
+      "id": "ok-json-single",
+      "label": "1건만 요청",
+      "kind": "success",
+      "format": "json",
+      "params": {
+        "numOfRows": "1"
+      },
+      "expect": "\"srtnCd\"\\s*:\\s*\"005930\""
+    },
+    {
+      "id": "ok-xml",
+      "label": "형식 변수를 뺀 요청",
+      "kind": "success",
+      "format": "xml",
+      "params": {
+        "resultType": null,
+        "numOfRows": "2"
+      },
+      "expect": "<resultCode>00</resultCode>"
+    },
+    {
+      "id": "today",
+      "label": "오늘 날짜",
+      "kind": "empty",
+      "format": "json",
+      "params": {
+        "basDt": "{today}",
+        "beginBasDt": null
+      },
+      "expect": "\"totalCount\"\\s*:\\s*0"
+    },
+    {
+      "id": "dash-date",
+      "label": "날짜에 하이픈을 넣음",
+      "kind": "empty",
+      "format": "json",
+      "params": {
+        "basDt": "{isodate-7}",
+        "beginBasDt": null
+      },
+      "expect": "\"totalCount\"\\s*:\\s*0"
+    },
+    {
+      "id": "bad-key",
+      "label": "틀린 키",
+      "kind": "error",
+      "format": "json",
+      "params": {},
+      "expect": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR",
+      "fakeKey": true
+    }
+  ],
+  "fields": [
+    {
+      "name": "response.header.resultCode",
+      "meaning": "결과 코드. \"00\"이면 정상"
+    },
+    {
+      "name": "response.body.totalCount",
+      "meaning": "조건에 맞는 전체 건수"
+    },
+    {
+      "name": "basDt",
+      "meaning": "기준 날짜 (YYYYMMDD)",
+      "note": "최근 날짜부터 온다"
+    },
+    {
+      "name": "srtnCd",
+      "meaning": "종목 단축 코드 (6자리)",
+      "note": "글자다. 숫자로 바꾸면 앞의 0이 사라진다"
+    },
+    {
+      "name": "isinCd",
+      "meaning": "국제 증권 식별 번호 (12자리)"
+    },
+    {
+      "name": "itmsNm",
+      "meaning": "종목 이름"
+    },
+    {
+      "name": "mrktCtg",
+      "meaning": "시장 구분 (KOSPI, KOSDAQ, KONEX)"
+    },
+    {
+      "name": "clpr",
+      "meaning": "종가(원)",
+      "note": "숫자 값이 모두 글자로 온다"
+    },
+    {
+      "name": "vs",
+      "meaning": "전날보다 오르내린 금액(원)"
+    },
+    {
+      "name": "fltRt",
+      "meaning": "등락률(%)",
+      "note": "1보다 작으면 앞의 0이 없다(\"-.42\")"
+    },
+    {
+      "name": "mkp, hipr, lopr",
+      "meaning": "시가, 고가, 저가(원)"
+    },
+    {
+      "name": "trqu",
+      "meaning": "거래량(주)"
+    },
+    {
+      "name": "trPrc",
+      "meaning": "거래 대금(원)"
+    },
+    {
+      "name": "lstgStCnt",
+      "meaning": "상장 주식 수"
+    },
+    {
+      "name": "mrktTotAmt",
+      "meaning": "시가총액(원)",
+      "note": "1,000조를 넘는 값이 있다. 32비트 정수에 들어가지 않는다"
+    }
+  ],
+  "pitfalls": [
+    {
+      "title": "오늘 시세는 없다. 며칠 늦다",
+      "body": "2026-12-27(일)에 불렀을 때 가장 최근 자료가 12월 23일 것이었다. 12월 24일(목) 거래분은 아직 없었다. basDt에 어제나 오늘을 넣으면 오류가 아니라 0건이 온다. 최신 자료가 필요하면 날짜를 넣지 말고 beginBasDt로 넉넉히 받아 첫 건을 쓴다.",
+      "source": "실제 호출",
+      "evidence": "\"오늘 날짜\" 응답과 2026-12-27 실제 호출"
+    },
+    {
+      "title": "조건 없이 부르면 전체 종목의 모든 날짜가 온다",
+      "body": "종목도 날짜도 넣지 않으면 totalCount가 460만 건이 넘는다. 첫 쪽에는 관계없는 종목이 온다. 종목이나 날짜를 꼭 넣는다.",
+      "source": "실제 호출",
+      "evidence": "2026-12-27 실제 호출 (totalCount 4,647,562)"
+    },
+    {
+      "title": "날짜에 하이픈을 넣어도 오류가 아니라 0건이다",
+      "body": "\"2026-12-20\"처럼 넣으면 정상 코드에 0건이 온다. \"20261220\"으로 넣는다.",
+      "source": "실제 호출",
+      "evidence": "\"날짜에 하이픈을 넣음\" 응답"
+    },
+    {
+      "title": "1보다 작은 소수에 앞자리 0이 없다",
+      "body": "등락률이 \"-.42\", \".35\"처럼 온다. JSON 숫자 꼴이 아니어서 엄격한 해석기는 오류를 낸다. 화면에 보일 때도 0을 붙여야 한다.",
+      "source": "실제 호출",
+      "evidence": "2026-12-27 실제 호출 (fltRt \"-.42\")"
+    },
+    {
+      "title": "1건이어도 배열이다",
+      "body": "특일 API와 달리 1건만 요청해도 items.item이 배열로 온다. 0건이면 빈 배열이다.",
+      "source": "실제 호출",
+      "evidence": "\"1건만 요청\" 응답"
+    }
+  ],
+  "demo": {
+    "type": "auto-table",
+    "sample": "ok-json",
+    "caption": "날짜별 시세를 표로"
+  }
+}

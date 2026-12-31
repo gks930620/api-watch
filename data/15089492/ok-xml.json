@@ -1,0 +1,23 @@
+{
+  "api": "15089492",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551015/racedetailresult/getracedetailresult?ServiceKey=***&pageNo=1&numOfRows=3&meet=1&rc_date=20210905&rc_no=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [
+    "owName",
+    "owNameEn",
+    "jkName",
+    "jkNameEn",
+    "trName",
+    "trNameEn",
+    "brNm",
+    "brPoNm"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><age>3세</age><chulNo>1</chulNo><chulYn>0</chulYn><df>2</df><differ>¾</differ><hrName>인빅터스</hrName><hrNo>0042806</hrNo><hrRating>0</hrRating><hrTool>계란형큰, 망사</hrTool><jkMeet>1</jkMeet><jkName>(가림)</jkName><jkNo>080603</jkNo><jkSymbol>(-4)</jkSymbol><meet>서울</meet><owCloth>♠</owCloth><owName>(가림)</owName><owNo>065122</owNo><plc>9999.9</plc><prdCtyNm>한</prdCtyNm><rcDate>20210905</rcDate><rcNo>1</rcNo><rcTime>1:18.4</rcTime><sex>암</sex><stOrd>8</stOrd><trMeet>1</trMeet><trName>(가림)</trName><trNo>070200</trNo><wgBudam>50</wgBudam><wgHr>486</wgHr><win>9999.9</win></item><item><age>3세</age><chulNo>2</chulNo><chulYn>0</chulYn><df>3</df><differ>1¼</differ><hrName>빅터웨이</hrName><hrNo>0043029</hrNo><hrRating>0</hrRating><hrTool>계란형큰</hrTool><jkMeet>1</jkMeet><jkName>(가림)</jkName><jkNo>080342</jkNo><jkSymbol>-</jkSymbol><meet>서울</meet><owCloth>♠</owCloth><owName>(가림)</owName><owNo>106198</owNo><plc>1.0</plc><prdCtyNm>한</prdCtyNm><rcDate>20210905</rcDate><rcNo>1</rcNo><rcTime>1:18.7</rcTime><sex>암</sex><stOrd>10</stOrd><trMeet>1</trMeet><trName>(가림)</trName><trNo>070094</trNo><wgBudam>54</wgBudam><wgHr>423</wgHr><win>9999.9</win></item><item><age>3세</age><chulNo>3</chulNo><chulYn>0</chulYn><df>10</df><differ>½</differ><hrName>지산꽃</hrName><hrNo>0042981</hrNo><hrRating>0</hrRating><hrTool>망사</hrTool><jkMeet>1</jkMeet><jkName>(가림)</jkName><jkNo>080576</jkNo><jkSymbol>-</jkSymbol><meet>서울</meet><owCloth>♠</owCloth><owName>(가림)</owName><owNo>010516</owNo><plc>1.0</plc><prdCtyNm>한</prdCtyNm><rcDate>20210905</rcDate><rcNo>1</rcNo><rcTime>1:18.4</rcTime><sex>암</sex><stOrd>9</stOrd><trMeet>1</trMeet><trName>(가림)</trName><trNo>070244</trNo><wgBudam>54</wgBudam><wgHr>434</wgHr><win>9999.9</win></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>12</totalCount></body></response>"
+}

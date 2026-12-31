@@ -1,0 +1,14 @@
+{
+  "api": "holiday",
+  "sample": "wrong-path",
+  "fetchedAt": "2026-12-21T10:07:03.886Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B090041/openapi/service/SpcdeInfoService/getRestDeInfoX?serviceKey=***&solYear=2026&solMonth=12&_type=json&numOfRows=50&pageNo=1",
+    "body": null
+  },
+  "status": 400,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"NO_OPENAPI_SERVICE_ERROR\",\n      \"returnAuthMsg\": \"해당 오픈API 서비스가 없거나 폐기됨\",\n      \"returnReasonCode\": \"12\"\n    }\n  }\n}\n"
+}

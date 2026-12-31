@@ -1,0 +1,16 @@
+{
+  "api": "15144030",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/WellnessTursmService/areaBasedList?serviceKey=***&numOfRows=3&pageNo=1&MobileOS=ETC&MobileApp=AppTest&langDivCd=KOR",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [
+    "tel"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header>\n  <resultCode>0000</resultCode>\n  <resultMsg>OK</resultMsg>\n</header><body><items>\n  <item>\n    <baseAddr>강원특별자치도 삼척시 가곡면 가곡천로 1510</baseAddr>\n    <detailAddr></detailAddr>\n    <zipCd>25954</zipCd>\n    <contentId>2994116</contentId>\n    <contentTypeId>12</contentTypeId>\n    <regDt>20230717155822</regDt>\n    <orgImage>https://tong.visitkorea.or.kr/cms/resource/54/2994054_image2_1.jpg</orgImage>\n    <thumbImage>https://tong.visitkorea.or.kr/cms/resource/54/2994054_image3_1.jpg</thumbImage>\n    <cpyrhtDivCd>Type3</cpyrhtDivCd>\n    <mapX>129.2064191502</mapX>\n    <mapY>37.1508517675</mapY>\n    <mlevel>6</mlevel>\n    <mdfcnDt>20260805160453</mdfcnDt>\n    <tel>(가림)</tel>\n    <title>가곡유황온천&amp;스파</title>\n    <lDongRegnCd>51</lDongRegnCd>\n    <lDongSignguCd>230</lDongSignguCd>\n    <wellnessThemaCd>EX050100</wellnessThemaCd>\n    <langDivCd>KOR</langDivCd>\n  </item>\n  <item>\n    <baseAddr>경상남도 거창군 가조면 온천길 161</baseAddr>\n    <detailAddr></detailAddr>\n    <zipCd>50118</zipCd>\n    <contentId>127956</contentId>\n    <contentTypeId>12</contentTypeId>\n    <regDt>20040127090000</regDt>\n    <orgImage>https://tong.visitkorea.or.kr/cms/resource/83/3414283_image2_1.jpg</orgImage>\n    <thumbImage>https://tong.visitkorea.or.kr/cms/resource/83/3414283_image3_1.jpg</thumbImage>\n    <cpyrhtDivCd>Type3</cpyrhtDivCd>\n    <mapX>128.022909347583</mapX>\n    <mapY>35.6984908704128</mapY>\n    <mlevel>6</mlevel>\n    <mdfcnDt>20260420145016</mdfcnDt>\n    <tel>(가림)</tel>\n    <title>가조 백두산천지온천</title>\n    <lDongRegnCd>48</lDongRegnCd>\n    <lDongSignguCd>880</lDongSignguCd>\n    <wellnessThemaCd>EX050100</wellnessThemaCd>\n    <langDivCd>KOR</langDivCd>\n  </item>\n  <item>\n    <baseAddr>경상남도 거창군 가조면 온천길 174</baseAddr>\n    <detailAddr></detailAddr>\n    <zipCd>50118</zipCd>\n    <contentId>4116683</contentId>\n    <contentTypeId>12</contentTypeId>\n    <regDt>20260930151816</regDt>\n    <orgImage></orgImage>\n    <thumbImage></thumbImage>\n    <cpyrhtDivCd></cpyrhtDivCd>\n    <mapX>128.0217951391</mapX>\n    <mapY>35.6989975633</mapY>\n    <mlevel></mlevel>\n    <mdfcnDt>20260930151822</mdfcnDt>\n    <tel>(가림)</tel>\n    <title>가조온천족욕장</title>\n    <lDongRegnCd>48</lDongRegnCd>\n    <lDongSignguCd>880</lDongSignguCd>\n    <wellnessThemaCd>EX050100</wellnessThemaCd>\n    <langDivCd>KOR</langDivCd>\n  </item>\n</items>  <numOfRows>3</numOfRows>\n  <pageNo>1</pageNo>\n  <totalCount>178</totalCount>\n</body></response>"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15158417",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1690000/BidResultInfoService/getDmstcCmpetBidResultList?serviceKey=***&pageNo=1&numOfRows=3&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"bidMth\":\"총액제\",\"bidNm\":\"26-F-유선통신체계 증축 관급자재(자동제어) 제조\",\"bidResult\":\"순위확정\",\"cntrctMth\":\"제한경쟁\",\"dcsNo\":49057,\"demandYear\":2026,\"iemNo\":\"***\",\"opengDate\":20261221,\"opengDt\":202612211130,\"ornt\":\"공군교육사령부\",\"orntCode\":\"HCM\",\"pblancNo\":\"HCM0042\",\"pblancOdr\":2,\"pblancSe\":\"재공고\",\"sucbidrDecsnMth\":\"적격심사제\"},{\"bidMth\":\"총액제\",\"bidNm\":\"91전대 공병대대 정비고 등 관급(자동제어)제조설치\",\"bidResult\":\"순위확정\",\"cntrctMth\":\"제한경쟁\",\"dcsNo\":56059,\"demandYear\":2026,\"iemNo\":\"***\",\"opengDate\":20261221,\"opengDt\":202612211100,\"ornt\":\"공군제19전투비행단\",\"orntCode\":\"HDP\",\"pblancNo\":\"HDP0044\",\"pblancOdr\":1,\"pblancSe\":\"긴급공고\",\"sucbidrDecsnMth\":\"적격심사제\"},{\"bidMth\":\"총액제\",\"bidNm\":\"20비 '27년 통합간부식당 식자재(김치)\",\"bidResult\":\"낙찰\",\"cntrctMth\":\"제한경쟁\",\"dcsNo\":56112,\"demandYear\":2026,\"iemNo\":\"***\",\"opengDate\":20261221,\"opengDt\":202612211100,\"ornt\":\"제20전투비행단\",\"orntCode\":\"HDQ\",\"pblancNo\":\"HDQ0081\",\"pblancOdr\":1,\"pblancSe\":\"긴급공고\",\"sucbidrDecsnMth\":\"최저가격제\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":155}}}"
+}

@@ -1,0 +1,21 @@
+{
+  "api": "15154921",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1741000/rest_cafes/history?serviceKey=***&pageNo=1&numOfRows=1&returnType=json&cond%5BOPN_ATMY_GRP_CD%3A%3AEQ%5D=3000000&cond%5BBASE_DATE%3A%3AEQ%5D=20261224",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [
+    "TELNO",
+    "BPLC_NM",
+    "LOTNO_ADDR",
+    "ROAD_NM_ADDR",
+    "CRD_INFO_X",
+    "CRD_INFO_Y"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"},\"body\":{\"dataType\":\"json\",\"numOfRows\":1,\"pageNo\":1,\"totalCount\":5609,\"items\":{\"item\":[{\"DAT_UPDT_PNT\":\"2026-12-25 22:48:01\",\"CLSBIZ_YMD\":null,\"LOTNO_ADDR\":\"(가림)\",\"BZSTAT_SE_NM\":\"기타 휴게음식점\",\"MNG_NO\":\"3000000-104-2026-00176\",\"ML_PRCTR_CNT\":null,\"SALS_STTS_CD\":\"01\",\"BLDG_PSN_SE_NM\":null,\"FCTRY_PRODWK_EMP_CNT\":null,\"ROAD_NM_ZIP\":\"03141\",\"LAST_MDFCN_PNT\":\"2026-12-24 17:14:47\",\"TRDTN_BSNSSP_PRINC_FD\":null,\"ROAD_NM_ADDR\":\"(가림)\",\"BPLC_NM\":\"(가림)\",\"GRNAMT\":null,\"GRD_SE_NM\":null,\"DTL_SALS_STTS_NM\":\"영업\",\"LCTN_ZIP\":\"110-050\",\"DAT_UPDT_SE\":\"I\",\"FCLT_TOTAL_SCL\":\"3.3\",\"FML_PRCTR_CNT\":null,\"LCTN_AREA\":\"3.30\",\"MRNT_AMOUNT\":null,\"FCTRY_OFJB_EMP_CNT\":null,\"TRDTN_BSNSSP_DSGN_NO\":null,\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"MLT_UTZTN_BSNSSP_YN\":\"N\",\"CRD_INFO_Y\":\"(가림)\",\"LCPMT_YMD\":\"2026-12-24\",\"HDOFC_EMP_CNT\":null,\"SNTTN_BZSTAT_NM\":\"기타 휴게음식점\",\"CRD_INFO_X\":\"(가림)\",\"DTL_SALS_STTS_CD\":\"01\",\"WTRSPPL_FCLT_SE_NM\":null,\"TELNO\":null,\"BIZPLC_SURRND_SE_NM\":null,\"HPG\":null,\"FCTRY_SLSPOS_EMP_CNT\":null}]}}}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15077870",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1741000/StanOrgCd2/getStanOrgCdList2?ServiceKey=***&pageNo=1&numOfRows=1&type=json&full_nm=%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80&org_cd=1741000&stop_selt=0",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/html;charset=UTF-8",
+  "masked": [],
+  "body": "{\"StanOrgCd\":[{\"head\":[{\"totalCount\":1},{\"numOfRows\":\"1\",\"pageNo\":\"1\",\"type\":\"JSON\"},{\"RESULT\":{\"resultCode\":\"INFO-0\",\"resultMsg\":\"NOMAL SERVICE\"}}]},{\"row\":[{\"org_cd\":\"1741000\",\"full_nm\":\"행정안전부\",\"low_nm\":\"행정안전부\",\"abbr_nm\":\"행정안전부\",\"gap_no\":\"1\",\"rank_no\":\"023\",\"sub_chasu\":\"0\",\"high_cd\":\"0000000\",\"highst_cd\":\"1741000\",\"rep_cd\":\"1741000\",\"typebig_nm\":\"국가행정기관\",\"typemid_nm\":\"중앙행정기관\",\"typesml_nm\":\"부\",\"locatstd_cd\":\"\",\"use_cd\":null,\"crt_de\":\"20170726\",\"cls_de\":\"\",\"stop_selt\":\"0\",\"chg_de\":\"20191018\",\"base_date\":\"20170724\",\"adpt_date\":\"20191018\",\"preorg_cd\":null}]}]}"
+}

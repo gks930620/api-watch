@@ -1,0 +1,14 @@
+{
+  "api": "nts-business-status",
+  "sample": "server-error",
+  "fetchedAt": "2026-12-10T18:57:38.775Z",
+  "request": {
+    "method": "POST",
+    "url": "https://api.odcloud.kr/api/nts-businessman/v1/status?serviceKey=***&returnType=JSON",
+    "body": "{\"b_no\":[\"1248100998\"]}"
+  },
+  "status": 503,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"code\":-5,\"msg\":\"API 서버 오류가 발생하였습니다.\"}\n"
+}

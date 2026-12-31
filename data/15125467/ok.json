@@ -1,0 +1,18 @@
+{
+  "api": "15125467",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/FftcBrandRlsInfo2_Service/getBrandinfo?serviceKey=***&pageNo=1&numOfRows=3&resultType=json&jngBizCrtraYr=2017",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "jnghdqrtrsRprsvNm",
+    "brno",
+    "corpNm"
+  ],
+  "body": "{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE\",\"numOfRows\":\"3\",\"pageNo\":\"1\",\"totalCount\":5886,\"items\":[{\"jngBizCrtraYr\":\"2017\",\"brandMnno\":\"BRD_20080200306\",\"jnghdqrtrsMnno\":\"JNG_000384\",\"brno\":\"(가림)\",\"crno\":null,\"jnghdqrtrsRprsvNm\":\"(가림)\",\"brandNm\":\"망향비빔국수\",\"indutyLclasNm\":\"외식\",\"indutyMlsfcNm\":\"한식\",\"majrGdsNm\":\"국수류\",\"jngBizStrtDate\":\"20110420\",\"corpNm\":\"(가림)\"},{\"jngBizCrtraYr\":\"2017\",\"brandMnno\":\"BRD_20100100572\",\"jnghdqrtrsMnno\":\"JNG_000796\",\"brno\":\"(가림)\",\"crno\":\"1101114592097\",\"jnghdqrtrsRprsvNm\":\"(가림)\",\"brandNm\":\"소담비빔국수\",\"indutyLclasNm\":\"외식\",\"indutyMlsfcNm\":\"분식\",\"majrGdsNm\":\"비빔국수\",\"jngBizStrtDate\":\"20091130\",\"corpNm\":\"(가림)\"},{\"jngBizCrtraYr\":\"2017\",\"brandMnno\":\"BRD_20100100161\",\"jnghdqrtrsMnno\":\"JNG_000708\",\"brno\":\"(가림)\",\"crno\":null,\"jnghdqrtrsRprsvNm\":\"(가림)\",\"brandNm\":\"월수금\",\"indutyLclasNm\":\"외식\",\"indutyMlsfcNm\":\"한식\",\"majrGdsNm\":null,\"jngBizStrtDate\":\"20100901\",\"corpNm\":\"(가림)\"}]}"
+}

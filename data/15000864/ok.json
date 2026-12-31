@@ -1,0 +1,23 @@
+{
+  "api": "15000864",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/9760000/WinnerInfoInqireService2/getWinnerInfoInqire?ServiceKey=***&pageNo=1&numOfRows=3&sgId=20230405&sgTypecode=2&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [
+    "hanjaName",
+    "name",
+    "birthday",
+    "age",
+    "addr",
+    "edu",
+    "career1",
+    "career2"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><response>\n<header>\n<resultCode>INFO-00</resultCode>\n<resultMsg>NORMAL SERVICE</resultMsg>\n</header>\n<body>\n<items>\n  <item>\n    <num>1</num>\n    <sgId>20230405</sgId>\n    <sgTypecode>2</sgTypecode>\n    <huboid>100150927</huboid>\n    <sdName>전라북도</sdName>\n    <sggName>전주시을</sggName>\n    <wiwName>전주시완산구</wiwName>\n    <giho>4</giho>\n    <gihoSangse/>\n    <jdName>진보당</jdName>\n    <name>(가림)</name>\n    <hanjaName>(가림)</hanjaName>\n    <gender>남</gender>\n    <birthday>(가림)</birthday>\n    <age>(가림)</age>\n    <addr>(가림)</addr>\n    <jobId>225</jobId>\n    <job>정당인</job>\n    <eduId>68</eduId>\n    <edu>(가림)</edu>\n    <career1>(가림)</career1>\n    <career2>(가림)</career2>\n    <dugsu>17382</dugsu>\n    <dugyul>39.07</dugyul>\n  </item>\n</items>\n<numOfRows>3</numOfRows>\n<pageNo>1</pageNo>\n<totalCount>1</totalCount>\n</body>\n</response>\n"
+}

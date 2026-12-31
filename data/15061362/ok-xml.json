@@ -1,0 +1,20 @@
+{
+  "api": "15061362",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/ConAdminInfoSvc1/GongsiReg?ServiceKey=***&pageNo=1&numOfRows=3&sDate=20141201&eDate=20141202",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [
+    "ncrGsMaster",
+    "ncrOffTel",
+    "ncrGsKname",
+    "ncrMasterNum",
+    "ncrGsAddr"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><ncrAreaDetailName>중구</ncrAreaDetailName><ncrAreaName>대전</ncrAreaName><ncrGsAddr>(가림)</ncrGsAddr><ncrGsDate>20141202</ncrGsDate><ncrGsFlag>신규</ncrGsFlag><ncrGsKname>(가림)</ncrGsKname><ncrGsMaster>(가림)</ncrGsMaster><ncrGsNumber>대전 중구공고-제2014-1095호</ncrGsNumber><ncrGsReason>-</ncrGsReason><ncrGsRegdate>20141202</ncrGsRegdate><ncrGsSeq>513581</ncrGsSeq><ncrItemName>가스시설시공업 제3종</ncrItemName><ncrItemregno>대전중구14-25-03</ncrItemregno><ncrMasterNum>(가림)</ncrMasterNum><ncrOffTel>(가림)</ncrOffTel></item><item><ncrAreaDetailName>중구</ncrAreaDetailName><ncrAreaName>대전</ncrAreaName><ncrGsAddr>(가림)</ncrGsAddr><ncrGsDate>20141202</ncrGsDate><ncrGsFlag>신규</ncrGsFlag><ncrGsKname>(가림)</ncrGsKname><ncrGsMaster>(가림)</ncrGsMaster><ncrGsNumber>대전 중구공고-제2014-1094호</ncrGsNumber><ncrGsReason>-</ncrGsReason><ncrGsRegdate>20141202</ncrGsRegdate><ncrGsSeq>513574</ncrGsSeq><ncrItemName>기계설비공사업</ncrItemName><ncrItemregno>대전중구14-10-05</ncrItemregno><ncrMasterNum>(가림)</ncrMasterNum><ncrOffTel>(가림)</ncrOffTel></item><item><ncrAreaDetailName>서초구</ncrAreaDetailName><ncrAreaName>서울</ncrAreaName><ncrGsAddr>(가림)</ncrGsAddr><ncrGsDate>20141202</ncrGsDate><ncrGsFlag>신규</ncrGsFlag><ncrGsKname>(가림)</ncrGsKname><ncrGsMaster>(가림)</ncrGsMaster><ncrGsNumber>서울 서초구공고-제2014-1129호</ncrGsNumber><ncrGsReason>-</ncrGsReason><ncrGsRegdate>20141202</ncrGsRegdate><ncrGsSeq>513572</ncrGsSeq><ncrItemName>가스시설시공업 제1종</ncrItemName><ncrItemregno>서초-14-23-01</ncrItemregno><ncrMasterNum>(가림)</ncrMasterNum><ncrOffTel>(가림)</ncrOffTel></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>44</totalCount></body></response>"
+}

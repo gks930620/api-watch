@@ -1,0 +1,14 @@
+{
+  "api": "15126639",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551982/pbdo_v3/inf_101_00010003_v3?serviceKey=***&pageNo=1&numOfRows=3&type=JSON&lcgvmnInstCd=1100000000&fromCrtrYmd=20230208&toCrtrYmd=20230208",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\",\n      \"returnAuthMsg\": \"등록되지 않은 서비스키\",\n      \"returnReasonCode\": \"30\"\n    }\n  }\n}\n"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15102239",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/BeachInfoservice/getVilageFcstBeach?serviceKey=***&numOfRows=3&pageNo=10&base_date=20261220&base_time=1100&beach_num=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml; charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><dataType>XML</dataType><items><item><beachNum>1</beachNum><baseDate>20261220</baseDate><baseTime>1100</baseTime><category>VEC</category><fcstDate>20261220</fcstDate><fcstTime>1400</fcstTime><fcstValue>343</fcstValue><nx>49</nx><ny>124</ny></item><item><beachNum>1</beachNum><baseDate>20261220</baseDate><baseTime>1100</baseTime><category>WSD</category><fcstDate>20261220</fcstDate><fcstTime>1400</fcstTime><fcstValue>4</fcstValue><nx>49</nx><ny>124</ny></item><item><beachNum>1</beachNum><baseDate>20261220</baseDate><baseTime>1100</baseTime><category>SKY</category><fcstDate>20261220</fcstDate><fcstTime>1400</fcstTime><fcstValue>3</fcstValue><nx>49</nx><ny>124</ny></item></items><numOfRows>3</numOfRows><pageNo>10</pageNo><totalCount>835</totalCount></body></response>\r\n"
+}

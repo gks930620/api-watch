@@ -1,0 +1,15 @@
+{
+  "api": "15134052",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:35:48.501Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B410001/holiday/getHoliday?serviceKey=***&type=json&numOfRows=3&pageNo=1&search1=CN",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\n  \"response\": {\n    \"header\": {\n      \"resultCode\": \"00\",\n      \"resultMsg\": \"NO ERROR\"\n    },\n    \"body\": {\n      \"totalCnt\": \"…\",\n      \"pageNo\": \"1\",\n      \"itemList\": {\n        \"item\": [\n          {\n            \"hldyDeFrom\": \"…\",\n            \"isoWd2NatCd\": \"…\",\n            \"untyNatName\": \"…\",\n            \"hldyName\": \"…\",\n            \"hldySn\": \"…\"\n          },\n          {\n            \"hldyDeFrom\": \"…\",\n            \"isoWd2NatCd\": \"…\",\n            \"untyNatName\": \"…\",\n            \"hldyName\": \"…\",\n            \"hldySn\": \"…\"\n          },\n          {\n            \"hldyDeFrom\": \"…\",\n            \"isoWd2NatCd\": \"…\",\n            \"untyNatName\": \"…\",\n            \"hldyName\": \"…\",\n            \"hldySn\": \"…\"\n          }\n        ]\n      },\n      \"numOfRows\": \"3\"\n    }\n  }\n}",
+  "skeleton": true
+}

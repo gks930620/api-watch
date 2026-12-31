@@ -1,0 +1,267 @@
+{
+  "id": "vilage-fcst",
+  "order": 2,
+  "name": "기상청 단기예보",
+  "portalName": "기상청_단기예보 조회서비스",
+  "provider": "기상청",
+  "category": "날씨",
+  "summary": "격자 좌표(nx, ny)와 발표 시각을 넣으면 시간대별 기온·하늘 상태·강수 확률 예보를 준다.",
+  "portalUrl": "https://www.data.go.kr/data/15084084/openapi.do",
+  "approval": "자동승인 (개발·운영 모두)",
+  "dailyLimit": "개발계정 하루 10,000건",
+  "updateCycle": "실시간 (포털 표기)",
+  "license": "공공누리 제1유형 (출처표시)",
+  "portalCheckedAt": "2026-12-11",
+  "style": "traditional",
+  "watchId": "datagokr-weather-short",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/VilageFcstInfoService_2.0/getVilageFcst",
+    "keyParam": "serviceKey",
+    "params": [
+      {
+        "name": "pageNo",
+        "required": true,
+        "example": "1",
+        "desc": "쪽 번호"
+      },
+      {
+        "name": "numOfRows",
+        "required": true,
+        "example": "60",
+        "desc": "한 쪽에 받을 건수"
+      },
+      {
+        "name": "dataType",
+        "required": false,
+        "example": "JSON",
+        "desc": "JSON 또는 XML. 빼면 XML"
+      },
+      {
+        "name": "base_date",
+        "required": true,
+        "example": "{today-1}",
+        "desc": "발표 날짜 (YYYYMMDD)"
+      },
+      {
+        "name": "base_time",
+        "required": true,
+        "example": "2300",
+        "desc": "발표 시각 (HHmm)"
+      },
+      {
+        "name": "nx",
+        "required": true,
+        "example": "60",
+        "desc": "예보 지점 X 격자 (60, 127은 서울 종로 부근)"
+      },
+      {
+        "name": "ny",
+        "required": true,
+        "example": "127",
+        "desc": "예보 지점 Y 격자"
+      }
+    ]
+  },
+  "samples": [
+    {
+      "id": "ok-json",
+      "label": "서울 격자 (72행 = 6시간)",
+      "kind": "success",
+      "format": "json",
+      "params": {
+        "numOfRows": "72"
+      },
+      "expect": "\"resultCode\"\\s*:\\s*\"00\""
+    },
+    {
+      "id": "ok-xml",
+      "label": "서울 격자 (3행)",
+      "kind": "success",
+      "format": "xml",
+      "params": {
+        "numOfRows": "3",
+        "dataType": null
+      },
+      "expect": "<resultCode>00</resultCode>"
+    },
+    {
+      "id": "bad-grid",
+      "label": "없는 격자 (nx=999, ny=999)",
+      "kind": "empty",
+      "format": "json",
+      "params": {
+        "numOfRows": "3",
+        "nx": "999",
+        "ny": "999"
+      },
+      "expect": "\"resultCode\"\\s*:\\s*\"00\""
+    },
+    {
+      "id": "old-date",
+      "label": "오래된 날짜",
+      "kind": "error",
+      "format": "json",
+      "params": {
+        "numOfRows": "3",
+        "base_date": "20200101"
+      },
+      "expect": "\"resultCode\"\\s*:\\s*\"10\""
+    },
+    {
+      "id": "old-date-xml",
+      "label": "오래된 날짜",
+      "kind": "error",
+      "format": "xml",
+      "params": {
+        "numOfRows": "3",
+        "base_date": "20200101",
+        "dataType": null
+      },
+      "expect": "<resultCode>10</resultCode>"
+    },
+    {
+      "id": "missing-param",
+      "label": "필수 변수(base_date) 빠짐",
+      "kind": "error",
+      "format": "json",
+      "params": {
+        "numOfRows": "3",
+        "base_date": null
+      },
+      "expect": "\"resultCode\"\\s*:\\s*\"(01|11)\""
+    },
+    {
+      "id": "wrong-time",
+      "label": "발표 시각이 아닌 시각 (0300)",
+      "kind": "error",
+      "format": "json",
+      "params": {
+        "numOfRows": "3",
+        "base_time": "0300"
+      },
+      "expect": "\"resultCode\"\\s*:\\s*\"03\""
+    },
+    {
+      "id": "bad-key",
+      "label": "틀린 키",
+      "kind": "error",
+      "format": "json",
+      "fakeKey": true,
+      "params": {
+        "numOfRows": "3"
+      },
+      "expect": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR"
+    }
+  ],
+  "fields": [
+    {
+      "name": "response.header.resultCode",
+      "meaning": "결과 코드. \"00\"이면 정상"
+    },
+    {
+      "name": "response.header.resultMsg",
+      "meaning": "결과 설명",
+      "note": "정상일 때 \"NORMAL_SERVICE\" (밑줄, 마침표 없음). 특일 API의 \"NORMAL SERVICE.\"와 다르다"
+    },
+    {
+      "name": "response.body.dataType",
+      "meaning": "응답 형식 (JSON / XML)"
+    },
+    {
+      "name": "baseDate",
+      "meaning": "발표 날짜 (YYYYMMDD)"
+    },
+    {
+      "name": "baseTime",
+      "meaning": "발표 시각 (HHmm)"
+    },
+    {
+      "name": "category",
+      "meaning": "자료 종류 코드",
+      "note": "받은 것: TMP 1시간 기온(℃), UUU 풍속 동서 성분(m/s), VVV 풍속 남북 성분(m/s), VEC 풍향(도), WSD 풍속(m/s), SKY 하늘 상태, PTY 강수 형태, POP 강수 확률(%), WAV 파고(m), PCP 1시간 강수량, REH 습도(%), SNO 1시간 신적설. 가이드에는 TMN 일 최저기온, TMX 일 최고기온도 있다(실은 시각에는 오지 않았다). 기상청 활용가이드(2026-10-19판)와 대조함"
+    },
+    {
+      "name": "fcstDate",
+      "meaning": "예보 대상 날짜 (YYYYMMDD)"
+    },
+    {
+      "name": "fcstTime",
+      "meaning": "예보 대상 시각 (HHmm)"
+    },
+    {
+      "name": "fcstValue",
+      "meaning": "예보 값",
+      "note": "숫자도 전부 글자로 온다(\"4\", \"-1.2\"). PCP는 \"강수없음\", \"1mm 미만\", \"6.2mm\", \"30.0~50.0mm\", \"50.0mm 이상\" 같은 글자다(가이드). SNO도 \"적설없음\" 같은 글자가 온다"
+    },
+    {
+      "name": "SKY 값",
+      "meaning": "1 맑음, 3 구름많음, 4 흐림",
+      "note": "기상청 활용가이드(2026-10-19판)와 대조함. 2는 없다"
+    },
+    {
+      "name": "PTY 값",
+      "meaning": "0 없음, 1 비, 2 비/눈, 3 눈, 4 소나기",
+      "note": "기상청 활용가이드(2026-10-19판)와 대조함. 초단기실황·초단기예보에는 5 빗방울, 6 빗방울눈날림, 7 눈날림이 더 있다"
+    },
+    {
+      "name": "nx, ny",
+      "meaning": "예보 지점 격자 좌표",
+      "note": "응답에서는 숫자. 위경도가 아니다"
+    },
+    {
+      "name": "response.body.totalCount",
+      "meaning": "전체 행 수",
+      "note": "한 지점·한 발표에 980행이 왔다"
+    }
+  ],
+  "pitfalls": [
+    {
+      "title": "오류가 HTTP 200으로 온다",
+      "body": "3일보다 오래된 base_date를 넣으면 HTTP 200에 resultCode \"10\", resultMsg \"최근 3일 간의 자료만 제공합니다.\"가 온다. body가 아예 없다. HTTP 상태만 보고 성공으로 처리하면 body.items에서 오류가 난다.",
+      "source": "실제 호출",
+      "evidence": "\"오래된 날짜\" JSON·XML 응답 (HTTP 200)"
+    },
+    {
+      "title": "필수 변수가 빠져도 무엇이 빠졌는지 알려 주지 않는다",
+      "body": "base_date를 빼고 부르면 HTTP 200에 resultCode \"01\", \"APPLICATION_ERROR\"만 온다. 변수 이름 오타도 같은 응답이 되므로, 이 오류를 보면 변수 이름부터 확인한다.",
+      "source": "실제 호출",
+      "evidence": "\"필수 변수(base_date) 빠짐\" 응답"
+    },
+    {
+      "title": "없는 격자를 넣어도 정상 응답이 오고 값만 -999다",
+      "body": "nx=999, ny=999처럼 범위를 벗어난 격자도 resultCode \"00\"으로 온다. 값이 \"-999\", \"-998.9\"다. 오류로 걸러지지 않으므로 값이 -900 이하이면 없는 자료로 본다. 가이드도 +900 이상, -900 이하를 없는 값으로 보라고 한다.",
+      "source": "실제 호출",
+      "evidence": "\"없는 격자\" 응답"
+    },
+    {
+      "title": "한 시각이 한 줄이 아니라 12줄이다",
+      "body": "기온·하늘·강수확률 등이 category별로 한 줄씩 온다. 한 시각에 12줄이고 한 발표가 980줄이다. 표로 쓰려면 fcstDate + fcstTime으로 묶어 가로로 펴야 하고, numOfRows를 12의 배수로 넣어야 시각이 중간에 잘리지 않는다.",
+      "source": "실제 호출",
+      "evidence": "\"서울 격자\" 응답: category 12종, totalCount 980"
+    },
+    {
+      "title": "값이 전부 글자이고, 숫자가 아닌 글자도 섞인다",
+      "body": "fcstValue는 \"4\"처럼 글자다. PCP(강수량)는 \"강수없음\", SNO(적설)는 \"적설없음\"이 온다. 숫자로 바꾸기 전에 category를 봐야 한다.",
+      "source": "실제 호출",
+      "evidence": "\"서울 격자\" 응답"
+    },
+    {
+      "title": "형식 변수 이름이 dataType이고, 정상 메시지 표기가 다른 API와 다르다",
+      "body": "특일·유기동물은 _type=json인데 이 API는 dataType=JSON이다. 정상 메시지도 \"NORMAL_SERVICE\"로, 특일의 \"NORMAL SERVICE.\"와 다르다. 성공 여부는 resultMsg가 아니라 resultCode \"00\"으로 본다.",
+      "source": "실제 호출",
+      "evidence": "\"서울 격자\" 응답과 특일 응답 비교"
+    },
+    {
+      "title": "발표 시각은 하루 8번뿐이다",
+      "body": "base_time은 0200, 0500, 0800, 1100, 1400, 1700, 2000, 2300 중 하나이고, 발표 10분 뒤부터 받을 수 있다. 다른 시각(0300)을 넣으면 \"시각이 틀렸다\"가 아니라 코드 03 NO_DATA가 온다. 자료가 없는 것으로 오해하기 쉽다.",
+      "source": "실제 호출",
+      "evidence": "2026-12-27 실제 호출(base_time=0300 → 코드 03)과 기상청 활용가이드"
+    }
+  ],
+  "demo": {
+    "type": "forecast-table",
+    "sample": "ok-json",
+    "caption": "시간대별 예보 표"
+  }
+}

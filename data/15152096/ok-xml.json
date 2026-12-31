@@ -1,0 +1,14 @@
+{
+  "api": "15152096",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551184/SrQtyService_v2/getSrQtyPredcInfo_v2?serviceKey=***&pageNo=1&numOfRows=3&date=20251110&time=0800&lat=33.1660000000&lot=126.2690000000",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><pageNo>1</pageNo><numOfRows>3</numOfRows><totalCount>1</totalCount><items><item><yr>2025</yr><mm>11</mm><day>10</day><time>08:00</time><lat>33.1660000000</lat><lot>126.2690000000</lot><ghi>186.4</ghi></item></items></body></response>"
+}

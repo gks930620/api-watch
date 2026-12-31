@@ -1,0 +1,14 @@
+{
+  "api": "15094802",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetDerivativeProductInfoService_V3/getStockFuturesPriceInfo_V3?serviceKey=***&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<response>\n    <header>\n        <resultCode>00</resultCode>\n        <resultMsg>NORMAL SERVICE.</resultMsg>\n    </header>\n    <body>\n        <numOfRows>3</numOfRows>\n        <pageNo>1</pageNo>\n        <totalCount>5695571</totalCount>\n        <items>\n            <item>\n                <basDt>20261218</basDt>\n                <prdCtg>파생 선물 금양</prdCtg>\n                <srtnCd>1GNW4000</srtnCd>\n                <isinCd>KR41GNW40002</isinCd>\n                <itmsNm>금양       F 202504 (  10)</itmsNm>\n                <clpr>0</clpr>\n                <vs>0</vs>\n                <mkp>0</mkp>\n                <hipr>0</hipr>\n                <lopr>0</lopr>\n                <sptPrc>9900</sptPrc>\n                <stmPrc>10720</stmPrc>\n                <trqu>0</trqu>\n                <trPrc>0</trPrc>\n                <opnint>79482</opnint>\n            </item>\n            <item>\n                <basDt>20261218</basDt>\n                <prdCtg>파생 선물 금양</prdCtg>\n                <srtnCd>1GNW5000</srtnCd>\n                <isinCd>KR41GNW50001</isinCd>\n                <itmsNm>금양       F 202505 (  10)</itmsNm>\n                <clpr>0</clpr>\n                <vs>0</vs>\n                <mkp>0</mkp>\n                <hipr>0</hipr>\n                <lopr>0</lopr>\n                <sptPrc>9900</sptPrc>\n                <stmPrc>10720</stmPrc>\n                <trqu>0</trqu>\n                <trPrc>0</trPrc>\n                <opnint>1563</opnint>\n            </item>\n            <item>\n                <basDt>20261218</basDt>\n                <prdCtg>파생 선물 금양</prdCtg>\n                <srtnCd>1GNW6000</srtnCd>\n                <isinCd>KR41GNW60000</isinCd>\n                <itmsNm>금양       F 202506 (  10)</itmsNm>\n                <clpr>0</clpr>\n                <vs>0</vs>\n                <mkp>0</mkp>\n                <hipr>0</hipr>\n                <lopr>0</lopr>\n                <sptPrc>9900</sptPrc>\n                <stmPrc>10720</stmPrc>\n                <trqu>0</trqu>\n                <trPrc>0</trPrc>\n                <opnint>6</opnint>\n            </item>\n        </items>\n    </body>\n</response>\n"
+}

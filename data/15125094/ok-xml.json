@@ -1,0 +1,14 @@
+{
+  "api": "15125094",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551184/SolarPvService_v2/getSolarPvHrInfo_v2?serviceKey=***&pageNo=1&numOfRows=3&date=20211110&lat=33.202807954&lon=126.26336105&time=2100",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><pageNo>1</pageNo><numOfRows>3</numOfRows><totalCount>1</totalCount><items><item><date>2021-11-10</date><time>21:00</time><lat>33.2028079540</lat><lon>126.2633610566</lon><pvAmt>0</pvAmt></item></items></body></response>"
+}

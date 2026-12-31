@@ -1,0 +1,14 @@
+{
+  "api": "15077870",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1741000/StanOrgCd2/getStanOrgCdList2?ServiceKey=***&pageNo=1&numOfRows=3&full_nm=%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80&org_cd=1741000&stop_selt=0",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n\n<StanOrgCd>\n  <head>\n    <totalCount>1</totalCount>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <type>XML</type>\n    <RESULT>\n      <resultCode>INFO-0</resultCode>\n      <resultMsg>NOMAL SERVICE</resultMsg>\n    </RESULT>\n  </head>\n  <row>\n    <org_cd>1741000</org_cd>\n    <full_nm>행정안전부</full_nm>\n    <low_nm>행정안전부</low_nm>\n    <abbr_nm>행정안전부</abbr_nm>\n    <gap_no>1</gap_no>\n    <rank_no>023</rank_no>\n    <sub_chasu>0</sub_chasu>\n    <high_cd>0000000</high_cd>\n    <highst_cd>1741000</highst_cd>\n    <rep_cd>1741000</rep_cd>\n    <typebig_nm>국가행정기관</typebig_nm>\n    <typemid_nm>중앙행정기관</typemid_nm>\n    <typesml_nm>부</typesml_nm>\n    <locatstd_cd></locatstd_cd>\n    <use_cd></use_cd>\n    <crt_de>20170726</crt_de>\n    <cls_de></cls_de>\n    <stop_selt>0</stop_selt>\n    <chg_de>20191018</chg_de>\n    <base_date>20170724</base_date>\n    <adpt_date>20191018</adpt_date>\n    <preorg_cd></preorg_cd>\n  </row>\n</StanOrgCd>\n\n"
+}

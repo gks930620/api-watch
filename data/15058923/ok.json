@@ -1,0 +1,22 @@
+{
+  "api": "15058923",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "http://data.ekape.or.kr/openapi-data/service/user/animalTrace/traceNoSearch?serviceKey=***&traceNo=L01709271277007&optionNo=9&corpNo=1178522046&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [
+    "mngrNm",
+    "reqerEntrpAddr",
+    "reqerEntrpNm",
+    "farmAddr",
+    "farmNm",
+    "farmerNm",
+    "farmUniqueNo"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"butcheryPlaceAddr\":\"경기도 안성시 일죽면 금산리 598번지\",\"butcheryPlaceNm\":\"주식회사 도드람엘피씨\",\"butcheryYmd\":20170920,\"cattleNo\":410002075264204,\"corpNo\":1178522046,\"farmAddr\":\"(가림)\",\"gradeNm\":1,\"infoType\":9,\"lotNo\":\"L01709271277007\",\"lsTypeNm\":\"한우\",\"processPlaceAddr\":\"서울특별시 양천구 목동 916번지\",\"processPlaceNm\":\"㈜현대그린푸드목동점\",\"traceNoType\":\"CATTLE|LOT_NO\"},{\"butcheryPlaceAddr\":\"경기도 안성시 일죽면 금산리 598번지\",\"butcheryPlaceNm\":\"주식회사 도드람엘피씨\",\"butcheryYmd\":20170909,\"cattleNo\":410002302364116,\"corpNo\":1178522046,\"farmAddr\":\"(가림)\",\"gradeNm\":1,\"infoType\":9,\"lotNo\":\"L01709271277007\",\"lsTypeNm\":\"한우\",\"processPlaceAddr\":\"서울특별시 양천구 목동 916번지\",\"processPlaceNm\":\"㈜현대그린푸드목동점\",\"traceNoType\":\"CATTLE|LOT_NO\"}]}}}}"
+}

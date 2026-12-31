@@ -1,0 +1,14 @@
+{
+  "api": "15000420",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/EqkInfoService/getEqkMsg?ServiceKey=***&pageNo=1&numOfRows=3&fromTmFc=20261224&toTmFc=20261227",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml; charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><dataType>XML</dataType><items><item><cnt>1</cnt><fcTp>3</fcTp><img>http://www.weather.go.kr/w/repositary/image/eqk/img/eqk_img_3_20261227164638.png</img><inT>최대진도 Ⅰ</inT><lat>35.6</lat><loc>울산 동구 동쪽 83km 해역</loc><lon>130.33</lon><mt>2.1</mt><rem>지진피해 없을 것으로 예상됨</rem><stnId>108</stnId><tmEqk>20261227164638</tmEqk><tmFc>202612271650</tmFc><tmSeq>1496</tmSeq><dep>28</dep></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>\r\n"
+}

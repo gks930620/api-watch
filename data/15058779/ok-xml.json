@@ -1,0 +1,14 @@
+{
+  "api": "15058779",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551015/API15_2/raceHorseResult_2?ServiceKey=***&pageNo=1&numOfRows=3&hr_name=%EA%B7%B8%EB%83%A5%EA%B0%80%EB%9D%BC&hr_no=0051692",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><age>4</age><chaksunT>152250000</chaksunT><chaksunY>21300000</chaksunY><chaksun_6>2400000</chaksun_6><debut>20241026</debut><hrName>그냥가라</hrName><hrNo>0051692</hrNo><meet>서울</meet><name>한국</name><ord1CntT>3</ord1CntT><ord1CntY>0</ord1CntY><ord2CntT>0</ord2CntT><ord2CntY>0</ord2CntY><qnlRateT>12</qnlRateT><qnlRateY>0</qnlRateY><rcCntT>25</rcCntT><rcCntY>9</rcCntY><recentBudam>핸디캡</recentBudam><recentOrd>7</recentOrd><recentRank>혼4등급</recentRank><recentRating>44</recentRating><recentRcDate>20261121</recentRcDate><recentRcDist>1200</recentRcDist><recentRcName>일반</recentRcName><recentRcNo>9</recentRcNo><recentRcTime>76</recentRcTime><recentWgBudam>54</recentWgBudam><recentWgHr>452</recentWgHr><sex>암</sex><winRateT>12</winRateT><winRateY>0</winRateY></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>"
+}

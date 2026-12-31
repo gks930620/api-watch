@@ -1,0 +1,14 @@
+{
+  "api": "15058187",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/FoodHistInfoService04/getRegEtcInfoList04?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<response>\n<header>\n<resultCode>00</resultCode>\n<resultMsg>NORMAL SERVICE.</resultMsg>\n</header>\n<body>\n<numOfRows>3</numOfRows>\n<pageNo>1</pageNo>\n<totalCount>15687</totalCount>\n<items>\n<item>\n<REGNUM>1000015</REGNUM>\n<BRNCHNM>대백마트(경산점)</BRNCHNM>\n<BADDRS>경상북도 경산시</BADDRS>\n<BADDRS2/>\n<CTRLMINISTRY>1470088</CTRLMINISTRY>\n<CTRL_MINISTRY_NM>대구지방식품의약품안전청</CTRL_MINISTRY_NM>\n</item>\n<item>\n<REGNUM>1000115</REGNUM>\n<BRNCHNM>그린홈마트</BRNCHNM>\n<BADDRS>충청남도 천안시 서북구</BADDRS>\n<BADDRS2/>\n<CTRLMINISTRY>1470096</CTRLMINISTRY>\n<CTRL_MINISTRY_NM>대전지방식품의약품안전청</CTRL_MINISTRY_NM>\n</item>\n<item>\n<REGNUM>1000215</REGNUM>\n<BRNCHNM>(주)에스엠후레쉬마트</BRNCHNM>\n<BADDRS>충청남도 공주시</BADDRS>\n<BADDRS2/>\n<CTRLMINISTRY>1470096</CTRLMINISTRY>\n<CTRL_MINISTRY_NM>대전지방식품의약품안전청</CTRL_MINISTRY_NM>\n</item>\n</items>\n</body>\n</response>\n"
+}

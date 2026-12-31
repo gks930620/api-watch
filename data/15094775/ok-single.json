@@ -1,0 +1,14 @@
+{
+  "api": "15094775",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetKrxListedInfoService_V3/getItemInfo_V3?serviceKey=***&numOfRows=1&pageNo=1&resultType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":1,\"pageNo\":1,\"totalCount\":4404338,\"items\":{\"item\":[{\"basDt\":\"20261218\",\"srtnCd\":\"A900110\",\"isinCd\":\"HK0000057197\",\"mrktCtg\":\"KOSDAQ\",\"itmsNm\":\"딥커머스\",\"crno\":\"0000000000000\",\"corpNm\":\"딥커머스리미티드\"}]}}}}"
+}

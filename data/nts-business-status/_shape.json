@@ -1,0 +1,265 @@
+{
+  "api": "nts-business-status",
+  "since": "2026-12-11",
+  "paths": {
+    "$": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27"
+    },
+    "$.request_cnt": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27"
+    },
+    "$.match_cnt": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27"
+    },
+    "$.status_code": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27"
+    },
+    "$.data": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27"
+    },
+    "$.data[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27"
+    },
+    "$.data[].b_no": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27"
+    },
+    "$.data[].b_stt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27"
+    },
+    "$.data[].b_stt_cd": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27"
+    },
+    "$.data[].tax_type": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27"
+    },
+    "$.data[].tax_type_cd": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27"
+    },
+    "$.data[].end_dt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27"
+    },
+    "$.data[].utcc_yn": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27"
+    },
+    "$.data[].tax_type_change_dt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27"
+    },
+    "$.data[].invoice_apply_dt": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27"
+    },
+    "$.data[].rbf_tax_type": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27"
+    },
+    "$.data[].rbf_tax_type_cd": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27"
+    },
+    "$.code": {
+      "types": [
+        "number"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27"
+    },
+    "$.msg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27"
+    }
+  },
+  "events": [],
+  "xml": {
+    "since": "2026-12-27",
+    "paths": {
+      "Response": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "Response/RequestCnt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "Response/MatchCnt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "Response/StatusCode": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "Response/Data": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "Response/Data/Item": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "Response/Data/Item/BNo": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "Response/Data/Item/BStt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "Response/Data/Item/BSttCd": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "Response/Data/Item/TaxType": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "Response/Data/Item/TaxTypeCd": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "Response/Data/Item/EndDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "Response/Data/Item/UtccYn": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "Response/Data/Item/TaxTypeChangeDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "Response/Data/Item/StaxInvoicePrintYnDt": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "Response/Data/Item/RbfTaxType": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      },
+      "Response/Data/Item/RbfTaxTypeCd": {
+        "types": [
+          "xml"
+        ],
+        "firstSeen": "2026-12-27",
+        "lastSeen": "2026-12-27"
+      }
+    },
+    "events": []
+  }
+}

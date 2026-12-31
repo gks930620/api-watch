@@ -1,0 +1,14 @@
+{
+  "api": "15095086",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551177/StatusOfPassengerWorldWeatherInfo/getPassengerArrivalsWorldWeather?serviceKey=***&numOfRows=3&pageNo=1&from_time=0000&to_time=2400&lang=K",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><airline>진에어</airline><airport>도쿄/나리타</airport><airportCode>NRT</airportCode><carousel>5</carousel><estimatedDateTime>0010</estimatedDateTime><exitnumber>A</exitnumber><flightId>LJ272Y</flightId><gatenumber>210</gatenumber><himidity>88</himidity><remark>도착</remark><scheduleDateTime>0005</scheduleDateTime><senstemp>1.0</senstemp><temp>3.0</temp><terminalid>P03</terminalid><wimage>https://odp.airport.kr/apiPortal/weather_icon/icon01</wimage><wind>2.1</wind><yoil>월</yoil></item><item><airline>에어마카오</airline><airport>마카오</airport><airportCode>MFM</airportCode><carousel>6</carousel><estimatedDateTime>0017</estimatedDateTime><exitnumber>B</exitnumber><flightId>NX826Y</flightId><gatenumber>11</gatenumber><himidity>78</himidity><remark>도착</remark><scheduleDateTime>0035</scheduleDateTime><senstemp>NA</senstemp><temp>11.0</temp><terminalid>P01</terminalid><wimage>https://odp.airport.kr/apiPortal/weather_icon/icon04</wimage><wind>2.6</wind><yoil>월</yoil></item><item><airline>캐세이퍼시픽항공</airline><airport>홍콩</airport><airportCode>HKG</airportCode><carousel>5</carousel><estimatedDateTime>0022</estimatedDateTime><exitnumber>B</exitnumber><flightId>CX426</flightId><gatenumber>12</gatenumber><himidity>100</himidity><remark>도착</remark><scheduleDateTime>0040</scheduleDateTime><senstemp>NA</senstemp><temp>18.0</temp><terminalid>P01</terminalid><wimage>https://odp.airport.kr/apiPortal/weather_icon/icon01</wimage><wind>0.0</wind><yoil>월</yoil></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>997</totalCount></body></response>"
+}

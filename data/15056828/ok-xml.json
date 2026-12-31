@@ -1,0 +1,25 @@
+{
+  "api": "15056828",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T12:46:04.720Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551015/API12_1/jockeyInfo_1?ServiceKey=***&pageNo=1&numOfRows=3&meet=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [
+    "birthday",
+    "age",
+    "owName",
+    "owNameEn",
+    "jkName",
+    "jkNameEn",
+    "trName",
+    "trNameEn",
+    "brNm",
+    "brPoNm"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><age>(가림)</age><birthday>(가림)</birthday><debut>20250625</debut><jkName>(가림)</jkName><jkNo>080618</jkNo><meet>서울</meet><ord1CntT>23</ord1CntT><ord1CntY>18</ord1CntY><ord2CntT>22</ord2CntT><ord2CntY>19</ord2CntY><ord3CntT>22</ord3CntT><ord3CntY>20</ord3CntY><part>프리기수</part><rcCntT>393</rcCntT><rcCntY>347</rcCntY><spDate>-</spDate><wgOther>50</wgOther><wgPart>50</wgPart></item><item><age>(가림)</age><birthday>(가림)</birthday><debut>20140605</debut><jkName>(가림)</jkName><jkNo>080529</jkNo><meet>서울</meet><ord1CntT>322</ord1CntT><ord1CntY>0</ord1CntY><ord2CntT>358</ord2CntT><ord2CntY>0</ord2CntY><ord3CntT>375</ord3CntT><ord3CntY>0</ord3CntY><part>프리기수</part><rcCntT>3669</rcCntT><rcCntY>0</rcCntY><spDate>-</spDate><wgOther>52</wgOther><wgPart>52</wgPart></item><item><age>(가림)</age><birthday>(가림)</birthday><debut>20240101</debut><jkName>(가림)</jkName><jkNo>080612</jkNo><meet>서울</meet><ord1CntT>40</ord1CntT><ord1CntY>11</ord1CntY><ord2CntT>56</ord2CntT><ord2CntY>15</ord2CntY><ord3CntT>62</ord3CntT><ord3CntY>8</ord3CntY><part>프리기수</part><rcCntT>773</rcCntT><rcCntY>192</rcCntY><spDate>-</spDate><wgOther>50</wgOther><wgPart>50</wgPart></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>614</totalCount></body></response>"
+}

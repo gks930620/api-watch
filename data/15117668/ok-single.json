@@ -1,0 +1,14 @@
+{
+  "api": "15117668",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/PersonalMobilityInfo/GetPMProvider?serviceKey=***&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"citycode\":\"12\",\"cityname\":\"세종특별시\",\"providername\":\"ALPACA\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":2}}}"
+}

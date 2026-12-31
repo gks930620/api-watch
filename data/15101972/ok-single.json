@@ -1,0 +1,14 @@
+{
+  "api": "15101972",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/DataLabService/locgoRegnVisitrDDList?serviceKey=***&numOfRows=1&pageNo=1&MobileOS=ETC&MobileApp=AppTest&startYmd=20210513&endYmd=20210513&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\": {\"header\":{\"resultCode\":\"0000\",\"resultMsg\":\"OK\"},\"body\": {\"items\": {\"item\":[{\"signguCode\":\"11110\",\"signguNm\":\"종로구\",\"daywkDivCd\":\"4\",\"daywkDivNm\":\"목요일\",\"touDivCd\":\"1\",\"touDivNm\":\"현지인(a)\",\"touNum\":\"176473.5\",\"baseYmd\":\"20210513\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":772}}}"
+}

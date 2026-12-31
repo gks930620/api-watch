@@ -1,0 +1,14 @@
+{
+  "api": "15000193",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "http://ws.bus.go.kr/api/rest/busRouteInfo/getBusRouteList?serviceKey=***&_type=json&strSrch=271",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><ServiceResult><comMsgHeader/><msgHeader><headerCd>0</headerCd><headerMsg>정상적으로 처리되었습니다.</headerMsg><itemCount>0</itemCount></msgHeader><msgBody><itemList><busRouteAbrv>271</busRouteAbrv><busRouteId>100100047</busRouteId><busRouteNm>271</busRouteNm><corpNm>경성여객  02-435-5158</corpNm><edStationNm>월드컵파크7단지</edStationNm><firstBusTm>20261227041000</firstBusTm><firstLowTm>              </firstLowTm><lastBusTm>20261227222000</lastBusTm><lastBusYn> </lastBusYn><lastLowTm>20191106000000</lastLowTm><length>52.99</length><routeType>3</routeType><stStationNm>용마문화복지센터</stStationNm><term>6</term></itemList></msgBody></ServiceResult>"
+}

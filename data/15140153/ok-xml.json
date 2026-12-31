@@ -1,0 +1,14 @@
+{
+  "api": "15140153",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551177/statusOfAllFltDeOdp/getFltDeparturesDeOdp?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><aircraftRegNo>VNA532</aircraftRegNo><aircraftSubtype>321</aircraftSubtype><airline>비엣젯항공</airline><airport>호찌민</airport><airportCode>SGN</airportCode><chkinRange>E12-E18</chkinRange><codeshare>Master</codeshare><estimatedDatetime>202612180011</estimatedDatetime><fid>2026121100000008034542</fid><flightId>VJ861Y</flightId><fstandPosition>106</fstandPosition><gateNumber>106</gateNumber><passengerOrCargo>Passenger</passengerOrCargo><remark>출발</remark><scheduleDatetime>202612180005</scheduleDatetime><terminalId>P02</terminalId><typeOfFlight>I</typeOfFlight></item><item><aircraftRegNo>VNA920</aircraftRegNo><aircraftSubtype>32Q</aircraftSubtype><airline>썬푸꾸옥항공</airline><airport>호찌민</airport><airportCode>SGN</airportCode><chkinRange>E01-E11</chkinRange><codeshare>Master</codeshare><estimatedDatetime>202612180009</estimatedDatetime><fid>2026121200000008036800</fid><flightId>9G401</flightId><fstandPosition>114</fstandPosition><gateNumber>114</gateNumber><passengerOrCargo>Passenger</passengerOrCargo><remark>출발</remark><scheduleDatetime>202612180010</scheduleDatetime><terminalId>P02</terminalId><typeOfFlight>I</typeOfFlight></item><item><aircraftRegNo>ETBCE</aircraftRegNo><aircraftSubtype>359</aircraftSubtype><airline>에티오피아항공</airline><airport>아디스아바바/볼레</airport><airportCode>ADD</airportCode><chkinRange>D26-D34</chkinRange><codeshare>Master</codeshare><estimatedDatetime>202612180052</estimatedDatetime><fid>2026121200000008037345</fid><flightId>ET673</flightId><fstandPosition>14</fstandPosition><gateNumber>14</gateNumber><passengerOrCargo>Passenger</passengerOrCargo><remark>출발</remark><scheduleDatetime>202612180010</scheduleDatetime><terminalId>P01</terminalId><typeOfFlight>I</typeOfFlight></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>10107</totalCount></body></response>"
+}

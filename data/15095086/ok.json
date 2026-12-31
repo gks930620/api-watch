@@ -1,0 +1,14 @@
+{
+  "api": "15095086",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551177/StatusOfPassengerWorldWeatherInfo/getPassengerArrivalsWorldWeather?serviceKey=***&numOfRows=3&pageNo=1&from_time=0000&to_time=2400&lang=K&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":3,\"pageNo\":1,\"totalCount\":997,\"items\":[{\"airline\":\"진에어\",\"flightId\":\"LJ272Y\",\"scheduleDateTime\":\"0005\",\"estimatedDateTime\":\"0010\",\"airport\":\"도쿄/나리타\",\"gatenumber\":\"210\",\"carousel\":\"5\",\"exitnumber\":\"A\",\"remark\":\"도착\",\"airportCode\":\"NRT\",\"yoil\":\"월\",\"himidity\":\"88\",\"wind\":\"2.1\",\"temp\":\"3.0\",\"senstemp\":\"1.0\",\"wimage\":\"https://odp.airport.kr/apiPortal/weather_icon/icon01\",\"terminalid\":\"P03\"},{\"airline\":\"에어마카오\",\"flightId\":\"NX826Y\",\"scheduleDateTime\":\"0035\",\"estimatedDateTime\":\"0017\",\"airport\":\"마카오\",\"gatenumber\":\"11\",\"carousel\":\"6\",\"exitnumber\":\"B\",\"remark\":\"도착\",\"airportCode\":\"MFM\",\"yoil\":\"월\",\"himidity\":\"78\",\"wind\":\"2.6\",\"temp\":\"11.0\",\"senstemp\":\"NA\",\"wimage\":\"https://odp.airport.kr/apiPortal/weather_icon/icon04\",\"terminalid\":\"P01\"},{\"airline\":\"캐세이퍼시픽항공\",\"flightId\":\"CX426\",\"scheduleDateTime\":\"0040\",\"estimatedDateTime\":\"0022\",\"airport\":\"홍콩\",\"gatenumber\":\"12\",\"carousel\":\"5\",\"exitnumber\":\"B\",\"remark\":\"도착\",\"airportCode\":\"HKG\",\"yoil\":\"월\",\"himidity\":\"100\",\"wind\":\"0.0\",\"temp\":\"18.0\",\"senstemp\":\"NA\",\"wimage\":\"https://odp.airport.kr/apiPortal/weather_icon/icon01\",\"terminalid\":\"P01\"}]}}}"
+}

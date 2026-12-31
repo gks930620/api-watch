@@ -1,0 +1,14 @@
+{
+  "api": "apt-trade",
+  "sample": "empty-xml",
+  "fetchedAt": "2026-12-21T10:07:03.886Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/RTMSDataSvcAptTrade/getRTMSDataSvcAptTrade?serviceKey=***&LAWD_CD=11110&DEAL_YMD=199001&pageNo=1&numOfRows=5",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?><response><header><resultCode>000</resultCode><resultMsg>OK</resultMsg></header><body><items/><numOfRows>5</numOfRows><pageNo>1</pageNo><totalCount>0</totalCount></body></response>"
+}

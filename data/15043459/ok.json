@@ -1,0 +1,14 @@
+{
+  "api": "15043459",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/service/GetFinaStatInfoService_V2/getSummFinaStat_V2?serviceKey=***&numOfRows=3&pageNo=1&resultType=json&crno=1746110000741&bizYear=2019",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"body\":{\"items\":{\"item\":[{\"basDt\":\"20191231\",\"crno\":\"1746110000741\",\"bizYear\":\"2019\",\"fnclDcd\":\"110\",\"fnclDcdNm\":\"연결요약재무제표\",\"enpSaleAmt\":\"64366847807959\",\"enpBzopPft\":\"3868854558550\",\"iclsPalClcAmt\":\"3053278000619\",\"enpCrtmNpf\":\"1982637208513\",\"enpTastAmt\":\"79058661130791\",\"enpTdbtAmt\":\"31263954310516\",\"enpTcptAmt\":\"47794706820275\",\"enpCptlAmt\":\"482403125000\",\"fnclDebtRto\":\"65.413005729\",\"curCd\":\"KRW\"},{\"basDt\":\"20191231\",\"crno\":\"1746110000741\",\"bizYear\":\"2019\",\"fnclDcd\":\"120\",\"fnclDcdNm\":\"별도요약재무제표\",\"enpSaleAmt\":\"30373510738515\",\"enpBzopPft\":\"2586359351732\",\"iclsPalClcAmt\":\"1831248899843\",\"enpCrtmNpf\":\"1175712402299\",\"enpTastAmt\":\"55710766417120\",\"enpTdbtAmt\":\"10096581285877\",\"enpTcptAmt\":\"45614185131243\",\"enpCptlAmt\":\"482403125000\",\"fnclDebtRto\":\"22.1347400087\",\"curCd\":\"KRW\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":2},\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"}}}"
+}

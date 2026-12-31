@@ -1,0 +1,16 @@
+{
+  "api": "15057166",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/RadarObsInfoService/getRadarRnZone?ServiceKey=***&pageNo=1&numOfRows=3&dateTime=202612210000&qcType=FQC",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml; charset=UTF-8",
+  "masked": [
+    "cappiCompressData"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><dataType>XML</dataType><items><item><cappiCompressData>(가림)</cappiCompressData><dateTime>202612210000</dateTime><gridKm>1</gridKm><lat>30.596533</lat><lon>121.808304</lon><qcType>FQC</qcType><siteXdim>960</siteXdim><siteYdim>1200</siteYdim></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>\r\n"
+}

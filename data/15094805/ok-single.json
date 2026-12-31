@@ -1,0 +1,14 @@
+{
+  "api": "15094805",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetGeneralProductInfoService_V3/getCertifiedEmissionReductionPriceInfo_V3?serviceKey=***&pageNo=1&numOfRows=1&resultType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":1,\"pageNo\":1,\"totalCount\":21582,\"items\":{\"item\":[{\"basDt\":\"20261218\",\"srtnCd\":\"05004260\",\"isinCd\":\"KRD050042609\",\"itmsNm\":\"KAU26\",\"clpr\":\"30200\",\"vs\":\"100\",\"fltRt\":\".33\",\"mkp\":\"30100\",\"hipr\":\"30200\",\"lopr\":\"30100\",\"trqu\":\"55775\",\"trPrc\":\"1682175000\"}]}}}}"
+}

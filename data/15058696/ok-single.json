@@ -1,0 +1,14 @@
+{
+  "api": "15058696",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1320000/LosfundInfoInqireService/getLosfundInfoAccToClAreaPd?serviceKey=***&PRDT_CL_CD_01=PRH000&PRDT_CL_CD_02=PRH200&FD_COL_CD=CL1002&START_YMD=20180302&END_YMD=20180802&N_FD_LCT_CD=LCA000&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><numOfRows>1</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount><items><item><atcId>F2018072800000935</atcId><fdSn>2</fdSn><prdtClNm>지갑 > 남성용 지갑</prdtClNm><clrNm>블랙(검정)</clrNm><fdPrdtNm>구찌 반지갑</fdPrdtNm><fdSbjt>구찌 반지갑(블랙(검정)색)을 습득하여 보관하고 있습니다.</fdSbjt><fdFilePathImg>https://minwon24.police.go.kr/images/sub/img02_no_img.gif</fdFilePathImg><depPlace>서울마포경찰서</depPlace><fdYmd>2018-07-28</fdYmd><rnum>1</rnum></item></items></body></response>"
+}

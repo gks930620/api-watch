@@ -1,0 +1,14 @@
+{
+  "api": "15058135",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552061/frequentzoneFreezing/getRestFrequentzoneFreezing?ServiceKey=***&searchYearCd=2017&siDo=11&guGun=110&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<response>\r\n    <header>\r\n        <resultCode>00</resultCode>\r\n        <resultMsg>NORMAL_CODE</resultMsg>\r\n    </header>\r\n    <body>\r\n        <items>\r\n            <item>\r\n                <afos_fid>6477213</afos_fid>\r\n                <afos_id>2018091</afos_id>\r\n                <bjd_cd>1111017400</bjd_cd>\r\n                <spot_cd>11110001</spot_cd>\r\n                <sido_sgg_nm>서울특별시 종로구1</sido_sgg_nm>\r\n                <spot_nm>서울특별시 종로구 창신동(동묘앞역 부근)</spot_nm>\r\n                <occrrnc_cnt>3</occrrnc_cnt>\r\n                <caslt_cnt>4</caslt_cnt>\r\n                <dth_dnv_cnt>0</dth_dnv_cnt>\r\n                <se_dnv_cnt>2</se_dnv_cnt>\r\n                <sl_dnv_cnt>2</sl_dnv_cnt>\r\n                <wnd_dnv_cnt>0</wnd_dnv_cnt>\r\n                <geom_json>{\"type\":\"Polygon\",\"coordinates\":[[[127.0168137,37.57307474],[127.01677917,37.57279693],[127.01667694,37.57252981],[127.01651091,37.57228362],[127.01628748,37.57206783],[127.01601522,37.57189074],[127.01570461,37.57175915],[127.01536757,37.57167812],[127.01501707,37.57165076],[127.01466656,37.57167812],[127.01432952,37.57175915],[127.01401891,37.57189074],[127.01374666,37.57206783],[127.01352322,37.57228362],[127.0133572,37.57252981],[127.01325496,37.57279693],[127.01322044,37.57307474],[127.01325496,37.57335254],[127.0133572,37.57361966],[127.01352322,37.57386584],[127.01374666,37.57408163],[127.01401891,37.57425871],[127.01432952,37.5743903],[127.01466656,37.57447133],[127.01501707,37.57449869],[127.01536757,37.57447133],[127.01570461,37.5743903],[127.01601522,37.57425871],[127.01628748,37.57408163],[127.01651091,37.57386584],[127.01667694,37.57361966],[127.01677917,37.57335254],[127.0168137,37.57307474]]]}</geom_json>\r\n                <lo_crd>127.015017065586</lo_crd>\r\n                <la_crd>37.573074735512</la_crd>\r\n            </item>\r\n        </items>\r\n        <totalCount>1</totalCount>\r\n        <numOfRows>1</numOfRows>\r\n        <pageNo>1</pageNo>\r\n    </body>\r\n</response>\r\n"
+}

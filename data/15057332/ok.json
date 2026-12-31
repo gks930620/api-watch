@@ -1,0 +1,14 @@
+{
+  "api": "15057332",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/AptListService4/getRoadnameAptList4?serviceKey=***&roadCode=263802006002&pageNo=1&numOfRows=3&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"response\":{\"body\":{\"items\":[{\"kaptCode\":\"A10019818\",\"kaptName\":\"더휴싱글룸\",\"doroJuso\":\"부산광역시 사하구 낙동대로 532\"},{\"kaptCode\":\"A10020434\",\"kaptName\":\"현대신델라맨션\",\"doroJuso\":\"부산광역시 사하구 낙동대로 106\"},{\"kaptCode\":\"A10020442\",\"kaptName\":\"대티역스마트W\",\"doroJuso\":\"부산광역시 사하구 낙동대로 137\"}],\"numOfRows\":3,\"pageNo\":1,\"totalCount\":11},\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"}}}"
+}

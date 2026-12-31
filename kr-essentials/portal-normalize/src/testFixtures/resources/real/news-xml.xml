@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?><response>
+  <header>
+    <resultCode>0</resultCode>
+    <resultMsg>NORMAL_SERVICE</resultMsg>
+  </header>
+  <body>
+    <NewsItem><NewsItemId>148896378</NewsItemId><ContentsStatus>U</ContentsStatus><ModifyId>11</ModifyId><ModifyDate>12/06/2021 16:36:06</ModifyDate><ApproveDate>12/03/2021 16:41:00</ApproveDate><EmbargoDate/><GroupingCode>policy</GroupingCode><Title><![CDATA[정부 “차량·산업·농업용 요소·요소수 6개월분 이상 확보”]]></Title></NewsItem>
+    <NewsItem><NewsItemId>148896365</NewsItemId><ContentsStatus>U</ContentsStatus><ModifyId>18</ModifyId><ModifyDate>12/03/2021 16:33:34</ModifyDate><ApproveDate>12/03/2021 16:33:00</ApproveDate><EmbargoDate/><GroupingCode>policy</GroupingCode><Title><![CDATA[‘세계 최대 FTA’ RCEP 비준안 국회 통과…두달 후 발효]]></Title></NewsItem>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <totalCount>36</totalCount>
+  </body>
+</response>

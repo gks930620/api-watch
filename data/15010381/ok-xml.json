@@ -1,0 +1,14 @@
+{
+  "api": "15010381",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552015/NpsReciptInfoProvdServiceV2/getReciptSttusInfoSearchV2?serviceKey=***&pageNo=1&numOfRows=3&ldongAddrMgplDgCd=11&crtrAge=65",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version='1.0' encoding='UTF-8'?><response><header><resultCode>00</resultCode><resultMsg>NORMAL_CODE</resultMsg></header><body><items><item><avgFnlPrvsAmt>819617</avgFnlPrvsAmt><avgPrvsPrdMcnt>1</avgPrvsPrdMcnt><avgTotPrvsAmt>807976</avgTotPrvsAmt><totPrsnCnt>90943</totPrsnCnt><whlPymtCtstPrvsRate>0.02</whlPymtCtstPrvsRate></item></items><pageNo>1</pageNo><numOfRows>3</numOfRows><totalCount>1</totalCount></body></response>"
+}

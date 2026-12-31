@@ -1,0 +1,14 @@
+{
+  "api": "15056780",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/DURIrdntInfoService03/getEfcyDplctInfoList02?serviceKey=***&pageNo=1&numOfRows=3&type=json&typeName=%ED%9A%A8%EB%8A%A5%EA%B5%B0%EC%A4%91%EB%B3%B5&ingrCode=D000739&ingrName=%EC%95%84%EC%84%B8%ED%81%B4%EB%A1%9C%ED%8E%98%EB%82%99",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":1,\"numOfRows\":3,\"items\":[{\"item\":{\"DUR_SEQ\":\"2463\",\"TYPE_NAME\":\"효능군중복\",\"MIX_TYPE\":\"단일\",\"INGR_CODE\":\"D000739\",\"INGR_ENG_NAME\":\"Aceclofenac\",\"INGR_NAME\":\"아세클로페낙\",\"MIX_INGR\":\"\",\"ORI_INGR\":\"[M040359]아세클로페낙\",\"CLASS_NAME\":\"[01140]해열.진통.소염제\",\"EFFECT_CODE\":\"해열진통소염제\",\"NOTIFICATION_DATE\":\"20120831\",\"PROHBT_CONTENT\":null,\"REMARK\":null,\"DEL_YN\":\"정상\",\"SERS_NAME\":\"비스테로이드성 소염제\"}}]}}"
+}

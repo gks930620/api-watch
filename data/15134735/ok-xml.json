@@ -1,0 +1,14 @@
+{
+  "api": "15134735",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/BldRgstHubService/getBrJijiguInfo?serviceKey=***&sigunguCd=11680&bjdongCd=10300&platGbCd=0&bun=0012&ji=0000&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE</resultMsg></header><body><items><item><rnum>1</rnum><platPlc>서울특별시 강남구 개포동 12번지</platPlc><sigunguCd>11680</sigunguCd><bjdongCd>10300</bjdongCd><platGbCd>0</platGbCd><bun>0012</bun><ji>0000</ji><mgmBldrgstPk>10241103</mgmBldrgstPk><newPlatPlc>서울특별시 강남구 개포로109길 5 (개포동)</newPlatPlc><splotNm> </splotNm><block> </block><lot> </lot><jijiguGbCd>1</jijiguGbCd><jijiguGbCdNm>용도지역코드</jijiguGbCdNm><jijiguCd>1020</jijiguCd><jijiguCdNm>일반주거지역</jijiguCdNm><reprYn>1</reprYn><etcJijigu>일반주거지역</etcJijigu><crtnDay>20220813</crtnDay></item><item><rnum>2</rnum><platPlc>서울특별시 강남구 개포동 12번지</platPlc><sigunguCd>11680</sigunguCd><bjdongCd>10300</bjdongCd><platGbCd>0</platGbCd><bun>0012</bun><ji>0000</ji><mgmBldrgstPk>10241103</mgmBldrgstPk><newPlatPlc>서울특별시 강남구 개포로109길 5 (개포동)</newPlatPlc><splotNm> </splotNm><block> </block><lot> </lot><jijiguGbCd>1</jijiguGbCd><jijiguGbCdNm>용도지역코드</jijiguGbCdNm><jijiguCd>0100</jijiguCd><jijiguCdNm>도시지역</jijiguCdNm><reprYn>0</reprYn><etcJijigu>도시지역</etcJijigu><crtnDay>20220813</crtnDay></item><item><rnum>3</rnum><platPlc>서울특별시 강남구 개포동 12번지</platPlc><sigunguCd>11680</sigunguCd><bjdongCd>10300</bjdongCd><platGbCd>0</platGbCd><bun>0012</bun><ji>0000</ji><mgmBldrgstPk>10241103</mgmBldrgstPk><newPlatPlc>서울특별시 강남구 개포로109길 5 (개포동)</newPlatPlc><splotNm> </splotNm><block> </block><lot> </lot><jijiguGbCd>3</jijiguGbCd><jijiguGbCdNm>용도구역코드</jijiguGbCdNm><jijiguCd>300</jijiguCd><jijiguCdNm>지구단위계획구역</jijiguCdNm><reprYn>1</reprYn><etcJijigu>지구단위계획구역</etcJijigu><crtnDay>20220813</crtnDay></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>63</totalCount></body></response>"
+}

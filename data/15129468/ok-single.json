@@ -1,0 +1,16 @@
+{
+  "api": "15129468",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:48:08.819Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1230000/ao/PrcrmntReqInfoService/getPrcrmntReqInfoListThng?serviceKey=***&pageNo=1&numOfRows=1&type=json&inqryDiv=1&inqryBgnDt=202612200000&inqryEndDt=202612262359",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "prcrmntReqOfclNm"
+  ],
+  "body": "{\"response\": {\n  \"header\": {\n    \"resultCode\": \"00\",\n    \"resultMsg\": \"정상\"\n  },\n  \"body\": {\n    \"items\": [\n      {\n        \"bsnsDivNm\": \"물품\",\n        \"prcrmntReqNo\": \"R26DC00304362\",\n        \"cntrctCnclsStleNm\": \"총액계약\",\n        \"rprsntDlvrPlce\": \"대전교통공사 지정장소\",\n        \"orderInsttCd\": \"B554695\",\n        \"orderInsttNm\": \"대전교통공사\",\n        \"leaseYn\": \"N\",\n        \"rcptDt\": \"2026-12-21 09:54:21\",\n        \"prcrmntReqNm\": \"대전도시철도1호선 철도통합무선망(LTE-R) 구축사업 제조 구매 설치(2차)\",\n        \"rprsntPrdctClsfcNoNm\": \"통신용중계기\",\n        \"rprsntUprc\": \"7276280800\",\n        \"rprsntQty\": \"1\",\n        \"rprsntAmt\": \"7276280800\",\n        \"bdgtAmt\": \"7318120560\",\n        \"prcrmntReqOfclEmpNo\": \"******\",\n        \"prcrmntReqOfclNm\": \"(가림)\",\n        \"prcrmntReqInfoUrl\": \"\",\n        \"rprsntUnit\": \"식\",\n        \"rprsntSpecDtlsCntnts\": \"제안요청서 참조\",\n        \"rprsntDedtDate\": \"2027-12-23\",\n        \"rprsntDlvrDaynum\": \"0\",\n        \"rprsntPrdctidntno\": \"\",\n        \"frstyearUntyCntrctIdntNo\": \"R25TA01230114\",\n        \"inptDt\": \"2026-12-21 00:00:00\"\n      }\n    ],\n    \"numOfRows\": 1,\n    \"pageNo\": 1,\n    \"totalCount\": 95\n  }\n}}"
+}

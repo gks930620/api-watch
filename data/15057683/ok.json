@@ -1,0 +1,18 @@
+{
+  "api": "15057683",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:55:16.004Z",
+  "request": {
+    "method": "GET",
+    "url": "https://api.socialservice.or.kr:444/api/service/provider/providerList?serviceKey=***&pageNo=1&numOfRows=3&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "email",
+    "ownerName",
+    "telNumber"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"address\":\"제주특별자치도 제주시 한림읍\",\"addressDetail\":\"한림로 224,\",\"email\":\"(가림)\",\"loadAddress\":\" \",\"loadAddressDetail\":\" \",\"loadZip\":\" \",\"ownerName\":\"(가림)\",\"providerId\":\"0326122200000009\",\"providerName\":\"지에스(GS)25 한림금능점\",\"serviceName\":\"[지역이음바우처]부안군-부안형 저소득층 기저귀·조제분유 지원 \",\"serviceTypeName\":\"지역이음바우처\",\"sidoName\":\"제주특별자치도\",\"signguName\":\"제주특별자치도 제주시\",\"telNumber\":\"(가림)\",\"zip\":63010},{\"address\":\"경상북도 구미시\",\"addressDetail\":\"상사서로12길 14, 101호 (상모동, 주승빌딩)\",\"email\":\"(가림)\",\"loadAddress\":\" \",\"loadAddressDetail\":\" \",\"loadZip\":\" \",\"ownerName\":\"(가림)\",\"providerId\":\"0326122200000006\",\"providerName\":\"세븐일레븐 구미상모공원점\",\"serviceName\":\"[지역이음바우처]부안군-부안형 저소득층 기저귀·조제분유 지원 \",\"serviceTypeName\":\"지역이음바우처\",\"sidoName\":\"경상북도\",\"signguName\":\"경상북도 구미시\",\"telNumber\":\"(가림)\",\"zip\":39335},{\"address\":\"부산광역시 연제구 연수로 \",\"addressDetail\":\"106, 6층 (연산동, 안단테빌딩)\",\"email\":\"(가림)\",\"loadAddress\":\"부산광역시 연제구 연수로 \",\"loadAddressDetail\":\"106, 6층 (연산동, 안단테빌딩)\",\"loadZip\":47608,\"ownerName\":\"(가림)\",\"providerId\":\"0326122100000034\",\"providerName\":\"구름아동발달센터\",\"serviceName\":\"아동청소년 심리치유서비스(우리아이가 달라졌어요!)\",\"serviceTypeName\":\"지역사회서비스투자\",\"sidoName\":\"부산광역시\",\"signguName\":\"부산광역시 연제구\",\"telNumber\":\"(가림)\",\"zip\":47608}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":160296}}}"
+}

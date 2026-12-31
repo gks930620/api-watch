@@ -1,0 +1,14 @@
+{
+  "api": "3074384",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:57:50.456Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/mcatInfoService1.2/getPaymentNonPaymentList1.2?ServiceKey=***&numOfRows=3&pageNo=1&mcatCd=G8207118&itmNm=COROX%20OTW-S%20BP&impEntpNm=%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8A%B8%EB%A1%9C%EB%8B%89%EC%BD%94%EB%A6%AC%EC%95%84&mdivCd=078011&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"impEntpNm\":\"바이오트로닉코리아\",\"itmNm\":\"COROX OTW-S BP\",\"ldgrpCd\":\"G\",\"ldgrpCdNm\":\"흉부외과용 군\",\"ldivCd\":\"G8\",\"ldivCdNm\":\"PACEMAKER, CRT, ICD & LEAD 류\",\"mcatCd\":\"G8207118\",\"mdivCd\":\"078011\",\"mdivCdNm\":\"CRT용 LV LEAD(4극 미만)\",\"mnfEntpNm\":\"BIOTRONIK SE&CO.KG\",\"mxUnprc\":1322910,\"nomNm\":\"전규격\",\"payTpNm\":\"급여중지\",\"unit\":\"1EA\"}},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":1}}}"
+}

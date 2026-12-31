@@ -1,0 +1,14 @@
+{
+  "api": "15058559",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551015/API160_1/integratedInfo_1?ServiceKey=***&pageNo=1&numOfRows=3&pool=TRI&rc_date=20220806&rc_month=202208&rc_no=2&meet=2",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><chulNo>1</chulNo><chulNo2>2</chulNo2><chulNo3>3</chulNo3><meet>제주</meet><odds>77</odds><pool>삼쌍승식</pool><rcDate>20220806</rcDate><rcNo>2</rcNo></item><item><chulNo>1</chulNo><chulNo2>2</chulNo2><chulNo3>4</chulNo3><meet>제주</meet><odds>206.5</odds><pool>삼쌍승식</pool><rcDate>20220806</rcDate><rcNo>2</rcNo></item><item><chulNo>1</chulNo><chulNo2>2</chulNo2><chulNo3>5</chulNo3><meet>제주</meet><odds>263.1</odds><pool>삼쌍승식</pool><rcDate>20220806</rcDate><rcNo>2</rcNo></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>720</totalCount></body></response>"
+}

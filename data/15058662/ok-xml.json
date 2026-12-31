@@ -1,0 +1,14 @@
+{
+  "api": "15058662",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1400000/service/cultureInfoService2/mntInfoImgOpenAPI2?ServiceKey=***&mntiListNo=111100101&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><imgfilename>20090918113110_66939.jpg</imgfilename><imgname>북악산</imgname><imgno>3</imgno></item><item><imgfilename>20090918113100_04278.jpg</imgfilename><imgname>북악산</imgname><imgno>1</imgno></item><item><imgfilename>20090918113106_17922.jpg</imgfilename><imgname>북악산</imgname><imgno>2</imgno></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>3</totalCount></body></response>"
+}

@@ -1,0 +1,17 @@
+{
+  "api": "15057456",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/MdlpPrdlstPrmisnInfoService06/getMdlpPrdlstPrmisnItem05?serviceKey=***&pageNo=1&numOfRows=3&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [
+    "BRNO",
+    "ENTRPS"
+  ],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":215792,\"numOfRows\":3,\"items\":[{\"item\":{\"ENTRPS\":\"(가림)\",\"PRDUCT\":\"압박용 밴드\",\"GRADE\":\"1\",\"PRDUCT_PRMISN_NO\":\"수신 26-2986 호\",\"PRMISN_DT\":\"20261218\",\"USE_PURPS\":\"혈액이 괴는 것을 방지하거나 신체의 일부분을 탄력으로 압박 또는 잡아주는 기구. 보온 또는 흘러내림 방지와 찰과상 예방 및 충격완화 등의 목적으로 사용하는 스포츠 용품 또는 환부의 보존, 보호, 처치 등의 목적으로 사용하는 붕대 등은 제외한다.\",\"MEA_CLASS_NO\":\"B07090.02(1)\",\"TYPE_NAME\":\"RFC360 black/white XL외 15건\",\"RTRCN_DSCTN_DIVS_CD\":null,\"RTRCN_DSCTN_DT\":null,\"MDEQ_PRDLST_SN\":\"2026008767\",\"BRNO\":\"(가림)\",\"MNFT_CLNT_NM\":null,\"MANUF_NM\":\"Katunai Sports Technology (Jiangsu) Co., Ltd\",\"CHG_DT\":\"2026-12-18\"}},{\"item\":{\"ENTRPS\":\"(가림)\",\"PRDUCT\":\"검체수송배지\",\"GRADE\":\"1\",\"PRDUCT_PRMISN_NO\":\"체외 제신 26-1543 호\",\"PRMISN_DT\":\"20261218\",\"USE_PURPS\":\"질병의 진단을 목적으로 검체의 수송 및 보존을 위해서 사용되는 배지\",\"MEA_CLASS_NO\":\"I20020.01(1)\",\"TYPE_NAME\":\"GSTM-1\",\"RTRCN_DSCTN_DIVS_CD\":null,\"RTRCN_DSCTN_DT\":null,\"MDEQ_PRDLST_SN\":\"2026008766\",\"BRNO\":\"(가림)\",\"MNFT_CLNT_NM\":null,\"MANUF_NM\":null,\"CHG_DT\":\"2026-12-18\"}},{\"item\":{\"ENTRPS\":\"(가림)\",\"PRDUCT\":\"의료용 체외 표시기\",\"GRADE\":\"1\",\"PRDUCT_PRMISN_NO\":\"수신 26-2985 호\",\"PRMISN_DT\":\"20261218\",\"USE_PURPS\":\"인체 외부에 표시하기 위해 사용하는 기구\",\"MEA_CLASS_NO\":\"A64040.01(1)\",\"TYPE_NAME\":\"DT30-7912외 41건\",\"RTRCN_DSCTN_DIVS_CD\":null,\"RTRCN_DSCTN_DT\":null,\"MDEQ_PRDLST_SN\":\"2026008765\",\"BRNO\":\"(가림)\",\"MNFT_CLNT_NM\":null,\"MANUF_NM\":\"DAUD JEE MFG. CO\",\"CHG_DT\":\"2026-12-18\"}}]}}"
+}

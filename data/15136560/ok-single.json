@@ -1,0 +1,14 @@
+{
+  "api": "15136560",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/HsPmsHubService/getHpPlatPlcInfo?serviceKey=***&sigunguCd=11680&bjdongCd=10300&_type=json&numOfRows=1&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE\"},\"body\":{\"items\":{\"item\":[{\"rnum\":1,\"platPlc\":\"서울특별시 강남구 개포동 -653번지\",\"sigunguCd\":\"11680\",\"bjdongCd\":\"10300\",\"platGbCd\":\"0\",\"bun\":\"0000\",\"ji\":\"0653\",\"mgmHsrgstPk\":1024100017925,\"reprYn\":\"1\",\"hjdongCd\":\" \",\"splotNm\":\" \",\"block\":\" \",\"lot\":\" \",\"jimokCd\":\" \",\"jimokCdNm\":\" \",\"relJibunNm\":\" \",\"platArea\":0,\"minPlatWidth\":0,\"maxPlatWidth\":0,\"dongRelGb\":\" \",\"dongRelGbNm\":\" \",\"crtnDay\":\"20220813\"}]},\"numOfRows\":\"1\",\"pageNo\":\"1\",\"totalCount\":\"1243\"}}}"
+}

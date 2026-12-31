@@ -1,0 +1,14 @@
+{
+  "api": "15158625",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551178/flight-status/depart?serviceKey=***&pageNo=1&numOfRows=1&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\": {\"header\": {\"resultCode\": \"00\", \"resultMsg\": \"NORMAL SERVICE.\"}, \"body\": {\"numOfRows\": 1, \"pageNo\": 1, \"totalCount\": 7914, \"items\": {\"item\": [{\"airline\": \"에어서울\", \"arrAirport\": \"제주\", \"arrAirportEng\": \"JEJU\", \"codeshare\": \"N\", \"depAirport\": \"서울/김포\", \"depAirportEng\": \"GIMPO\", \"estimateddatetime\": \"202612180622\", \"fid\": \"0000000000000013536206\", \"flightid\": \"RS6347\", \"io\": \"O\", \"line\": \"국내\", \"masterflightid\": null, \"rmkKor\": \"출발\", \"scheduledatetime\": \"202612180600\", \"searchday\": \"20261218\", \"arrvAirportCode\": \"CJU\", \"depAirportCode\": \"GMP\", \"fgenTime\": \"20261218235906\"}]}}}}"
+}

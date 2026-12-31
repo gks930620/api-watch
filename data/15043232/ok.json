@@ -1,0 +1,18 @@
+{
+  "api": "15043232",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/service/GetFnCoBasiInfoService/getFnCoOutl?ServiceKey=***&pageNo=1&numOfRows=3&resultType=json&basDt=20200408&crno=1101113892240&fncoNm=%EB%A9%94%EB%A6%AC%EC%B8%A0%EC%9E%90%EC%82%B0%EC%9A%B4%EC%9A%A9",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/plain;charset=UTF-8",
+  "masked": [
+    "fncoFxno",
+    "fncoRprNm",
+    "fncoTlno"
+  ],
+  "body": "{\"response\":{\"body\":{\"items\":{\"item\":[{\"basDt\":\"20200408\",\"crno\":\"1101113892240\",\"fncoNm\":\"메리츠자산운용\",\"fncoEnsnNm\":\"Meritz Asset Management\",\"isinCd\":\"\",\"isinCdNm\":\"\",\"fncoRprNm\":\"(가림)\",\"corpRegMrktDcd\":\"E\",\"corpRegMrktDcdNm\":\"기타\",\"bzno\":\"1078708658\",\"fncoAdr\":\"서울특별시 종로구 북촌로 104 계동빌딩\",\"fncoZpcd\":\"03051\",\"fncoHmpgUrl\":\"\",\"fncoTlno\":\"(가림)\",\"fncoFxno\":\"(가림)\",\"sicCd\":\"64201\",\"sicNm\":\"\",\"fncoEstbDt\":\"20080506\",\"fncoStacMm\":\"12\",\"fncoXchgLstgDt\":\"\",\"fncoXchgLstgAbolDt\":\"\",\"fncoKosdaqLstgDt\":\"\",\"fncoKosdaqLstgAbolDt\":\"\",\"fncoKrxLstgDt\":\"\",\"fncoKrxLstgAbolDt\":\"\",\"fncoSmenpYn\":\"\",\"mntrFcnFncoCd\":\"\",\"mntrFcnFncoCdNm\":\"\",\"fncoEmpeCnt\":\"0\",\"empeAvgCnwkTermCtt\":\"\",\"fncoEmpeAvgSlryAmt\":\"0\",\"actnAudpnNm\":\"\",\"audtRptOpnnCtt\":\"\",\"fncoMainBizNm\":\"\",\"fssCorpUnqNo\":\"00685935\",\"fssCorpChgDtm\":\"2020/03/23\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":1},\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"}}}"
+}

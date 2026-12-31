@@ -1,0 +1,14 @@
+{
+  "api": "15043459",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/service/GetFinaStatInfoService_V2/getSummFinaStat_V2?serviceKey=***&numOfRows=3&pageNo=1&crno=1746110000741&bizYear=2019",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml; charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<response>\n    <header>\n        <resultCode>00</resultCode>\n        <resultMsg>NORMAL SERVICE.</resultMsg>\n    </header>\n    <body>\n        <numOfRows>3</numOfRows>\n        <pageNo>1</pageNo>\n        <totalCount>2</totalCount>\n        <items>\n            <item>\n                <basDt>20191231</basDt>\n                <bizYear>2019</bizYear>\n                <crno>1746110000741</crno>\n                <curCd>KRW</curCd>\n                <enpBzopPft>3868854558550</enpBzopPft>\n                <enpCptlAmt>482403125000</enpCptlAmt>\n                <enpCrtmNpf>1982637208513</enpCrtmNpf>\n                <enpSaleAmt>64366847807959</enpSaleAmt>\n                <enpTastAmt>79058661130791</enpTastAmt>\n                <enpTcptAmt>47794706820275</enpTcptAmt>\n                <enpTdbtAmt>31263954310516</enpTdbtAmt>\n                <fnclDcd>110</fnclDcd>\n                <fnclDcdNm>연결요약재무제표</fnclDcdNm>\n                <fnclDebtRto>65.413005729</fnclDebtRto>\n                <iclsPalClcAmt>3053278000619</iclsPalClcAmt>\n            </item>\n            <item>\n                <basDt>20191231</basDt>\n                <bizYear>2019</bizYear>\n                <crno>1746110000741</crno>\n                <curCd>KRW</curCd>\n                <enpBzopPft>2586359351732</enpBzopPft>\n                <enpCptlAmt>482403125000</enpCptlAmt>\n                <enpCrtmNpf>1175712402299</enpCrtmNpf>\n                <enpSaleAmt>30373510738515</enpSaleAmt>\n                <enpTastAmt>55710766417120</enpTastAmt>\n                <enpTcptAmt>45614185131243</enpTcptAmt>\n                <enpTdbtAmt>10096581285877</enpTdbtAmt>\n                <fnclDcd>120</fnclDcd>\n                <fnclDcdNm>별도요약재무제표</fnclDcdNm>\n                <fnclDebtRto>22.1347400087</fnclDebtRto>\n                <iclsPalClcAmt>1831248899843</iclsPalClcAmt>\n            </item>\n        </items>\n    </body>\n</response>\n"
+}

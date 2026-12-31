@@ -1,0 +1,16 @@
+{
+  "api": "15101753",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/EngService2/areaBasedList2?serviceKey=***&numOfRows=1&pageNo=1&_type=json&MobileOS=ETC&MobileApp=AppTest",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [
+    "tel"
+  ],
+  "body": "{\"response\": {\"header\":{\"resultCode\":\"0000\",\"resultMsg\":\"OK\"},\"body\": {\"items\": {\"item\":[{\"addr1\":\"17-1 Chotdaebawi-gil, Donghae-si, Gangwon-do\",\"addr2\":\"\",\"areacode\":\"\",\"cat1\":\"\",\"cat2\":\"\",\"cat3\":\"\",\"contentid\":\"3506802\",\"contenttypeid\":\"76\",\"createdtime\":\"20250715155508\",\"firstimage\":\"\",\"firstimage2\":\"\",\"cpyrhtDivCd\":\"\",\"mapx\":\"129.1586322942\",\"mapy\":\"37.4789943211\",\"mlevel\":\"6\",\"modifiedtime\":\"20261111084803\",\"sigungucode\":\"\",\"tel\":\"(가림)\",\"title\":\"추암조각공원 (Chuam Sculpture Park)\",\"zipcode\":\"25790\",\"lDongRegnCd\":\"51\",\"lDongSignguCd\":\"170\",\"lclsSystm1\":\"VE\",\"lclsSystm2\":\"VE03\",\"lclsSystm3\":\"VE030500\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":16671}}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15106817",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://api.odcloud.kr/api/AptIdInfoSvc/v1/getAptInfo?serviceKey=***&page=1&perPage=3&returnType=json",
+    "body": null
+  },
+  "status": 401,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"code\":-4,\"msg\":\"등록되지 않은 인증키 입니다.\"}\n"
+}

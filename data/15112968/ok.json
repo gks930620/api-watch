@@ -1,0 +1,14 @@
+{
+  "api": "15112968",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551177/StatusOfPassengerFlightsDeOdp/getPassengerDeparturesDeOdp?serviceKey=***&pageNo=1&numOfRows=3&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":3,\"pageNo\":1,\"totalCount\":10107,\"items\":[{\"airline\":\"비엣젯항공\",\"flightId\":\"VJ861Y\",\"scheduleDateTime\":\"202612180005\",\"estimatedDateTime\":\"202612180011\",\"airport\":\"호찌민\",\"chkinrange\":\"E12-E18\",\"gatenumber\":\"106\",\"codeshare\":\"Master\",\"masterflightid\":\"\",\"remark\":\"출발\",\"airportCode\":\"SGN\",\"terminalid\":\"P02\",\"typeOfFlight\":\"I\",\"fid\":\"2026121100000008034542\",\"fstandposition\":\"106\"},{\"airline\":\"썬푸꾸옥항공\",\"flightId\":\"9G401\",\"scheduleDateTime\":\"202612180010\",\"estimatedDateTime\":\"202612180009\",\"airport\":\"호찌민\",\"chkinrange\":\"E01-E11\",\"gatenumber\":\"114\",\"codeshare\":\"Master\",\"masterflightid\":\"\",\"remark\":\"출발\",\"airportCode\":\"SGN\",\"terminalid\":\"P02\",\"typeOfFlight\":\"I\",\"fid\":\"2026121200000008036800\",\"fstandposition\":\"114\"},{\"airline\":\"에티오피아항공\",\"flightId\":\"ET673\",\"scheduleDateTime\":\"202612180010\",\"estimatedDateTime\":\"202612180052\",\"airport\":\"아디스아바바/볼레\",\"chkinrange\":\"D26-D34\",\"gatenumber\":\"14\",\"codeshare\":\"Master\",\"masterflightid\":\"\",\"remark\":\"출발\",\"airportCode\":\"ADD\",\"terminalid\":\"P01\",\"typeOfFlight\":\"I\",\"fid\":\"2026121200000008037345\",\"fstandposition\":\"14\"}]}}}"
+}

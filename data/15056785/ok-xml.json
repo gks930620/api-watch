@@ -1,0 +1,14 @@
+{
+  "api": "15056785",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/MdlpRtrvlSleStpgeInfoService04/getSerialNumList04?serviceKey=***&pageNo=1&numOfRows=3&make_no_seq=1&make_no=MHMW56",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<response>\n<header>\n<resultCode>00</resultCode>\n<resultMsg>NORMAL SERVICE.</resultMsg>\n</header>\n<body>\n<numOfRows>3</numOfRows>\n<pageNo>1</pageNo>\n<totalCount>1</totalCount>\n<items>\n<item>\n<DEPT_RECEIPT_NO>201000130137</DEPT_RECEIPT_NO>\n<RECALL_ITEM_SEQ>1</RECALL_ITEM_SEQ>\n<MAKE_NO_SEQ>1</MAKE_NO_SEQ>\n<TYPE_NAME>Osteonics위첨자ⓡ Omnifit위첨자ⓡ PSL위첨자ⓡ Microstructed위첨자ⓡ Acetatubular Shell 2017-0058</TYPE_NAME>\n<MAKE_NO>MHMW56</MAKE_NO>\n<PROD_IMPORT_QTY>1</PROD_IMPORT_QTY>\n<STOCK_QTY>1</STOCK_QTY>\n<RECALL_TARGET_QTY>1</RECALL_TARGET_QTY>\n<RTRVL_RESN_CN/>\n</item>\n</items>\n</body>\n</response>\n"
+}

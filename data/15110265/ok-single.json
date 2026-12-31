@@ -1,0 +1,14 @@
+{
+  "api": "15110265",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/FftcBrandFntnStatsService/getBrandFntnStats?serviceKey=***&pageNo=1&numOfRows=1&resultType=json&yr=2021",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE\",\"numOfRows\":\"1\",\"pageNo\":\"1\",\"totalCount\":10242,\"items\":[{\"yr\":\"2021\",\"indutyLclasNm\":\"외식\",\"indutyMlsfcNm\":\"한식\",\"brandNm\":\"사계진미 숯불닭갈비\",\"corpNm\":\"(주)준인터(JunInter)\",\"jngBzmnJngAmt\":6600,\"jngBzmnEduAmt\":3300,\"jngBzmnAssrncAmt\":0,\"jngBzmnEtcAmt\":94300,\"smtnAmt\":104200}]}"
+}

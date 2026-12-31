@@ -1,0 +1,14 @@
+{
+  "api": "15094806",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetSecuritiesProductInfoService_V3/getELWPriceInfo_V3?serviceKey=***&numOfRows=3&pageNo=1&resultType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":3,\"pageNo\":1,\"totalCount\":5459043,\"items\":{\"item\":[{\"basDt\":\"20261218\",\"srtnCd\":\"52MC74\",\"isinCd\":\"KRA521101GC7\",\"itmsNm\":\"미래MC74삼성전자콜\",\"clpr\":\"55\",\"vs\":\"-5\",\"mkp\":\"60\",\"hipr\":\"60\",\"lopr\":\"55\",\"trqu\":\"1484000\",\"trPrc\":\"88775000\",\"mrktTotAmt\":\"643500000\",\"lstgScrtCnt\":\"11700000\",\"udasAstNm\":\"삼성전자\",\"udasAstClpr\":\"178100\"},{\"basDt\":\"20261218\",\"srtnCd\":\"52M574\",\"isinCd\":\"KRA521102G64\",\"itmsNm\":\"미래M574네이버콜\",\"clpr\":\"10\",\"vs\":\"0\",\"mkp\":\"0\",\"hipr\":\"0\",\"lopr\":\"0\",\"trqu\":\"0\",\"trPrc\":\"0\",\"mrktTotAmt\":\"136000000\",\"lstgScrtCnt\":\"13600000\",\"udasAstNm\":\"NAVER\",\"udasAstClpr\":\"150900\"},{\"basDt\":\"20261218\",\"srtnCd\":\"52MB81\",\"isinCd\":\"KRA521102GB7\",\"itmsNm\":\"미래MB81삼성전자콜\",\"clpr\":\"20\",\"vs\":\"0\",\"mkp\":\"0\",\"hipr\":\"0\",\"lopr\":\"0\",\"trqu\":\"0\",\"trPrc\":\"0\",\"mrktTotAmt\":\"124000000\",\"lstgScrtCnt\":\"6200000\",\"udasAstNm\":\"삼성전자\",\"udasAstClpr\":\"178100\"}]}}}}"
+}

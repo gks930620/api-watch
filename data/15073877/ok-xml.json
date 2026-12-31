@@ -1,0 +1,15 @@
+{
+  "api": "15073877",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552584/MsrstnInfoInqireSvc/getMsrstnList?serviceKey=***&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<response>\n  <header>\n    <resultCode>00</resultCode>\n    <resultMsg>NORMAL_CODE</resultMsg>\n  </header>\n  <body>\n    <items>\n      <item>\n        <dmX>…</dmX>\n        <item>…</item>\n        <mangName>…</mangName>\n        <year>…</year>\n        <addr>…</addr>\n        <stationName>…</stationName>\n        <dmY>…</dmY>\n      </item>\n      <item>\n        <dmX>…</dmX>\n        <item>…</item>\n        <mangName>…</mangName>\n        <year>…</year>\n        <addr>…</addr>\n        <stationName>…</stationName>\n        <dmY>…</dmY>\n      </item>\n      <item>\n        <dmX>…</dmX>\n        <item>…</item>\n        <mangName>…</mangName>\n        <year>…</year>\n        <addr>…</addr>\n        <stationName>…</stationName>\n        <dmY>…</dmY>\n      </item>\n    </items>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>674</totalCount>\n  </body>\n</response>",
+  "skeleton": true
+}

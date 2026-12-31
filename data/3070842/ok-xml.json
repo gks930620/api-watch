@@ -1,0 +1,14 @@
+{
+  "api": "3070842",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1400000/forestStusService/getfirestatsservice?ServiceKey=***&numOfRows=3&pageNo=1&searchStDt=20160101&searchEdDt=20160825",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><damagearea>0.1</damagearea><endday>25</endday><endmonth>08</endmonth><endtime>18:10:00</endtime><endyear>2016</endyear><firecause>기타</firecause><locbunji>산163</locbunji><locdong>운룡</locdong><locgungu>순천</locgungu><locmenu>주암</locmenu><locsi>전남</locsi><startday>25</startday><startdayofweek>목요일</startdayofweek><startmonth>08</startmonth><starttime>13:25:00</starttime><startyear>2016</startyear></item><item><damagearea>0.03</damagearea><endday>25</endday><endmonth>08</endmonth><endtime>14:00:00</endtime><endyear>2016</endyear><firecause>기타</firecause><locbunji>산12</locbunji><locdong>오설</locdong><locgungu>달성</locgungu><locmenu>구지</locmenu><locsi>대구</locsi><startday>25</startday><startdayofweek>목요일</startdayofweek><startmonth>08</startmonth><starttime>12:40:00</starttime><startyear>2016</startyear></item><item><damagearea>0.05</damagearea><endday>24</endday><endmonth>08</endmonth><endtime>18:00:00</endtime><endyear>2016</endyear><firecause>입산자실화</firecause><locbunji>산67</locbunji><locgungu>북</locgungu><locmenu>팔달</locmenu><locsi>대구</locsi><startday>24</startday><startdayofweek>수요일</startdayofweek><startmonth>08</startmonth><starttime>16:54:00</starttime><startyear>2016</startyear></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>361</totalCount></body></response>"
+}

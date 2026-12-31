@@ -1,0 +1,14 @@
+{
+  "api": "15119055",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:59:26.513Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/diseaseInfoService1/getDissByAreaStats1?serviceKey=***&numOfRows=3&pageNo=1&year=2022&sickCd=A00&sickType=1&medTp=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"lcName\":\"서울\",\"ptntCnt\":18,\"rvdInsupBrdnAmt\":633,\"rvdRpeTamtAmt\":887,\"sickCd\":\"A00\",\"sickNm\":\"콜레라\",\"specCnt\":23,\"vstDdcnt\":23},{\"lcName\":\"부산\",\"ptntCnt\":5,\"rvdInsupBrdnAmt\":1747,\"rvdRpeTamtAmt\":2523,\"sickCd\":\"A00\",\"sickNm\":\"콜레라\",\"specCnt\":7,\"vstDdcnt\":11},{\"lcName\":\"인천\",\"ptntCnt\":3,\"rvdInsupBrdnAmt\":8265,\"rvdRpeTamtAmt\":10278,\"sickCd\":\"A00\",\"sickNm\":\"콜레라\",\"specCnt\":4,\"vstDdcnt\":27}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":15}}}"
+}

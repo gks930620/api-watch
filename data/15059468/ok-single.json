@@ -1,0 +1,14 @@
+{
+  "api": "15059468",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/MidFcstInfoService/getMidFcst?ServiceKey=***&pageNo=1&numOfRows=1&dataType=JSON&stnId=109&tmFc=202612271800",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"wfSv\":\"○ (하늘상태) 이번 예보기간은 대체로 맑겠습니다.\\n○ (기온) 이번 예보기간 아침 기온은 -15~-6℃, 낮 기온은 -7~2℃로 평년(최저기온 -11~-4℃, 최고기온 1~3℃)보다 낮겠습니다. 특히, 1월 1일(금)부터 북서쪽에서 유입되는 찬 공기의 영향으로 기온이 큰 폭으로 낮아지겠고, 바람도 강하게 불어 체감온도는 더욱 낮아 춥겠으니, 낮은 기온으로 인한 건강관리에 각별히 유의하기 바랍니다.\\n○ (해상) 1일(금) 오전 서해중부에서 물결이 매우 높아질 가능성이 있겠으니, 앞으로 발표하는 최신 중기예보·단기예보·특보 등 기상정보를 참고하시기 바랍니다.\\n\\n\"}]},\"pageNo\":1,\"numOfRows\":1,\"totalCount\":1}}}"
+}

@@ -1,0 +1,19 @@
+{
+  "api": "abandoned-animal",
+  "sample": "empty-xml",
+  "fetchedAt": "2026-12-21T10:07:03.886Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1543061/abandonmentPublicService_v2/abandonmentPublic_v2?serviceKey=***&bgnde=19990101&endde=19990102&upkind=422400&state=notice&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/xml;charset=UTF-8",
+  "masked": [
+    "careTel",
+    "chargeNm",
+    "officetel",
+    "careOwnerNm"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<response>\n    <header>\n        <reqNo>69210300</reqNo>\n        <resultCode>00</resultCode>\n        <resultMsg>NORMAL SERVICE.</resultMsg>\n    </header>\n    <body>\n        <items/>\n        <numOfRows>3</numOfRows>\n        <pageNo>1</pageNo>\n        <totalCount>0</totalCount>\n    </body>\n</response>\n"
+}

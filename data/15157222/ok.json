@@ -1,0 +1,25 @@
+{
+  "api": "15157222",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B010003/OnbidPbancBidRsltListSrvc2/getPbancBidRsltList2?serviceKey=***&pageNo=1&numOfRows=3&resultType=json&cltrTypeCd=0001&prptDivCd=0007%2C0005&dspsMthodCd=0001&bidDivCd=0001&opbdDtStart=20251201&opbdDtEnd=20251230",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "onbidPbancNm:3",
+    "urlAdr",
+    "lrmUrlAdrList",
+    "ltnoPnu",
+    "rdnmPnu",
+    "thnlImgUrlAdr",
+    "prptNm:3",
+    "mvastCmdtyNm:3",
+    "zadrNm:3",
+    "dtlCltrNm:3"
+  ],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_CODE\"},\"body\":{\"items\":{\"item\":[{\"onbidPbancNo\":843558,\"pbctNo\":9978668,\"pbancMngNo\":\"202509-40338-00\",\"pbctNsq\":\"8\",\"pbctsn\":\"1\",\"pbancKindCd\":\"0002\",\"pbancKindNm\":\"재공고\",\"prptDivCd\":\"0005\",\"prptDivNm\":\"기타일반재산\",\"dspsMthodCd\":\"0001\",\"dspsMthodNm\":\"매각\",\"onbidPbancNm\":\"대전광역시 유성구 봉명동 (이하 가림)\",\"orgNm\":\"주식회사 무궁화신탁\",\"rspbSbrNm\":\"공매관리팀\",\"pbancYmd\":\"20250926\",\"cltrOpbdDt\":\"202512010900\",\"exctStatCd\":\"0003\",\"exctStatNm\":\"개찰완료\"},{\"onbidPbancNo\":847503,\"pbctNo\":9988029,\"pbancMngNo\":\"202510-44283-00\",\"pbctNsq\":\"8\",\"pbctsn\":\"1\",\"pbancKindCd\":\"0001\",\"pbancKindNm\":\"일반공고\",\"prptDivCd\":\"0005\",\"prptDivNm\":\"기타일반재산\",\"dspsMthodCd\":\"0001\",\"dspsMthodNm\":\"매각\",\"onbidPbancNm\":\"인천광역시 동구 송현동 (이하 가림)\",\"orgNm\":\"교보자산신탁(주)\",\"rspbSbrNm\":\"사업지원팀\",\"pbancYmd\":\"20251029\",\"cltrOpbdDt\":\"202512010900\",\"exctStatCd\":\"0003\",\"exctStatNm\":\"개찰완료\"},{\"onbidPbancNo\":848721,\"pbctNo\":9990687,\"pbancMngNo\":\"202511-45501-00\",\"pbctNsq\":\"6\",\"pbctsn\":\"1\",\"pbancKindCd\":\"0001\",\"pbancKindNm\":\"일반공고\",\"prptDivCd\":\"0005\",\"prptDivNm\":\"기타일반재산\",\"dspsMthodCd\":\"0001\",\"dspsMthodNm\":\"매각\",\"onbidPbancNm\":\"서울특별시 광진구 중곡동 (이하 가림)\",\"orgNm\":\"주식회사 무궁화신탁\",\"rspbSbrNm\":\"공매관리팀\",\"pbancYmd\":\"20251106\",\"cltrOpbdDt\":\"202512010900\",\"exctStatCd\":\"0003\",\"exctStatNm\":\"개찰완료\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":4914}}"
+}

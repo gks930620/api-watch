@@ -1,0 +1,14 @@
+{
+  "api": "15057111",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/FcstZoneInfoService/getFcstZoneCd?ServiceKey=***&pageNo=1&numOfRows=3&regId=11A00101",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml; charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><dataType>XML</dataType><items><item><regId>11A00101</regId><lat>37.966099</lat><lon>124.630447</lon><regEn>Baengnyeongdo</regEn><regName>백령도</regName><regSp>C</regSp><regUp>11A00100</regUp><seq>1</seq><stnF3>102</stnF3><tmEd>210012310000</tmEd><tmSt>201610131800</tmSt></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>\r\n"
+}

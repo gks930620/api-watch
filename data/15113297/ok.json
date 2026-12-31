@@ -1,0 +1,18 @@
+{
+  "api": "15113297",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1421000/mssBizService_v2/getbizList_v2?serviceKey=***&pageNo=1&numOfRows=3&startDate=2023-03-01&endDate=2023-03-31&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [
+    "writerEmail",
+    "writerName",
+    "writerPhone"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL_CODE</resultMsg></header><body><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>45</totalCount><items><item><itemId>1040604</itemId><title><![CDATA[2023년도 글로벌 액셀러레이팅 창업기업 모집 공고]]></title><dataContents><![CDATA[글로벌 경쟁력을 보유한 유망 창업기업의 해외 시장조사, 비즈니스 현지화 등을 지원하는 2023년도 글로벌 액셀러레이팅 프로그램에 참여할 창업기업 모집을 다음과 같이 공고합니다.<br />\r\n<br />\r\n<br />\r\n기한. 2023.03.31(금) 14:00 ~ 2023.04.26(수) 15:00 까지<br />\r\n<br />\r\n자세한 내용은 www.k-starup.go.kr 을 참고해주세요&nbsp;]]></dataContents><applicationStartDate>2023-03-31</applicationStartDate><applicationEndDate>2023-04-26</applicationEndDate><writerName>(가림)</writerName><writerPosition>기술창업과</writerPosition><writerPhone>(가림)</writerPhone><writerEmail>(가림)</writerEmail><viewUrl><![CDATA[https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1040604]]></viewUrl><fileName><![CDATA[(공고문)_2023년_글로벌_액셀러레이팅_창업기업_모집_공고문.hwp]]></fileName><fileUrl><![CDATA[https://www.mss.go.kr/common/board/Download.do?bcIdx=1040604&cbIdx=310&streFileNm=623548e2-731f-48aa-bd63-c3db1101b420.hwp]]></fileUrl></item><item><itemId>1040593</itemId><title><![CDATA[2023년도 리빙랩 활용 기술개발 시행계획 공고]]></title><dataContents><![CDATA[2023년 리빙랩 활용 기술개발 시행계획을 붙임과 같이 공고하오니,<br />\r\n동 사업에 참여하고자 하는 중소기업은 사업안내에 따라 신청하시기 바랍니다.]]></dataContents><applicationStartDate>2023-04-17</applicationStartDate><applicationEndDate>2023-05-02</applicationEndDate><writerName>(가림)</writerName><writerPosition>기술개발과</writerPosition><writerPhone>(가림)</writerPhone><writerEmail>(가림)</writerEmail><viewUrl><![CDATA[https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1040593]]></viewUrl><fileName><![CDATA[(공고_제2023-221호)_2023년도_리빙랩_활용_기술개발_시행계획_공고.hwpx]]></fileName><fileUrl><![CDATA[https://www.mss.go.kr/common/board/Download.do?bcIdx=1040593&cbIdx=310&streFileNm=00b0344f-a0e1-452f-9195-f723788b96f9.hwpx]]></fileUrl></item><item><itemId>1040590</itemId><title><![CDATA[2024년 그린스타트업 타운 조성사업 예비공모 계획 공고]]></title><dataContents><![CDATA[중소벤처기업부 공고 제2023&ndash;215호<br />\r\n<br />\r\n2024년 그린스타트업 타운 조성사업&nbsp;예비공모 계획 공고<br />\r\n<br />\r\n&nbsp;창업기업의 성장을 통한 지역경제 활성화와 우수인재 유입을 촉진할 수 있는 친환경 창업기업 거점을 조성하고자, &lsquo;2024년 그린스타트업 타운 조성사업 예비공모 계획&rsquo;을 아래와 같이 공고하오니, 광역 지방자치단체의 적극적인 참여를 바랍니다.&nbsp;<br />\r\n<br />\r\n2023년 3월 29일<br />\r\n<br />\r\n중소벤처기업부장관]]></dataContents><applicationStartDate>2023-03-29</applicationStartDate><applicationEndDate>2023-04-17</applicationEndDate><writerName>(가림)</writerName><writerPosition>지역기업정책관</writerPosition><writerPhone>(가림)</writerPhone><writerEmail>(가림)</writerEmail><viewUrl><![CDATA[https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1040590]]></viewUrl><fileName><![CDATA[2024년_그린스타트업_타운_조성사업_예비공모_계획_공고★.hwpx]]></fileName><fileUrl><![CDATA[https://www.mss.go.kr/common/board/Download.do?bcIdx=1040590&cbIdx=310&streFileNm=d8098315-aaaa-4e2a-99da-e94fb3e82777.hwpx]]></fileUrl></item></items></body></response>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n"
+}

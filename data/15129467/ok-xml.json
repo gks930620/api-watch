@@ -1,0 +1,14 @@
+{
+  "api": "15129467",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1230000/ao/IndstrytyBaseLawrgltInfoService/getIndstrytyBaseLawrgltInfoList?serviceKey=***&pageNo=1&numOfRows=3&indstrytyClsfcCd=41&indstrytyNm=%EB%82%98%EB%AC%B4%EB%B3%91%EC%9B%90(1%EC%A2%85)&indstrytyCd=4161&inqryBgnDt=201801010000&inqryEndDt=201807312359&indstrytyUseYn=Y",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<response>\n  <header>\n    <resultCode>00</resultCode>\n    <resultMsg>정상</resultMsg>\n  </header>\n  <body>\n    <items>\n      <item>\n        <indstrytyClsfcCd>41</indstrytyClsfcCd>\n        <indstrytyClsfcNm>산림</indstrytyClsfcNm>\n        <indstrytyCd>4161</indstrytyCd>\n        <indstrytyNm>나무병원(1종)</indstrytyNm>\n        <baseLawordNm>산림보호법</baseLawordNm>\n        <baseLawordArtclClauseNm>제21조의9</baseLawordArtclClauseNm>\n        <baseLawordUrl></baseLawordUrl>\n        <rltnRgltCntnts></rltnRgltCntnts>\n        <inclsnLcns></inclsnLcns>\n        <indstrytyUseYn>Y</indstrytyUseYn>\n        <indstrytyRgstDt>2018-06-29 17:22:43</indstrytyRgstDt>\n        <indstrytyChgDt>2024-05-02 11:00:48</indstrytyChgDt>\n      </item>\n    </items>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>1</totalCount>\n  </body>\n</response>"
+}

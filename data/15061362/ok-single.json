@@ -1,0 +1,20 @@
+{
+  "api": "15061362",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/ConAdminInfoSvc1/GongsiReg?ServiceKey=***&pageNo=1&numOfRows=1&sDate=20141201&eDate=20141202&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "ncrGsMaster",
+    "ncrOffTel",
+    "ncrGsKname",
+    "ncrMasterNum",
+    "ncrGsAddr"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"ncrAreaDetailName\":\"중구\",\"ncrAreaName\":\"대전\",\"ncrGsAddr\":\"(가림)\",\"ncrGsDate\":\"20141202\",\"ncrGsFlag\":\"신규\",\"ncrGsKname\":\"(가림)\",\"ncrGsMaster\":\"(가림)\",\"ncrGsNumber\":\"대전 중구공고-제2014-1095호\",\"ncrGsReason\":\"-\",\"ncrGsRegdate\":\"20141202\",\"ncrGsSeq\":513581,\"ncrItemName\":\"가스시설시공업 제3종\",\"ncrItemregno\":\"대전중구14-25-03\",\"ncrMasterNum\":\"(가림)\",\"ncrOffTel\":\"(가림)\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":44}}}"
+}

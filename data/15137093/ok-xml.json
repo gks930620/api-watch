@@ -1,0 +1,14 @@
+{
+  "api": "15137093",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:59:26.513Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/ShtRgstHubService/getSrBasisOulnInfo?serviceKey=***&sigunguCd=11680&bjdongCd=10300&platGbCd=0&bun=0012&ji=0004&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE</resultMsg></header><body><items><item><rnum>1</rnum><platPlc>서울특별시 강남구 개포동 12-4번지</platPlc><sigunguCd>11680</sigunguCd><bjdongCd>10300</bjdongCd><platGbCd>0</platGbCd><bun>0012</bun><ji>0004</ji><mgmShtregPk>102403216</mgmShtregPk><shterGbCd>2</shterGbCd><shterGbCdNm>말소</shterGbCdNm><regstrGbCd>2</regstrGbCd><regstrGbCdNm>집합</regstrGbCdNm><regstrKindCd>3</regstrKindCd><regstrKindCdNm>표제부</regstrKindCdNm><newPlatPlc> </newPlatPlc><bldNm>석탑프라자</bldNm><splotNm> </splotNm><block> </block><lot> </lot><bylotCnt>0</bylotCnt><naRoadCd> </naRoadCd><naBjdongCd> </naBjdongCd><naUgrndCd>0</naUgrndCd><naMainBun>0</naMainBun><naSubBun>0</naSubBun><jiyukCd>1020</jiyukCd><jiguCd> </jiguCd><guyukCd>300</guyukCd><jiyukCdNm>일반주거지역</jiyukCdNm><jiguCdNm> </jiguCdNm><guyukCdNm>지구단위계획구역</guyukCdNm><crtnDay>20220813</crtnDay></item><item><rnum>2</rnum><platPlc>서울특별시 강남구 개포동 12-4번지</platPlc><sigunguCd>11680</sigunguCd><bjdongCd>10300</bjdongCd><platGbCd>0</platGbCd><bun>0012</bun><ji>0004</ji><mgmShtregPk>1024018212</mgmShtregPk><shterGbCd>7</shterGbCd><shterGbCdNm>일부폐쇄</shterGbCdNm><regstrGbCd>2</regstrGbCd><regstrGbCdNm>집합</regstrGbCdNm><regstrKindCd>4</regstrKindCd><regstrKindCdNm>전유부</regstrKindCdNm><newPlatPlc> </newPlatPlc><bldNm>석탑프라자</bldNm><splotNm> </splotNm><block> </block><lot> </lot><bylotCnt>0</bylotCnt><naRoadCd> </naRoadCd><naBjdongCd> </naBjdongCd><naUgrndCd>0</naUgrndCd><naMainBun>0</naMainBun><naSubBun>0</naSubBun><jiyukCd> </jiyukCd><jiguCd> </jiguCd><guyukCd> </guyukCd><jiyukCdNm> </jiyukCdNm><jiguCdNm> </jiguCdNm><guyukCdNm> </guyukCdNm><crtnDay>20220813</crtnDay></item><item><rnum>3</rnum><platPlc>서울특별시 강남구 개포동 12-4번지</platPlc><sigunguCd>11680</sigunguCd><bjdongCd>10300</bjdongCd><platGbCd>0</platGbCd><bun>0012</bun><ji>0004</ji><mgmShtregPk>1024018211</mgmShtregPk><shterGbCd>2</shterGbCd><shterGbCdNm>말소</shterGbCdNm><regstrGbCd>2</regstrGbCd><regstrGbCdNm>집합</regstrGbCdNm><regstrKindCd>4</regstrKindCd><regstrKindCdNm>전유부</regstrKindCdNm><newPlatPlc> </newPlatPlc><bldNm>석탑프라자</bldNm><splotNm> </splotNm><block> </block><lot> </lot><bylotCnt>0</bylotCnt><naRoadCd> </naRoadCd><naBjdongCd> </naBjdongCd><naUgrndCd>0</naUgrndCd><naMainBun>0</naMainBun><naSubBun>0</naSubBun><jiyukCd> </jiyukCd><jiguCd> </jiguCd><guyukCd> </guyukCd><jiyukCdNm> </jiyukCdNm><jiguCdNm> </jiguCdNm><guyukCdNm> </guyukCdNm><crtnDay>20220813</crtnDay></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>4</totalCount></body></response>"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15157604",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551982/rti/crsrd_map_info?serviceKey=***&pageNo=1&numOfRows=1&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"K0\",\"resultMsg\":\"NORMAL_SERVICE\",\"context\":\"https://ido.sharedata.go.kr/dcat/catalog/C0007.jsonld\",\"dataset\":\"KLID-DATASET-d0007\",\"service\":\"KLID-d0007-s0001\"},\"body\":{\"totalCount\":4239,\"pageNo\":1,\"numOfRows\":1,\"items\":{\"item\":[{\"stdgCd\":\"1100000000\",\"lclgvNm\":\"서울특별시\",\"crsrdId\":\"1\",\"crsrdNm\":\"이촌역앞\",\"mapCtptIntLat\":\"37.5231971000\",\"mapCtptIntLot\":\"126.9713254000\",\"laneWdth\":\"\",\"lmtSpdTypeNm\":\"\",\"lmtSpd\":\"\",\"crsrdEngNm\":\"\",\"regId\":\"V2X\",\"regDt\":\"2026-07-09 16:31:14\",\"totDt\":\"20260908112151\"}]}}}"
+}

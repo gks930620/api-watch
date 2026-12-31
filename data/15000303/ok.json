@@ -1,0 +1,14 @@
+{
+  "api": "15000303",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:55:16.004Z",
+  "request": {
+    "method": "GET",
+    "url": "http://ws.bus.go.kr/api/rest/stationinfo/getStationByName?serviceKey=***&stSrch=%EA%B2%BD%EC%84%B1%EC%A4%91%EA%B3%A0%EC%82%AC%EA%B1%B0%EB%A6%AC&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><ServiceResult><comMsgHeader/><msgHeader><headerCd>0</headerCd><headerMsg>정상적으로 처리되었습니다.</headerMsg><itemCount>0</itemCount></msgHeader><msgBody><itemList><arsId>14905</arsId><posX>192593.97397367953</posX><posY>451243.3810293679</posY><stId>113900165</stId><stNm>경성중고사거리</stNm><tmX>126.9161669371</tmX><tmY>37.5606439736</tmY></itemList><itemList><arsId>14981</arsId><posX>192556.27486149583</posX><posY>451240.7810259331</posY><stId>113900268</stId><stNm>경성중고사거리</stNm><tmX>126.915740226</tmX><tmY>37.5606202414</tmY></itemList></msgBody></ServiceResult>"
+}

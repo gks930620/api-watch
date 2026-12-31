@@ -1,0 +1,14 @@
+{
+  "api": "15157612",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552468/msdschem1/getChemDetail161?serviceKey=***&chemId=001008&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><itemDetail> ECHA(기타 유해 영향)| ECHA(심한 눈손상 또는 자극성 )|ACGIH(생식독성)|CHemIDplus,IPCS(n-옥탄올/물분배계수 (Kow))|CHemIDplus,IPCS(잔류성)|ChemIDplus(녹는점/어는점)|ChemIDplus(분자량)|ChemIDplus(초기 끓는점과 끓는점 범위)|ChemIDplus(흡입)|ECHA (어류)|ECHA NLM(특정 표적장기 독성 (반복 노출))|ECHA(경구)|ECHA(경피)|ECHA(비중)|ECHA(용해도)|ECHA(점도)|ECHA(증기압)|ECHA(토양이동성)|ECHA(피부과민성)|EPA(농축성)|HSDB(색상)|HSDB(증기밀도)|HSDB(흡인유해성)|HSDB,IPCS(냄새)|ICSC(인화 또는 폭발 범위의 상한/하한)|ICSC(인화점)|ICSC(자연발화온도)|NIOSH(성상)|NITE(분해성)|NITE(조류)|OECD ECHA  (갑각류)|OECD ECHA (피부부식성 또는 자극성 )|OECD, ECHA(생식세포변이원성)</itemDetail><lev>1</lev><msdsItemCode>P02</msdsItemCode><msdsItemNameKor>자료의 출처</msdsItemNameKor><ordrIdx>1362</ordrIdx><upMsdsItemCode>P</upMsdsItemCode></item><item><itemDetail>2008-02-19</itemDetail><lev>1</lev><msdsItemCode>P04</msdsItemCode><msdsItemNameKor>최초작성일자</msdsItemNameKor><ordrIdx>1364</ordrIdx><upMsdsItemCode>P</upMsdsItemCode></item><item><lev>1</lev><msdsItemCode>P06</msdsItemCode><msdsItemNameKor>개정횟수 및 최종 개정일자</msdsItemNameKor><ordrIdx>1366</ordrIdx><upMsdsItemCode>P</upMsdsItemCode></item><item><itemDetail>자료없음</itemDetail><lev>2</lev><msdsItemCode>P0602</msdsItemCode><msdsItemNameKor>개정횟수</msdsItemNameKor><ordrIdx>1368</ordrIdx><upMsdsItemCode>P06</upMsdsItemCode></item><item><itemDetail>2025-09-17</itemDetail><lev>2</lev><msdsItemCode>P0604</msdsItemCode><msdsItemNameKor>최종 개정일자</msdsItemNameKor><ordrIdx>1370</ordrIdx><upMsdsItemCode>P06</upMsdsItemCode></item><item><itemDetail>자료없음</itemDetail><lev>1</lev><msdsItemCode>P08</msdsItemCode><msdsItemNameKor>기타</msdsItemNameKor><ordrIdx>1372</ordrIdx><upMsdsItemCode>P</upMsdsItemCode></item></items></body></response>"
+}

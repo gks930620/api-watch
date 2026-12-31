@@ -1,0 +1,14 @@
+{
+  "api": "15058559",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551015/API160_1/integratedInfo_1?ServiceKey=***&pageNo=1&numOfRows=1&pool=TRI&rc_date=20220806&rc_month=202208&rc_no=2&meet=2&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"chulNo\":1,\"chulNo2\":2,\"chulNo3\":3,\"meet\":\"제주\",\"odds\":77,\"pool\":\"삼쌍승식\",\"rcDate\":20220806,\"rcNo\":2}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":720}}}"
+}

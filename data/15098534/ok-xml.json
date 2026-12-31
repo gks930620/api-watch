@@ -1,0 +1,14 @@
+{
+  "api": "15098534",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/BusSttnInfoInqireService/getCrdntPrxmtSttnList?serviceKey=***&pageNo=1&numOfRows=3&gpsLati=36.3&gpsLong=127.3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><citycode>25</citycode><gpslati>36.298546</gpslati><gpslong>127.29593</gpslong><nodeid>DJB8002012</nodeid><nodenm>성북3통굿개말길</nodenm><nodeno>40600</nodeno></item><item><citycode>25</citycode><gpslati>36.29852</gpslati><gpslong>127.29574</gpslong><nodeid>DJB8002013</nodeid><nodenm>성북3통굿개말길</nodenm><nodeno>40590</nodeno></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>2</totalCount></body></response>"
+}

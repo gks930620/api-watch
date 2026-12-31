@@ -1,0 +1,14 @@
+{
+  "api": "15058779",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551015/API15_2/raceHorseResult_2?ServiceKey=***&pageNo=1&numOfRows=1&hr_name=%EA%B7%B8%EB%83%A5%EA%B0%80%EB%9D%BC&hr_no=0051692&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"age\":4,\"chaksunT\":152250000,\"chaksunY\":21300000,\"chaksun_6\":2400000,\"debut\":20241026,\"hrName\":\"그냥가라\",\"hrNo\":\"0051692\",\"meet\":\"서울\",\"name\":\"한국\",\"ord1CntT\":3,\"ord1CntY\":0,\"ord2CntT\":0,\"ord2CntY\":0,\"qnlRateT\":12,\"qnlRateY\":0,\"rcCntT\":25,\"rcCntY\":9,\"recentBudam\":\"핸디캡\",\"recentOrd\":7,\"recentRank\":\"혼4등급\",\"recentRating\":44,\"recentRcDate\":20261121,\"recentRcDist\":1200,\"recentRcName\":\"일반\",\"recentRcNo\":9,\"recentRcTime\":76,\"recentWgBudam\":54,\"recentWgHr\":452,\"sex\":\"암\",\"winRateT\":12,\"winRateY\":0}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":1}}}"
+}

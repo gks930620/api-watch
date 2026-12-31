@@ -1,0 +1,21 @@
+{
+  "api": "15155113",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1741000/rural_homestays/info?serviceKey=***&pageNo=1&numOfRows=1&returnType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [
+    "BPLC_NM",
+    "LOTNO_ADDR",
+    "ROAD_NM_ADDR",
+    "CRD_INFO_X",
+    "CRD_INFO_Y",
+    "TELNO"
+  ],
+  "body": "{\"response\":{\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"AUTO_DIFSI_FIEX_CNTOM\":\"2\",\"BLDG_SHP_SE_NM\":\"\",\"BPLC_NM\":\"(가림)\",\"BRFT_PVSN_YN\":\"\",\"CBMX_SENSO_CNTOM\":\"1\",\"CLSBIZ_YMD\":\"\",\"CRD_INFO_X\":\"(가림)\",\"CRD_INFO_Y\":\"(가림)\",\"DAT_UPDT_PNT\":\"2026-12-25 22:40:14\",\"DAT_UPDT_SE\":\"I\",\"DECEN_CNTOM\":\"0\",\"DTL_SALS_STTS_CD\":\"1\",\"DTL_SALS_STTS_NM\":\"정상\",\"EE_EMLI_NUM\":\"0\",\"ESC_CVR_NUM\":\"4\",\"FIEX_NUM\":\"6\",\"GAS_LKGE_ALARM_CNTOM\":\"0\",\"GSRM_CNT\":\"1\",\"HSAR\":\"128.63\",\"LAST_MDFCN_PNT\":\"2026-12-24 08:38:35\",\"LCPMT_YMD\":\"2026-12-24\",\"LCTN_AREA\":\"635\",\"LCTN_ZIP\":\"699-932\",\"LOTNO_ADDR\":\"(가림)\",\"MNG_NO\":\"AGCV065200002026000188\",\"OPN_ATMY_GRP_CD\":\"6520000\",\"PRTB_EMRGC_LGTS_CNTOM\":\"4\",\"RA_AREA_RT\":null,\"ROAD_NM_ADDR\":\"(가림)\",\"ROAD_NM_ZIP\":\"63502\",\"RSTRM_CNT\":\"3\",\"RSTRM_KND_NM\":\"\",\"SALS_STTS_CD\":\"01\",\"SALS_STTS_NM\":\"영업/정상\",\"SNGL_ALRMTYP_SENSO_NUM\":\"6\",\"TCBIZ_BGNG_YMD\":\"\",\"TCBIZ_END_YMD\":\"\",\"TELNO\":\"(가림)\",\"USG_RGN\":\"\",\"WSWT_PRCS_FCLT_CPCT\":\"5\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":56309},\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"}}}\n"
+}

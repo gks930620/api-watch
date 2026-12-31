@@ -1,0 +1,14 @@
+{
+  "api": "15136267",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/ArchPmsHubService/getApHsTpInfo?serviceKey=***&sigunguCd=11680&bjdongCd=10300&_type=json&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE\"},\"body\":{\"items\":{\"item\":[{\"rnum\":1,\"platPlc\":\"서울특별시 강남구 개포동 14-1번지\",\"sigunguCd\":\"11680\",\"bjdongCd\":\"10300\",\"platGbCd\":\"0\",\"bun\":\"0014\",\"ji\":\"0001\",\"mgmPmsrgstPk\":1000000000000000021869,\"bldNm\":\" \",\"splotNm\":\" \",\"block\":\" \",\"lot\":\" \",\"hstpGbCd\":\"2\",\"hstpGbCdNm\":\"준주택(오피스텔)\",\"silHoHhldArea\":81.29,\"silHoHhldCnt\":12,\"crtnDay\":\"20220825\"},{\"rnum\":2,\"platPlc\":\"서울특별시 강남구 개포동 14-1번지\",\"sigunguCd\":\"11680\",\"bjdongCd\":\"10300\",\"platGbCd\":\"0\",\"bun\":\"0014\",\"ji\":\"0001\",\"mgmPmsrgstPk\":1000000000000000021869,\"bldNm\":\" \",\"splotNm\":\" \",\"block\":\" \",\"lot\":\" \",\"hstpGbCd\":\"2\",\"hstpGbCdNm\":\"준주택(오피스텔)\",\"silHoHhldArea\":103.81,\"silHoHhldCnt\":12,\"crtnDay\":\"20220825\"},{\"rnum\":3,\"platPlc\":\"서울특별시 강남구 개포동 14-1번지\",\"sigunguCd\":\"11680\",\"bjdongCd\":\"10300\",\"platGbCd\":\"0\",\"bun\":\"0014\",\"ji\":\"0001\",\"mgmPmsrgstPk\":1000000000000000021869,\"bldNm\":\" \",\"splotNm\":\" \",\"block\":\" \",\"lot\":\" \",\"hstpGbCd\":\"2\",\"hstpGbCdNm\":\"준주택(오피스텔)\",\"silHoHhldArea\":78.3,\"silHoHhldCnt\":12,\"crtnDay\":\"20220825\"}]},\"numOfRows\":\"3\",\"pageNo\":\"1\",\"totalCount\":\"436\"}}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "nts-business-status",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-27T11:52:25.067Z",
+  "request": {
+    "method": "POST",
+    "url": "https://api.odcloud.kr/api/nts-businessman/v1/status?serviceKey=***&returnType=JSON",
+    "body": "{\"b_no\":[\"1248100998\"]}"
+  },
+  "status": 401,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"code\":-4,\"msg\":\"등록되지 않은 인증키 입니다.\"}\n"
+}

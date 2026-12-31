@@ -1,0 +1,14 @@
+{
+  "api": "15095093",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551177/StatusOfPassengerFlightsOdp/getPassengerArrivalsOdp?serviceKey=***&from_time=0000&to_time=2400&airport=TAS&flight_id=KE5942&airline=KE&lang=K",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><airline>대한항공</airline><airport>타슈켄트</airport><airportCode>TAS</airportCode><carousel>18</carousel><cityCode>TAS</cityCode><codeshare>Slave</codeshare><elapsetime></elapsetime><estimatedDateTime>0845</estimatedDateTime><exitnumber>E</exitnumber><firstopover></firstopover><flightId>KE5942</flightId><gatenumber>30</gatenumber><masterflightid>HY511</masterflightid><remark>도착</remark><scheduleDateTime>0840</scheduleDateTime><secstopover></secstopover><terminalId>P01</terminalId><thistopover></thistopover><typeOfFlight>I</typeOfFlight></item></items></body></response>"
+}

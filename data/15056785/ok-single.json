@@ -1,0 +1,14 @@
+{
+  "api": "15056785",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/MdlpRtrvlSleStpgeInfoService04/getSerialNumList04?serviceKey=***&pageNo=1&numOfRows=1&type=json&make_no_seq=1&make_no=MHMW56",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":1,\"numOfRows\":1,\"items\":[{\"item\":{\"DEPT_RECEIPT_NO\":\"201000130137\",\"RECALL_ITEM_SEQ\":\"1\",\"MAKE_NO_SEQ\":\"1\",\"TYPE_NAME\":\"Osteonics위첨자ⓡ Omnifit위첨자ⓡ PSL위첨자ⓡ Microstructed위첨자ⓡ Acetatubular Shell 2017-0058\",\"MAKE_NO\":\"MHMW56\",\"PROD_IMPORT_QTY\":\"1\",\"STOCK_QTY\":\"1\",\"RECALL_TARGET_QTY\":\"1\",\"RTRVL_RESN_CN\":null}}]}}"
+}

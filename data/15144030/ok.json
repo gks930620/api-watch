@@ -1,0 +1,16 @@
+{
+  "api": "15144030",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/WellnessTursmService/areaBasedList?serviceKey=***&numOfRows=3&pageNo=1&_type=json&MobileOS=ETC&MobileApp=AppTest&langDivCd=KOR",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [
+    "tel"
+  ],
+  "body": "{\"response\": {\"header\":{\"resultCode\":\"0000\",\"resultMsg\":\"OK\"},\"body\": {\"items\": {\"item\":[{\"baseAddr\":\"강원특별자치도 삼척시 가곡면 가곡천로 1510\",\"detailAddr\":\"\",\"zipCd\":\"25954\",\"contentId\":\"2994116\",\"contentTypeId\":\"12\",\"regDt\":\"20230717155822\",\"orgImage\":\"https://tong.visitkorea.or.kr/cms/resource/54/2994054_image2_1.jpg\",\"thumbImage\":\"https://tong.visitkorea.or.kr/cms/resource/54/2994054_image3_1.jpg\",\"cpyrhtDivCd\":\"Type3\",\"mapX\":\"129.2064191502\",\"mapY\":\"37.1508517675\",\"mlevel\":\"6\",\"mdfcnDt\":\"20260805160453\",\"tel\":\"(가림)\",\"title\":\"가곡유황온천\\u0026스파\",\"lDongRegnCd\":\"51\",\"lDongSignguCd\":\"230\",\"wellnessThemaCd\":\"EX050100\",\"langDivCd\":\"KOR\"},{\"baseAddr\":\"경상남도 거창군 가조면 온천길 161\",\"detailAddr\":\"\",\"zipCd\":\"50118\",\"contentId\":\"127956\",\"contentTypeId\":\"12\",\"regDt\":\"20040127090000\",\"orgImage\":\"https://tong.visitkorea.or.kr/cms/resource/83/3414283_image2_1.jpg\",\"thumbImage\":\"https://tong.visitkorea.or.kr/cms/resource/83/3414283_image3_1.jpg\",\"cpyrhtDivCd\":\"Type3\",\"mapX\":\"128.022909347583\",\"mapY\":\"35.6984908704128\",\"mlevel\":\"6\",\"mdfcnDt\":\"20260420145016\",\"tel\":\"(가림)\",\"title\":\"가조 백두산천지온천\",\"lDongRegnCd\":\"48\",\"lDongSignguCd\":\"880\",\"wellnessThemaCd\":\"EX050100\",\"langDivCd\":\"KOR\"},{\"baseAddr\":\"경상남도 거창군 가조면 온천길 174\",\"detailAddr\":\"\",\"zipCd\":\"50118\",\"contentId\":\"4116683\",\"contentTypeId\":\"12\",\"regDt\":\"20260930151816\",\"orgImage\":\"\",\"thumbImage\":\"\",\"cpyrhtDivCd\":\"\",\"mapX\":\"128.0217951391\",\"mapY\":\"35.6989975633\",\"mlevel\":\"\",\"mdfcnDt\":\"20260930151822\",\"tel\":\"(가림)\",\"title\":\"가조온천족욕장\",\"lDongRegnCd\":\"48\",\"lDongSignguCd\":\"880\",\"wellnessThemaCd\":\"EX050100\",\"langDivCd\":\"KOR\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":178}}}"
+}

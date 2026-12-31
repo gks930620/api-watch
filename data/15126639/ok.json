@@ -1,0 +1,14 @@
+{
+  "api": "15126639",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551982/pbdo_v3/inf_101_00010003_v3?serviceKey=***&pageNo=1&numOfRows=3&type=JSON&lcgvmnInstCd=1100000000&fromCrtrYmd=20230208&toCrtrYmd=20230208",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"K0\",\"resultMsg\":\"NORMAL_SERVICE\",\"context\":\"https://ido.sharedata.go.kr/dcat/catalog/C0001.jsonld\",\"dataset\":\"KLID-DATASET-d0001\",\"service\":\"KLID-d0001-s0003\"},\"body\":{\"totalCount\":3250,\"pageNo\":1,\"numOfRows\":3,\"item\":[{\"lcgvmnInstCd\":\"1100000000\",\"lcgvmnInstNm\":\"서울특별시\",\"rntstnId\":\"ST-10\",\"rntstnNm\":\"108. 서교동 사거리\",\"crtrYmd\":\"20230208\",\"rntNocs\":\"0\",\"rtnNocs\":\"0\"},{\"lcgvmnInstCd\":\"1100000000\",\"lcgvmnInstNm\":\"서울특별시\",\"rntstnId\":\"ST-100\",\"rntstnNm\":\"503. 더샵스타시티 C동 앞\",\"crtrYmd\":\"20230208\",\"rntNocs\":\"0\",\"rtnNocs\":\"0\"},{\"lcgvmnInstCd\":\"1100000000\",\"lcgvmnInstNm\":\"서울특별시\",\"rntstnId\":\"ST-1000\",\"rntstnNm\":\"729. 서부식자재마트 건너편\",\"crtrYmd\":\"20230208\",\"rntNocs\":\"44\",\"rtnNocs\":\"42\"}]}}"
+}

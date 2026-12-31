@@ -1,0 +1,864 @@
+{
+  "api": "15057999",
+  "since": "2026-12-22",
+  "paths": {
+    "$": {
+      "types": [
+        "array",
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSch": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSch[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSch[].PAN_ID": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSch[].CCR_CNNT_SYS_DS_CD": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSch[].SPL_INF_TP_CD": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSch[].UPP_AIS_TP_CD": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSch[].AIS_TP_CD": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].resHeader": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].resHeader[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].resHeader[].RS_DTTM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].resHeader[].SS_CODE": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.OpenAPI_ServiceResponse": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.errMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.returnAuthMsg": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$.OpenAPI_ServiceResponse.cmmMsgHeader.returnReasonCode": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdl": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdl[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdl[].PPR_SBM_OPE_ANC_DT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdl[].PPR_ACP_CLSG_DT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdl[].PZWR_ANC_DT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdl[].CTRT_ED_DT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdl[].SBD_LGO_NM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdl[].SBSC_ACP_ST_DT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdl[].ACP_DTTM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdl[].SBSC_ACP_CLSG_DT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdl[].CTRT_ST_DT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdl[].PPR_ACP_ST_DT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdAhflNm": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdAhflNm[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdAhflNm[].LCC_NT_NM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdAhflNm[].AHFL_URL": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdAhflNm[].LS_SPL_INF_UPL_FL_DS_CD_NM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdAhflNm[].CMN_AHFL_NM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdNm": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdNm[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdNm[].LGDN_ADR": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdNm[].LGDN_DTL_ADR": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdNm[].HSH_CNT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdNm[].HTN_FMLA_DESC": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdNm[].LCC_NT_NM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdNm[].DDO_AR": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdNm[].SPL_INF_GUD_FCTS": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdNm[].MVIN_XPC_YM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsEtcInfo": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsEtcInfo[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsEtcInfo[].ETC_CTS": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsEtcInfo[].CRC_RSN": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsAhflInfo": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsAhflInfo[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsAhflInfo[].AHFL_URL": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsAhflInfo[].SL_PAN_AHFL_DS_CD_NM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsAhflInfo[].CMN_AHFL_NM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbd": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbd[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbd[].LGDN_ADR": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbd[].LGDN_DTL_ADR": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbd[].HSH_CNT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbd[].HTN_FMLA_DESC": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbd[].LCC_NT_NM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbd[].DDO_AR": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbd[].SPL_INF_GUD_FCTS": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbd[].MVIN_XPC_YM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdAhfl": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdAhfl[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdAhfl[].LCC_NT_NM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdAhfl[].AHFL_URL": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdAhfl[].LS_SPL_INF_UPL_FL_DS_CD_NM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSbdAhfl[].CMN_AHFL_NM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsCtrtPlcNm": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsCtrtPlcNm[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsCtrtPlcNm[].CTRT_PLC_DTL_ADR": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsCtrtPlcNm[].SIL_OFC_GUD_FCTS": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsCtrtPlcNm[].CTRT_PLC_ADR": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsCtrtPlcNm[].TSK_ST_DTTM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsCtrtPlcNm[].TSK_ED_DTTM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsCtrtPlcNm[].SIL_OFC_TLNO": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsEtcInfoNm": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsEtcInfoNm[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsEtcInfoNm[].ETC_CTS": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsEtcInfoNm[].CRC_RSN": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsAhflInfoNm": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsAhflInfoNm[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsAhflInfoNm[].AHFL_URL": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsAhflInfoNm[].SL_PAN_AHFL_DS_CD_NM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsAhflInfoNm[].CMN_AHFL_NM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsCtrtPlc": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsCtrtPlc[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsCtrtPlc[].CTRT_PLC_DTL_ADR": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsCtrtPlc[].SIL_OFC_GUD_FCTS": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsCtrtPlc[].CTRT_PLC_ADR": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsCtrtPlc[].TSK_ST_DTTM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsCtrtPlc[].TSK_ED_DTTM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsCtrtPlc[].SIL_OFC_TLNO": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdlNm": {
+      "types": [
+        "array"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdlNm[]": {
+      "types": [
+        "object"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdlNm[].PPR_SBM_OPE_ANC_DT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdlNm[].PPR_ACP_CLSG_DT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdlNm[].PZWR_ANC_DT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdlNm[].CTRT_ED_DT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdlNm[].SBD_LGO_NM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdlNm[].SBSC_ACP_ST_DT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdlNm[].ACP_DTTM": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdlNm[].SBSC_ACP_CLSG_DT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdlNm[].CTRT_ST_DT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    },
+    "$[].dsSplScdlNm[].PPR_ACP_ST_DT": {
+      "types": [
+        "string"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-27",
+      "added": [
+        "$[].dsAhflInfo",
+        "$[].dsAhflInfoNm",
+        "$[].dsAhflInfoNm[]",
+        "$[].dsAhflInfoNm[].AHFL_URL",
+        "$[].dsAhflInfoNm[].CMN_AHFL_NM",
+        "$[].dsAhflInfoNm[].SL_PAN_AHFL_DS_CD_NM",
+        "$[].dsAhflInfo[]",
+        "$[].dsAhflInfo[].AHFL_URL",
+        "$[].dsAhflInfo[].CMN_AHFL_NM",
+        "$[].dsAhflInfo[].SL_PAN_AHFL_DS_CD_NM",
+        "$[].dsCtrtPlc",
+        "$[].dsCtrtPlcNm",
+        "$[].dsCtrtPlcNm[]",
+        "$[].dsCtrtPlcNm[].CTRT_PLC_ADR",
+        "$[].dsCtrtPlcNm[].CTRT_PLC_DTL_ADR",
+        "$[].dsCtrtPlcNm[].SIL_OFC_GUD_FCTS",
+        "$[].dsCtrtPlcNm[].SIL_OFC_TLNO",
+        "$[].dsCtrtPlcNm[].TSK_ED_DTTM",
+        "$[].dsCtrtPlcNm[].TSK_ST_DTTM",
+        "$[].dsCtrtPlc[]",
+        "$[].dsCtrtPlc[].CTRT_PLC_ADR",
+        "$[].dsCtrtPlc[].CTRT_PLC_DTL_ADR",
+        "$[].dsCtrtPlc[].SIL_OFC_GUD_FCTS",
+        "$[].dsCtrtPlc[].SIL_OFC_TLNO",
+        "$[].dsCtrtPlc[].TSK_ED_DTTM",
+        "$[].dsCtrtPlc[].TSK_ST_DTTM",
+        "$[].dsEtcInfo",
+        "$[].dsEtcInfoNm",
+        "$[].dsEtcInfoNm[]",
+        "$[].dsEtcInfoNm[].CRC_RSN",
+        "$[].dsEtcInfoNm[].ETC_CTS",
+        "$[].dsEtcInfo[]",
+        "$[].dsEtcInfo[].CRC_RSN",
+        "$[].dsEtcInfo[].ETC_CTS",
+        "$[].dsSbd",
+        "$[].dsSbdAhfl",
+        "$[].dsSbdAhflNm",
+        "$[].dsSbdAhflNm[]",
+        "$[].dsSbdAhflNm[].AHFL_URL",
+        "$[].dsSbdAhflNm[].CMN_AHFL_NM",
+        "$[].dsSbdAhflNm[].LCC_NT_NM",
+        "$[].dsSbdAhflNm[].LS_SPL_INF_UPL_FL_DS_CD_NM",
+        "$[].dsSbdAhfl[]",
+        "$[].dsSbdAhfl[].AHFL_URL",
+        "$[].dsSbdAhfl[].CMN_AHFL_NM",
+        "$[].dsSbdAhfl[].LCC_NT_NM",
+        "$[].dsSbdAhfl[].LS_SPL_INF_UPL_FL_DS_CD_NM",
+        "$[].dsSbdNm",
+        "$[].dsSbdNm[]",
+        "$[].dsSbdNm[].DDO_AR",
+        "$[].dsSbdNm[].HSH_CNT",
+        "$[].dsSbdNm[].HTN_FMLA_DESC",
+        "$[].dsSbdNm[].LCC_NT_NM",
+        "$[].dsSbdNm[].LGDN_ADR",
+        "$[].dsSbdNm[].LGDN_DTL_ADR",
+        "$[].dsSbdNm[].MVIN_XPC_YM",
+        "$[].dsSbdNm[].SPL_INF_GUD_FCTS",
+        "$[].dsSbd[]",
+        "$[].dsSbd[].DDO_AR",
+        "$[].dsSbd[].HSH_CNT",
+        "$[].dsSbd[].HTN_FMLA_DESC",
+        "$[].dsSbd[].LCC_NT_NM",
+        "$[].dsSbd[].LGDN_ADR",
+        "$[].dsSbd[].LGDN_DTL_ADR",
+        "$[].dsSbd[].MVIN_XPC_YM",
+        "$[].dsSbd[].SPL_INF_GUD_FCTS",
+        "$[].dsSplScdl",
+        "$[].dsSplScdlNm",
+        "$[].dsSplScdlNm[]",
+        "$[].dsSplScdlNm[].ACP_DTTM",
+        "$[].dsSplScdlNm[].CTRT_ED_DT",
+        "$[].dsSplScdlNm[].CTRT_ST_DT",
+        "$[].dsSplScdlNm[].PPR_ACP_CLSG_DT",
+        "$[].dsSplScdlNm[].PPR_ACP_ST_DT",
+        "$[].dsSplScdlNm[].PPR_SBM_OPE_ANC_DT",
+        "$[].dsSplScdlNm[].PZWR_ANC_DT",
+        "$[].dsSplScdlNm[].SBD_LGO_NM",
+        "$[].dsSplScdlNm[].SBSC_ACP_CLSG_DT",
+        "$[].dsSplScdlNm[].SBSC_ACP_ST_DT",
+        "$[].dsSplScdl[]",
+        "$[].dsSplScdl[].ACP_DTTM",
+        "$[].dsSplScdl[].CTRT_ED_DT",
+        "$[].dsSplScdl[].CTRT_ST_DT",
+        "$[].dsSplScdl[].PPR_ACP_CLSG_DT",
+        "$[].dsSplScdl[].PPR_ACP_ST_DT",
+        "$[].dsSplScdl[].PPR_SBM_OPE_ANC_DT",
+        "$[].dsSplScdl[].PZWR_ANC_DT",
+        "$[].dsSplScdl[].SBD_LGO_NM",
+        "$[].dsSplScdl[].SBSC_ACP_CLSG_DT",
+        "$[].dsSplScdl[].SBSC_ACP_ST_DT"
+      ],
+      "typeChanges": [],
+      "samples": [
+        "ok"
+      ]
+    }
+  ]
+}

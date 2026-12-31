@@ -1,0 +1,14 @@
+{
+  "api": "3079345",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/6260000/BusanTrafficLightInfoService/getWarningLightInfo?ServiceKey=***&pageNo=1&numOfRows=3&resultType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultMsg\":\"NORMAL_CODE\",\"resultCode\":\"00\"},\"body\":{\"totalCount\":\"2775\",\"items\":{\"item\":[{\"mgrnu\":\"16223\",\"road\":\" \",\"ins_place\":\"장안일반산업단지 S1점\",\"gubun\":\" \",\"ins_date\":\" \",\"road_type\":\"단일로\",\"sigungu\":\"기장군\",\"address\":\"기장군 장안읍 반룡리 산96-9\",\"lat\":\"35.33894668\",\"lng\":\"129.258237\",\"confirm_date\":\"2023-07-25\"},{\"mgrnu\":\"16224\",\"road\":\" \",\"ins_place\":\"장안일반산업단지 S2점\",\"gubun\":\" \",\"ins_date\":\" \",\"road_type\":\"단일로\",\"sigungu\":\"기장군\",\"address\":\"기장군 장안읍 반룡리 산 96-3\",\"lat\":\"35.337017\",\"lng\":\"129.257448\",\"confirm_date\":\"2023-07-25\"},{\"mgrnu\":\"16225\",\"road\":\" \",\"ins_place\":\"장안일반산업단지 S3점\",\"gubun\":\" \",\"ins_date\":\" \",\"road_type\":\"단일로\",\"sigungu\":\"기장군\",\"address\":\"기장군 장안읍 반룡리 산108\",\"lat\":\"35.33286323\",\"lng\":\"129.2581756\",\"confirm_date\":\"2023-07-25\"}]},\"pageNo\":\"1\",\"numOfRows\":\"3\"}}}"
+}

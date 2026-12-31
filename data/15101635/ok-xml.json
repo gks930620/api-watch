@@ -1,0 +1,16 @@
+{
+  "api": "15101635",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B500001/ebid/tndr3/dmscptList?serviceKey=***&pageNo=1&numOfRows=3&searchDt=202205",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [
+    "intnChargerNm"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><cntrctDeptNm>연구관리처</cntrctDeptNm><cntrctDivNm>내자</cntrctDivNm><ctrmthdCdNm>제한경쟁</ctrmthdCdNm><tndrPartcptEntrpsCo>5</tndrPartcptEntrpsCo><tndrPbanno>B1202202186</tndrPbanno><tndrPblancDe>20220531</tndrPblancDe><tndrPblancEnddt>20220613</tndrPblancEnddt><tndrPblancNm>농축수 순환형 역삼투 시스템 시작품 제조구매</tndrPblancNm><tndrPlnprc>140614688</tndrPlnprc><tndrPrqudoCo>3</tndrPrqudoCo><tndrStat>입찰완료</tndrStat></item><item><cntrctDeptNm>화성권지사</cntrctDeptNm><cntrctDivNm>내자</cntrctDivNm><ctrmthdCdNm>수의계약(시담)</ctrmthdCdNm><tndrPartcptEntrpsCo>1</tndrPartcptEntrpsCo><tndrPbanno>B1202202168</tndrPbanno><tndrPblancDe>20220531</tndrPblancDe><tndrPblancEnddt>-</tndrPblancEnddt><tndrPblancNm>(화성(정) 잔여설비 도입사업) 응집기 임펠러 제조구매</tndrPblancNm><tndrPlnprc>119407143</tndrPlnprc><tndrPrqudoCo>1</tndrPrqudoCo><tndrStat>입찰완료</tndrStat></item><item><cntrctDeptNm>울산권지사</cntrctDeptNm><cntrctDivNm>내자</cntrctDivNm><ctrmthdCdNm>소액전자</ctrmthdCdNm><tndrPartcptEntrpsCo>15</tndrPartcptEntrpsCo><tndrPbanno>B1202202180</tndrPbanno><tndrPblancDe>20220531</tndrPblancDe><tndrPblancEnddt>-</tndrPblancEnddt><tndrPblancNm>염포(가), 온산(가) 디지털보호계전기 제조구매설치</tndrPblancNm><tndrPlnprc>73675878</tndrPlnprc><tndrPrqudoCo>15</tndrPrqudoCo><tndrStat>입찰완료</tndrStat></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>120</totalCount></body></response>"
+}

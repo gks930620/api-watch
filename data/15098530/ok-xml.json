@@ -1,0 +1,14 @@
+{
+  "api": "15098530",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/ArvlInfoInqireService/getSttnAcctoArvlPrearngeInfoList?serviceKey=***&pageNo=1&numOfRows=3&cityCode=25&nodeId=DJB8001793",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><arrprevstationcnt>8</arrprevstationcnt><arrtime>606</arrtime><nodeid>DJB8001793</nodeid><nodenm>송강전통시장</nodenm><routeid>DJB30300002</routeid><routeno>2</routeno><routetp>급행버스</routetp><vehicletp>저상버스</vehicletp></item><item><arrprevstationcnt>0</arrprevstationcnt><arrtime>0</arrtime><nodeid>DJB8001793</nodeid><nodenm>송강전통시장</nodenm><routeid>DJB30300054</routeid><routeno>301</routeno><routetp>간선버스</routetp><vehicletp>일반차량</vehicletp></item><item><arrprevstationcnt>4</arrprevstationcnt><arrtime>392</arrtime><nodeid>DJB8001793</nodeid><nodenm>송강전통시장</nodenm><routeid>DJB30300093</routeid><routeno>802</routeno><routetp>간선버스</routetp><vehicletp>저상버스</vehicletp></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>3</totalCount></body></response>"
+}

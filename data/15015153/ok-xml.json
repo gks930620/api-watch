@@ -1,0 +1,14 @@
+{
+  "api": "15015153",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552474/SenuriService/getJobList?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><acptMthd>방문</acptMthd><deadline>접수중</deadline><emplymShp>CM0105</emplymShp><emplymShpNm>CM0105</emplymShpNm><frDd>20261218</frDd><jobId>KEC0042612180003</jobId><oranNm>주식회사 삼구에프에스</oranNm><organYn>N</organYn><recrtTitle>하나그룹 헤드쿼터 구내식당 주방보조,홀,세척원 모집</recrtTitle><stmId>B</stmId><stmNm>워크넷</stmNm><toDd>20270217</toDd><workPlc>010040</workPlc><workPlcNm>인천 서해구</workPlcNm></item><item><acptMthd>방문</acptMthd><deadline>접수중</deadline><emplymShp>CM0103</emplymShp><emplymShpNm>CM0103</emplymShpNm><frDd>20261218</frDd><jobId>KJKO002612180006</jobId><oranNm>（주）비엠에스종합개발</oranNm><organYn>N</organYn><recrtTitle>[배곧 한라비발디3차] 내부 미화원 모집합니다</recrtTitle><stmId>B</stmId><stmNm>워크넷</stmNm><toDd>20270217</toDd><workPlc>110040</workPlc><workPlcNm>경기 시흥시</workPlcNm></item><item><acptMthd>방문</acptMthd><deadline>접수중</deadline><emplymShp>CM0105</emplymShp><emplymShpNm>CM0105</emplymShpNm><frDd>20261218</frDd><jobId>KJ21012612180012</jobId><oranNm>(유)미래환경</oranNm><organYn>N</organYn><recrtTitle>[야탑]매화마을주공3단지 미화원 모집</recrtTitle><stmId>B</stmId><stmNm>워크넷</stmNm><toDd>20270102</toDd><workPlc>030200</workPlc><workPlcNm>경기 성남시 분당구</workPlcNm></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>762672</totalCount></body></response>"
+}

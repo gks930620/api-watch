@@ -1,0 +1,328 @@
+{
+  "id": "abandoned-animal",
+  "order": 3,
+  "name": "유기동물 공고 (구조동물 조회)",
+  "portalName": "농림축산식품부 농림축산검역본부_국가동물보호정보시스템 구조동물 조회 서비스",
+  "provider": "농림축산식품부 농림축산검역본부",
+  "category": "동물",
+  "summary": "기간·축종·지역을 넣으면 보호소에 들어온 유기동물 공고(품종, 발견 장소, 공고 기간, 보호소)를 준다.",
+  "portalUrl": "https://www.data.go.kr/data/15098931/openapi.do",
+  "approval": "자동승인 (개발·운영 모두)",
+  "dailyLimit": "개발계정 하루 10,000건",
+  "updateCycle": "실시간 (포털 표기)",
+  "license": "이용허락범위 제한 없음",
+  "portalCheckedAt": "2026-12-11",
+  "style": "traditional",
+  "watchId": "datagokr-animal",
+  "mask": [
+    "careTel",
+    "chargeNm",
+    "officetel",
+    "careOwnerNm"
+  ],
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1543061/abandonmentPublicService_v2/abandonmentPublic_v2",
+    "keyParam": "serviceKey",
+    "params": [
+      {
+        "name": "bgnde",
+        "required": false,
+        "example": "{today-7}",
+        "desc": "구조 날짜 검색 시작일 (YYYYMMDD)"
+      },
+      {
+        "name": "endde",
+        "required": false,
+        "example": "{today}",
+        "desc": "구조 날짜 검색 종료일 (YYYYMMDD)"
+      },
+      {
+        "name": "upkind",
+        "required": false,
+        "example": "422400",
+        "desc": "축종 코드: 417000 개, 422400 고양이, 429900 기타"
+      },
+      {
+        "name": "upr_cd",
+        "required": false,
+        "desc": "시도 코드 (sido_v2 로 조회)"
+      },
+      {
+        "name": "org_cd",
+        "required": false,
+        "desc": "시군구 코드 (sigungu_v2 로 조회)"
+      },
+      {
+        "name": "state",
+        "required": false,
+        "desc": "notice 공고 중, protect 보호 중. 빼면 전체",
+        "example": "notice"
+      },
+      {
+        "name": "sex_cd",
+        "required": false,
+        "desc": "M 수컷, F 암컷, Q 미상"
+      },
+      {
+        "name": "neuter_yn",
+        "required": false,
+        "desc": "중성화: Y, N, U(미상)"
+      },
+      {
+        "name": "pageNo",
+        "required": false,
+        "example": "1",
+        "desc": "쪽 번호"
+      },
+      {
+        "name": "numOfRows",
+        "required": false,
+        "example": "3",
+        "desc": "한 쪽에 받을 건수 (최대 1000)"
+      },
+      {
+        "name": "_type",
+        "required": false,
+        "example": "json",
+        "desc": "json을 넣으면 JSON. 빼면 XML"
+      }
+    ]
+  },
+  "samples": [
+    {
+      "id": "ok-json",
+      "label": "공고 중인 고양이 3건",
+      "kind": "success",
+      "format": "json",
+      "expect": "\"resultCode\"\\s*:\\s*\"00\""
+    },
+    {
+      "id": "ok-json-single",
+      "label": "1건",
+      "kind": "success",
+      "format": "json",
+      "params": {
+        "numOfRows": "1"
+      },
+      "expect": "\"resultCode\"\\s*:\\s*\"00\""
+    },
+    {
+      "id": "ok-xml",
+      "label": "공고 중인 고양이 2건",
+      "kind": "success",
+      "format": "xml",
+      "params": {
+        "numOfRows": "2",
+        "_type": null
+      },
+      "expect": "<resultCode>00</resultCode>"
+    },
+    {
+      "id": "empty-json",
+      "label": "0건 (1999년)",
+      "kind": "empty",
+      "format": "json",
+      "params": {
+        "bgnde": "19990101",
+        "endde": "19990102"
+      },
+      "expect": "\"resultCode\"\\s*:\\s*\"00\"[\\s\\S]*\"totalCount\"\\s*:\\s*0"
+    },
+    {
+      "id": "empty-xml",
+      "label": "0건 (1999년)",
+      "kind": "empty",
+      "format": "xml",
+      "params": {
+        "bgnde": "19990101",
+        "endde": "19990102",
+        "_type": null
+      },
+      "expect": "<resultCode>00</resultCode>[\\s\\S]*<totalCount>0</totalCount>"
+    },
+    {
+      "id": "bad-key",
+      "label": "틀린 키",
+      "kind": "error",
+      "format": "json",
+      "fakeKey": true,
+      "expect": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR"
+    }
+  ],
+  "fields": [
+    {
+      "name": "response.header.reqNo",
+      "meaning": "요청 번호",
+      "note": "명세에 없지만 온다"
+    },
+    {
+      "name": "response.header.resultCode",
+      "meaning": "결과 코드. \"00\"이면 정상"
+    },
+    {
+      "name": "response.body.items.item",
+      "meaning": "공고 목록",
+      "note": "1건이어도 배열. 0건이면 items가 빈 객체({})"
+    },
+    {
+      "name": "desertionNo",
+      "meaning": "구조 번호. 동물 한 마리를 구분하는 값"
+    },
+    {
+      "name": "happenDt",
+      "meaning": "구조(접수) 날짜 (YYYYMMDD)"
+    },
+    {
+      "name": "happenPlace",
+      "meaning": "발견 장소"
+    },
+    {
+      "name": "upKindCd / upKindNm",
+      "meaning": "축종 코드 / 이름",
+      "note": "417000 개, 422400 고양이, 429900 기타"
+    },
+    {
+      "name": "kindCd / kindNm",
+      "meaning": "품종 코드 / 이름",
+      "note": "kindCd는 명세에 없지만 온다. 고양이는 \"한국 고양이\"로 온다"
+    },
+    {
+      "name": "kindFullNm",
+      "meaning": "\"[고양이] 한국 고양이\"처럼 축종과 품종을 붙인 이름"
+    },
+    {
+      "name": "colorCd",
+      "meaning": "색",
+      "note": "이름은 Cd(코드)지만 \"기타(삼색)\" 같은 글자가 온다"
+    },
+    {
+      "name": "age",
+      "meaning": "나이",
+      "note": "\"2026(년생)\"처럼 단위가 붙은 글자"
+    },
+    {
+      "name": "weight",
+      "meaning": "몸무게",
+      "note": "\"2.95(Kg)\" 꼴의 글자. \".9(Kg)\"처럼 앞의 0이 빠져 오기도 한다"
+    },
+    {
+      "name": "noticeNo",
+      "meaning": "공고 번호 (\"제주-제주-2026-02935\")"
+    },
+    {
+      "name": "noticeSdt / noticeEdt",
+      "meaning": "공고 시작일 / 종료일 (YYYYMMDD)"
+    },
+    {
+      "name": "popfile1 / popfile2",
+      "meaning": "사진 주소",
+      "note": "http:// 주소다. popfile2는 명세에 없지만 온다"
+    },
+    {
+      "name": "processState",
+      "meaning": "상태",
+      "note": "\"보호중\", \"종료(안락사)\" 등"
+    },
+    {
+      "name": "endReason",
+      "meaning": "종료 사유",
+      "note": "종료된 건에만 값이 있었다"
+    },
+    {
+      "name": "sexCd",
+      "meaning": "성별: M 수컷, F 암컷, Q 미상"
+    },
+    {
+      "name": "neuterYn",
+      "meaning": "중성화: Y, N, U(미상)"
+    },
+    {
+      "name": "specialMark",
+      "meaning": "특징 (자유롭게 쓴 글)"
+    },
+    {
+      "name": "careRegNo / careNm / careAddr",
+      "meaning": "보호소 등록번호 / 이름 / 주소",
+      "note": "careRegNo는 명세에 없지만 온다. careAddr에는 공백 두 칸이 섞여 온다"
+    },
+    {
+      "name": "careTel",
+      "meaning": "보호소 전화번호",
+      "note": "이 사이트에서는 가렸다"
+    },
+    {
+      "name": "careOwnerNm",
+      "meaning": "보호소 대표자 이름",
+      "note": "명세에 없지만 온다. 이 사이트에서는 가렸다"
+    },
+    {
+      "name": "orgNm",
+      "meaning": "관할 기관"
+    },
+    {
+      "name": "updTm",
+      "meaning": "수정 시각",
+      "note": "\"2026-12-10 15:28:29.0\" 꼴"
+    },
+    {
+      "name": "response.body.totalCount",
+      "meaning": "조건에 맞는 전체 건수 (숫자)"
+    }
+  ],
+  "pitfalls": [
+    {
+      "title": "1건이어도 배열로 온다 (특일 API와 반대)",
+      "body": "같은 포털인데 이 API는 1건일 때도 item이 배열이다. 특일 API는 1건이면 객체다. API마다 다르므로 \"배열이 아니면 감싼다\"를 공통 처리로 두는 편이 안전하다.",
+      "source": "실제 호출",
+      "evidence": "\"1건\" 응답"
+    },
+    {
+      "title": "0건이면 items가 빈 객체({})다 (특일은 빈 글자)",
+      "body": "결과가 없으면 \"items\": { } 로 온다. 특일 API는 \"\"이다. XML은 둘 다 <items/>다. items.item이 없을 때를 처리해야 한다.",
+      "source": "실제 호출",
+      "evidence": "\"0건 (1999년)\" JSON·XML 응답"
+    },
+    {
+      "title": "state를 안 넣으면 이미 끝난 공고도 온다",
+      "body": "state 없이 기간만 넣어 부르면 processState가 \"종료(안락사)\"인 건이 섞여 온다. 지금 공고 중인 동물만 필요하면 state=notice를 넣는다.",
+      "source": "실제 호출",
+      "evidence": "2026-12-11 state 없이 부른 호출에서 첫 건이 \"종료(안락사)\"였다. 그 뒤 예시를 state=notice로 바꿨다"
+    },
+    {
+      "title": "나이·몸무게가 단위 붙은 글자다",
+      "body": "age는 \"2026(년생)\", weight는 \"2.95(Kg)\"다. 몸무게는 \".9(Kg)\"처럼 앞의 0 없이 오기도 한다. 숫자로 쓰려면 직접 잘라야 한다.",
+      "source": "실제 호출",
+      "evidence": "2026-12-11 응답의 age, weight 값. pet-notice-alert에서도 확인"
+    },
+    {
+      "title": "고양이 품종 이름이 \"한국 고양이\"다",
+      "body": "\"코리안숏헤어\"로 찾으면 한 건도 안 나온다. 원본 표기는 \"한국 고양이\"다.",
+      "source": "실제 호출",
+      "evidence": "\"공고 중인 고양이\" 응답의 kindNm. pet-notice-alert에서 2026-12-08 확인"
+    },
+    {
+      "title": "사진 주소가 http다",
+      "body": "popfile1이 http://openapi.animal.go.kr/... 로 온다. https 페이지에서 그대로 <img>에 넣으면 브라우저 설정에 따라 막히거나 경고가 뜬다.",
+      "source": "실제 호출",
+      "evidence": "\"공고 중인 고양이\" 응답의 popfile1"
+    },
+    {
+      "title": "보호소 전화번호와 대표자 이름이 들어 있다",
+      "body": "careTel, careOwnerNm이 온다. 입양 안내 화면이 아닌 곳에 그대로 싣는 것은 조심해야 한다. 이 사이트에서는 두 값을 \"(가림)\"으로 바꿔 실었다.",
+      "source": "실제 호출",
+      "evidence": "2026-12-11 응답"
+    },
+    {
+      "title": "명세에 없는 필드가 온다",
+      "body": "kindCd, careRegNo, careOwnerNm, popfile2, reqNo, endReason은 Swagger 명세에 없지만 온다. 모르는 필드가 있으면 실패하도록 만든 파서(엄격한 역직렬화)는 여기서 깨진다.",
+      "source": "실제 호출",
+      "evidence": "pet-notice-alert에서 2026-12-08 명세와 대조. 2026-12-11 응답에도 있음"
+    }
+  ],
+  "demo": {
+    "type": "pet-cards",
+    "sample": "ok-json",
+    "caption": "공고 카드"
+  }
+}

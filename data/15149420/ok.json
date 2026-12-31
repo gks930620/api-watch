@@ -1,0 +1,14 @@
+{
+  "api": "15149420",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552584/kecoapi/ncissbstn/chemSbstnList?serviceKey=***&pageNo=1&numOfRows=3&searchGubun=2&searchNm=2437-25-4&returnType=JSON",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"200\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":[{\"sbstnId\":\"1006\",\"casNo\":\"2437-25-4\",\"korexst\":\"2011-3-5034\",\"sbstnNmKor\":\"도데칸니트릴\",\"sbstnNmEng\":\"Dodecanenitrile\",\"sbstnNm2Kor\":\"\",\"sbstnNm2Eng\":\"\",\"mlcfrm\":\"\",\"mlcwgt\":\"\",\"typeList\":[{\"sbstnClsfTypeNm\":\"기존화학물질\",\"unqNo\":\"2011-3-5034\",\"contInfo\":\"\",\"excpInfo\":\"\",\"ancmntYmd\":\"20141230\",\"ancmntInfo\":\"환경부고시 제2014-237호\"},{\"sbstnClsfTypeNm\":\"인체등유해성물질\",\"unqNo\":\"2019-1-890\",\"contInfo\":\"생태유해성 : 2.5%\",\"excpInfo\":\"\",\"ancmntYmd\":\"20250807\",\"ancmntInfo\":\"화학물질안전원고시 제2025-19호\"}]}],\"numOfRows\":3,\"pageNo\":1,\"totalCount\":1}}"
+}

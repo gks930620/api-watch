@@ -1,0 +1,16 @@
+{
+  "api": "15033311",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B553748/CertCompanyListService2/getCertCompanyListService2?ServiceKey=***&appointno=2018-6-0116&company=%EA%B6%8C%EB%86%8D%EC%9E%A5&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [
+    "ceoname"
+  ],
+  "body": "<response>\n<header>\n<resultCode>OK</resultCode>\n<resultMessage>success</resultMessage>\n</header>\n<body>\n<numOfRows>3</numOfRows>\n<pageNo>1</pageNo>\n<totalCount>1</totalCount>\n<items>\n<item>\n<rnum>1</rnum>\n<appointno>2018-6-0116</appointno>\n<productGb>축산물</productGb>\n<company>권농장</company>\n<area1>충청남도</area1>\n<area2>홍성군</area2>\n<companykind>BIZ046</companykind>\n<companykindNm>농장</companykindNm>\n<businesstype>56</businesstype>\n<businesstypeNm>가축사육업</businesstypeNm>\n<businessitem>72</businessitem>\n<businessitemNm>육 계</businessitemNm>\n<issuedate>2018-08-31</issuedate>\n<issueenddate>2027-08-30</issueenddate>\n</item>\n</items>\n</body>\n</response>\n"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15134735",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/BldRgstHubService/getBrJijiguInfo?serviceKey=***&sigunguCd=11680&bjdongCd=10300&platGbCd=0&bun=0012&ji=0000&_type=json&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE\"},\"body\":{\"items\":{\"item\":[{\"rnum\":1,\"platPlc\":\"서울특별시 강남구 개포동 12번지\",\"sigunguCd\":\"11680\",\"bjdongCd\":\"10300\",\"platGbCd\":\"0\",\"bun\":\"0012\",\"ji\":\"0000\",\"mgmBldrgstPk\":10241103,\"newPlatPlc\":\"서울특별시 강남구 개포로109길 5 (개포동)\",\"splotNm\":\" \",\"block\":\" \",\"lot\":\" \",\"jijiguGbCd\":\"1\",\"jijiguGbCdNm\":\"용도지역코드\",\"jijiguCd\":\"1020\",\"jijiguCdNm\":\"일반주거지역\",\"reprYn\":\"1\",\"etcJijigu\":\"일반주거지역\",\"crtnDay\":\"20220813\"},{\"rnum\":2,\"platPlc\":\"서울특별시 강남구 개포동 12번지\",\"sigunguCd\":\"11680\",\"bjdongCd\":\"10300\",\"platGbCd\":\"0\",\"bun\":\"0012\",\"ji\":\"0000\",\"mgmBldrgstPk\":10241103,\"newPlatPlc\":\"서울특별시 강남구 개포로109길 5 (개포동)\",\"splotNm\":\" \",\"block\":\" \",\"lot\":\" \",\"jijiguGbCd\":\"1\",\"jijiguGbCdNm\":\"용도지역코드\",\"jijiguCd\":\"0100\",\"jijiguCdNm\":\"도시지역\",\"reprYn\":\"0\",\"etcJijigu\":\"도시지역\",\"crtnDay\":\"20220813\"},{\"rnum\":3,\"platPlc\":\"서울특별시 강남구 개포동 12번지\",\"sigunguCd\":\"11680\",\"bjdongCd\":\"10300\",\"platGbCd\":\"0\",\"bun\":\"0012\",\"ji\":\"0000\",\"mgmBldrgstPk\":10241103,\"newPlatPlc\":\"서울특별시 강남구 개포로109길 5 (개포동)\",\"splotNm\":\" \",\"block\":\" \",\"lot\":\" \",\"jijiguGbCd\":\"3\",\"jijiguGbCdNm\":\"용도구역코드\",\"jijiguCd\":\"300\",\"jijiguCdNm\":\"지구단위계획구역\",\"reprYn\":\"1\",\"etcJijigu\":\"지구단위계획구역\",\"crtnDay\":\"20220813\"}]},\"numOfRows\":\"3\",\"pageNo\":\"1\",\"totalCount\":\"63\"}}}"
+}

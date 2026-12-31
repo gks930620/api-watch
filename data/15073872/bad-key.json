@@ -1,0 +1,15 @@
+{
+  "api": "15073872",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T20:35:48.501Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552584/OzYlwsndOccrrncInforInqireSvc/getOzAdvsryOccrrncInfo?serviceKey=***&numOfRows=3&pageNo=1&year=2013",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<OpenAPI_ServiceResponse>\n<cmmMsgHeader>\n  <errMsg>…</errMsg>\n  <returnAuthMsg>…</returnAuthMsg>\n  <returnReasonCode>…</returnReasonCode>\n</cmmMsgHeader>\n</OpenAPI_ServiceResponse>\n",
+  "skeleton": true
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15015153",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552474/SenuriService/getJobList?serviceKey=***&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"acptMthd\":\"방문\",\"deadline\":\"접수중\",\"emplymShp\":\"CM0105\",\"emplymShpNm\":\"CM0105\",\"frDd\":20261218,\"jobId\":\"KEC0042612180003\",\"oranNm\":\"주식회사 삼구에프에스\",\"organYn\":\"N\",\"recrtTitle\":\"하나그룹 헤드쿼터 구내식당 주방보조,홀,세척원 모집\",\"stmId\":\"B\",\"stmNm\":\"워크넷\",\"toDd\":20270217,\"workPlc\":\"010040\",\"workPlcNm\":\"인천 서해구\"}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":762672}}}"
+}

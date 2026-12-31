@@ -1,0 +1,14 @@
+{
+  "api": "15111774",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/CsmtcsIngdCpntInfoService01/getCsmtcsIngdCpntInfoService01?serviceKey=***&pageNo=1&numOfRows=3&INGR_KOR_NAME=%EA%B0%80%EA%B3%B5%EC%86%8C%EA%B8%88",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<response>\n<header>\n<resultCode>00</resultCode>\n<resultMsg>NORMAL SERVICE.</resultMsg>\n</header>\n<body>\n<numOfRows>3</numOfRows>\n<pageNo>1</pageNo>\n<totalCount>1</totalCount>\n<items>\n<item>\n<INGR_KOR_NAME>가공소금</INGR_KOR_NAME>\n<INGR_ENG_NAME/>\n<CAS_NO/>\n<ORIGIN_MAJOR_KOR_NAME/>\n<INGR_SYNONYM/>\n</item>\n</items>\n</body>\n</response>\n"
+}

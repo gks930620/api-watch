@@ -1,0 +1,16 @@
+{
+  "api": "15058665",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/FoodRwmatrInfoService01/getFoodRwmatrList01?serviceKey=***&pageNo=1&numOfRows=3&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [
+    "RPRSNT_RAWMTRL_NM"
+  ],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":18658,\"numOfRows\":3,\"items\":[{\"LCLAS_NM\":\"식품원료(A코드)\",\"MLSFC_NM\":\"식물\",\"RPRSNT_RAWMTRL_NM\":\"(가림)\",\"RAWMTRL_NCKNM\":null,\"ENG_NM\":\"Yellow star apple, Caimito, Caimo, Luma\",\"SCNM\":\"Pouteria caimito Radlk / Lucuma caimito Roem. & Schult / Achras caimito Ruiz & Pavon\",\"REGN_CD_NM\":\"열매\",\"RAWMTRL_STATS_CD_NM\":null,\"USE_CND_NM\":\"사용가능부위 : 열매\"},{\"LCLAS_NM\":\"식품원료(A코드)\",\"MLSFC_NM\":\"식물\",\"RPRSNT_RAWMTRL_NM\":\"(가림)\",\"RAWMTRL_NCKNM\":null,\"ENG_NM\":\"Yellow star apple, Caimito, Caimo, Luma\",\"SCNM\":\"Pouteria caimito Radlk / Lucuma caimito Roem. & Schult / Achras caimito Ruiz & Pavon\",\"REGN_CD_NM\":\"열매\",\"RAWMTRL_STATS_CD_NM\":null,\"USE_CND_NM\":\"사용가능부위 : 열매\"},{\"LCLAS_NM\":\"식품원료(A코드)\",\"MLSFC_NM\":\"식물\",\"RPRSNT_RAWMTRL_NM\":\"(가림)\",\"RAWMTRL_NCKNM\":null,\"ENG_NM\":\"Acham\",\"SCNM\":\"Sesbania grandiflora\",\"REGN_CD_NM\":\"꽃\",\"RAWMTRL_STATS_CD_NM\":null,\"USE_CND_NM\":\"사용가능부위 : 잎, 꽃\"}]}}"
+}

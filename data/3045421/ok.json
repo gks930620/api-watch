@@ -1,0 +1,14 @@
+{
+  "api": "3045421",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552584/RfidFoodWasteServiceNew/getTotalTimeList?ServiceKey=***&type=json&disYear=2020&disMonth=06&page=1&rowNum=10",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"data\":{\"resultCode\":\"OK\",\"resultMsg\":\"성공\",\"count\":24,\"page\":1,\"rowNum\":10,\"list\":[{\"disYear\":\"2020\",\"disMonth\":\"06\",\"disHour\":\"00\",\"disQuantity\":1018600955,\"disQuantityRate\":1.29,\"disCount\":524715,\"disCountRate\":1.15},{\"disYear\":\"2020\",\"disMonth\":\"06\",\"disHour\":\"01\",\"disQuantity\":437717727,\"disQuantityRate\":0.55,\"disCount\":197167,\"disCountRate\":0.43},{\"disYear\":\"2020\",\"disMonth\":\"06\",\"disHour\":\"02\",\"disQuantity\":257996905,\"disQuantityRate\":0.33,\"disCount\":85977,\"disCountRate\":0.19},{\"disYear\":\"2020\",\"disMonth\":\"06\",\"disHour\":\"03\",\"disQuantity\":192407429,\"disQuantityRate\":0.24,\"disCount\":61105,\"disCountRate\":0.13},{\"disYear\":\"2020\",\"disMonth\":\"06\",\"disHour\":\"04\",\"disQuantity\":359437949,\"disQuantityRate\":0.45,\"disCount\":148046,\"disCountRate\":0.32},{\"disYear\":\"2020\",\"disMonth\":\"06\",\"disHour\":\"05\",\"disQuantity\":1304127957,\"disQuantityRate\":1.65,\"disCount\":608818,\"disCountRate\":1.33},{\"disYear\":\"2020\",\"disMonth\":\"06\",\"disHour\":\"06\",\"disQuantity\":2885431152,\"disQuantityRate\":3.65,\"disCount\":1268514,\"disCountRate\":2.78},{\"disYear\":\"2020\",\"disMonth\":\"06\",\"disHour\":\"07\",\"disQuantity\":3691282610,\"disQuantityRate\":4.67,\"disCount\":2118568,\"disCountRate\":4.64},{\"disYear\":\"2020\",\"disMonth\":\"06\",\"disHour\":\"08\",\"disQuantity\":4292239201,\"disQuantityRate\":5.43,\"disCount\":2683474,\"disCountRate\":5.87},{\"disYear\":\"2020\",\"disMonth\":\"06\",\"disHour\":\"09\",\"disQuantity\":4525562261,\"disQuantityRate\":5.73,\"disCount\":2655978,\"disCountRate\":5.81}]}}"
+}

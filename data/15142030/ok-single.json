@@ -1,0 +1,14 @@
+{
+  "api": "15142030",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/BusRoute/getBusRoute?serviceKey=***&pageNo=1&numOfRows=1&opr_ymd=20250801&ctpv_cd=29&rte_id=00000003&dataType=JSON",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"Response\":{\"header\":{\"resultCode\":\"200\",\"resultMsg\":\"SUCCESS\"},\"body\":{\"items\":{\"item\":[{\"opr_ymd\":\"20250801\",\"ctpv_cd\":\"29\",\"sgg_cd\":\"29000\",\"rte_id\":\"00000003\",\"rte_no\":\"매월06\",\"rte_nm\":\"매월06\",\"dptre_sttn_id\":null,\"dptre_sttn_nm\":null,\"arvl_sttn_id\":null,\"arvl_sttn_nm\":null}]},\"dataType\":\"JSON\",\"pageNo\":1,\"numOfRows\":1,\"totalCount\":1}}}"
+}

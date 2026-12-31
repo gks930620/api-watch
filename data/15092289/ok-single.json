@@ -1,0 +1,16 @@
+{
+  "api": "15092289",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/btiData/getBrdgList?serviceKey=***&responseType=xml&numOfRows=1&pageNo=1&hyear=2020&roadType=20&manType=1&manOwn=01&manManage=00011&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [
+    "orgmTel"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE</resultMsg></header><body><items><item><facilName>풍계교</facilName><special>03</special><roadTypeNm>일반국도</roadTypeNm><roadNm>일반국도3호선</roadNm><roadNo>3</roadNo><updown>03</updown><sidoNm>경기도</sidoNm><sggNm>이천시</sggNm><sggCd>41500</sggCd><newJuso> </newJuso><juso>경기도 이천시 장호원읍 선읍리</juso><sLatitude>37.133443</sLatitude><sLongitude>127.602174</sLongitude><eLatitude>37.133715</eLatitude><eLongitude>127.601749</eLongitude><length>55</length><totWidth>20</totWidth><walkWidth>1</walkWidth><height>4.5</height><lineNum>2</lineNum><updownYn>N</updownYn><superstNm>RC슬래브교</superstNm><openYear>1996</openYear><checkDate>2020-12-18</checkDate><grade>B</grade><checkType>정기점검</checkType><sedesign>미적용</sedesign><sedesignYn>N</sedesignYn><designNm>DB-24</designNm><alowPass>43.2</alowPass><passHgt>4.5</passHgt><orgmNm>서울청 수원사무소</orgmNm><orgmTel>(가림)</orgmTel><wrtDt>2020-12-31</wrtDt></item></items><numOfRows>1</numOfRows><pageNo>1</pageNo><totalCount>398</totalCount></body></response>"
+}

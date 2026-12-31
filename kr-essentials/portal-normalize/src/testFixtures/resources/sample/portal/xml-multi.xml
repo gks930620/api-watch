@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<response>
+  <header>
+    <resultCode>00</resultCode>
+    <resultMsg>NORMAL SERVICE.</resultMsg>
+  </header>
+  <body>
+    <items>
+      <item>
+        <id>1001</id>
+        <name>첫째</name>
+        <code>0101</code>
+        <value>12.5</value>
+        <memo></memo>
+      </item>
+      <item>
+        <id>1002</id>
+        <name>둘째 &amp; 셋째</name>
+        <code>0102</code>
+        <value>-3</value>
+        <memo>비고</memo>
+      </item>
+    </items>
+    <numOfRows>10</numOfRows>
+    <pageNo>1</pageNo>
+    <totalCount>2</totalCount>
+  </body>
+</response>

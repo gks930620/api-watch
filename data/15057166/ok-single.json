@@ -1,0 +1,16 @@
+{
+  "api": "15057166",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/RadarObsInfoService/getRadarRnZone?ServiceKey=***&pageNo=1&numOfRows=1&dataType=JSON&dateTime=202612210000&qcType=FQC",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [
+    "cappiCompressData"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"cappiCompressData\":\"(가림)\",\"dateTime\":202612210000,\"gridKm\":1,\"lat\":30.596533,\"lon\":121.808304,\"qcType\":\"FQC\",\"siteXdim\":960,\"siteYdim\":1200}]},\"pageNo\":1,\"numOfRows\":1,\"totalCount\":1}}}"
+}

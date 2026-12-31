@@ -1,0 +1,14 @@
+{
+  "api": "15000302",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "http://openapi.epost.go.kr/postal/downloadAreaCodeService/downloadAreaCodeService/getAreaCodeInfo?serviceKey=***&dwldSe=2&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?><AreaCodeInfoResponse><cmmMsgHeader><requestMsgId></requestMsgId><responseMsgId></responseMsgId><responseTime>20261227:204503393</responseTime><successYN>N</successYN><returnCode>30</returnCode><errMsg>등록되지 않은 서비스키</errMsg></cmmMsgHeader></AreaCodeInfoResponse>"
+}

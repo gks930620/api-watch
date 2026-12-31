@@ -1,0 +1,14 @@
+{
+  "api": "15126470",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/RTMSDataSvcInduTrade/getRTMSDataSvcInduTrade?serviceKey=***&LAWD_CD=11110&DEAL_YMD=201512&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?><response><header><resultCode>000</resultCode><resultMsg>OK</resultMsg></header><body><items><item><buildYear>2005</buildYear><buildingAr>30.08</buildingAr><buildingType>일반</buildingType><buildingUse>위험물 저장 및 처리시설</buildingUse><buyerGbn> </buyerGbn><cdealDay> </cdealDay><cdealType> </cdealType><dealAmount>55,500</dealAmount><dealDay>16</dealDay><dealMonth>12</dealMonth><dealYear>2015</dealYear><dealingGbn> </dealingGbn><estateAgentSggNm> </estateAgentSggNm><floor> </floor><jibun>2*</jibun><landUse>제2종일반주거</landUse><plottageAr>43.88</plottageAr><sggCd>11110</sggCd><sggNm>종로구</sggNm><shareDealingType>지분</shareDealingType><slerGbn> </slerGbn><umdNm>누하동</umdNm></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>"
+}

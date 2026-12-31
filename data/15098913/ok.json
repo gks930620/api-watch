@@ -1,0 +1,16 @@
+{
+  "api": "15098913",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1543061/animalInfoSrvc_v3/animalInfo_v3?serviceKey=***&dog_reg_no=410000000230458&rfid_cd=&owner_nm=%ED%99%8D%EA%B8%B8%EB%8F%99&owner_birth=&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "officeTel"
+  ],
+  "body": "{\n  \"response\" : {\n    \"header\" : {\n      \"reqNo\" : 69227995,\n      \"resultCode\" : \"00\",\n      \"resultMsg\" : \"NORMAL SERVICE.\"\n    },\n    \"body\" : {\n      \"item\" : {\n        \"dogRegNo\" : \"410000000230458\",\n        \"rfidCd\" : \"410000000230458\",\n        \"rfidGubun\" : \"N\",\n        \"dogNm\" : \"몽실\",\n        \"birthDt\" : \"2016-05-24\",\n        \"sexNm\" : \"수컷\",\n        \"kindNm\" : \"시츄\",\n        \"neuterYn\" : \"미중성\",\n        \"orgNm\" : \"경기도 안양시\",\n        \"officeTel\" : \"(가림)\",\n        \"aprGbNm\" : \"승인\",\n        \"regTm\" : \"2019-07-02\",\n        \"aprTm\" : \"2019-07-04\"\n      }\n    }\n  }\n}"
+}

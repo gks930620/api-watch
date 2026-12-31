@@ -1,0 +1,14 @@
+{
+  "api": "15043562",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/WthrChartInfoService/getSurfaceChart?ServiceKey=***&pageNo=1&numOfRows=3&code=24&time=20261220",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml; charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><dataType>XML</dataType><items><item><man-file>http://www.kma.go.kr/repositary/image/cht/img/ghmd_s24_2026122000.png</man-file><man-file>http://www.kma.go.kr/repositary/image/cht/img/ghmd_s24_2026122012.png</man-file></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>\r\n"
+}

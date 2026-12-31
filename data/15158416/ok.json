@@ -1,0 +1,14 @@
+{
+  "api": "15158416",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1690000/BidPblancInfoService/getDmstcCmpetBidPblancList?serviceKey=***&pageNo=1&numOfRows=3&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"bidNm\":\"27년 분석실험실 운용시스템 유지관리\",\"bidPartcptRegistClosDt\":202612141100,\"bidStle\":\"전자입찰\",\"biddocPresentnClosDt\":202612151100,\"bsicExpt\":87828080,\"bsisPrdprcApplcAt\":\"적용\",\"bsisPrdprcOthbcAt\":\"공개\",\"busiDivs\":\"용역\",\"cntrctMth\":\"협상에의한계약(전자)\",\"dcsNo\":42334,\"demandYear\":2026,\"excutTy\":\"용역\",\"excutTyCode\":\"A\",\"g2bPblancNo\":\"2026MFL002642334\",\"g2bPblancOdr\":\"02\",\"opengDt\":202612211000,\"ornt\":\"합동참모본부\",\"orntCode\":\"MFL\",\"pblancDate\":20261202,\"pblancNo\":\"MFL0026\",\"pblancOdr\":2,\"pblancSe\":\"재공고\",\"pblancSeCode\":\"D\"},{\"bidNm\":\"'27년 액화석유가스 구매\",\"bidPartcptRegistClosDt\":202612181000,\"bidStle\":\"전자입찰\",\"biddocPresentnClosDt\":202612211000,\"bsicExpt\":683043210,\"bsisPrdprcApplcAt\":\"적용\",\"bsisPrdprcOthbcAt\":\"공개\",\"busiDivs\":\"물품\",\"cntrctMth\":\"제한경쟁\",\"dcsNo\":55726,\"demandYear\":2026,\"excutTy\":\"구매\",\"excutTyCode\":\"M\",\"g2bPblancNo\":\"2026SFG015255726\",\"g2bPblancOdr\":\"01\",\"opengDt\":202612211030,\"ornt\":\"제9181부대\",\"orntCode\":\"SFG\",\"pblancDate\":20261214,\"pblancNo\":\"SFG0152\",\"pblancOdr\":1,\"pblancSe\":\"긴급공고\",\"pblancSeCode\":\"B\"},{\"bidNm\":\"'27년 계룡스파텔 식자재 구매\",\"bidPartcptRegistClosDt\":202612071000,\"bidStle\":\"전자입찰\",\"biddocPresentnClosDt\":202612081000,\"bsicExpt\":1125512307,\"bsisPrdprcApplcAt\":\"적용\",\"bsisPrdprcOthbcAt\":\"공개\",\"busiDivs\":\"물품\",\"cntrctMth\":\"2단계경쟁(동시)\",\"dcsNo\":52051,\"demandYear\":2026,\"excutTy\":\"구매\",\"excutTyCode\":\"M\",\"g2bPblancNo\":\"2026LKS008352051\",\"g2bPblancOdr\":\"01\",\"opengDt\":202612211030,\"ornt\":\"육군인사사령부\",\"orntCode\":\"LKS\",\"pblancDate\":20261201,\"pblancNo\":\"LKS0083\",\"pblancOdr\":1,\"pblancSe\":\"긴급공고\",\"pblancSeCode\":\"B\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":166}}}"
+}

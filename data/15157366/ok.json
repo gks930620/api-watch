@@ -1,0 +1,14 @@
+{
+  "api": "15157366",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551210/bidInfoList2/getBidInfoList2?serviceKey=***&numOfRows=3&pageNo=10&DOCDATE_START=20260101&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n<response>\r\n\t<header>\r\n\t\t<resultCode>00</resultCode>\r\n\t\t<resultMsg>NORMAL SERVICE.</resultMsg>\r\n\t</header>\r\n\t<body>\r\n\t\t<items>\r\n\r\n\t\t\r\n\t\t\t<item>\r\n\t\t\t\t<NOTICE_CODE>2026121001</NOTICE_CODE>\r\n\t\t\t\t<NOTICE_NAME>(재공고(긴급), 전자견적수취) 신호변환기 등 4종</NOTICE_NAME>\r\n\t\t\t\t<BID_TYPE_NAME>전자입찰</BID_TYPE_NAME>\r\n\t\t\t\t<WORK_TYPE_NAME>물품</WORK_TYPE_NAME>\r\n\t\t\t\t<CONT_METHOD_NAME>일반경쟁</CONT_METHOD_NAME>\r\n\t\t\t\t<NOTICE_DT>2026-12-10</NOTICE_DT>\r\n\t\t\t\t<END_DT>2026-12-11 10:00</END_DT>\r\n\t\t\t\t<OPEN_DT>2026-12-16 14:06</OPEN_DT>\r\n\t\t\t\t<CANCEL_YN></CANCEL_YN>\r\n\r\n\t\t\t\t<SUCCESS_CORP_NAME></SUCCESS_CORP_NAME>\r\n\t\t\t\t<SUCCESS_CORP_CODE></SUCCESS_CORP_CODE>\r\n\t\t\t\t<SUCCESS_AMT></SUCCESS_AMT>\r\n\t\t\t\t<SUCCESS_RATE></SUCCESS_RATE>\r\n\t\t\t\t<SUCCESS_DT></SUCCESS_DT>\r\n\t\t\t</item>\r\n\r\n\t\t\r\n\t\t\t<item>\r\n\t\t\t\t<NOTICE_CODE>2026120901</NOTICE_CODE>\r\n\t\t\t\t<NOTICE_NAME>삼척기지본부 직장어린이집 신축 정보통신공사</NOTICE_NAME>\r\n\t\t\t\t<BID_TYPE_NAME>전자입찰</BID_TYPE_NAME>\r\n\t\t\t\t<WORK_TYPE_NAME>공사</WORK_TYPE_NAME>\r\n\t\t\t\t<CONT_METHOD_NAME>제한경쟁</CONT_METHOD_NAME>\r\n\t\t\t\t<NOTICE_DT>2026-12-09</NOTICE_DT>\r\n\t\t\t\t<END_DT>2026-12-16 15:00</END_DT>\r\n\t\t\t\t<OPEN_DT>2026-12-16 16:02</OPEN_DT>\r\n\t\t\t\t<CANCEL_YN></CANCEL_YN>\r\n\r\n\t\t\t\t<SUCCESS_CORP_NAME></SUCCESS_CORP_NAME>\r\n\t\t\t\t<SUCCESS_CORP_CODE></SUCCESS_CORP_CODE>\r\n\t\t\t\t<SUCCESS_AMT></SUCCESS_AMT>\r\n\t\t\t\t<SUCCESS_RATE></SUCCESS_RATE>\r\n\t\t\t\t<SUCCESS_DT></SUCCESS_DT>\r\n\t\t\t</item>\r\n\r\n\t\t\r\n\t\t\t<item>\r\n\t\t\t\t<NOTICE_CODE>2026120905</NOTICE_CODE>\r\n\t\t\t\t<NOTICE_NAME>구내식당 배기설비 증설공사</NOTICE_NAME>\r\n\t\t\t\t<BID_TYPE_NAME>전자입찰</BID_TYPE_NAME>\r\n\t\t\t\t<WORK_TYPE_NAME>공사</WORK_TYPE_NAME>\r\n\t\t\t\t<CONT_METHOD_NAME>지명경쟁</CONT_METHOD_NAME>\r\n\t\t\t\t<NOTICE_DT>2026-12-09</NOTICE_DT>\r\n\t\t\t\t<END_DT>2026-12-15 10:00</END_DT>\r\n\t\t\t\t<OPEN_DT>2026-12-15 10:03</OPEN_DT>\r\n\t\t\t\t<CANCEL_YN>취소</CANCEL_YN>\r\n\r\n\t\t\t\t<SUCCESS_CORP_NAME></SUCCESS_CORP_NAME>\r\n\t\t\t\t<SUCCESS_CORP_CODE></SUCCESS_CORP_CODE>\r\n\t\t\t\t<SUCCESS_AMT></SUCCESS_AMT>\r\n\t\t\t\t<SUCCESS_RATE></SUCCESS_RATE>\r\n\t\t\t\t<SUCCESS_DT></SUCCESS_DT>\r\n\t\t\t</item>\r\n\r\n\t\t\r\n\t\t</items>\r\n\t\t<numOfRows>3</numOfRows>\r\n\t\t<pageNo>10</pageNo>\r\n\t\t<totalCount>898</totalCount>\r\n\t</body>\r\n</response>\r\n\r\n\r\n"
+}

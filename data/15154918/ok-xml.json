@@ -1,0 +1,21 @@
+{
+  "api": "15154918",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1741000/beauty_salons/history?serviceKey=***&pageNo=1&numOfRows=3&cond%5BOPN_ATMY_GRP_CD%3A%3AEQ%5D=3000000&cond%5BBASE_DATE%3A%3AEQ%5D=20261224",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [
+    "TELNO",
+    "BPLC_NM",
+    "LOTNO_ADDR",
+    "ROAD_NM_ADDR",
+    "CRD_INFO_X",
+    "CRD_INFO_Y"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"},\"body\":{\"dataType\":\"json\",\"numOfRows\":3,\"pageNo\":1,\"totalCount\":1581,\"items\":{\"item\":[{\"DAT_UPDT_PNT\":\"2026-06-05 22:42:20\",\"CLSBIZ_YMD\":null,\"LOTNO_ADDR\":null,\"BZSTAT_SE_NM\":null,\"CNDNAL_PRMSN_BGNG_YMD\":null,\"MNG_NO\":\"3000000-218-2016-00002\",\"USE_ED_UDGD_FLR\":0,\"ML_PRCTR_CNT\":0,\"SALS_STTS_CD\":\"05\",\"BLDG_PSN_SE_NM\":null,\"ROAD_NM_ZIP\":null,\"LAST_MDFCN_PNT\":\"2026-06-04 00:00:00\",\"CNDNAL_PRMSN_DCLR_RSN\":null,\"BLDG_GRND_FLR_CNT\":0,\"ROAD_NM_ADDR\":null,\"BPLC_NM\":null,\"DTL_SALS_STTS_NM\":\"삭제\",\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"D\",\"BLDG_UDGD_FLR_CNT\":0,\"CNDNAL_PRMSN_END_YMD\":null,\"FML_PRCTR_CNT\":0,\"CHAI_CNT\":2,\"USE_BGNG_UDGD_FLR\":0,\"LCTN_AREA\":null,\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"제외/삭제/전출\",\"USE_BGNG_GRND_FLR\":5,\"BED_CNT\":1,\"MLT_UTZTN_BSNSSP_YN\":\"N\",\"CRD_INFO_Y\":null,\"LCPMT_YMD\":null,\"SNTTN_BZSTAT_NM\":\"피부미용업, 네일미용업\",\"CRD_INFO_X\":null,\"USE_ED_GRND_FLR\":5,\"DTL_SALS_STTS_CD\":\"DDDD\",\"TELNO\":null},{\"DAT_UPDT_PNT\":\"2026-12-17 22:42:21\",\"CLSBIZ_YMD\":null,\"LOTNO_ADDR\":\"(가림)\",\"BZSTAT_SE_NM\":\"일반미용업\",\"CNDNAL_PRMSN_BGNG_YMD\":null,\"MNG_NO\":\"3000000-211-2026-00008\",\"USE_ED_UDGD_FLR\":null,\"ML_PRCTR_CNT\":0,\"SALS_STTS_CD\":\"01\",\"BLDG_PSN_SE_NM\":null,\"ROAD_NM_ZIP\":\"03164\",\"LAST_MDFCN_PNT\":\"2026-12-16 15:00:57\",\"CNDNAL_PRMSN_DCLR_RSN\":null,\"BLDG_GRND_FLR_CNT\":0,\"ROAD_NM_ADDR\":\"(가림)\",\"BPLC_NM\":\"(가림)\",\"DTL_SALS_STTS_NM\":\"영업\",\"LCTN_ZIP\":\"110-122\",\"DAT_UPDT_SE\":\"I\",\"BLDG_UDGD_FLR_CNT\":0,\"CNDNAL_PRMSN_END_YMD\":null,\"FML_PRCTR_CNT\":0,\"CHAI_CNT\":0,\"USE_BGNG_UDGD_FLR\":null,\"LCTN_AREA\":\"160.15\",\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"USE_BGNG_GRND_FLR\":null,\"BED_CNT\":0,\"MLT_UTZTN_BSNSSP_YN\":\"N\",\"CRD_INFO_Y\":\"(가림)\",\"LCPMT_YMD\":\"2026-12-16\",\"SNTTN_BZSTAT_NM\":\"일반미용업\",\"CRD_INFO_X\":\"(가림)\",\"USE_ED_GRND_FLR\":null,\"DTL_SALS_STTS_CD\":\"01\",\"TELNO\":null},{\"DAT_UPDT_PNT\":\"2026-11-13 22:42:07\",\"CLSBIZ_YMD\":null,\"LOTNO_ADDR\":\"(가림)\",\"BZSTAT_SE_NM\":\"메이크업업\",\"CNDNAL_PRMSN_BGNG_YMD\":null,\"MNG_NO\":\"3000000-213-2026-00015\",\"USE_ED_UDGD_FLR\":null,\"ML_PRCTR_CNT\":0,\"SALS_STTS_CD\":\"01\",\"BLDG_PSN_SE_NM\":null,\"ROAD_NM_ZIP\":\"03120\",\"LAST_MDFCN_PNT\":\"2026-11-12 13:14:50\",\"CNDNAL_PRMSN_DCLR_RSN\":null,\"BLDG_GRND_FLR_CNT\":0,\"ROAD_NM_ADDR\":\"(가림)\",\"BPLC_NM\":\"(가림)\",\"DTL_SALS_STTS_NM\":\"영업\",\"LCTN_ZIP\":\"110-841\",\"DAT_UPDT_SE\":\"I\",\"BLDG_UDGD_FLR_CNT\":0,\"CNDNAL_PRMSN_END_YMD\":null,\"FML_PRCTR_CNT\":0,\"CHAI_CNT\":0,\"USE_BGNG_UDGD_FLR\":null,\"LCTN_AREA\":\"42.00\",\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"USE_BGNG_GRND_FLR\":null,\"BED_CNT\":0,\"MLT_UTZTN_BSNSSP_YN\":\"N\",\"CRD_INFO_Y\":\"(가림)\",\"LCPMT_YMD\":\"2026-11-12\",\"SNTTN_BZSTAT_NM\":\"종합미용업\",\"CRD_INFO_X\":\"(가림)\",\"USE_ED_GRND_FLR\":null,\"DTL_SALS_STTS_CD\":\"01\",\"TELNO\":null}]}}}}"
+}

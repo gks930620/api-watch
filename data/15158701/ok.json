@@ -1,0 +1,14 @@
+{
+  "api": "15158701",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551919/ProductPriceInfoService/getProductInfoSvc.do?ServiceKey=***&goodId=1000&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><response>\n  <result>\n    <item>\n      <goodId>1000</goodId>\n      <goodName>팔도 왕뚜껑(110g)</goodName>\n      <productEntpCode>1819</productEntpCode>\n      <goodUnitDivCode>G</goodUnitDivCode>\n      <goodBaseCnt>100</goodBaseCnt>\n      <goodSmlclsCode>030201024</goodSmlclsCode>\n      <goodTotalCnt>110</goodTotalCnt>\n      <goodTotalDivCode>G</goodTotalDivCode>\n    </item>\n  </result>\n  <resultCode>00</resultCode>\n  <resultMsg>ok</resultMsg>\n</response>"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15158419",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1690000/CntrctInfoService/getFcltyCntrctInfoList?serviceKey=***&pageNo=1&numOfRows=3&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"bidMth\":\"총액제\",\"cntrctAmnt\":127950000,\"cntrctBidnRate\":78.07,\"cntrctBidxDate\":20230516,\"cntrctCmptDate\":20270630,\"cntrctContCldt\":20270630,\"cntrctContGrntAmnt\":99788000,\"cntrctContStdt\":20230605,\"cntrctDate\":20261121,\"cntrctDelyaCmpsRate\":0.125,\"cntrctDivs\":\"용역\",\"cntrctEntrpsNm\":\"주식회사 무영종합건축사사무소\",\"cntrctLtmDegr\":2,\"cntrctMth\":\"일반경쟁\",\"cntrctNm\":\"23-D-00부대 설계용역(B583)\",\"cntrctNo\":\"2023UMMA322\",\"cntrctPlanaAmnt\":1278176126,\"cntrctSbdrStlmDate\":20230520,\"cntrctSccsBidAmnt\":997880000,\"cntrctStrtCstrDate\":20261121,\"cntrctSttus\":\"계약완료\",\"cntrctTotlCsrtBokpAmnt\":997880000,\"cntrwkNo\":\"2023-04530\",\"csrtDivs\":\"설계용역\",\"ornt\":\"국군재정관리단\"},{\"bidMth\":\"총액제\",\"cntrctAmnt\":17200000,\"cntrctBidnRate\":100,\"cntrctBidxDate\":20261026,\"cntrctCmptDate\":20261121,\"cntrctContCldt\":20261121,\"cntrctContGrntAmnt\":1720000,\"cntrctContStdt\":20261102,\"cntrctDate\":20261121,\"cntrctDelyaCmpsRate\":0.05,\"cntrctDivs\":\"공사\",\"cntrctEntrpsNm\":\"유한회사 은송건설\",\"cntrctLtmDegr\":1,\"cntrctMth\":\"수의계약\",\"cntrctNm\":\"공항연락사무소 군의전실 보수 공사\",\"cntrctNo\":\"2026HCRA082\",\"cntrctPlanaAmnt\":17200000,\"cntrctSbdrStlmDate\":20261026,\"cntrctSccsBidAmnt\":17200000,\"cntrctStrtCstrDate\":20261102,\"cntrctSttus\":\"계약완료\",\"cntrctTotlCsrtBokpAmnt\":17200000,\"cntrwkNo\":\"2026-16915\",\"csrtDivs\":\"소규모보수\",\"ornt\":\"공군제15특수임무비행단\"},{\"bidMth\":\"총액제\",\"cntrctAmnt\":912347500,\"cntrctBidnRate\":88.99,\"cntrctBidxDate\":20230620,\"cntrctCmptDate\":20250812,\"cntrctContCldt\":20250812,\"cntrctContGrntAmnt\":134760975,\"cntrctContStdt\":20230630,\"cntrctDate\":20261122,\"cntrctDelyaCmpsRate\":0.05,\"cntrctDivs\":\"공사\",\"cntrctEntrpsNm\":\"나우시스템공조 주식회사\",\"cntrctLtmDegr\":1,\"cntrctMth\":\"제한경쟁\",\"cntrctNm\":\"23-F-생활관 신축 기계공사(4056)\",\"cntrctNo\":\"2023UMMA729\",\"cntrctPlanaAmnt\":993743697,\"cntrctSbdrStlmDate\":20230627,\"cntrctSccsBidAmnt\":884289640,\"cntrctStrtCstrDate\":20230719,\"cntrctSttus\":\"계약완료\",\"cntrctTotlCsrtBokpAmnt\":912347500,\"cntrwkNo\":\"2023-12009\",\"csrtDivs\":\"일반공사\",\"ornt\":\"공군교육사령부\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":3144}}}"
+}

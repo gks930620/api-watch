@@ -1,0 +1,14 @@
+{
+  "api": "15094784",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetBondSecuritiesInfoService_V3/getBondPriceInfo_V3?serviceKey=***&pageNo=1&numOfRows=1&resultType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":1,\"pageNo\":1,\"totalCount\":587927,\"items\":{\"item\":[{\"basDt\":\"20261218\",\"srtnCd\":\"C01501DBC\",\"isinCd\":\"KR101501DBC1\",\"itmsNm\":\"국민주택1종21-12\",\"mrktCtg\":\"일반채권\",\"xpYrCnt\":\" \",\"itmsCtg\":\" \",\"clprPrc\":\"10517.4\",\"clprVs\":\"23.4\",\"clprBnfRt\":\"-1.975\",\"mkpPrc\":\"10517.4\",\"mkpBnfRt\":\"-1.975\",\"hiprPrc\":\"10517.4\",\"hiprBnfRt\":\"-1.975\",\"loprPrc\":\"10497.1\",\"loprBnfRt\":\"3.45\",\"trqu\":\"700000\",\"trPrc\":\"736175\"}]}}}}"
+}

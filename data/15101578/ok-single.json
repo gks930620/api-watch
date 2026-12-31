@@ -1,0 +1,16 @@
+{
+  "api": "15101578",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T12:08:39.069Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/KorService2/locationBasedList2?serviceKey=***&numOfRows=1&pageNo=1&_type=json&MobileOS=ETC&MobileApp=AppTest&mapX=126.981611&mapY=37.568477&radius=1000",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [
+    "tel"
+  ],
+  "body": "{\"response\": {\"header\":{\"resultCode\":\"0000\",\"resultMsg\":\"OK\"},\"body\": {\"items\": {\"item\":[{\"addr1\":\"서울특별시 중구 청계천로 40 한국관광공사 서울센터\",\"addr2\":\"\",\"zipcode\":\"04521\",\"areacode\":\"\",\"cat1\":\"\",\"cat2\":\"\",\"cat3\":\"\",\"contentid\":\"2834048\",\"contenttypeid\":\"14\",\"createdtime\":\"20220808161730\",\"dist\":\"5.753076424057981\",\"firstimage\":\"https://tong.visitkorea.or.kr/cms/resource/95/4061495_image2_1.jpg\",\"firstimage2\":\"https://tong.visitkorea.or.kr/cms/resource/95/4061495_image3_1.jpg\",\"cpyrhtDivCd\":\"Type1\",\"mapx\":\"126.9816266395\",\"mapy\":\"37.5685272932\",\"mlevel\":\"6\",\"modifiedtime\":\"20261218150640\",\"sigungucode\":\"\",\"tel\":\"(가림)\",\"title\":\"하이커 그라운드\",\"lDongRegnCd\":\"11\",\"lDongSignguCd\":\"140\",\"lclsSystm1\":\"VE\",\"lclsSystm2\":\"VE07\",\"lclsSystm3\":\"VE070400\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":713}}}"
+}

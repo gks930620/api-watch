@@ -1,0 +1,14 @@
+{
+  "api": "15101811",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/SpnService2/ldongCode2?serviceKey=***&numOfRows=3&pageNo=1&MobileOS=ETC&MobileApp=APP&lDongRegnCd=11&lDongListYn=N",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header>\n  <resultCode>0000</resultCode>\n  <resultMsg>OK</resultMsg>\n</header><body><items>\n  <item>\n    <rnum>1</rnum>\n    <code>110</code>\n    <name>Jongno-gu</name>\n  </item>\n  <item>\n    <rnum>2</rnum>\n    <code>140</code>\n    <name>Jung-gu</name>\n  </item>\n  <item>\n    <rnum>3</rnum>\n    <code>170</code>\n    <name>Yongsan-gu</name>\n  </item>\n</items>  <numOfRows>3</numOfRows>\n  <pageNo>1</pageNo>\n  <totalCount>25</totalCount>\n</body></response>"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15058476",
+  "sample": "attempt",
+  "fetchedAt": "2026-12-21T20:35:48.501Z",
+  "request": {
+    "method": "GET",
+    "url": "https://data.myhome.go.kr:443/rentalHouseList?ServiceKey=***&brtcCode=11&signguCode=140&numOfRows=3&pageNo=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "masked": [],
+  "body": "{\"code\":\"30\",\"msg\":\"SERVICE KEY IS NOT REGISTERED ERROR.\"}"
+}

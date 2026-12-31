@@ -1,0 +1,14 @@
+{
+  "api": "15000415",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/WthrWrnInfoService/getWthrWrnList?ServiceKey=***&pageNo=1&numOfRows=3&stnId=184&fromTmFc=20261220&toTmFc=20261220",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml; charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><dataType>XML</dataType><items><item><stnId>184</stnId><title>[특보] 제12-52호 : 2026.12.20.18:30 / 강풍주의보 발표 (*)</title><tmFc>202612201830</tmFc><tmSeq>52</tmSeq></item><item><stnId>184</stnId><title>[특보] 제12-51호 : 2026.12.20.16:00 / 풍랑주의보 발표 (*)</title><tmFc>202612201600</tmFc><tmSeq>51</tmSeq></item><item><stnId>184</stnId><title>[특보] 제12-50호 : 2026.12.20.04:00 / 대설주의보 해제 (*)</title><tmFc>202612200400</tmFc><tmSeq>50</tmSeq></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>3</totalCount></body></response>\r\n"
+}

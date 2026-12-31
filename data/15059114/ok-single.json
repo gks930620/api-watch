@@ -1,0 +1,14 @@
+{
+  "api": "15059114",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/MdcinRtrvlSleStpgeInfoService05/getMdcinRtrvlSleStpgeItem05?serviceKey=***&pageNo=1&numOfRows=1&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":958,\"numOfRows\":1,\"items\":[{\"item\":{\"ENTRPS\":\"주식회사 케이앤제이씨\",\"ENTRPS_ADRES\":\"전남광주통합특별시 북구\",\"PRDUCT\":\"드림아이트래블액(폴리헥사메틸렌비구아니드염산염 액 20%)\",\"RTRVL_RESN\":\"품질부적합 우려로 사전예방적 조치의 영업자 자진 회수\",\"MNFCTUR_NO\":\"L026360930,L026360719,L026360718,L026360617,L026360616,L026360615,L026360614,L026360613,L026360512,L026360511,L026360510,L026360929,L026360409,L026360408,L026360407,L026360406,L026360305,L026360304,L026360303,L026360202,L026360101,L025361007,L026360927,L025360706,L025360705,L025360704,L025360703,L025360702,L025360601,L026360826,L026360825,L026360823,L026360822,L026360821,L026360820\",\"MNFCTUR_DT\":null,\"USGPD\":\"제조일로부터 36개월\",\"PACKNG_UNIT\":\"자사포장단위\",\"RTRVL_CMMND_DT\":null,\"RM\":null,\"RECALL_COMMAND_DATE\":\"20261218\",\"OPEN_END_DATE\":\"20291217\",\"BIZRNO\":\"1298175306\",\"STD_CD\":\"\",\"ITEM_SEQ\":\"201405959\"}}]}}"
+}

@@ -1,0 +1,15 @@
+{
+  "api": "15059609",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T20:35:48.501Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetStocRighScheService_V2/getRighExerReasSche_V2?serviceKey=***&numOfRows=1&pageNo=1&resultType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/plain;charset=UTF-8",
+  "masked": [],
+  "body": "{\n  \"response\": {\n    \"body\": {\n      \"items\": {\n        \"item\": [\n          {\n            \"basDt\": \"…\",\n            \"issuCmpyKsdCustNo\": \"…\",\n            \"crno\": \"…\",\n            \"stckIssuCmpyNm\": \"…\",\n            \"stckParPrc\": \"…\",\n            \"stckIssuRcd\": \"…\",\n            \"stckIssuRcdNm\": \"…\",\n            \"rgtExertRcdNm\": \"…\",\n            \"rgtExertSttgDt\": \"…\",\n            \"rgtExertEdDt\": \"…\",\n            \"trsnmDptyDcd\": \"…\",\n            \"trsnmDptyDcdNm\": \"…\",\n            \"stckStacMd\": \"…\",\n            \"nmlsLckSttgDt\": \"…\",\n            \"nmlsLckEdDt\": \"…\",\n            \"scrsIssuMnbdCd\": \"…\",\n            \"scrsIssuMnbdCdNm\": \"…\",\n            \"rgtExertRcd\": \"…\"\n          }\n        ]\n      },\n      \"numOfRows\": 1,\n      \"pageNo\": 1,\n      \"totalCount\": 1326764\n    },\n    \"header\": {\n      \"resultCode\": \"00\",\n      \"resultMsg\": \"NORMAL SERVICE.\"\n    }\n  }\n}",
+  "skeleton": true
+}

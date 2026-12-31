@@ -1,0 +1,14 @@
+{
+  "api": "15106817",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://api.odcloud.kr/api/AptIdInfoSvc/v1/getAptInfo?serviceKey=***&page=1&perPage=3&returnType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"currentCount\":3,\"data\":[{\"ADRES\":\"서울특별시 성동구 옥수동 463-1\",\"COMPLEX_GB_CD\":\"2\",\"COMPLEX_NM1\":\"한남포도빌(463-1)\",\"COMPLEX_NM2\":null,\"COMPLEX_NM3\":null,\"COMPLEX_PK\":\"11200220361105\",\"DONG_CNT\":1,\"PNU\":\"1120011300104630001\",\"ROAD_ADRES\":\"독서당로39길 38\",\"UNIT_CNT\":7,\"USEAPR_DT\":\"20170714\"},{\"ADRES\":\"서울특별시 성동구 용답동 226-2\",\"COMPLEX_GB_CD\":\"2\",\"COMPLEX_NM1\":\"더플러스용답1\",\"COMPLEX_NM2\":\"더플러스 용답1\",\"COMPLEX_NM3\":\"더플러스 용답1\",\"COMPLEX_PK\":\"11200220439253\",\"DONG_CNT\":1,\"PNU\":\"1120012200102260002\",\"ROAD_ADRES\":\"자동차시장1길 6\",\"UNIT_CNT\":82,\"USEAPR_DT\":\"20220913\"},{\"ADRES\":\"서울특별시 성동구 행당동 298-86\",\"COMPLEX_GB_CD\":\"2\",\"COMPLEX_NM1\":\"에뜨롬행당\",\"COMPLEX_NM2\":\"에뜨롬 행당\",\"COMPLEX_NM3\":\"에뜨롬 행당\",\"COMPLEX_PK\":\"11200220447544\",\"DONG_CNT\":1,\"PNU\":\"1120010700102980086\",\"ROAD_ADRES\":\"행당로17길 27\",\"UNIT_CNT\":45,\"USEAPR_DT\":\"20230829\"}],\"matchCount\":307834,\"page\":1,\"perPage\":3,\"totalCount\":307834}\n"
+}

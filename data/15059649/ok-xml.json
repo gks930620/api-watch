@@ -1,0 +1,18 @@
+{
+  "api": "15059649",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/service/GetDiscInfoService_V2/getOutsDireHumaResoAffaRepo_V2?serviceKey=***&numOfRows=3&pageNo=1&basDt=20170317&crno=1101110030710",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/plain;charset=UTF-8",
+  "masked": [
+    "otdrFnm",
+    "otdrCrrCtt",
+    "otdrNowOcptNm"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<response>\n    <header>\n        <resultCode>00</resultCode>\n        <resultMsg>NORMAL SERVICE.</resultMsg>\n    </header>\n    <body>\n        <numOfRows>3</numOfRows>\n        <pageNo>1</pageNo>\n        <totalCount>1</totalCount>\n        <items>\n            <item>\n                <basDt>20170317</basDt>\n                <crno>1101110030710</crno>\n                <ivsRefCtt></ivsRefCtt>\n                <lgscCorpYn></lgscCorpYn>\n                <otdrCrrCtt>(가림)</otdrCrrCtt>\n                <otdrDsmsDt>-</otdrDsmsDt>\n                <otdrDsmsRsnCtt>-</otdrDsmsRsnCtt>\n                <otdrFnm>(가림)</otdrFnm>\n                <otdrMngCtt></otdrMngCtt>\n                <otdrNewDsgnYn>재선임</otdrNewDsgnYn>\n                <otdrNowOcptNm>(가림)</otdrNowOcptNm>\n                <otdrRto>33</otdrRto>\n                <otdrTrmSttgDt>20170317</otdrTrmSttgDt>\n                <otdrTrmXpryDt>20190322</otdrTrmXpryDt>\n                <rptFileCtt></rptFileCtt>\n                <tdrtCnt>3</tdrtCnt>\n                <totdCnt>1</totdCnt>\n            </item>\n            \n        </items>\n    </body>\n</response>\n"
+}

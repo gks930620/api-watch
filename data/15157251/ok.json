@@ -1,0 +1,26 @@
+{
+  "api": "15157251",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B010003/OnbidCltrBidDtlSrvc2/getCltrBidInf2?serviceKey=***&pageNo=1&numOfRows=3&resultType=json&cltrMngNo=2026-0700-038821&pbctCdtnNo=6324302",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "onbidCltrNm:3",
+    "onbidPbancNm:3",
+    "urlAdr",
+    "lrmUrlAdrList",
+    "ltnoPnu",
+    "rdnmPnu",
+    "thnlImgUrlAdr",
+    "prptNm:3",
+    "mvastCmdtyNm:3",
+    "zadrNm:3",
+    "dtlCltrNm:3"
+  ],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_CODE\"},\"body\":{\"items\":{\"item\":[{\"onbidCltrno\":2038994,\"cltrMngNo\":\"2026-0700-038821\",\"pbctCdtnNo\":6324302,\"pbctNo\":10131336,\"pbctNsq\":\"1\",\"pbctsn\":null,\"onbidCltrNm\":\"자동전자혈압계 등 20종 (이하 가림)\",\"onbidPbancNo\":919356,\"pbancMngNo\":\"202612-45747-00\",\"onbidPbancNm\":\"분만산부인과 의료장비(일괄매각 건)매각 (이하 가림)\",\"cltrBidBgngDt\":\"202612160900\",\"cltrBidEndDt\":\"202612241600\",\"usbdNft\":11,\"prcnNsqBidRsltNm\":null,\"prcnNsqLowstBidPrc\":null,\"collbBidPsblYn\":\"N\",\"subtBidPsblYn\":\"N\",\"eltrGrprUseYn\":\"N\",\"tdpsSbtnDcmtYn\":\"N\",\"nrnkAplyPsblYn\":\"N\",\"pbctTdpsCont\":\"최저입찰가격*5%\",\"pcmtPayMtdCont\":\"일시불\",\"pcmtPayTermCont\":\"계약체결 후 7일 이내\",\"bidPtctAplyYn\":\"N\",\"bidVldCrtrCont\":\"1인 이상의 유효한 입찰\",\"twtmGthrBidPsblYn\":\"N\",\"smnsIpDpcnBidBlcktYn\":\"N\",\"tdpsSbtnDcmtCont\":null,\"tdpsSbtnDcmtSbmsnTermNm\":null,\"tdpsSbtnDcmtSbmsnMthodNm\":null,\"bidPtctAplyDcmtCont\":null,\"bidPtctAplyTermNm\":\"~\",\"bidPtctDcmtSbmsnMthodNm\":null,\"bidRltnDcmtCont\":null,\"bidRltnDcmtSbmsnTermNm\":null,\"bidRltnDcmtSbmsnMthodNm\":null,\"subtBidDcmtCont\":null,\"subtBidDcmtSbmsnMthodNm\":null,\"subtBidDcmtSbmsnTermNm\":null,\"collbMthodDcmtCont\":null,\"collbDcmtSbmsnMthodNm\":null,\"collbDcmtSbmsnTermNm\":null,\"qlfcLmtCdtnCont\":\"없음(모든 회원 입찰가능)\",\"rgnLmtCdtnCont\":null,\"etcLmtCdtnCont\":null,\"evlPtdbClgCont\":\"||\",\"bidPrcAsmcCalcwCont\":null,\"pytnMtrsCont\":\" \",\"evlPerdCont\":\"-\",\"minEsureAmt\":null,\"minEsureRate\":null,\"crtrAmt\":null,\"crtrRate\":null,\"rsvPrcRngCont\":null,\"rsvPrcChcNum\":null,\"rsvPrcEtmtNum\":null,\"tplmCrrt\":null,\"rsnbHghprcCfct\":null,\"opsnCltrBidPsblYn\":\"N\",\"bidPsblCltrQnty\":0,\"ptctCmsn\":0,\"crtrAmtBidNm\":null,\"prpslEvlItemClgList\":[],\"prcnBidClgList\":[{\"pbctNsq\":\"1\",\"pbctsn\":null,\"cltrOpbdDt\":\"202611020900\",\"pbctStatNm\":\"유찰\",\"lowstBidPrcIndctCont\":\"33186600\",\"scfbAmt\":null,\"apslPrcCtrsLowstBidRto\":0,\"frstCtrsLowstBidPrcRto\":0},{\"pbctNsq\":\"1\",\"pbctsn\":null,\"cltrOpbdDt\":\"202608100900\",\"pbctStatNm\":\"유찰\",\"lowstBidPrcIndctCont\":\"36874000\",\"scfbAmt\":null,\"apslPrcCtrsLowstBidRto\":0,\"frstCtrsLowstBidPrcRto\":0},{\"pbctNsq\":\"1\",\"pbctsn\":null,\"cltrOpbdDt\":\"202609161600\",\"pbctStatNm\":\"유찰\",\"lowstBidPrcIndctCont\":\"33186600\",\"scfbAmt\":null,\"apslPrcCtrsLowstBidRto\":0,\"frstCtrsLowstBidPrcRto\":0},{\"pbctNsq\":\"1\",\"pbctsn\":null,\"cltrOpbdDt\":\"202609080900\",\"pbctStatNm\":\"유찰\",\"lowstBidPrcIndctCont\":\"33186600\",\"scfbAmt\":null,\"apslPrcCtrsLowstBidRto\":0,\"frstCtrsLowstBidPrcRto\":0},{\"pbctNsq\":\"1\",\"pbctsn\":null,\"cltrOpbdDt\":\"202608310900\",\"pbctStatNm\":\"유찰\",\"lowstBidPrcIndctCont\":\"33186600\",\"scfbAmt\":null,\"apslPrcCtrsLowstBidRto\":0,\"frstCtrsLowstBidPrcRto\":0},{\"pbctNsq\":\"1\",\"pbctsn\":null,\"cltrOpbdDt\":\"202612150900\",\"pbctStatNm\":\"유찰\",\"lowstBidPrcIndctCont\":\"33186600\",\"scfbAmt\":null,\"apslPrcCtrsLowstBidRto\":0,\"frstCtrsLowstBidPrcRto\":0},{\"pbctNsq\":\"1\",\"pbctsn\":null,\"cltrOpbdDt\":\"202610120900\",\"pbctStatNm\":\"유찰\",\"lowstBidPrcIndctCont\":\"33186600\",\"scfbAmt\":null,\"apslPrcCtrsLowstBidRto\":0,\"frstCtrsLowstBidPrcRto\":0},{\"pbctNsq\":\"1\",\"pbctsn\":null,\"cltrOpbdDt\":\"202611270900\",\"pbctStatNm\":\"유찰\",\"lowstBidPrcIndctCont\":\"33186600\",\"scfbAmt\":null,\"apslPrcCtrsLowstBidRto\":0,\"frstCtrsLowstBidPrcRto\":0},{\"pbctNsq\":\"1\",\"pbctsn\":null,\"cltrOpbdDt\":\"202609280900\",\"pbctStatNm\":\"유찰\",\"lowstBidPrcIndctCont\":\"33186600\",\"scfbAmt\":null,\"apslPrcCtrsLowstBidRto\":0,\"frstCtrsLowstBidPrcRto\":0},{\"pbctNsq\":\"1\",\"pbctsn\":null,\"cltrOpbdDt\":\"202607300900\",\"pbctStatNm\":\"유찰\",\"lowstBidPrcIndctCont\":\"36874000\",\"scfbAmt\":null,\"apslPrcCtrsLowstBidRto\":0,\"frstCtrsLowstBidPrcRto\":0},{\"pbctNsq\":\"3\",\"pbctsn\":null,\"cltrOpbdDt\":\"202608200900\",\"pbctStatNm\":\"유찰\",\"lowstBidPrcIndctCont\":\"33186600\",\"scfbAmt\":null,\"apslPrcCtrsLowstBidRto\":0,\"frstCtrsLowstBidPrcRto\":0}],\"cseqBidInfClgList\":[{\"bidMngNo\":\"0001\",\"pbctNsq\":\"1\",\"pbctsn\":null,\"bidDivCd\":\"0001\",\"bidDivNm\":\"전자입찰\",\"cltrBidBgngDt\":\"202612160900\",\"cltrBidEndDt\":\"202612241600\",\"cltrOpbdDt\":\"202612280900\",\"pbctOpbdPlcCont\":\"홍천군보건소 입찰진행관 PC\",\"lowstBidPrcIndctCont\":\"29499200\",\"cltrDodispDt\":null}]}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":1}}"
+}

@@ -1,0 +1,21 @@
+{
+  "api": "g2b-bid",
+  "sample": "empty-json",
+  "fetchedAt": "2026-12-27T11:52:25.067Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1230000/ad/BidPublicInfoService02/getBidPblancListInfoThng02?serviceKey=***&pageNo=1&numOfRows=3&type=json&inqryDiv=1&inqryBgnDt=202701160000&inqryEndDt=202701172359",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "ntceInsttOfclNm",
+    "ntceInsttOfclTelNo",
+    "ntceInsttOfclEmailAdrs",
+    "dminsttOfclEmailAdrs",
+    "exctvNm",
+    "crdtrNm"
+  ],
+  "body": "{\"response\": {\n  \"header\": {\n    \"resultCode\": \"00\",\n    \"resultMsg\": \"정상\"\n  },\n  \"body\": {\n    \"numOfRows\": 3,\n    \"pageNo\": 1,\n    \"totalCount\": 0\n  }\n}}"
+}

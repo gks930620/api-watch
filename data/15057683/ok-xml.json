@@ -1,0 +1,18 @@
+{
+  "api": "15057683",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:55:16.004Z",
+  "request": {
+    "method": "GET",
+    "url": "https://api.socialservice.or.kr:444/api/service/provider/providerList?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [
+    "email",
+    "ownerName",
+    "telNumber"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><address>제주특별자치도 제주시 한림읍</address><addressDetail>한림로 224,</addressDetail><email>(가림)</email><loadAddress> </loadAddress><loadAddressDetail> </loadAddressDetail><loadZip> </loadZip><ownerName>(가림)</ownerName><providerId>0326122200000009</providerId><providerName>지에스(GS)25 한림금능점</providerName><serviceName>[지역이음바우처]부안군-부안형 저소득층 기저귀·조제분유 지원 </serviceName><serviceTypeName>지역이음바우처</serviceTypeName><sidoName>제주특별자치도</sidoName><signguName>제주특별자치도 제주시</signguName><telNumber>(가림)</telNumber><zip>63010</zip></item><item><address>경상북도 구미시</address><addressDetail>상사서로12길 14, 101호 (상모동, 주승빌딩)</addressDetail><email>(가림)</email><loadAddress> </loadAddress><loadAddressDetail> </loadAddressDetail><loadZip> </loadZip><ownerName>(가림)</ownerName><providerId>0326122200000006</providerId><providerName>세븐일레븐 구미상모공원점</providerName><serviceName>[지역이음바우처]부안군-부안형 저소득층 기저귀·조제분유 지원 </serviceName><serviceTypeName>지역이음바우처</serviceTypeName><sidoName>경상북도</sidoName><signguName>경상북도 구미시</signguName><telNumber>(가림)</telNumber><zip>39335</zip></item><item><address>부산광역시 연제구 연수로 </address><addressDetail>106, 6층 (연산동, 안단테빌딩)</addressDetail><email>(가림)</email><loadAddress>부산광역시 연제구 연수로 </loadAddress><loadAddressDetail>106, 6층 (연산동, 안단테빌딩)</loadAddressDetail><loadZip>47608</loadZip><ownerName>(가림)</ownerName><providerId>0326122100000034</providerId><providerName>구름아동발달센터</providerName><serviceName>아동청소년 심리치유서비스(우리아이가 달라졌어요!)</serviceName><serviceTypeName>지역사회서비스투자</serviceTypeName><sidoName>부산광역시</sidoName><signguName>부산광역시 연제구</signguName><telNumber>(가림)</telNumber><zip>47608</zip></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>160296</totalCount></body></response>"
+}

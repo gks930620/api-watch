@@ -1,0 +1,14 @@
+{
+  "api": "15077871",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1741000/StanReginCd/getStanReginCdList?ServiceKey=***&pageNo=1&numOfRows=3&locatadd_nm=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n\n<StanReginCd>\n  <head>\n    <totalCount>493</totalCount>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <type>XML</type>\n    <RESULT>\n      <resultCode>INFO-0</resultCode>\n      <resultMsg>NOMAL SERVICE</resultMsg>\n    </RESULT>\n  </head>\n  <row>\n    <region_cd>1171000000</region_cd>\n    <sido_cd>11</sido_cd>\n    <sgg_cd>710</sgg_cd>\n    <umd_cd>000</umd_cd>\n    <ri_cd>00</ri_cd>\n    <locatjumin_cd>1171000000</locatjumin_cd>\n    <locatjijuk_cd>1171000000</locatjijuk_cd>\n    <locatadd_nm>서울특별시 송파구</locatadd_nm>\n    <locat_order>24</locat_order>\n    <locat_rm></locat_rm>\n    <locathigh_cd>1100000000</locathigh_cd>\n    <locallow_nm>송파구</locallow_nm>\n    <adpt_de></adpt_de>\n  </row>\n  <row>\n    <region_cd>1171010100</region_cd>\n    <sido_cd>11</sido_cd>\n    <sgg_cd>710</sgg_cd>\n    <umd_cd>101</umd_cd>\n    <ri_cd>00</ri_cd>\n    <locatjumin_cd>1171010100</locatjumin_cd>\n    <locatjijuk_cd>1171010100</locatjijuk_cd>\n    <locatadd_nm>서울특별시 송파구 잠실동</locatadd_nm>\n    <locat_order>1</locat_order>\n    <locat_rm></locat_rm>\n    <locathigh_cd>1171000000</locathigh_cd>\n    <locallow_nm>잠실동</locallow_nm>\n    <adpt_de></adpt_de>\n  </row>\n  <row>\n    <region_cd>1171010200</region_cd>\n    <sido_cd>11</sido_cd>\n    <sgg_cd>710</sgg_cd>\n    <umd_cd>102</umd_cd>\n    <ri_cd>00</ri_cd>\n    <locatjumin_cd>1171010200</locatjumin_cd>\n    <locatjijuk_cd>1171010200</locatjijuk_cd>\n    <locatadd_nm>서울특별시 송파구 신천동</locatadd_nm>\n    <locat_order>2</locat_order>\n    <locat_rm></locat_rm>\n    <locathigh_cd>1171000000</locathigh_cd>\n    <locallow_nm>신천동</locallow_nm>\n    <adpt_de></adpt_de>\n  </row>\n</StanReginCd>\n\n"
+}

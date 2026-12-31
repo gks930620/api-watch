@@ -1,0 +1,25 @@
+{
+  "api": "15157216",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B010003/OnbidPbancListSrvc2/getPbancList2?serviceKey=***&pageNo=1&numOfRows=3&cltrTypeCd=0001&prptDivCd=0007%2C0005&dspsMthodCd=0001&bidDivCd=0001&opbdDtStart=20250301&opbdDtEnd=20250331",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [
+    "onbidPbancNm:3",
+    "urlAdr",
+    "lrmUrlAdrList",
+    "ltnoPnu",
+    "rdnmPnu",
+    "thnlImgUrlAdr",
+    "prptNm:3",
+    "mvastCmdtyNm:3",
+    "zadrNm:3",
+    "dtlCltrNm:3"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><response>\n  <header>\n    <resultCode>00</resultCode>\n    <resultMsg>NORMAL_CODE</resultMsg>\n  </header>\n  <body>\n    <items>\n      <item>\n        <pbancMngNo>202501-03696-01</pbancMngNo>\n        <onbidPbancNo>806916</onbidPbancNo>\n        <pbctNo>9895004</pbctNo>\n        <pbancKindCd>0005</pbancKindCd>\n        <pbancKindNm>취소공고</pbancKindNm>\n        <prptDivCd>0005</prptDivCd>\n        <prptDivNm>기타일반재산</prptDivNm>\n        <dspsMthodCd>0001</dspsMthodCd>\n        <dspsMthodNm>매각</dspsMthodNm>\n        <bidDivCd>0001</bidDivCd>\n        <bidDivNm>전자입찰</bidDivNm>\n        <onbidPbancNm>경기도 김포시 하성면 (이하 가림)</onbidPbancNm>\n        <orgNm>주식회사 무궁화신탁</orgNm>\n        <rspbSbrNm>공매관리팀</rspbSbrNm>\n        <pbancYmd>20250203</pbancYmd>\n        <pbctNsq>6</pbctNsq>\n        <pbctsn>1</pbctsn>\n        <cltrBidBgngDt>202502281000</cltrBidBgngDt>\n        <cltrBidEndDt>202502281600</cltrBidEndDt>\n        <cltrOpbdDt>202503040900</cltrOpbdDt>\n      </item>\n      <item>\n        <pbancMngNo>202501-01813-01</pbancMngNo>\n        <onbidPbancNo>805033</onbidPbancNo>\n        <pbctNo>9891424</pbctNo>\n        <pbancKindCd>0005</pbancKindCd>\n        <pbancKindNm>취소공고</pbancKindNm>\n        <prptDivCd>0005</prptDivCd>\n        <prptDivNm>기타일반재산</prptDivNm>\n        <dspsMthodCd>0001</dspsMthodCd>\n        <dspsMthodNm>매각</dspsMthodNm>\n        <bidDivCd>0001</bidDivCd>\n        <bidDivNm>전자입찰</bidDivNm>\n        <onbidPbancNm>서울특별시 강서구 곰달래로 (이하 가림)</onbidPbancNm>\n        <orgNm>주식회사 무궁화신탁</orgNm>\n        <rspbSbrNm>공매관리팀</rspbSbrNm>\n        <pbancYmd>20250204</pbancYmd>\n        <pbctNsq>6</pbctNsq>\n        <pbctsn>1</pbctsn>\n        <cltrBidBgngDt>202502281000</cltrBidBgngDt>\n        <cltrBidEndDt>202502281600</cltrBidEndDt>\n        <cltrOpbdDt>202503040900</cltrOpbdDt>\n      </item>\n      <item>\n        <pbancMngNo>202502-05916-01</pbancMngNo>\n        <onbidPbancNo>809136</onbidPbancNo>\n        <pbctNo>9899203</pbctNo>\n        <pbancKindCd>0005</pbancKindCd>\n        <pbancKindNm>취소공고</pbancKindNm>\n        <prptDivCd>0005</prptDivCd>\n        <prptDivNm>기타일반재산</prptDivNm>\n        <dspsMthodCd>0001</dspsMthodCd>\n        <dspsMthodNm>매각</dspsMthodNm>\n        <bidDivCd>0001</bidDivCd>\n        <bidDivNm>전자입찰</bidDivNm>\n        <onbidPbancNm>경상북도 청도군 청도읍 (이하 가림)</onbidPbancNm>\n        <orgNm>신한자산신탁 주식회사</orgNm>\n        <rspbSbrNm>신탁기획팀</rspbSbrNm>\n        <pbancYmd>20250213</pbancYmd>\n        <pbctNsq>3</pbctNsq>\n        <pbctsn>1</pbctsn>\n        <cltrBidBgngDt>202502281000</cltrBidBgngDt>\n        <cltrBidEndDt>202502281700</cltrBidEndDt>\n        <cltrOpbdDt>202503041000</cltrOpbdDt>\n      </item>\n    </items>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>96</totalCount>\n  </body>\n</response>\n"
+}

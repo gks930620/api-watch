@@ -1,0 +1,26 @@
+{
+  "api": "15126315",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/MllBsDtl_4Service/getMllBsInfoDetail_4?serviceKey=***&pageNo=1&numOfRows=3&opnSn=878675976369799584&prmmiMnno=2021-%EC%84%9C%EC%9A%B8%EA%B0%95%EB%8F%99-0422&brno=1198288946",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [
+    "chrgDeptTelno",
+    "fxno",
+    "rprsvEmladr",
+    "rprsvNm",
+    "telno",
+    "bzmnNm",
+    "brno",
+    "rnAddr",
+    "lctnAddr",
+    "lctnRnAddr",
+    "domnCn"
+  ],
+  "body": "<EgovMap><resultCode>00</resultCode><resultMsg>NORMAL SERVICE</resultMsg><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount><items><item><opnSn>878675976369799584</opnSn><prmmiYr>2021</prmmiYr><prmmiMnno>2021-서울강동-0422</prmmiMnno><ctpvNm>서울특별시</ctpvNm><dclrInstNm>서울특별시 강동구</dclrInstNm><operSttusCdNm>정상영업</operSttusCdNm><smtxTrgtYnCn>비대상</smtxTrgtYnCn><corpYnNm>법인</corpYnNm><bzmnNm>(가림)</bzmnNm><bzmnRgsSttusSeNm>계속사업자</bzmnRgsSttusSeNm><crno>1101111111111</crno><brno>(가림)</brno><telno>(가림)</telno><fxno>(가림)</fxno><lctnRnAddr>(가림)</lctnRnAddr><lctnAddr>(가림)</lctnAddr><domnCn>(가림)</domnCn><opnServerPlaceAladr>N/A</opnServerPlaceAladr><ntslMthdNm>02</ntslMthdNm><ntslMthdCn>인터넷</ntslMthdCn><trtmntPrdlstNm>08</trtmntPrdlstNm><ntslPrdlstCn>건강/식품</ntslPrdlstCn><dclrCn>N/A</dclrCn><chgCn>N/A</chgCn><chgRsnCn>N/A</chgRsnCn><tcbizBgngDate>N/A</tcbizBgngDate><tcbizEndDate>N/A</tcbizEndDate><clsbizDate>N/A</clsbizDate><bsnResmptDate>N/A</bsnResmptDate><spcssRsnCn>N/A</spcssRsnCn><dclrDate>20210201</dclrDate><lctnRnOzip>05235</lctnRnOzip><rnAddr>(가림)</rnAddr><opnMdfcnDt>20210201000000</opnMdfcnDt><prcsDeptDtlNm>서울특별시 강동구 기획경제국 일자리창출과</prcsDeptDtlNm><prcsDeptAreaNm>서울특별시 강동구</prcsDeptAreaNm><prcsDeptNm>일자리창출과</prcsDeptNm><chrgDeptTelno>(가림)</chrgDeptTelno><rprsvNm>(가림)</rprsvNm><rprsvEmladr>(가림)</rprsvEmladr><txtnTypeSeCd>MAR0001</txtnTypeSeCd><txtnTypeSeNm>일반과세자</txtnTypeSeNm></item></items></EgovMap>"
+}

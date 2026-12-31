@@ -1,0 +1,14 @@
+{
+  "api": "15098905",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://api.odcloud.kr/api/ApplyhomeInfoCmpetRtSvc/v1/getAPTLttotPblancCmpet?serviceKey=***&page=1&perPage=3&returnType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"currentCount\":3,\"data\":[{\"AVRG_SCORE\":null,\"CMPET_RATE\":\"(△1)\",\"HOUSE_MANAGE_NO\":\"2026000635\",\"HOUSE_TY\":\"039.1570 \",\"LWET_SCORE\":null,\"MODEL_NO\":\"01\",\"PBLANC_NO\":\"2026000635\",\"REQ_CNT\":\"0\",\"RESIDE_SECD\":\"01\",\"RESIDE_SENM\":\"해당지역\",\"SUBSCRPT_RANK_CODE\":1,\"SUPLY_HSHLDCO\":1,\"TOP_SCORE\":null},{\"AVRG_SCORE\":null,\"CMPET_RATE\":\"6.00\",\"HOUSE_MANAGE_NO\":\"2026000635\",\"HOUSE_TY\":\"039.1570 \",\"LWET_SCORE\":null,\"MODEL_NO\":\"01\",\"PBLANC_NO\":\"2026000635\",\"REQ_CNT\":\"6\",\"RESIDE_SECD\":\"02\",\"RESIDE_SENM\":\"기타지역\",\"SUBSCRPT_RANK_CODE\":1,\"SUPLY_HSHLDCO\":1,\"TOP_SCORE\":null},{\"AVRG_SCORE\":null,\"CMPET_RATE\":\"(△1)\",\"HOUSE_MANAGE_NO\":\"2026000635\",\"HOUSE_TY\":\"048.8190 \",\"LWET_SCORE\":null,\"MODEL_NO\":\"02\",\"PBLANC_NO\":\"2026000635\",\"REQ_CNT\":\"0\",\"RESIDE_SECD\":\"01\",\"RESIDE_SENM\":\"해당지역\",\"SUBSCRPT_RANK_CODE\":1,\"SUPLY_HSHLDCO\":1,\"TOP_SCORE\":null}],\"matchCount\":56768,\"page\":1,\"perPage\":3,\"totalCount\":56768}\n"
+}

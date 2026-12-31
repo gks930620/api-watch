@@ -1,0 +1,14 @@
+{
+  "api": "15125364",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552735/kisedKstartupService02/getBusinessInformation02?serviceKey=***&page=1&perPage=1&returnType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"currentCount\":1,\"data\":[{\"biz_category_cd\":\"cmrczn_Tab3\",\"biz_supt_bdgt_info\":\"(예산현황) 6억원 \\r\\n(지원규모) 개별보육실 14개사, 개방형 공간 입주 지원 \",\"biz_supt_ctnt\":\"멘토링, 창업교육, 스타트업 인큐베이팅 및 액셀러레이팅 등 지원 \",\"biz_supt_trgt_info\":\"도내 7년미만 (예비)창업기업 \",\"biz_yr\":2026,\"detl_pg_url\":\"www.k-startup.go.kr/web/contents/webFC_SP_NR.do?id=171259\\u0026page=1\\u0026schM=view\",\"supt_biz_chrct\":\"광역 단위 창업지원 전용 공간으로 스타트업 입주공간, 코워킹 스페이스, 시제품제작소 및 스튜디오, 회의실 등 시설‧공간 지원을 기반으로, 도내 예비창업자 및 창업기업 대상 멘토링, 창업교육, 창업 및 투자 생태계 네트워킹 행사 등 지원\",\"supt_biz_intrd_info\":\"유망 창업아이템과 혁신기술을 보유한 예비창업자 및 창업자를 발굴 및 선발하여 입주 공간 제공 및 우수 스타트업으로의 성장 도모\",\"supt_biz_titl_nm\":\"충남창업마루나비\"}],\"matchCount\":511,\"page\":1,\"perPage\":1,\"totalCount\":511}\n"
+}

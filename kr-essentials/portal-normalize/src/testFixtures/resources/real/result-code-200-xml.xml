@@ -1,0 +1,18 @@
+<response> 
+	<header>
+		<result_Code>200</result_Code> 
+		<result_Msg>정상</result_Msg>
+	</header>
+	
+		<body>	 
+			<rcdcnt>10</rcdcnt>
+			<page_No>1</page_No>
+			<total_Count>1</total_Count>
+			<items>
+				
+					<item><no>1</no><Obsr_Spot_Code>542805A001</Obsr_Spot_Code><Obsr_Spot_Nm>구례군 구례읍</Obsr_Spot_Nm><Do_Se_Code>5</Do_Se_Code><Mgc_Code>74</Mgc_Code><Clmt_Zone_Code>10</Clmt_Zone_Code><Comm_Mthd_Code>1</Comm_Mthd_Code><Instl_La>35.1972900000000</Instl_La></item>
+				
+			</items>
+		</body>
+	
+</response>

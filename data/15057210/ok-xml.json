@@ -1,0 +1,14 @@
+{
+  "api": "15057210",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/AsosHourlyInfoService/getWthrDataList?ServiceKey=***&pageNo=1&numOfRows=3&dataCd=ASOS&dateCd=HR&startDt=20100101&startHh=01&endDt=20100601&endHh=01&stnIds=108",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml; charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><dataType>XML</dataType><items><item><tm>2010-01-01 01:00</tm><rnum>1</rnum><stnId>108</stnId><stnNm>서울</stnNm><ta>-11.0</ta><taQcflg>0</taQcflg><rn></rn><rnQcflg></rnQcflg><ws>1.2</ws><wsQcflg>0</wsQcflg><wd>290</wd><wdQcflg>0</wdQcflg><hm>45</hm><hmQcflg>0</hmQcflg><pv>1.2</pv><td>-20.6</td><pa>1012.5</pa><paQcflg>0</paQcflg><ps>1023.8</ps><psQcflg>0</psQcflg><ss></ss><ssQcflg>9</ssQcflg><icsr></icsr><dsnw>2.2</dsnw><hr3Fhsc></hr3Fhsc><dc10Tca></dc10Tca><dc10LmcsCa></dc10LmcsCa><clfmAbbrCd></clfmAbbrCd><lcsCh></lcsCh><vs></vs><gndSttCd></gndSttCd><dmstMtphNo></dmstMtphNo><ts>-6.5</ts><tsQcflg>0</tsQcflg><m005Te>-4.7</m005Te><m01Te>-2.1</m01Te><m02Te>-0.6</m02Te><m03Te>0.6</m03Te></item><item><tm>2010-01-01 02:00</tm><rnum>2</rnum><stnId>108</stnId><stnNm>서울</stnNm><ta>-11.1</ta><taQcflg>0</taQcflg><rn></rn><rnQcflg></rnQcflg><ws>1.7</ws><wsQcflg>0</wsQcflg><wd>20</wd><wdQcflg>0</wdQcflg><hm>46</hm><hmQcflg>0</hmQcflg><pv>1.2</pv><td>-20.4</td><pa>1012.5</pa><paQcflg>0</paQcflg><ps>1023.8</ps><psQcflg>0</psQcflg><ss></ss><ssQcflg>9</ssQcflg><icsr></icsr><dsnw>2.2</dsnw><hr3Fhsc></hr3Fhsc><dc10Tca></dc10Tca><dc10LmcsCa></dc10LmcsCa><clfmAbbrCd></clfmAbbrCd><lcsCh></lcsCh><vs></vs><gndSttCd></gndSttCd><dmstMtphNo></dmstMtphNo><ts>-6.5</ts><tsQcflg>0</tsQcflg><m005Te>-4.8</m005Te><m01Te>-2.1</m01Te><m02Te>-0.6</m02Te><m03Te>0.6</m03Te></item><item><tm>2010-01-01 03:00</tm><rnum>3</rnum><stnId>108</stnId><stnNm>서울</stnNm><ta>-12.1</ta><taQcflg>0</taQcflg><rn></rn><rnQcflg></rnQcflg><ws>1.6</ws><wsQcflg>0</wsQcflg><wd>20</wd><wdQcflg>0</wdQcflg><hm>54</hm><hmQcflg>0</hmQcflg><pv>1.3</pv><td>-19.5</td><pa>1012.7</pa><paQcflg>0</paQcflg><ps>1024.1</ps><psQcflg>0</psQcflg><ss></ss><ssQcflg>9</ssQcflg><icsr></icsr><dsnw>2.2</dsnw><hr3Fhsc></hr3Fhsc><dc10Tca>0</dc10Tca><dc10LmcsCa>0</dc10LmcsCa><clfmAbbrCd></clfmAbbrCd><lcsCh></lcsCh><vs>2000</vs><gndSttCd>16</gndSttCd><dmstMtphNo></dmstMtphNo><ts>-6.7</ts><tsQcflg>0</tsQcflg><m005Te>-4.9</m005Te><m01Te>-2.2</m01Te><m02Te>-0.7</m02Te><m03Te>0.6</m03Te></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>3625</totalCount></body></response>\r\n"
+}

@@ -1,0 +1,17 @@
+{
+  "api": "15001673",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/pharmacyInfoService/getParmacyBasisList?ServiceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [
+    "telno",
+    "ykiho"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><addr>서울특별시 성동구 행당로 1, 103호 (금호동1가)</addr><clCd>81</clCd><clCdNm>약국</clCdNm><emdongNm>금호동1가</emdongNm><estbDd>20090504</estbDd><postNo>04721</postNo><sgguCd>110011</sgguCd><sgguCdNm>성동구</sgguCdNm><sidoCd>110000</sidoCd><sidoCdNm>서울</sidoCdNm><telno>(가림)</telno><XPos>127.0203600</XPos><YPos>37.5548181</YPos><yadmNm>화생약국</yadmNm><ykiho>(가림)</ykiho></item><item><addr>인천광역시 부평구 길주남로101번길 4-20, (부개동)</addr><clCd>81</clCd><clCdNm>약국</clCdNm><emdongNm>부개동</emdongNm><estbDd>19901228</estbDd><postNo>21351</postNo><sgguCd>220003</sgguCd><sgguCdNm>인천부평구</sgguCdNm><sidoCd>220000</sidoCd><sidoCdNm>인천</sidoCdNm><telno>(가림)</telno><XPos>126.7341635</XPos><YPos>37.5045174</YPos><yadmNm>길목약국</yadmNm><ykiho>(가림)</ykiho></item><item><addr>서울특별시 은평구 연서로 9, 2층 205(상가)호 (역촌동, 센타폴리스)</addr><clCd>81</clCd><clCdNm>약국</clCdNm><emdongNm>역촌동</emdongNm><estbDd>20180207</estbDd><postNo>03421</postNo><sgguCd>110015</sgguCd><sgguCdNm>은평구</sgguCdNm><sidoCd>110000</sidoCd><sidoCdNm>서울</sidoCdNm><telno>(가림)</telno><XPos>126.9156678</XPos><YPos>37.6001182</YPos><yadmNm>이층약국</yadmNm><ykiho>(가림)</ykiho></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>25866</totalCount></body></response>"
+}

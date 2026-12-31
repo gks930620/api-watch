@@ -1,0 +1,14 @@
+{
+  "api": "15095061",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551177/StatusOfArrivals/getArrivalsCongestion?serviceKey=***&numOfRows=3&pageNo=1&terno=T1&airport=HAN&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":3,\"pageNo\":1,\"totalCount\":1,\"items\":[{\"terno\":\"T1\",\"entrygate\":\"C\",\"korean\":\"0.0\",\"foreigner\":\"18.0\",\"scheduletime\":\"202612212245\",\"estimatedtime\":\"202612212232\",\"airport\":\"HAN\",\"gatenumber\":\"112\",\"flightid\":\"9G410\"}]}}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15129459",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1230000/ao/CntrctProcssIntgOpenService/getCntrctProcssIntgOpenCnstwk?serviceKey=***&pageNo=1&numOfRows=3&inqryDiv=1&bidNtceNo=20160618729&bidNtceOrd=000&bfSpecRgstNo=368604&orderPlanNo=3-1-2016-8031000-000038&prcrmntReqNo=2017000200",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<response>\n  <header>\n    <resultCode>00</resultCode>\n    <resultMsg>정상</resultMsg>\n  </header>\n  <body>\n    <items>\n      <item>\n        <orderPlanNo>R16DD10012803</orderPlanNo>\n        <orderPlanUntyNo>R16DD10012803</orderPlanUntyNo>\n        <orderBizNm>홍광초외1교(유치원) 교사도장 및 포장시설공사</orderBizNm>\n        <orderInsttNm>충청북도교육청 충청북도제천교육지원청</orderInsttNm>\n        <orderYm>2016-06</orderYm>\n        <prcrmntMethdNm>자체조달</prcrmntMethdNm>\n        <cntrctCnclsMthdNm>수의계약</cntrctCnclsMthdNm>\n        <bfSpecRgstNo>368604</bfSpecRgstNo>\n        <bfSpecBizNm>홍광초외1교(남당초) 교사도장</bfSpecBizNm>\n        <bfSpecDminsttNm>충청북도교육청 충청북도제천교육지원청</bfSpecDminsttNm>\n        <bfSpecNtceInsttNm>충청북도교육청 충청북도제천교육지원청</bfSpecNtceInsttNm>\n        <opninRgstClseDt>2016-06-21 23:59:00</opninRgstClseDt>\n        <bidNtceNo>20160618729</bidNtceNo>\n        <bidNtceOrd>000</bidNtceOrd>\n        <prcrmntReqNo></prcrmntReqNo>\n        <bidNtceNm>홍광초외1교(남당초) 교사 도장공사 소액수의 견적공고</bidNtceNm>\n        <bidDminsttNm>충청북도교육청 충청북도제천교육지원청</bidDminsttNm>\n        <bidMthdNm>전자입찰</bidMthdNm>\n        <bidNtceDt>2016-06-16 15:34:58</bidNtceDt>\n        <bidwinrInfoList>[1^(주)칠공사^3048104950^박영미^48813940^87.769^20^2016-06-22 11:00:00]</bidwinrInfoList>\n        <cntrctInfoList>[1^2016064693700^홍광초외1교(남당초) 교사 도장공사^충청북도교육청 충청북도제천교육지원청^충청북도교육청 충청북도제천교육지원청^수의계약^48813000^2016-06-27],[2^2016064693701^홍광초외1교(남당초) 교사 도장공사^충청북도교육청 충청북도제천교육지원청^충청북도교육청 충청북도제천교육지원청^수의계약^47024430^2016-09-05]</cntrctInfoList>\n      </item>\n    </items>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>1</totalCount>\n  </body>\n</response>"
+}

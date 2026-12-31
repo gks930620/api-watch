@@ -1,0 +1,20 @@
+{
+  "api": "15129397",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1230000/as/ScsbidInfoService/getScsbidListSttusThng?serviceKey=***&pageNo=1&numOfRows=1&type=json&inqryDiv=1&inqryBgnDt=202612200000&inqryEndDt=202612262359",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "bidwinnrAdrs",
+    "bidwinnrBizno",
+    "bidwinnrNm",
+    "bidwinnrTelNo",
+    "bidwinnrCeoNm"
+  ],
+  "body": "{\"response\": {\n  \"header\": {\n    \"resultCode\": \"00\",\n    \"resultMsg\": \"정상\"\n  },\n  \"body\": {\n    \"items\": [\n      {\n        \"bidNtceNo\": \"R26BK01891753\",\n        \"bidNtceOrd\": \"000\",\n        \"bidClsfcNo\": \"1\",\n        \"rbidNo\": \"000\",\n        \"ntceDivCd\": \"통050001\",\n        \"bidNtceNm\": \"2027년 KSI연수원 1분기 식자재 구매(단가계약)\",\n        \"prtcptCnum\": \"28\",\n        \"bidwinnrNm\": \"(가림)\",\n        \"bidwinnrBizno\": \"(가림)\",\n        \"bidwinnrCeoNm\": \"(가림)\",\n        \"bidwinnrAdrs\": \"(가림)\",\n        \"bidwinnrTelNo\": \"(가림)\",\n        \"sucsfbidAmt\": \"2154020\",\n        \"sucsfbidRate\": \"88\",\n        \"rlOpengDt\": \"2026-12-16 13:47:59\",\n        \"dminsttCd\": \"Z001808\",\n        \"dminsttNm\": \"재단법인 한국국학진흥원\",\n        \"rgstDt\": \"2026-12-20 10:34:21\",\n        \"fnlSucsfDate\": \"2026-12-20\",\n        \"fnlSucsfCorpOfcl\": \"\"\n      }\n    ],\n    \"numOfRows\": 1,\n    \"pageNo\": 1,\n    \"totalCount\": 1837\n  }\n}}"
+}

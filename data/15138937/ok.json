@@ -1,0 +1,14 @@
+{
+  "api": "15138937",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B553457/cultureinfo/realm2?serviceKey=***&PageNo=1&numOfrows=3&sido=%EC%84%9C%EC%9A%B8&from=20181029&to=20251231&place=%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80&gpsxfrom=127.00298547116853&gpsyfrom=37.49761794050167&gpsxto=127.00298547116853&gpsyto=37.49761794050167&keyword=%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80&sortStdr=1&realmCode=D000&serviceTp=A",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>정상입니다.</resultMsg></header><body><totalCount>3</totalCount><PageNo>1</PageNo><numOfrows>3</numOfrows><items><item><serviceName>전시</serviceName><seq>247148</seq><title>[국립중앙도서관 상설 전시] 시간의 기록을 잇다</title><startDate>20181029</startDate><endDate>20251231</endDate><place>국립중앙도서관</place><realmName>전시</realmName><area>서울</area><sigungu>서초구</sigungu><thumbnail>http://www.culture.go.kr/upload/rdf/23/06/show_20230621451397390.gif</thumbnail><gpsX>127.00298547116853</gpsX><gpsY>37.49761794050167</gpsY></item><item><serviceName>전시</serviceName><seq>247147</seq><title>[국립중앙도서관] 고문헌기증전: 기억과 나눔</title><startDate>20230412</startDate><endDate>20240331</endDate><place>국립중앙도서관</place><realmName>전시</realmName><area>서울</area><sigungu>서초구</sigungu><thumbnail>http://www.culture.go.kr/upload/rdf/23/06/show_20230621412280692.jpg</thumbnail><gpsX>127.00298547116853</gpsX><gpsY>37.49761794050167</gpsY></item><item><serviceName>전시</serviceName><seq>357822</seq><title>국립중앙도서관 작은전시 &amp;lt;해방의 소리, AI로 담다&amp;gt;</title><startDate>20251111</startDate><endDate>20251231</endDate><place>국립중앙도서관</place><realmName>전시</realmName><area>서울</area><sigungu>서초구</sigungu><thumbnail>http://www.culture.go.kr/upload/rdf/25/11/show_2025112116134076272.png</thumbnail><gpsX>127.00298547116853</gpsX><gpsY>37.49761794050167</gpsY></item></items></body></response>"
+}

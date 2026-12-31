@@ -1,0 +1,14 @@
+{
+  "api": "15077644",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1661000/FireInformationService/getOcByfrstFireSmrzPcnd?ServiceKey=***&pageNo=1&numOfRows=1&resultType=JSON&ocrn_ymd=20201106",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"header\":{\"resultMsg\":\"NORMAL SERVICE\",\"resultCode\":\"00\"},\"headerList\":null,\"numOfRows\":1,\"pageNo\":1,\"totalCount\":160,\"body\":{\"items\":[{\"STN_END_MNB\":1,\"OCRN_YMD\":\"20201106\",\"FRST_CETR_NM\":\"종로소방서\",\"FLSRP_PRCS_MNB\":1,\"SLF_EXTSH_MNB\":0,\"FIRE_PROG_MNB\":0,\"FALS_DCLR_MNB\":0,\"SIDO_HQ_FRST_CETR_NM\":\"서울소방재난본부\",\"FIRE_RCPT_MNB\":2}]}}"
+}

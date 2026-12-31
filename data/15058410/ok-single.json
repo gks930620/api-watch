@@ -1,0 +1,14 @@
+{
+  "api": "15058410",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:23:58.800Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/arLandUseInfoService/DTsearchLunCd?serviceKey=***&pageNum=1&numOfRows=1&landUseNm=%EA%B3%B5%EC%9E%A5&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=euc-kr",
+  "masked": [],
+  "body": "<response>\t<header>\t\t<resultCode>0</resultCode>\t\t<resultMsg>OK</resultMsg>\t</header>\t<body>\t\t<items>\t\t\t<item>\t\t\t\t<LUN_NM>공장</LUN_NM>\t\t\t\t<LUN_CD>03666</LUN_CD>\t\t\t</item>\t\t</items>\t\t<numOfRows>1</numOfRows>\t\t<pageNo>1</pageNo>\t\t<totalCount>93</totalCount>\t</body></response>"
+}

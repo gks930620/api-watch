@@ -1,0 +1,14 @@
+{
+  "api": "3070842",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1400000/forestStusService/getfirestatsservice?ServiceKey=***&numOfRows=1&pageNo=1&searchStDt=20160101&searchEdDt=20160825&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"damagearea\":0.1,\"endday\":25,\"endmonth\":\"08\",\"endtime\":\"18:10:00\",\"endyear\":2016,\"firecause\":\"기타\",\"locbunji\":\"산163\",\"locdong\":\"운룡\",\"locgungu\":\"순천\",\"locmenu\":\"주암\",\"locsi\":\"전남\",\"startday\":25,\"startdayofweek\":\"목요일\",\"startmonth\":\"08\",\"starttime\":\"13:25:00\",\"startyear\":2016}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":361}}}"
+}

@@ -1,0 +1,16 @@
+{
+  "api": "15059597",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/service/GetCorpGoveInfoService/getStockholderInfo?serviceKey=***&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/plain;charset=UTF-8",
+  "masked": [
+    "sthdFnm"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<response>\n    <header>\n        <resultCode>00</resultCode>\n        <resultMsg>NORMAL SERVICE.</resultMsg>\n    </header>\n    <body>\n        <numOfRows>3</numOfRows>\n        <pageNo>1</pageNo>\n        <totalCount>286192</totalCount>\n        <items>\n            <item>\n                <basDt>20261226</basDt>\n                <crno>1101110005953</crno>\n                <maxSthdRltNm></maxSthdRltNm>\n                <stckCsfNm></stckCsfNm>\n                <sthdEoteShrRatCtt></sthdEoteShrRatCtt>\n                <sthdEoteStckCnt>0</sthdEoteStckCnt>\n                <sthdFnm>(가림)</sthdFnm>\n                <sthdSqno>8</sthdSqno>\n            </item>\n            <item>\n                <basDt>20240527</basDt>\n                <crno>1913110017692</crno>\n                <maxSthdRltNm></maxSthdRltNm>\n                <stckCsfNm></stckCsfNm>\n                <sthdEoteShrRatCtt></sthdEoteShrRatCtt>\n                <sthdEoteStckCnt>0</sthdEoteStckCnt>\n                <sthdFnm>(가림)</sthdFnm>\n                <sthdSqno>1</sthdSqno>\n            </item>\n            <item>\n                <basDt>20261226</basDt>\n                <crno>1101110005953</crno>\n                <maxSthdRltNm></maxSthdRltNm>\n                <stckCsfNm></stckCsfNm>\n                <sthdEoteShrRatCtt></sthdEoteShrRatCtt>\n                <sthdEoteStckCnt>0</sthdEoteStckCnt>\n                <sthdFnm>(가림)</sthdFnm>\n                <sthdSqno>5</sthdSqno>\n            </item>\n        </items>\n    </body>\n</response>\n"
+}

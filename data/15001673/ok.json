@@ -1,0 +1,17 @@
+{
+  "api": "15001673",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/pharmacyInfoService/getParmacyBasisList?ServiceKey=***&pageNo=1&numOfRows=3&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [
+    "telno",
+    "ykiho"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"addr\":\"서울특별시 성동구 행당로 1, 103호 (금호동1가)\",\"clCd\":81,\"clCdNm\":\"약국\",\"emdongNm\":\"금호동1가\",\"estbDd\":20090504,\"postNo\":\"04721\",\"sgguCd\":110011,\"sgguCdNm\":\"성동구\",\"sidoCd\":110000,\"sidoCdNm\":\"서울\",\"telno\":\"(가림)\",\"XPos\":\"127.0203600\",\"YPos\":37.5548181,\"yadmNm\":\"화생약국\",\"ykiho\":\"(가림)\"},{\"addr\":\"인천광역시 부평구 길주남로101번길 4-20, (부개동)\",\"clCd\":81,\"clCdNm\":\"약국\",\"emdongNm\":\"부개동\",\"estbDd\":19901228,\"postNo\":21351,\"sgguCd\":220003,\"sgguCdNm\":\"인천부평구\",\"sidoCd\":220000,\"sidoCdNm\":\"인천\",\"telno\":\"(가림)\",\"XPos\":126.7341635,\"YPos\":37.5045174,\"yadmNm\":\"길목약국\",\"ykiho\":\"(가림)\"},{\"addr\":\"서울특별시 은평구 연서로 9, 2층 205(상가)호 (역촌동, 센타폴리스)\",\"clCd\":81,\"clCdNm\":\"약국\",\"emdongNm\":\"역촌동\",\"estbDd\":20180207,\"postNo\":\"03421\",\"sgguCd\":110015,\"sgguCdNm\":\"은평구\",\"sidoCd\":110000,\"sidoCdNm\":\"서울\",\"telno\":\"(가림)\",\"XPos\":126.9156678,\"YPos\":37.6001182,\"yadmNm\":\"이층약국\",\"ykiho\":\"(가림)\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":25866}}}"
+}

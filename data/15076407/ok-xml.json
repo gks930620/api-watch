@@ -1,0 +1,14 @@
+{
+  "api": "15076407",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/KictTms/eqplist?serviceKey=***&pageNo=0&numOfRows=3&output=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=utf-8",
+  "masked": [],
+  "body": "{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE\",\"count\":3,\"totalcount\":550,\"pageNo\":0,\"equipment\":[{\"id\":10001,\"type\":\"코스텍\",\"lat\":36.95863,\"lng\":126.92261,\"address\":\"평택현덕인광313-5\",\"zone\":\"경기\"},{\"id\":10002,\"type\":\"TDC\",\"lat\":37.02689,\"lng\":127.33609,\"address\":\"안성보개상삼21-9\",\"zone\":\"경기\"},{\"id\":10004,\"type\":\"TDC\",\"lat\":37.39264,\"lng\":126.85843,\"address\":\"시흥논곡172-7\",\"zone\":\"경기\"}]}"
+}

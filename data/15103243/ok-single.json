@@ -1,0 +1,14 @@
+{
+  "api": "15103243",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552115/PvAmountByLocHr/getPvAmountByLocHr?serviceKey=***&pageNo=1&numOfRows=1&dataType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/json;charset=UTF-8",
+  "masked": [],
+  "body": "{  \"response\" : {    \"header\" : {      \"resultCode\" : \"00\",      \"resultMsg\" : \"OK\"    },    \"body\" : {      \"dataType\" : \"JSON\",      \"totalCount\" : \"865318\",      \"numOfRows\" : \"1\",      \"pageNo\" : \"1\",      \"items\" : {        \"item\" : [ {          \"tradeNo\" : \"1\",          \"tradeYmd\" : \"20261101\",          \"regionNm\" : \"강원도\",          \"amgo\" : 0.45699100,          \"rn\" : 1        } ]      }    }  }}"
+}

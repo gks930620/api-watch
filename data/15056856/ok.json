@@ -1,0 +1,14 @@
+{
+  "api": "15056856",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1192000/select0040List/getselect0040List?serviceKey=***&numOfRows=3&pageNo=1&type=json&baseDt=20210101",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/html;charset=UTF-8",
+  "masked": [],
+  "body": "{\"responseJson\":{\"header\":{\"title\":\"위판장별 위탁 판매 현황\",\"resultCode\":\"00\",\"resultMsg\":\"정상\",\"pageNo\":1,\"numOfRows\":3,\"totalCount\":10978},\"body\":{\"item\":[{\"csmtDe\":\"20210101\",\"mxtrCode\":\"353\",\"mxtrNm\":\"거제수산업협동조합\",\"csmtmktCode\":\"353005\",\"csmtmktNm\":\"성포 위판장\",\"fshrCode\":\"212\",\"fshrNm\":\"연안통발어업\",\"prchasNo\":\"1\",\"prchasSn\":\"1\",\"mprcStdCode\":\"629900\",\"mprcStdCodeNm\":\"기타해면패류\",\"csmtQy\":\"1\",\"csmtWt\":\"5\",\"csmtUnqt\":\"5\",\"csmtUntpc\":\"33000\",\"csmtAmount\":\"33000\",\"kdfshSttusCode\":\"10\",\"kdfshSttusNm\":\"활어\",\"goodsStndrdCode\":\"002\",\"goodsStndrdNm\":\"대\",\"goodsUnitCode\":\"001\",\"goodsUnitNm\":\"상자(C/S)\",\"orgplceSeCode\":\"970000\",\"orgplceSeNm\":\"경상남도\"},{\"csmtDe\":\"20210101\",\"mxtrCode\":\"353\",\"mxtrNm\":\"거제수산업협동조합\",\"csmtmktCode\":\"353005\",\"csmtmktNm\":\"성포 위판장\",\"fshrCode\":\"212\",\"fshrNm\":\"연안통발어업\",\"prchasNo\":\"1\",\"prchasSn\":\"2\",\"mprcStdCode\":\"629900\",\"mprcStdCodeNm\":\"기타해면패류\",\"csmtQy\":\"1\",\"csmtWt\":\"10\",\"csmtUnqt\":\"10\",\"csmtUntpc\":\"70000\",\"csmtAmount\":\"70000\",\"kdfshSttusCode\":\"10\",\"kdfshSttusNm\":\"활어\",\"goodsStndrdCode\":\"002\",\"goodsStndrdNm\":\"대\",\"goodsUnitCode\":\"001\",\"goodsUnitNm\":\"상자(C/S)\",\"orgplceSeCode\":\"970000\",\"orgplceSeNm\":\"경상남도\"},{\"csmtDe\":\"20210101\",\"mxtrCode\":\"353\",\"mxtrNm\":\"거제수산업협동조합\",\"csmtmktCode\":\"353005\",\"csmtmktNm\":\"성포 위판장\",\"fshrCode\":\"212\",\"fshrNm\":\"연안통발어업\",\"prchasNo\":\"1\",\"prchasSn\":\"3\",\"mprcStdCode\":\"629900\",\"mprcStdCodeNm\":\"기타해면패류\",\"csmtQy\":\"1\",\"csmtWt\":\"10\",\"csmtUnqt\":\"10\",\"csmtUntpc\":\"70000\",\"csmtAmount\":\"70000\",\"kdfshSttusCode\":\"10\",\"kdfshSttusNm\":\"활어\",\"goodsStndrdCode\":\"002\",\"goodsStndrdNm\":\"대\",\"goodsUnitCode\":\"001\",\"goodsUnitNm\":\"상자(C/S)\",\"orgplceSeCode\":\"970000\",\"orgplceSeNm\":\"경상남도\"}]}}}"
+}

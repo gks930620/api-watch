@@ -1,0 +1,14 @@
+{
+  "api": "15025329",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:55:16.004Z",
+  "request": {
+    "method": "GET",
+    "url": "http://openapi.q-net.or.kr/api/service/rest/InquiryStatSVC/getTotExamList?serviceKey=***&baseYY=2017&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"pilpscnt1\":649702,\"pilpscnt2\":632502,\"pilpscnt3\":590695,\"pilpscnt4\":572198,\"pilpscnt5\":557850,\"pilpscnt6\":14503629,\"pilrccnt1\":1550877,\"pilrccnt2\":1555921,\"pilrccnt3\":1516646,\"pilrccnt4\":1525875,\"pilrccnt5\":1507143,\"pilrccnt6\":38720552,\"silpacnt1\":525113,\"silpacnt2\":516253,\"silpacnt3\":485331,\"silpacnt4\":429422,\"silpacnt5\":445563,\"silpacnt6\":11746885,\"silrccnt1\":1109429,\"silrccnt2\":1082471,\"silrccnt3\":1042868,\"silrccnt4\":950087,\"silrccnt5\":969735,\"silrccnt6\":24076230}}}}}"
+}

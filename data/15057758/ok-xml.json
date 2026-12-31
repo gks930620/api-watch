@@ -1,0 +1,17 @@
+{
+  "api": "15057758",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/ApHusPrvCntrNoticeInfoOfferServiceV3/getCntrctDeSearchV3?serviceKey=***&startDate=2018-01-01&endDate=2018-01-02&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [
+    "companyOwner",
+    "companyTel"
+  ],
+  "body": "{\"response\":{\"body\":{\"items\":[{\"pcNum\":\"20160302150123735\",\"kaptCode\":\"A62601006\",\"kaptName\":\"물금7단지휴먼시아\",\"area\":\"48\",\"pcTitle\":\"승강기 유지관리 계약서\",\"companyName\":\"쉰들러엘리베이트\",\"companyOwner\":\"(가림)\",\"companyAddr\":\"부산광역시 부산진구 전포대로 178(전포동)\",\"companyTel\":\"(가림)\",\"pcDate\":\"2018-01-01\",\"pcStDate\":\"2018-01-01\",\"pcEdDate\":\"2019-12-31\",\"pcAmount\":\"37635840\",\"codeClassifyType1\":\"01\",\"codeClassifyType2\":\"01\",\"codeClassifyType3\":null,\"pcReason\":\"월 승강기 유지비1.742,400원\",\"pcFileSeq\":\"315404,315405\",\"regDate\":\"2016-03-02\"},{\"pcNum\":\"20180102101813015\",\"kaptCode\":\"A15279402\",\"kaptName\":\"고척LIG리가아파트\",\"area\":\"11\",\"pcTitle\":\"세무대행\",\"companyName\":\"기웅정보통신(주)\",\"companyOwner\":\"(가림)\",\"companyAddr\":\"서울시 강남구 역삼동 706-25\",\"companyTel\":\"(가림)\",\"pcDate\":\"2018-01-01\",\"pcStDate\":\"2018-01-01\",\"pcEdDate\":\"2018-12-31\",\"pcAmount\":\"500000\",\"codeClassifyType1\":\"02\",\"codeClassifyType2\":\"03\",\"codeClassifyType3\":\"12\",\"pcReason\":\"관리주체 평가 적정, 업무의 연속성 및 전문성  대표회의 승인, 가격의 적정성\",\"pcFileSeq\":\" \",\"regDate\":\"2018-01-02\"},{\"pcNum\":\"20180102104954316\",\"kaptCode\":\"A45691501\",\"kaptName\":\"일죽IC타운\",\"area\":\"41\",\"pcTitle\":\"관리비 고지서 전산 매체 계약\",\"companyName\":\"이리스엠피케이솔루션\",\"companyOwner\":\"(가림)\",\"companyAddr\":\"강원도 원주시 원문로 182\",\"companyTel\":\"(가림)\",\"pcDate\":\"2018-01-01\",\"pcStDate\":\"2018-01-01\",\"pcEdDate\":\"2018-12-31\",\"pcAmount\":\"180120\",\"codeClassifyType1\":\"02\",\"codeClassifyType2\":\"03\",\"codeClassifyType3\":\"12\",\"pcReason\":\"자동연장\",\"pcFileSeq\":\" \",\"regDate\":\"2018-01-02\"}],\"numOfRows\":3,\"pageNo\":1,\"totalCount\":962},\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"}}}"
+}

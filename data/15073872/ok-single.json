@@ -1,0 +1,15 @@
+{
+  "api": "15073872",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T20:35:48.501Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552584/OzYlwsndOccrrncInforInqireSvc/getOzAdvsryOccrrncInfo?serviceKey=***&numOfRows=1&pageNo=1&year=2013",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<response>\n  <header>\n    <resultCode>00</resultCode>\n    <resultMsg>NORMAL_CODE</resultMsg>\n  </header>\n  <body>\n    <items>\n      <item>\n        <clearVal>…</clearVal>\n        <sn>…</sn>\n        <maxVal>…</maxVal>\n        <districtName>…</districtName>\n        <dataDate>…</dataDate>\n        <issueVal>…</issueVal>\n        <issueLvl>…</issueLvl>\n        <issueTime>…</issueTime>\n        <moveName>…</moveName>\n        <clearTime>…</clearTime>\n      </item>\n    </items>\n    <numOfRows>1</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>160</totalCount>\n  </body>\n</response>",
+  "skeleton": true
+}

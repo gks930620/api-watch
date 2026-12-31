@@ -1,0 +1,14 @@
+{
+  "api": "15094775",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetKrxListedInfoService_V3/getItemInfo_V3?serviceKey=***&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<response>\n    <header>\n        <resultCode>00</resultCode>\n        <resultMsg>NORMAL SERVICE.</resultMsg>\n    </header>\n    <body>\n        <numOfRows>3</numOfRows>\n        <pageNo>1</pageNo>\n        <totalCount>4404338</totalCount>\n        <items>\n            <item>\n                <basDt>20261218</basDt>\n                <srtnCd>A900110</srtnCd>\n                <isinCd>HK0000057197</isinCd>\n                <mrktCtg>KOSDAQ</mrktCtg>\n                <itmsNm>딥커머스</itmsNm>\n                <crno>0000000000000</crno>\n                <corpNm>딥커머스리미티드</corpNm>\n            </item>\n            <item>\n                <basDt>20261218</basDt>\n                <srtnCd>A900270</srtnCd>\n                <isinCd>HK0000214814</isinCd>\n                <mrktCtg>KOSDAQ</mrktCtg>\n                <itmsNm>헝셩그룹</itmsNm>\n                <crno>0000000000000</crno>\n                <corpNm>헝셩그룹유한회사</corpNm>\n            </item>\n            <item>\n                <basDt>20261218</basDt>\n                <srtnCd>A900260</srtnCd>\n                <isinCd>HK0000295359</isinCd>\n                <mrktCtg>KOSDAQ</mrktCtg>\n                <itmsNm>로스웰</itmsNm>\n                <crno>0000000000000</crno>\n                <corpNm>로스웰인터내셔널유한회사</corpNm>\n            </item>\n        </items>\n    </body>\n</response>\n"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15102108",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1220000/Newtrade/getNewtradeList?serviceKey=***&strtYymm=201601&endYymm=201601",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>정상서비스.</resultMsg></header><body><items><item><balPayments>4938519466</balPayments><expCnt>606149</expCnt><expDlr>36260420221</expDlr><impCnt>1189202</impCnt><impDlr>31321900755</impDlr><year>2016.01</year></item><item><balPayments>4938519466</balPayments><expCnt>606149</expCnt><expDlr>36260420221</expDlr><impCnt>1189202</impCnt><impDlr>31321900755</impDlr><year>총계</year></item></items></body></response>"
+}

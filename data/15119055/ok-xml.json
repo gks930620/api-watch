@@ -1,0 +1,14 @@
+{
+  "api": "15119055",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:59:26.513Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/diseaseInfoService1/getDissByAreaStats1?serviceKey=***&numOfRows=3&pageNo=1&year=2022&sickCd=A00&sickType=1&medTp=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><lcName>서울</lcName><ptntCnt>18</ptntCnt><rvdInsupBrdnAmt>633</rvdInsupBrdnAmt><rvdRpeTamtAmt>887</rvdRpeTamtAmt><sickCd>A00</sickCd><sickNm>콜레라</sickNm><specCnt>23</specCnt><vstDdcnt>23</vstDdcnt></item><item><lcName>부산</lcName><ptntCnt>5</ptntCnt><rvdInsupBrdnAmt>1747</rvdInsupBrdnAmt><rvdRpeTamtAmt>2523</rvdRpeTamtAmt><sickCd>A00</sickCd><sickNm>콜레라</sickNm><specCnt>7</specCnt><vstDdcnt>11</vstDdcnt></item><item><lcName>인천</lcName><ptntCnt>3</ptntCnt><rvdInsupBrdnAmt>8265</rvdInsupBrdnAmt><rvdRpeTamtAmt>10278</rvdRpeTamtAmt><sickCd>A00</sickCd><sickNm>콜레라</sickNm><specCnt>4</specCnt><vstDdcnt>27</vstDdcnt></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>15</totalCount></body></response>"
+}

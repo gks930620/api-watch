@@ -1,0 +1,21 @@
+{
+  "api": "15154822",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1741000/pharmacies/history?serviceKey=***&pageNo=1&numOfRows=1&returnType=json&cond%5BOPN_ATMY_GRP_CD%3A%3AEQ%5D=3000000&cond%5BBASE_DATE%3A%3AEQ%5D=20261224",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [
+    "TELNO",
+    "BPLC_NM",
+    "LOTNO_ADDR",
+    "ROAD_NM_ADDR",
+    "CRD_INFO_X",
+    "CRD_INFO_Y"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"},\"body\":{\"dataType\":\"json\",\"numOfRows\":1,\"pageNo\":1,\"totalCount\":494,\"items\":{\"item\":[{\"PMCY_SALS_AREA\":37,\"DAT_UPDT_PNT\":\"2026-12-01 22:30:25\",\"CLSBIZ_YMD\":null,\"LOTNO_ADDR\":\"(가림)\",\"TCBIZ_END_YMD\":null,\"MNG_NO\":\"PHMD120263000034084000013\",\"TCBIZ_BGNG_YMD\":null,\"SALS_STTS_CD\":\"01\",\"ROAD_NM_ZIP\":\"03116\",\"LAST_MDFCN_PNT\":\"2026-11-30 11:35:13\",\"ROAD_NM_ADDR\":\"(가림)\",\"BPLC_NM\":\"(가림)\",\"DTL_SALS_STTS_NM\":\"영업중\",\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"I\",\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"CRD_INFO_Y\":\"(가림)\",\"LCPMT_YMD\":\"2026-11-30\",\"CRD_INFO_X\":\"(가림)\",\"DSGN_YMD\":\"2026-11-30\",\"DTL_SALS_STTS_CD\":\"13\",\"LCPMT_RTRCN_YMD\":null,\"TELNO\":\"(가림)\"}]}}}}"
+}

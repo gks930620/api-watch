@@ -1,0 +1,15 @@
+{
+  "api": "15059612",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:35:48.501Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetStocLendBorrInfoService_V2/getStLendAndBorrItemRank_V2?serviceKey=***&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/plain;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<response>\n    <header>\n        <resultCode>00</resultCode>\n        <resultMsg>NORMAL SERVICE.</resultMsg>\n    </header>\n    <body>\n        <numOfRows>3</numOfRows>\n        <pageNo>1</pageNo>\n        <totalCount>8331717</totalCount>\n        <items>\n            <item>\n                <basDt>…</basDt>\n                <isinCd>…</isinCd>\n                <isinCdNm>…</isinCdNm>\n                <lnbBal>…</lnbBal>\n                <lnbCclStckCnt>…</lnbCclStckCnt>\n                <lnbRmanStckCnt>…</lnbRmanStckCnt>\n                <lnbScrtDcd>…</lnbScrtDcd>\n                <lnbScrtDcdNm>…</lnbScrtDcdNm>\n                <rcalRdptStckCnt>…</rcalRdptStckCnt>\n                <rdptStckCnt>…</rdptStckCnt>\n            </item>\n            <item>\n                <basDt>…</basDt>\n                <isinCd>…</isinCd>\n                <isinCdNm>…</isinCdNm>\n                <lnbBal>…</lnbBal>\n                <lnbCclStckCnt>…</lnbCclStckCnt>\n                <lnbRmanStckCnt>…</lnbRmanStckCnt>\n                <lnbScrtDcd>…</lnbScrtDcd>\n                <lnbScrtDcdNm>…</lnbScrtDcdNm>\n                <rcalRdptStckCnt>…</rcalRdptStckCnt>\n                <rdptStckCnt>…</rdptStckCnt>\n            </item>\n            <item>\n                <basDt>…</basDt>\n                <isinCd>…</isinCd>\n                <isinCdNm>…</isinCdNm>\n                <lnbBal>…</lnbBal>\n                <lnbCclStckCnt>…</lnbCclStckCnt>\n                <lnbRmanStckCnt>…</lnbRmanStckCnt>\n                <lnbScrtDcd>…</lnbScrtDcd>\n                <lnbScrtDcdNm>…</lnbScrtDcdNm>\n                <rcalRdptStckCnt>…</rcalRdptStckCnt>\n                <rdptStckCnt>…</rdptStckCnt>\n            </item>\n        </items>\n    </body>\n</response>\n",
+  "skeleton": true
+}

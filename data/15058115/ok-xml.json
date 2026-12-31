@@ -1,0 +1,23 @@
+{
+  "api": "15058115",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551015/API8_2/raceHorseInfo_2?ServiceKey=***&pageNo=1&numOfRows=3&hr_name=%EA%B0%80%EA%B0%80%EB%82%98&hr_no=0041647&meet=1&act_gubun=n",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [
+    "owName",
+    "owNameEn",
+    "jkName",
+    "jkNameEn",
+    "trName",
+    "trNameEn",
+    "brNm",
+    "brPoNm"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><birthday>20170210</birthday><chaksunT>36480000</chaksunT><faHrName>라이언메탈</faHrName><faHrNo>0034637</faHrNo><hrLastAmt>매입</hrLastAmt><hrName>가가나</hrName><hrNo>0041647</hrNo><meet>서울</meet><moHrName>스트롱윈드</moHrName><moHrNo>0031221</moHrNo><name>한국</name><ord1CntT>1</ord1CntT><ord1CntY>0</ord1CntY><ord2CntT>1</ord2CntT><ord2CntY>0</ord2CntY><ord3CntT>2</ord3CntT><ord3CntY>0</ord3CntY><owName>(가림)</owName><owNo>-</owNo><rank>-</rank><rating>0</rating><rcCntT>17</rcCntT><rcCntY>0</rcCntY><sex>수</sex><trName>(가림)</trName><trNo>-</trNo></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>"
+}

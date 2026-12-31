@@ -1,0 +1,15 @@
+{
+  "api": "15073855",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:35:48.501Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552584/ArpltnStatsSvc/getMsrstnAcctoRDyrg?serviceKey=***&numOfRows=3&pageNo=1&inqBginDt=20261221&inqEndDt=20261221&msrstnName=%EA%B0%95%EB%82%A8%EA%B5%AC",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<response>\n  <header>\n    <resultCode>00</resultCode>\n    <resultMsg>NORMAL_CODE</resultMsg>\n  </header>\n  <body>\n    <items>\n      <item>\n        <msurDt>…</msurDt>\n        <so2Value>…</so2Value>\n        <coValue>…</coValue>\n        <msrstnName>…</msrstnName>\n        <pm10Value>…</pm10Value>\n        <no2Value>…</no2Value>\n        <o3Value>…</o3Value>\n        <pm25Value>…</pm25Value>\n      </item>\n    </items>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>1</totalCount>\n  </body>\n</response>",
+  "skeleton": true
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15084817",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1400377/forestPointV2/forestPointListGeongugSearchV2?ServiceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><analdate>2026-12-21 22</analdate><area>     625,769</area><d1>100</d1><d2>0</d2><d3>0</d3><d4>0</d4><doname>전국</doname><maxi>47</maxi><meanavg>20</meanavg><mini>6</mini><regioncode>0</regioncode><searchcd>jeongug</searchcd><std>5</std></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>"
+}

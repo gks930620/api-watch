@@ -1,0 +1,14 @@
+{
+  "api": "15047817",
+  "sample": "attempt",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B190021/mmavXrtInfoInq/getmmavXrtInfoInq?ServiceKey=***&inqYm=202307&cocuCd=KRW&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"HTTP_ERROR\",\n      \"returnAuthMsg\": \"HTTP 에러\",\n      \"returnReasonCode\": \"04\"\n    }\n  }\n}\n"
+}

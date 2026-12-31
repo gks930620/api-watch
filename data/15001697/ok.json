@@ -1,0 +1,14 @@
+{
+  "api": "15001697",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:55:16.004Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/codeInfoService/getAddrCodeList?ServiceKey=***&pageNo=1&numOfRows=3&addrTp=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"addrCd\":110000,\"addrCdNm\":\"서울\"},{\"addrCd\":360000,\"addrCdNm\":\"전남광주\"},{\"addrCd\":210000,\"addrCdNm\":\"부산\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":16}}}"
+}

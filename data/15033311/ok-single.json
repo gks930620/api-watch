@@ -1,0 +1,16 @@
+{
+  "api": "15033311",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B553748/CertCompanyListService2/getCertCompanyListService2?ServiceKey=***&appointno=2018-6-0116&company=%EA%B6%8C%EB%86%8D%EC%9E%A5&returnType=json&pageNo=1&numOfRows=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/json;charset=UTF-8",
+  "masked": [
+    "ceoname"
+  ],
+  "body": "{\"body\":{\"items\":[{\"item\":{\"businessitemNm\":\"육 계\",\"businesstype\":\"56\",\"issueenddate\":\"2027-08-30\",\"companykind\":\"BIZ046\",\"productGb\":\"축산물\",\"businessitem\":\"72\",\"rnum\":\"1\",\"issuedate\":\"2018-08-31\",\"area1\":\"충청남도\",\"company\":\"권농장\",\"area2\":\"홍성군\",\"companykindNm\":\"농장\",\"appointno\":\"2018-6-0116\",\"businesstypeNm\":\"가축사육업\"}}],\"totalCount\":\"1\",\"pageNo\":\"1\",\"numOfRows\":\"1\"},\"header\":{\"resultCode\":\"OK\",\"resultMessage\":\"success\"}}"
+}

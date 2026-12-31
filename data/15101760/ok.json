@@ -1,0 +1,16 @@
+{
+  "api": "15101760",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/JpnService2/locationBasedList2?serviceKey=***&numOfRows=3&pageNo=1&MobileOS=ETC&MobileApp=AppTest&_type=json&arrange=C&mapX=126.981611&mapY=37.568477&radius=1000&contentTypeId=79&modifiedtime=20261220&lDongRegnCd=11&lDongSignguCd=110&lclsSystm1=SH&lclsSystm2=SH05&lclsSystm3=SH050200",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [
+    "tel"
+  ],
+  "body": "{\"response\": {\"header\":{\"resultCode\":\"0000\",\"resultMsg\":\"OK\"},\"body\": {\"items\": {\"item\":[{\"addr1\":\"ソウル特別市チョンノ区チョンノ3ガ\",\"addr2\":\"\",\"areacode\":\"\",\"cat1\":\"\",\"cat2\":\"\",\"cat3\":\"\",\"contentid\":\"292050\",\"contenttypeid\":\"79\",\"createdtime\":\"20040319023437\",\"dist\":\"926.6729820352163\",\"firstimage\":\"https://tong.visitkorea.or.kr/cms/resource/58/3571858_image2_1.jpg\",\"firstimage2\":\"https://tong.visitkorea.or.kr/cms/resource/58/3571858_image3_1.jpg\",\"cpyrhtDivCd\":\"Type1\",\"mapx\":\"126.9917311536\",\"mapy\":\"37.5704772381\",\"mlevel\":\"6\",\"modifiedtime\":\"20261220231524\",\"sigungucode\":\"\",\"tel\":\"(가림)\",\"title\":\"鐘路3街貴金属専門商店街（종로3가 귀금속 전문상가）\",\"lDongRegnCd\":\"11\",\"lDongSignguCd\":\"110\",\"lclsSystm1\":\"SH\",\"lclsSystm2\":\"SH05\",\"lclsSystm3\":\"SH050200\",\"zipcode\":\"03139\"},{\"addr1\":\"ソウル特別市 鐘路区 仁寺洞9キル7\",\"addr2\":\"\",\"areacode\":\"\",\"cat1\":\"\",\"cat2\":\"\",\"cat3\":\"\",\"contentid\":\"988398\",\"contenttypeid\":\"79\",\"createdtime\":\"20100330021856\",\"dist\":\"580.3568004082339\",\"firstimage\":\"https://tong.visitkorea.or.kr/cms/resource/60/3502260_image2_1.JPG\",\"firstimage2\":\"https://tong.visitkorea.or.kr/cms/resource/60/3502260_image3_1.JPG\",\"cpyrhtDivCd\":\"Type3\",\"mapx\":\"126.9841012615\",\"mapy\":\"37.5733100880\",\"mlevel\":\"6\",\"modifiedtime\":\"20261220020242\",\"sigungucode\":\"\",\"tel\":\"(가림)\",\"title\":\"ナイフギャラリー（나이프갤러리）\",\"lDongRegnCd\":\"11\",\"lDongSignguCd\":\"110\",\"lclsSystm1\":\"SH\",\"lclsSystm2\":\"SH05\",\"lclsSystm3\":\"SH050200\",\"zipcode\":\"03149\"}]},\"numOfRows\":2,\"pageNo\":1,\"totalCount\":2}}}"
+}

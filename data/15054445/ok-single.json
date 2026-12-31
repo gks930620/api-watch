@@ -1,0 +1,14 @@
+{
+  "api": "15054445",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:57:50.456Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/dgamtCrtrInfoService1.2/getDgamtList?ServiceKey=***&numOfRows=1&pageNo=1&mdsCd=G03900131&itmNm=%ED%94%BC%EB%A0%8C%EC%A0%95&mnfEntpNm=%EA%B1%B4%EC%9D%BC&adtStaDd=20050401&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"adtStaDd\":20050401,\"chgAfMdsCd\":\"G09900011\",\"gnlNmCd\":\"250401ATB\",\"injcPthNm\":\"내복\",\"itmNm\":\"레스피렌정\",\"mdsCd\":\"G03900131\",\"meftDivNo\":222,\"mnfEntpNm\":\"건일제약\",\"mxCprc\":0,\"nomNm\":1,\"optCpmdImplTpNm\":\"향정신성의약품\",\"payTpNm\":\"삭제\",\"sbstPsblTpNm\":\"동등+대조(동등)\",\"spcGnlTpNm\":\"전문\",\"unit\":\"정\"}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":1}}}"
+}

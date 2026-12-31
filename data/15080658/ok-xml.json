@@ -1,0 +1,14 @@
+{
+  "api": "15080658",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/6410000/baseinfoservice/v2/getBaseInfoItemv2?serviceKey=***",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"comMsgHeader\":\"\",\"msgHeader\":{\"queryTime\":\"2026-12-27 20:45:13.394\",\"resultCode\":0,\"resultMessage\":\"정상적으로 처리되었습니다.\"},\"msgBody\":{\"baseInfoItem\":{\"areaDownloadUrl\":\"http:\\/\\/openapi.gbis.go.kr\\/ws\\/download?area20261227V2.txt\",\"areaVersion\":20261227,\"routeDownloadUrl\":\"http:\\/\\/openapi.gbis.go.kr\\/ws\\/download?route20261227V2.txt\",\"routeLineDownloadUrl\":\"http:\\/\\/openapi.gbis.go.kr\\/ws\\/download?routeline20261227V2.txt\",\"routeLineVersion\":20261227,\"routeStationDownloadUrl\":\"http:\\/\\/openapi.gbis.go.kr\\/ws\\/download?routestation20261227V2.txt\",\"routeStationVersion\":20261227,\"routeVersion\":20261227,\"stationDownloadUrl\":\"http:\\/\\/openapi.gbis.go.kr\\/ws\\/download?station20261227V2.txt\",\"stationVersion\":20261227,\"vehicleDownloadUrl\":\"http:\\/\\/openapi.gbis.go.kr\\/ws\\/download?vehicle20261227V2.txt\",\"vehicleVersion\":20261227}}}}"
+}

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><response>
+    <header>
+        <reqNo>67917836</reqNo>
+        <resultCode>00</resultCode>
+        <resultMsg>NORMAL SERVICE.</resultMsg>
+    </header>
+    <body>
+        <items>
+            <item>
+                <desertionNo>469569202601310</desertionNo>
+                <happenDt>20261208</happenDt>
+                <happenPlace>세종시 조치원읍 하천주변</happenPlace>
+                <kindFullNm>[고양이] 한국 고양이</kindFullNm>
+                <upKindCd>422400</upKindCd>
+                <kindCd>000200</kindCd>
+                <age>2026(년생)</age>
+                <weight>2.95(Kg)</weight>
+                <noticeNo>세종-세종-2026-00384</noticeNo>
+                <processState>보호중</processState>
+                <sexCd>F</sexCd>
+                <careNm>세종유기동물보호센터</careNm>
+                <careTel>010-0000-0000</careTel>
+                <careAddr>세종특별자치시 예시로 1</careAddr>
+                <careOwnerNm>홍길동</careOwnerNm>
+                <orgNm>세종특별자치시</orgNm>
+                <updTm>2026-12-08 22:33:28.0</updTm>
+            </item>
+            <item>
+                <desertionNo>469569202601309</desertionNo>
+                <happenDt>20261208</happenDt>
+                <happenPlace>세종시 조치원읍 조치원3길 53</happenPlace>
+                <kindFullNm>[개] 믹스견</kindFullNm>
+                <upKindCd>417000</upKindCd>
+                <kindCd>000114</kindCd>
+                <age>2019(년생)</age>
+                <weight>4.75(Kg)</weight>
+                <noticeNo>세종-세종-2026-00383</noticeNo>
+                <processState>보호중</processState>
+                <sexCd>F</sexCd>
+                <careNm>세종유기동물보호센터</careNm>
+                <careTel>010-0000-0000</careTel>
+                <careAddr>세종특별자치시 예시로 1</careAddr>
+                <careOwnerNm>홍길동</careOwnerNm>
+                <orgNm>세종특별자치시</orgNm>
+                <updTm>2026-12-08 22:33:28.0</updTm>
+            </item>
+        </items>
+        <numOfRows>2</numOfRows>
+        <pageNo>1</pageNo>
+        <totalCount>6255</totalCount>
+    </body>
+</response>

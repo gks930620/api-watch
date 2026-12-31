@@ -1,0 +1,14 @@
+{
+  "api": "15128559",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/LocgoHubTarService1/areaBasedList1?serviceKey=***&pageNo=1&numOfRows=3&MobileOS=ETC&MobileApp=AppTest&baseYm=202503&areaCd=11&signguCd=11530",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header>\n  <resultCode>0000</resultCode>\n  <resultMsg>OK</resultMsg>\n</header><body><items>\n  <item>\n    <baseYm>202503</baseYm>\n    <mapX>126.882825790362000</mapX>\n    <mapY>37.501164213239000</mapY>\n    <areaCd>11</areaCd>\n    <areaNm>서울특별시</areaNm>\n    <signguCd>11530</signguCd>\n    <signguNm>구로구</signguNm>\n    <hubTatsCd>b5ef6787d594080cd54b65a9bc884a9b</hubTatsCd>\n    <hubTatsNm>NC백화점/신구로점</hubTatsNm>\n    <hubCtgryLclsNm>관광지</hubCtgryLclsNm>\n    <hubCtgryMclsNm>쇼핑</hubCtgryMclsNm>\n    <hubRank>1</hubRank>\n  </item>\n  <item>\n    <baseYm>202503</baseYm>\n    <mapX>126.889241804891000</mapX>\n    <mapY>37.508691159691000</mapY>\n    <areaCd>11</areaCd>\n    <areaNm>서울특별시</areaNm>\n    <signguCd>11530</signguCd>\n    <signguNm>구로구</signguNm>\n    <hubTatsCd>ceee892d52a74a0205e1902abf00b5b7</hubTatsCd>\n    <hubTatsNm>현대백화점/디큐브시티점</hubTatsNm>\n    <hubCtgryLclsNm>관광지</hubCtgryLclsNm>\n    <hubCtgryMclsNm>쇼핑</hubCtgryMclsNm>\n    <hubRank>2</hubRank>\n  </item>\n  <item>\n    <baseYm>202503</baseYm>\n    <mapX>126.859195176504000</mapX>\n    <mapY>37.498510811254200</mapY>\n    <areaCd>11</areaCd>\n    <areaNm>서울특별시</areaNm>\n    <signguCd>11530</signguCd>\n    <signguNm>구로구</signguNm>\n    <hubTatsCd>42e31df078dda2b15c4dca3fbc4c9e5c</hubTatsCd>\n    <hubTatsNm>아이파크몰/고척점</hubTatsNm>\n    <hubCtgryLclsNm>관광지</hubCtgryLclsNm>\n    <hubCtgryMclsNm>쇼핑</hubCtgryMclsNm>\n    <hubRank>3</hubRank>\n  </item>\n</items>  <numOfRows>3</numOfRows>\n  <pageNo>1</pageNo>\n  <totalCount>76</totalCount>\n</body></response>"
+}

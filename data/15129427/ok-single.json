@@ -1,0 +1,19 @@
+{
+  "api": "15129427",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1230000/ao/CntrctInfoService/getCntrctInfoListThng?serviceKey=***&pageNo=1&numOfRows=1&type=json&inqryDiv=1&inqryBgnDt=202612200000&inqryEndDt=202612262359",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "cntrctInsttOfclFaxNo",
+    "cntrctInsttOfclTelNo",
+    "cntrctInsttOfclNm",
+    "corpList"
+  ],
+  "body": "{\"response\": {\n  \"header\": {\n    \"resultCode\": \"00\",\n    \"resultMsg\": \"정상\"\n  },\n  \"body\": {\n    \"items\": [\n      {\n        \"untyCntrctNo\": \"R26TE21142757\",\n        \"bsnsDivNm\": \"물품\",\n        \"dcsnCntrctNo\": \"\",\n        \"cntrctRefNo\": \"R26TA0258085000\",\n        \"cntrctNm\": \"병해충 사전 방제를 위한 작목별 영농달력 제작\",\n        \"cmmnCntrctYn\": \"N\",\n        \"lngtrmCtnuDivNm\": \"신규\",\n        \"cntrctCnclsDate\": \"\",\n        \"cntrctPrd\": \"\",\n        \"baseLawNm\": \"지방계약법 (제25조제1항5호나목)\",\n        \"totCntrctAmt\": \"0\",\n        \"thtmCntrctAmt\": \"7595250\",\n        \"grntymnyRate\": \"10\",\n        \"cntrctInfoUrl\": \"http://www.g2b.go.kr\",\n        \"payDivNm\": \"직불\",\n        \"reqNo\": \"\",\n        \"ntceNo\": \"\",\n        \"cntrctInsttCd\": \"5600006\",\n        \"cntrctInsttNm\": \"경기도 포천시 농업기술센터\",\n        \"cntrctInsttJrsdctnDivNm\": \"지방자치단체\",\n        \"cntrctInsttChrgDeptNm\": \"농업지원과 지도기획팀\",\n        \"cntrctInsttOfclNm\": \"(가림)\",\n        \"cntrctInsttOfclTelNo\": \"(가림)\",\n        \"cntrctInsttOfclFaxNo\": \"(가림)\",\n        \"dminsttList\": \"[1^5600006^경기도 포천시 농업기술센터^지방자치단체^^^]\",\n        \"corpList\": \"(가림)\",\n        \"cntrctDtlInfoUrl\": \"https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02580850&ctrtChgOrd=00&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y\",\n        \"crdtrNm\": \"포천시농업기술센터소장\",\n        \"baseDtls\": \"추정가격 2천만원 이하 물품 또는 용역\",\n        \"cntrctCnclsMthdNm\": \"수의계약\",\n        \"rgstDt\": \"2026-12-20 01:32:17\",\n        \"chgDt\": \"\",\n        \"dfrcmpnstRt\": \"0.08\",\n        \"pubPrcrmntClsfcNo\": \"\",\n        \"pubPrcrmntClsfcNm\": \"\",\n        \"pubPrcrmntMidClsfcNm\": \"\",\n        \"pubPrcrmntLrgClsfcNm\": \"\",\n        \"cntrctDate\": \"2026-12-21\",\n        \"infoBizYn\": \"N\"\n      }\n    ],\n    \"numOfRows\": 1,\n    \"pageNo\": 1,\n    \"totalCount\": 17508\n  }\n}}"
+}

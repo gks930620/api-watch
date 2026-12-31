@@ -1,0 +1,14 @@
+{
+  "api": "15158417",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1690000/BidResultInfoService/getDmstcCmpetBidResultList?serviceKey=***&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"bidMth\":\"총액제\",\"bidNm\":\"26-F-유선통신체계 증축 관급자재(자동제어) 제조\",\"bidResult\":\"순위확정\",\"cntrctMth\":\"제한경쟁\",\"dcsNo\":49057,\"demandYear\":2026,\"iemNo\":\"***\",\"opengDate\":20261221,\"opengDt\":202612211130,\"ornt\":\"공군교육사령부\",\"orntCode\":\"HCM\",\"pblancNo\":\"HCM0042\",\"pblancOdr\":2,\"pblancSe\":\"재공고\",\"sucbidrDecsnMth\":\"적격심사제\"}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":155}}}"
+}

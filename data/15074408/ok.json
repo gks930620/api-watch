@@ -1,0 +1,14 @@
+{
+  "api": "15074408",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList?serviceKey=***&numOfRows=3&pageNo=1&dataFormat=json&qualgbCd=T&implYy=2026",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE\"},\"body\":{\"items\":[{\"implYy\":\"2026\",\"implSeq\":107,\"qualgbCd\":\"T\",\"qualgbNm\":\"국가기술자격\",\"description\":\"국가기술자격 기능사 (2026년도 제107회)\",\"docRegStartDt\":\"\",\"docRegEndDt\":\"\",\"docExamStartDt\":\"\",\"docExamEndDt\":\"\",\"docPassDt\":\"\",\"pracRegStartDt\":\"20261127\",\"pracRegEndDt\":\"20261127\",\"pracExamStartDt\":\"20261207\",\"pracExamEndDt\":\"20261216\",\"pracPassDt\":\"20261222\"},{\"implYy\":\"2026\",\"implSeq\":106,\"qualgbCd\":\"T\",\"qualgbNm\":\"국가기술자격\",\"description\":\"국가기술자격 기능사 (2026년도 제106회)\",\"docRegStartDt\":\"\",\"docRegEndDt\":\"\",\"docExamStartDt\":\"\",\"docExamEndDt\":\"\",\"docPassDt\":\"\",\"pracRegStartDt\":\"20261002\",\"pracRegEndDt\":\"20261002\",\"pracExamStartDt\":\"20261012\",\"pracExamEndDt\":\"20261023\",\"pracPassDt\":\"20261029\"},{\"implYy\":\"2026\",\"implSeq\":105,\"qualgbCd\":\"T\",\"qualgbNm\":\"국가기술자격\",\"description\":\"국가기술자격 기능사 (2026년도 제105회)\",\"docRegStartDt\":\"\",\"docRegEndDt\":\"\",\"docExamStartDt\":\"\",\"docExamEndDt\":\"\",\"docPassDt\":\"\",\"pracRegStartDt\":\"20260807\",\"pracRegEndDt\":\"20260807\",\"pracExamStartDt\":\"20260818\",\"pracExamEndDt\":\"20260828\",\"pracPassDt\":\"20260903\"}],\"numOfRows\":3,\"pageNo\":1,\"totalCount\":74}}"
+}

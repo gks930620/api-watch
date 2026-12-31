@@ -1,0 +1,14 @@
+{
+  "api": "15099110",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B500001/dam/sluicePresentCondition/hourlist?serviceKey=***&pageNo=1&numOfRows=3&damcode=2022510&stdt=2018-10-01&eddt=2018-10-01",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><inflowqy>236.038</inflowqy><lowlevel>0.74</lowlevel><obsrdt>10-01 01시 </obsrdt><rf>0.000</rf><rsvwtqy>296.377</rsvwtqy><rsvwtrt>96.5</rsvwtrt><totdcwtrqy>108.649</totdcwtrqy></item><item><inflowqy>366.390</inflowqy><lowlevel>0.76</lowlevel><obsrdt>10-01 02시 </obsrdt><rf>0.000</rf><rsvwtqy>297.295</rsvwtqy><rsvwtrt>96.8</rsvwtrt><totdcwtrqy>111.334</totdcwtrqy></item><item><inflowqy>242.839</inflowqy><lowlevel>0.77</lowlevel><obsrdt>10-01 03시 </obsrdt><rf>0.000</rf><rsvwtqy>297.755</rsvwtqy><rsvwtrt>96.9</rsvwtrt><totdcwtrqy>115.172</totdcwtrqy></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>24</totalCount></body></response>"
+}

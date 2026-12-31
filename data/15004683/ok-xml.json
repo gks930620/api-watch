@@ -1,0 +1,16 @@
+{
+  "api": "15004683",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/6260000/BusanPblcPrkngInfoService/getPblcPrkngInfo?ServiceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [
+    "tponNum"
+  ],
+  "body": "<response><header><resultMsg>NORMAL_CODE</resultMsg><resultCode>00</resultCode></header><body><totalCount>615</totalCount><items><item><oprt_fm/><guNm>부산광역시 사하구청</guNm><pkNam>감천2동천마산산복도로</pkNam><mgntNum>2009000012</mgntNum><doroAddr>-</doroAddr><jibunAddr>사하구 감천2동 13-1114</jibunAddr><tponNum>(가림)</tponNum><pkFm>노상</pkFm><pkCnt>77</pkCnt><svcSrtTe>-</svcSrtTe><svcEndTe>-</svcEndTe><satSrtTe>-</satSrtTe><satEndTe>-</satEndTe><hldSrtTe>-</hldSrtTe><hldEndTe>-</hldEndTe><ldRtg>기타</ldRtg><tenMin>0</tenMin><ftDay>0</ftDay><ftMon>0</ftMon><xCdnt>35.093</xCdnt><yCdnt>129.011</yCdnt><fnlDt>08/24/2009</fnlDt><pkGubun>공영</pkGubun><bujeGubun>-</bujeGubun><oprDay>-</oprDay><feeInfo>-</feeInfo><pkBascTime>10</pkBascTime><pkAddTime>10</pkAddTime><feeAdd>0</feeAdd><ftDayApplytime>-</ftDayApplytime><payMtd>-</payMtd><spclNote>-</spclNote><currava>-</currava></item><item><oprt_fm/><guNm>부산광역시 사하구청</guNm><pkNam>당리동 소규모공동</pkNam><mgntNum>2009000014</mgntNum><doroAddr>-</doroAddr><jibunAddr>사하구 당리동 78-1</jibunAddr><tponNum>(가림)</tponNum><pkFm>노외</pkFm><pkCnt>20</pkCnt><svcSrtTe>00:00</svcSrtTe><svcEndTe>24:00</svcEndTe><satSrtTe>-</satSrtTe><satEndTe>-</satEndTe><hldSrtTe>-</hldSrtTe><hldEndTe>-</hldEndTe><ldRtg>4</ldRtg><tenMin>0</tenMin><ftDay>0</ftDay><ftMon>40000</ftMon><xCdnt>35.105</xCdnt><yCdnt>128.976</yCdnt><fnlDt>01/03/2010</fnlDt><pkGubun>공영</pkGubun><bujeGubun>-</bujeGubun><oprDay>-</oprDay><feeInfo>-</feeInfo><pkBascTime>10</pkBascTime><pkAddTime>10</pkAddTime><feeAdd>0</feeAdd><ftDayApplytime>-</ftDayApplytime><payMtd>-</payMtd><spclNote>-</spclNote><currava>-</currava></item><item><oprt_fm/><guNm>부산광역시 사하구청</guNm><pkNam>신평1동 백남탕옆 소규모공동주차장</pkNam><mgntNum>2009000015</mgntNum><doroAddr>-</doroAddr><jibunAddr>사하구 신평1동 84-11</jibunAddr><tponNum>(가림)</tponNum><pkFm>노외</pkFm><pkCnt>20</pkCnt><svcSrtTe>00:00</svcSrtTe><svcEndTe>24:00</svcEndTe><satSrtTe>-</satSrtTe><satEndTe>-</satEndTe><hldSrtTe>-</hldSrtTe><hldEndTe>-</hldEndTe><ldRtg>4</ldRtg><tenMin>0</tenMin><ftDay>0</ftDay><ftMon>40000</ftMon><xCdnt>35.091</xCdnt><yCdnt>128.976</yCdnt><fnlDt>01/03/2010</fnlDt><pkGubun>공영</pkGubun><bujeGubun>-</bujeGubun><oprDay>-</oprDay><feeInfo>-</feeInfo><pkBascTime>10</pkBascTime><pkAddTime>10</pkAddTime><feeAdd>0</feeAdd><ftDayApplytime>-</ftDayApplytime><payMtd>-</payMtd><spclNote>-</spclNote><currava>-</currava></item></items><pageNo>1</pageNo><numOfRows>3</numOfRows></body></response>"
+}

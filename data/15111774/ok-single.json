@@ -1,0 +1,14 @@
+{
+  "api": "15111774",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/CsmtcsIngdCpntInfoService01/getCsmtcsIngdCpntInfoService01?serviceKey=***&pageNo=1&numOfRows=1&type=json&INGR_KOR_NAME=%EA%B0%80%EA%B3%B5%EC%86%8C%EA%B8%88",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":1,\"numOfRows\":1,\"items\":[{\"INGR_KOR_NAME\":\"가공소금\",\"INGR_ENG_NAME\":null,\"CAS_NO\":null,\"ORIGIN_MAJOR_KOR_NAME\":null,\"INGR_SYNONYM\":null}]}}"
+}

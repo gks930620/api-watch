@@ -1,0 +1,14 @@
+{
+  "api": "15095149",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/ImpactInfoServiceV2/getHWCntrmsrMthdV2?serviceKey=***&numOfRows=3&pageNo=1&dataType=json&clsfc=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"clsfc\":\"보건(일반인)\",\"value\":\"관심\",\"cntrmsrCode\":\"1101\",\"cntrmsrMthdShrt\":\"물 충분히 섭취, 격렬한 야외활동 자제\",\"cntrmsrMthd\":\"온열질환 발생 가능성이 있으니 물을 충분히 마시고, 낮에는 격렬한 야외 활동 가급적 자제\"},{\"clsfc\":\"보건(일반인)\",\"value\":\"관심\",\"cntrmsrCode\":\"1102\",\"cntrmsrMthdShrt\":\"가벼운 옷차림, 양산·모자·물병 지니기\",\"cntrmsrMthd\":\"온열질환 발생 가능성이 있으니 외출할 때 가벼운 옷차림 하기, 양산·모자·물병 지니기\"},{\"clsfc\":\"보건(일반인)\",\"value\":\"관심\",\"cntrmsrCode\":\"1103\",\"cntrmsrMthdShrt\":\"음식은 10℃이하에서 보관\",\"cntrmsrMthd\":\"식중독에 걸릴 수 있으니 음식은 완전히 익혀 먹고 10℃ 이하에서 보관\"}]},\"pageNo\":1,\"numOfRows\":3,\"totalCount\":18}}}"
+}

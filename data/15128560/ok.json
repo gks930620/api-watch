@@ -1,0 +1,14 @@
+{
+  "api": "15128560",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/TarRlteTarService1/searchKeyword1?serviceKey=***&pageNo=1&numOfRows=3&MobileOS=ETC&MobileApp=AppTest&baseYm=202503&areaCd=51&signguCd=51130&keyword=%EB%AE%A4%EC%A7%80%EC%97%84%EC%82%B0&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\": {\"header\":{\"resultCode\":\"0000\",\"resultMsg\":\"OK\"},\"body\": {\"items\": {\"item\":[{\"baseYm\":\"202503\",\"tAtsCd\":\"0bfeca2105aa7bf8d83e4622e5da19ec\",\"tAtsNm\":\"뮤지엄산\",\"areaCd\":\"51\",\"areaNm\":\"강원특별자치도\",\"signguCd\":\"51130\",\"signguNm\":\"원주시\",\"rlteTatsCd\":\"85f72636fc5aa3de9bcabe7b39daa546\",\"rlteTatsNm\":\"스톤크릭\",\"rlteRegnCd\":\"51\",\"rlteRegnNm\":\"강원특별자치도\",\"rlteSignguCd\":\"51130\",\"rlteSignguNm\":\"원주시\",\"rlteCtgryLclsNm\":\"음식\",\"rlteCtgryMclsNm\":\"음식\",\"rlteCtgrySclsNm\":\"카페/찻집\",\"rlteRank\":\"1\"},{\"baseYm\":\"202503\",\"tAtsCd\":\"0bfeca2105aa7bf8d83e4622e5da19ec\",\"tAtsNm\":\"뮤지엄산\",\"areaCd\":\"51\",\"areaNm\":\"강원특별자치도\",\"signguCd\":\"51130\",\"signguNm\":\"원주시\",\"rlteTatsCd\":\"31c13fce36918d9c6bab361f0fd20cc7\",\"rlteTatsNm\":\"황금들밥/오크밸리월송점\",\"rlteRegnCd\":\"51\",\"rlteRegnNm\":\"강원특별자치도\",\"rlteSignguCd\":\"51130\",\"rlteSignguNm\":\"원주시\",\"rlteCtgryLclsNm\":\"음식\",\"rlteCtgryMclsNm\":\"음식\",\"rlteCtgrySclsNm\":\"한식\",\"rlteRank\":\"2\"},{\"baseYm\":\"202503\",\"tAtsCd\":\"0bfeca2105aa7bf8d83e4622e5da19ec\",\"tAtsNm\":\"뮤지엄산\",\"areaCd\":\"51\",\"areaNm\":\"강원특별자치도\",\"signguCd\":\"51130\",\"signguNm\":\"원주시\",\"rlteTatsCd\":\"3816e6ec41e2c0ccbb821954d69a1e95\",\"rlteTatsNm\":\"오크밸리리조트/빌리지센터\",\"rlteRegnCd\":\"51\",\"rlteRegnNm\":\"강원특별자치도\",\"rlteSignguCd\":\"51130\",\"rlteSignguNm\":\"원주시\",\"rlteCtgryLclsNm\":\"관광지\",\"rlteCtgryMclsNm\":\"문화관광\",\"rlteCtgrySclsNm\":\"복합관광시설\",\"rlteRank\":\"3\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":50}}}"
+}

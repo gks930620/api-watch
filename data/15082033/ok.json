@@ -1,0 +1,14 @@
+{
+  "api": "15082033",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551408/rent-loan-rate-info/rate-list?serviceKey=***&pageNo=1&numOfRows=3&dataType=JSON",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"정상\"},\"body\":{\"pageNo\":1,\"totalCount\":18,\"numOfRows\":3,\"items\":[{\"bssYmdStart\":\"20261207\",\"interest4_1\":\"0\",\"interest3_2\":\"0\",\"interest4_2\":\"0\",\"interest2_1\":\"0\",\"interest1_2\":\"0\",\"interest3_1\":\"0\",\"interest2_2\":\"0\",\"interest1_1\":\"0\",\"bssYmdEnd\":\"20261213\",\"organId\":\"산업은행\",\"callCenter\":\"1588-1500\"},{\"bssYmdStart\":\"20261207\",\"interest4_1\":\"0\",\"interest3_2\":\"0\",\"interest4_2\":\"0\",\"interest2_1\":\"0\",\"interest1_2\":\"0\",\"interest3_1\":\"0\",\"interest2_2\":\"0\",\"interest1_1\":\"0\",\"bssYmdEnd\":\"20261213\",\"organId\":\"제주은행\",\"callCenter\":\"1588-0079\"},{\"bssYmdStart\":\"20261207\",\"interest4_1\":\"0\",\"interest3_2\":\"0\",\"interest4_2\":\"0\",\"interest2_1\":\"0\",\"interest1_2\":\"0\",\"interest3_1\":\"0\",\"interest2_2\":\"0\",\"interest1_1\":\"0\",\"bssYmdEnd\":\"20261213\",\"organId\":\"SC은행\",\"callCenter\":\"1588-1599\"}]}}"
+}

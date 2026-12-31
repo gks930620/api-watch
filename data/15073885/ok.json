@@ -1,0 +1,15 @@
+{
+  "api": "15073885",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:35:48.501Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552584/UlfptcaAlarmInqireSvc/getUlfptcaAlarmInfo?serviceKey=***&returnType=json&numOfRows=3&pageNo=1&year=2020",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\n  \"response\": {\n    \"body\": {\n      \"totalCount\": 304,\n      \"items\": [\n        {\n          \"clearVal\": \"…\",\n          \"sn\": \"…\",\n          \"districtName\": \"…\",\n          \"dataDate\": \"…\",\n          \"issueVal\": \"…\",\n          \"issueTime\": \"…\",\n          \"clearDate\": \"…\",\n          \"issueDate\": \"…\",\n          \"moveName\": \"…\",\n          \"clearTime\": \"…\",\n          \"issueGbn\": \"…\",\n          \"itemCode\": \"…\"\n        },\n        {\n          \"clearVal\": \"…\",\n          \"sn\": \"…\",\n          \"districtName\": \"…\",\n          \"dataDate\": \"…\",\n          \"issueVal\": \"…\",\n          \"issueTime\": \"…\",\n          \"clearDate\": \"…\",\n          \"issueDate\": \"…\",\n          \"moveName\": \"…\",\n          \"clearTime\": \"…\",\n          \"issueGbn\": \"…\",\n          \"itemCode\": \"…\"\n        },\n        {\n          \"clearVal\": \"…\",\n          \"sn\": \"…\",\n          \"districtName\": \"…\",\n          \"dataDate\": \"…\",\n          \"issueVal\": \"…\",\n          \"issueTime\": \"…\",\n          \"clearDate\": \"…\",\n          \"issueDate\": \"…\",\n          \"moveName\": \"…\",\n          \"clearTime\": \"…\",\n          \"issueGbn\": \"…\",\n          \"itemCode\": \"…\"\n        }\n      ],\n      \"pageNo\": 1,\n      \"numOfRows\": 3\n    },\n    \"header\": {\n      \"resultMsg\": \"NORMAL_CODE\",\n      \"resultCode\": \"00\"\n    }\n  }\n}",
+  "skeleton": true
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15125364",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552735/kisedKstartupService02/getBusinessInformation02?serviceKey=***&page=1&perPage=3&returnType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"currentCount\":3,\"data\":[{\"biz_category_cd\":\"cmrczn_Tab3\",\"biz_supt_bdgt_info\":\"(예산현황) 6억원 \\r\\n(지원규모) 개별보육실 14개사, 개방형 공간 입주 지원 \",\"biz_supt_ctnt\":\"멘토링, 창업교육, 스타트업 인큐베이팅 및 액셀러레이팅 등 지원 \",\"biz_supt_trgt_info\":\"도내 7년미만 (예비)창업기업 \",\"biz_yr\":2026,\"detl_pg_url\":\"www.k-startup.go.kr/web/contents/webFC_SP_NR.do?id=171259\\u0026page=1\\u0026schM=view\",\"supt_biz_chrct\":\"광역 단위 창업지원 전용 공간으로 스타트업 입주공간, 코워킹 스페이스, 시제품제작소 및 스튜디오, 회의실 등 시설‧공간 지원을 기반으로, 도내 예비창업자 및 창업기업 대상 멘토링, 창업교육, 창업 및 투자 생태계 네트워킹 행사 등 지원\",\"supt_biz_intrd_info\":\"유망 창업아이템과 혁신기술을 보유한 예비창업자 및 창업자를 발굴 및 선발하여 입주 공간 제공 및 우수 스타트업으로의 성장 도모\",\"supt_biz_titl_nm\":\"충남창업마루나비\"},{\"biz_category_cd\":\"cmrczn_Tab3\",\"biz_supt_bdgt_info\":\"(예산현황) 24억원(충남도비 9.24억, 천안시비 15.7억)\\r\\n(지원규모) 스타트업 95개사 내외 육성·지원\",\"biz_supt_ctnt\":\"입주공간, 스케일업(멘토링/투자연계지원 등), 글로벌 시장진출 지원 등 \",\"biz_supt_trgt_info\":\"그린스타트업타운 입주기업(또는 충남도 내 창업 7년 이하 스타트업)\",\"biz_yr\":2026,\"detl_pg_url\":\"www.k-startup.go.kr/web/contents/webFC_SP_NR.do?id=171260\\u0026page=1\\u0026schM=view\",\"supt_biz_chrct\":\"스타트업별 맞춤 스케일업 지원\",\"supt_biz_intrd_info\":\"충청남도 유망 스타트업 발굴 및 육성을 통한 지역 창업생태계 활성화 지원\",\"supt_biz_titl_nm\":\"그린스타트업타운 지원\"},{\"biz_category_cd\":\"cmrczn_Tab3\",\"biz_supt_bdgt_info\":\"(예산현황) 10억원\\r\\n(지원규모) 약 100개사 내외\",\"biz_supt_ctnt\":\"기술사업화, 개방형혁신(Open Innovation), 민관협력 투자생태계 구축·운영(TIPS), 글로벌 진출 지원 등\",\"biz_supt_trgt_info\":\"도내 예비창업자 및 7년 이내 창업기업 \\r\\n* 신산업분야는 10년 미만\",\"biz_yr\":2026,\"detl_pg_url\":\"www.k-startup.go.kr/web/contents/webFC_SP_NR.do?id=171261\\u0026page=1\\u0026schM=view\",\"supt_biz_chrct\":\"공공 액셀러레이터이자 TIPS 운영사로, 도내 유망 창업기업 대상 직접투자 및 투자연계, 스타트업-대‧중견기업 간 오픈이노베이션, 글로벌 시장 진출 지원 등 스타트업 육성 전문성 보유\",\"supt_biz_intrd_info\":\"지역 창업·벤처 생태계 조성을 통한 국가혁신성장동력 창출 목적 지역특화분야 스타트업 발굴·육성, 민관협력 지역 창업·투자생태계 네트워크 구축 및 운영, 글로벌 진출 지원 등\",\"supt_biz_titl_nm\":\"충남창조경제혁신센터 지원\"}],\"matchCount\":511,\"page\":1,\"perPage\":3,\"totalCount\":511}\n"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15158416",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1690000/BidPblancInfoService/getDmstcCmpetBidPblancList?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><bidNm>27년 분석실험실 운용시스템 유지관리</bidNm><bidPartcptRegistClosDt>202612141100</bidPartcptRegistClosDt><bidStle>전자입찰</bidStle><biddocPresentnClosDt>202612151100</biddocPresentnClosDt><bsicExpt>87828080</bsicExpt><bsisPrdprcApplcAt>적용</bsisPrdprcApplcAt><bsisPrdprcOthbcAt>공개</bsisPrdprcOthbcAt><busiDivs>용역</busiDivs><cntrctMth>협상에의한계약(전자)</cntrctMth><dcsNo>42334</dcsNo><demandYear>2026</demandYear><excutTy>용역</excutTy><excutTyCode>A</excutTyCode><g2bPblancNo>2026MFL002642334</g2bPblancNo><g2bPblancOdr>02</g2bPblancOdr><opengDt>202612211000</opengDt><ornt>합동참모본부</ornt><orntCode>MFL</orntCode><pblancDate>20261202</pblancDate><pblancNo>MFL0026</pblancNo><pblancOdr>2</pblancOdr><pblancSe>재공고</pblancSe><pblancSeCode>D</pblancSeCode></item><item><bidNm>'27년 액화석유가스 구매</bidNm><bidPartcptRegistClosDt>202612181000</bidPartcptRegistClosDt><bidStle>전자입찰</bidStle><biddocPresentnClosDt>202612211000</biddocPresentnClosDt><bsicExpt>683043210</bsicExpt><bsisPrdprcApplcAt>적용</bsisPrdprcApplcAt><bsisPrdprcOthbcAt>공개</bsisPrdprcOthbcAt><busiDivs>물품</busiDivs><cntrctMth>제한경쟁</cntrctMth><dcsNo>55726</dcsNo><demandYear>2026</demandYear><excutTy>구매</excutTy><excutTyCode>M</excutTyCode><g2bPblancNo>2026SFG015255726</g2bPblancNo><g2bPblancOdr>01</g2bPblancOdr><opengDt>202612211030</opengDt><ornt>제9181부대</ornt><orntCode>SFG</orntCode><pblancDate>20261214</pblancDate><pblancNo>SFG0152</pblancNo><pblancOdr>1</pblancOdr><pblancSe>긴급공고</pblancSe><pblancSeCode>B</pblancSeCode></item><item><bidNm>'27년 계룡스파텔 식자재 구매</bidNm><bidPartcptRegistClosDt>202612071000</bidPartcptRegistClosDt><bidStle>전자입찰</bidStle><biddocPresentnClosDt>202612081000</biddocPresentnClosDt><bsicExpt>1125512307</bsicExpt><bsisPrdprcApplcAt>적용</bsisPrdprcApplcAt><bsisPrdprcOthbcAt>공개</bsisPrdprcOthbcAt><busiDivs>물품</busiDivs><cntrctMth>2단계경쟁(동시)</cntrctMth><dcsNo>52051</dcsNo><demandYear>2026</demandYear><excutTy>구매</excutTy><excutTyCode>M</excutTyCode><g2bPblancNo>2026LKS008352051</g2bPblancNo><g2bPblancOdr>01</g2bPblancOdr><opengDt>202612211030</opengDt><ornt>육군인사사령부</ornt><orntCode>LKS</orntCode><pblancDate>20261201</pblancDate><pblancNo>LKS0083</pblancNo><pblancOdr>1</pblancOdr><pblancSe>긴급공고</pblancSe><pblancSeCode>B</pblancSeCode></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>166</totalCount></body></response>"
+}

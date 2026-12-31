@@ -1,0 +1,14 @@
+{
+  "api": "15098533",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/BusLcInfoInqireService/getRouteAcctoBusLcList?serviceKey=***&pageNo=1&numOfRows=3&_type=json&cityCode=25&routeId=DJB30300052",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"gpslati\":36.282234,\"gpslong\":127.244652,\"nodeid\":\"DJB8005637\",\"nodenm\":\"천마사\",\"nodeord\":59,\"routenm\":202,\"routetp\":\"간선버스\",\"vehicleno\":\"대전75자2511\"},{\"gpslati\":36.332889,\"gpslong\":127.437073,\"nodeid\":\"DJB9007514\",\"nodenm\":\"대전역동광장종점\",\"nodeord\":136,\"routenm\":202,\"routetp\":\"간선버스\",\"vehicleno\":\"대전75자2323\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":2}}}"
+}

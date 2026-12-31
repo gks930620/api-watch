@@ -1,0 +1,14 @@
+{
+  "api": "15142506",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1192136/surveyWaterTemp/GetSurveyWaterTempApiService?serviceKey=***&obsCode=DT_0001&reqDate=20261220&min=60&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><items><item><obsvtrNm>인천</obsvtrNm><lat>37.45194</lat><lot>126.59222</lot><obsrvnDt>2026-12-20 00:00:00</obsrvnDt><wtem>8.8</wtem></item><item><obsvtrNm>인천</obsvtrNm><lat>37.45194</lat><lot>126.59222</lot><obsrvnDt>2026-12-20 01:00:00</obsrvnDt><wtem>8.8</wtem></item><item><obsvtrNm>인천</obsvtrNm><lat>37.45194</lat><lot>126.59222</lot><obsrvnDt>2026-12-20 02:00:00</obsrvnDt><wtem>8.8</wtem></item></items><pageNo>1</pageNo><numOfRows>3</numOfRows><totalCount>24</totalCount><type>xml</type></body></response>"
+}

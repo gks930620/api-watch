@@ -1,0 +1,14 @@
+{
+  "api": "15119137",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552468/news_api02/getNews_api02?serviceKey=***&pageNo=1&numOfRows=1&callApiId=1040&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"body\":{\"pageNo\":1,\"totalCount\":3044,\"numOfRows\":1,\"items\":{\"item\":[{\"contents\":\"<p><img src='https://portal.kosha.or.kr/api/compn24/auth/stdtboard/getImage.do?bbsId=B2025021314108&pstNo=20261218183526TRATD5&bbsAtcflNo=E0802000030003' style='width: 931px;' data-filename='12-16 경남 밀양시.png' data-tboard-img-cvrt='Y'></p><p><br></p><p><span lang='EN-US' style='font-size: 14pt; color: rgb(51, 51, 51);'>2026. 12. 16. (</span><span style='font-size: 14pt; color: rgb(51, 51, 51);'>수<span lang='EN-US'>), 13:37</span>경</span></p><p><span style='font-size: 14pt;'><br></span></p><p><span style='font-size: 14pt;'>경남 밀양시 소재 창고 신축 공사현장 인근 야산에서</span></p><p><span style='font-size: 14pt;'><br></span></p><p><span style='font-size: 14pt;'>재해자가 벌목 작업 중</span></p><p><span style='font-size: 14pt;'><br></span></p><p><span style='font-size: 14pt;'>쓰러지는 벌도목에 맞음</span></p><p><span lang='EN-US' style='font-size: 14pt;'><br></span></p><p><span lang='EN-US' style='font-size: 14pt;'>(</span><span style='font-size: 14pt;'>사망 <span lang='EN-US'>1</span>명<span lang='EN-US'>)</span></span></p><p><span style='font-size: 14pt; line-height: 107%; color: rgb(51, 51, 51);'><br></span></p><p><span style='font-size: 14pt; line-height: 107%; color: rgb(51, 51, 51);'><br></span></p><p><span style='font-size: 14pt; line-height: 107%; color: rgb(51, 51, 51);'>※</span><span style='font-size: 14pt; line-height: 107%; color: rgb(51, 51, 51);'> 위 내용은 신고 및 현재 파악된 내용으로 조사결과에 따라 변경될 수 있습니다<span lang='EN-US'>.</span></span></p><p></p>\",\"keyword\":\"[12/16, 경남 밀양시] 벌목 작업 중 쓰러지는 벌도목에 맞음\",\"arno\":\"20261218183526TRATD5\"}]}},\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_CODE\"}}"
+}

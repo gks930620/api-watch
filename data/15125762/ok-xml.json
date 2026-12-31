@@ -1,0 +1,14 @@
+{
+  "api": "15125762",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551457/run/v2/travelerTrainRunInfo2?serviceKey=***&pageNo=1&numOfRows=3&cond%5Brun_ymd%3A%3AGTE%5D=20261220&cond%5Brun_ymd%3A%3ALTE%5D=20261226",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"mrnt_cd\":\"01\",\"mrnt_nm\":\"경부선\",\"run_ymd\":\"20261226\",\"stn_cd\":\"3900023\",\"stn_nm\":\"서울\",\"stop_se_cd\":\"01\",\"stop_se_nm\":\"시발\",\"trn_arvl_dt\":null,\"trn_dptre_dt\":\"2026-12-26 05:13:00.0\",\"trn_no\":\"00001\",\"trn_run_sn\":\"1\",\"uppln_dn_se_cd\":\"D\"},{\"mrnt_cd\":\"01\",\"mrnt_nm\":\"경부선\",\"run_ymd\":\"20261226\",\"stn_cd\":\"3900883\",\"stn_nm\":\"광명\",\"stop_se_cd\":\"11\",\"stop_se_nm\":\"여객승하차\",\"trn_arvl_dt\":\"2026-12-26 05:30:00.0\",\"trn_dptre_dt\":\"2026-12-26 05:32:00.0\",\"trn_no\":\"00001\",\"trn_run_sn\":\"2\",\"uppln_dn_se_cd\":\"D\"},{\"mrnt_cd\":\"01\",\"mrnt_nm\":\"경부선\",\"run_ymd\":\"20261226\",\"stn_cd\":\"3900073\",\"stn_nm\":\"대전\",\"stop_se_cd\":\"11\",\"stop_se_nm\":\"여객승하차\",\"trn_arvl_dt\":\"2026-12-26 06:14:00.0\",\"trn_dptre_dt\":\"2026-12-26 06:17:00.0\",\"trn_no\":\"00001\",\"trn_run_sn\":\"3\",\"uppln_dn_se_cd\":\"D\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":70468},\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"}}}\n"
+}

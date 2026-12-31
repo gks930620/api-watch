@@ -1,0 +1,14 @@
+{
+  "api": "3046071",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:55:16.004Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552015/NpsBplcInfoInqireServiceV2/getDetailInfoSearchV2?serviceKey=***&seq=1&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version='1.0' encoding='UTF-8'?><response><header><resultCode>00</resultCode><resultMsg>NORMAL_CODE</resultMsg></header><body><items><item><adptDt>19880101</adptDt><bzowrRgstNo>133850****</bzowrRgstNo><crrmmNtcAmt>221556620</crrmmNtcAmt><jnngpCnt>628</jnngpCnt><ldongAddrMgplDgCd>11</ldongAddrMgplDgCd><ldongAddrMgplSgguCd>545</ldongAddrMgplSgguCd><ldongAddrMgplSgguEmdCd>101</ldongAddrMgplSgguEmdCd><scsnDt>00010101</scsnDt><vldtVlKrnNm>응용 소프트웨어 개발 및 공급업</vldtVlKrnNm><wkplIntpCd>722000</wkplIntpCd><wkplJnngStcd>1</wkplJnngStcd><wkplNm>대신정보통신(주)</wkplNm><wkplRoadNmDtlAddr>서울특별시 금천구 가산디지털1로</wkplRoadNmDtlAddr><wkplStylDvcd>1</wkplStylDvcd></item></items><pageNo>1</pageNo><numOfRows>3</numOfRows><totalCount>1</totalCount></body></response>"
+}

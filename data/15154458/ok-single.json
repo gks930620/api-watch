@@ -1,0 +1,21 @@
+{
+  "api": "15154458",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1741000/hospitals/history?serviceKey=***&pageNo=1&numOfRows=1&returnType=json&cond%5BOPN_ATMY_GRP_CD%3A%3AEQ%5D=3000000&cond%5BBASE_DATE%3A%3AEQ%5D=20261224",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [
+    "TELNO",
+    "BPLC_NM",
+    "LOTNO_ADDR",
+    "ROAD_NM_ADDR",
+    "CRD_INFO_X",
+    "CRD_INFO_Y"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"},\"body\":{\"dataType\":\"json\",\"numOfRows\":1,\"pageNo\":1,\"totalCount\":17,\"items\":{\"item\":[{\"DAT_UPDT_PNT\":\"2026-10-09 22:30:01\",\"CLSBIZ_YMD\":null,\"LOTNO_ADDR\":null,\"MDEXM_SBJCT_CN\":\"101 102 103 109 120 301\",\"GFA\":4524.55,\"TCBIZ_END_YMD\":null,\"BZSTAT_SE_NM\":\"병원\",\"HSPTLZRM_CNT\":36,\"MNG_NO\":\"PHMA220253000034021200001\",\"TCBIZ_BGNG_YMD\":null,\"SALS_STTS_CD\":\"01\",\"ROAD_NM_ZIP\":\"03136\",\"LAST_MDFCN_PNT\":\"2026-10-08 14:13:38\",\"ROAD_NM_ADDR\":\"(가림)\",\"BPLC_NM\":\"(가림)\",\"MNATH\":\"시군구\",\"MDLCR_INST_BTP_NM\":\"병원\",\"DTL_SALS_STTS_NM\":\"영업중\",\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"U\",\"SCKBD_CNT\":92,\"LCTN_AREA\":\"4524.55\",\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"CRD_INFO_Y\":\"(가림)\",\"MDEXM_SBJCT_CN_NM\":\"내과, 신경과, 정신건강의학과, 마취통증의학과, 재활의학과, 한방내과\",\"LCPMT_YMD\":\"2025-02-28\",\"CRD_INFO_X\":\"(가림)\",\"DTL_SALS_STTS_CD\":\"13\",\"LCPMT_RTRCN_YMD\":null,\"HCWKR_CNT\":55,\"TELNO\":\"(가림)\"}]}}}}"
+}

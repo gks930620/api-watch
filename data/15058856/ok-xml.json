@@ -1,0 +1,14 @@
+{
+  "api": "15058856",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B550928/getLtcInsttDetailInfoService02/getConvInsttDetailInfoList02?serviceKey=***&longTermAdminSym=14139000308&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><adptFrDt>20150601</adptFrDt><adptToDt>99991231</adptToDt><longTermAdminSym>14139000308</longTermAdminSym><yoyangNm>더베스트내과의원</yoyangNm></item><item><adptFrDt>20160101</adptFrDt><adptToDt>99991231</adptToDt><longTermAdminSym>14139000308</longTermAdminSym><yoyangNm>의료법인석경의료재단센트럴병원</yoyangNm></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>2</totalCount></body></response>"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15136560",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/HsPmsHubService/getHpPlatPlcInfo?serviceKey=***&sigunguCd=11680&bjdongCd=10300&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE</resultMsg></header><body><items><item><rnum>1</rnum><platPlc>서울특별시 강남구 개포동 -653번지</platPlc><sigunguCd>11680</sigunguCd><bjdongCd>10300</bjdongCd><platGbCd>0</platGbCd><bun>0000</bun><ji>0653</ji><mgmHsrgstPk>1024100017925</mgmHsrgstPk><reprYn>1</reprYn><hjdongCd> </hjdongCd><splotNm> </splotNm><block> </block><lot> </lot><jimokCd> </jimokCd><jimokCdNm> </jimokCdNm><relJibunNm> </relJibunNm><platArea>0</platArea><minPlatWidth>0</minPlatWidth><maxPlatWidth>0</maxPlatWidth><dongRelGb> </dongRelGb><dongRelGbNm> </dongRelGbNm><crtnDay>20220813</crtnDay></item><item><rnum>2</rnum><platPlc>서울특별시 강남구 개포동 -654번지</platPlc><sigunguCd>11680</sigunguCd><bjdongCd>10300</bjdongCd><platGbCd>0</platGbCd><bun>0000</bun><ji>0654</ji><mgmHsrgstPk>1024100018062</mgmHsrgstPk><reprYn>1</reprYn><hjdongCd> </hjdongCd><splotNm> </splotNm><block> </block><lot> </lot><jimokCd> </jimokCd><jimokCdNm> </jimokCdNm><relJibunNm> </relJibunNm><platArea>0</platArea><minPlatWidth>0</minPlatWidth><maxPlatWidth>0</maxPlatWidth><dongRelGb> </dongRelGb><dongRelGbNm> </dongRelGbNm><crtnDay>20220813</crtnDay></item><item><rnum>3</rnum><platPlc>서울특별시 강남구 개포동 12번지</platPlc><sigunguCd>11680</sigunguCd><bjdongCd>10300</bjdongCd><platGbCd>0</platGbCd><bun>0012</bun><ji>0000</ji><mgmHsrgstPk>1024100064570</mgmHsrgstPk><reprYn>1</reprYn><hjdongCd>66000</hjdongCd><splotNm> </splotNm><block> </block><lot> </lot><jimokCd> </jimokCd><jimokCdNm> </jimokCdNm><relJibunNm> </relJibunNm><platArea>0</platArea><minPlatWidth>0</minPlatWidth><maxPlatWidth>0</maxPlatWidth><dongRelGb> </dongRelGb><dongRelGbNm> </dongRelGbNm><crtnDay>20220813</crtnDay></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>1243</totalCount></body></response>"
+}

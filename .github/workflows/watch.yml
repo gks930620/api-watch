@@ -1,33 +1,43 @@
-# 6시간마다 API를 점검하고, 점검 기록(data/)을 저장소에 커밋한 뒤 상태 페이지를 GitHub Pages에 올린다.
+# 6시간마다 API를 점검하고, 하루 한 번 응답 모음의 응답을 다시 받고,
+# 기록(data/)을 저장소에 커밋한다. 사이트는 여기서 배포하지 않는다(GitHub Pages를 쓰지 않는다.
+# 사이트는 Dockerfile로 만들어 Railway에서 띄운다). 여기서 사이트를 만드는 것은 유출 검사를 하기 위해서다.
 #
-# 준비 (README의 "GitHub에 올리는 방법" 참고)
-#   1. Settings > Pages > Source 를 "GitHub Actions" 로 바꾼다.
-#   2. Settings > Secrets and variables > Actions 에 DATA_GO_KR_KEY 를 등록한다.
+# 준비
+#   Settings > Secrets and variables > Actions 에 DATA_GO_KR_KEY 를 등록한다.
 #
-# 점검 기록을 아티팩트가 아니라 커밋으로 남기는 이유
+# 워크플로가 하나인 이유
+#   - 점검과 응답 받기 둘 다 data/ 를 커밋한다. 한 작업 안에서 한 번에 커밋해야 서로 부딪히지 않는다.
+#
+# 기록을 아티팩트가 아니라 커밋으로 남기는 이유
 #   - 다음 점검이 이전 상태(data/state.json)와 비교해야 변경을 감지할 수 있다.
 #   - 아티팩트는 최대 90일 뒤 지워지고 다른 실행에서 꺼내 쓰기 번거롭다. 커밋은 그대로 변경 이력이 된다.
-#   - 기록에는 상태 코드·응답 시간·필드 이름만 들어가고, 커밋 전에 키 유출 검사를 통과해야 한다.
+#   - 커밋 전에 키 유출 검사를 통과해야 한다.
 name: watch
 
 on:
   schedule:
-    # 매일 02:23, 08:23, 14:23, 20:23 (UTC) = 한국 시간 11:23, 17:23, 23:23, 05:23.
+    # 매일 02:23, 08:23, 14:23 (UTC) = 한국 시간 11:23, 17:23, 23:23. 점검만 한다.
     # 정각은 GitHub 쪽이 붐벼 늦게 시작되는 일이 많다. 한국 시간 새벽 3~4시대는 피한다
     # (국세청 사업자등록 상태조회가 그 시간에 503을 주는 것을 두 번 봤다).
-    - cron: '23 2-23/6 * * *'
+    - cron: '23 2,8,14 * * *'
+    # 매일 20:23 (UTC) = 한국 시간 05:23. 점검하고, 응답 모음의 응답도 다시 받는다.
+    # 아래 "응답 받기" 단계의 조건이 이 줄의 글자와 똑같아야 한다(테스트가 확인한다).
+    - cron: '23 20 * * *'
   workflow_dispatch:
   push:
     branches: [main]
-    # 코드·등록부·글이 바뀌면 바로 다시 만든다. data/ 커밋은 여기 걸리지 않는다.
+    # 코드·등록부·정의·글이 바뀌면 바로 다시 만든다. data/ 커밋은 여기 걸리지 않는다.
     paths:
       - 'src/**'
       - 'content/**'
-      - 'apis.json'
+      - 'apis/**'
+      - 'auto/**'
+      - 'watch/**'
+      - 'site.config.json'
       - 'package.json'
       - '.github/workflows/**'
 
-# 한 번에 하나만 돈다. 점검 기록 커밋이 서로 부딪히지 않게 한다.
+# 한 번에 하나만 돈다. 기록 커밋이 서로 부딪히지 않게 한다.
 concurrency:
   group: watch
   cancel-in-progress: false
@@ -38,10 +48,9 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     permissions:
-      contents: write # 점검 기록 커밋
-      pages: read # 공개 주소 읽기
+      contents: write # 기록 커밋
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -49,13 +58,8 @@ jobs:
           node-version: 22
       - name: 테스트
         run: npm test
-      - id: pages
-        name: 공개 주소 확인
-        uses: actions/configure-pages@v6
-        # 주소를 못 읽어도 점검은 계속한다. 그때는 아래 기본 주소를 쓴다.
-        continue-on-error: true
       - name: 점검
-        run: npm run check
+        run: npm run watch
         env:
           # 공공데이터포털 키. 없으면 해당 API는 "키 없음"으로 표시하고 호출하지 않는다.
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
@@ -68,12 +72,22 @@ jobs:
           TMDB_KEY: ${{ secrets.TMDB_KEY }}
           KOBIS_KEY: ${{ secrets.KOBIS_KEY }}
           ODSAY_KEY: ${{ secrets.ODSAY_KEY }}
+      - name: 응답 받기 (하루 한 번, 한국 시간 05:23 실행과 수동 실행에서만)
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '23 20 * * *'
+        # 손으로 정리한 API는 매번, 자동 페이지(auto/catalog.json, 300여 개)는 활용 순위 % 7 이 요일과 같은 것만 받는다(하루 200번 안팎).
+        # 키가 없거나 원본이 전부 실패해도 여기서 멈추지 않는다. 이전 응답으로 사이트를 만들고,
+        # 점검 기록 커밋은 계속한다. 일부만 실패하면 받은 것만 바뀐다.
+        continue-on-error: true
+        run: npm run fetch
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
       - name: 사이트 생성
         run: npm run build
         env:
-          SITE_URL: ${{ steps.pages.outputs.base_url || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
-      - name: 키 유출 검사 (실패하면 커밋도 배포도 하지 않는다)
-        run: node --test test/leak.test.js
+          # 만들 때 이 값이 결과물에 섞여 있으면 지우고, 그래도 남으면 만들기가 실패한다.
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+      - name: 키 유출 검사 (실패하면 커밋하지 않는다)
+        run: npm run leak
         env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
@@ -85,6 +99,7 @@ jobs:
           KOBIS_KEY: ${{ secrets.KOBIS_KEY }}
           ODSAY_KEY: ${{ secrets.ODSAY_KEY }}
       - name: 점검 기록 커밋
+        # 감시 기록(state.json, events.json, history.jsonl)과 다시 받은 응답(data/<api>/)을 한 번에 커밋한다.
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -96,20 +111,3 @@ jobs:
             git pull --rebase
             git push
           fi
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: site
-
-  deploy:
-    needs: check
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    steps:
-      - id: deploy
-        uses: actions/deploy-pages@v5

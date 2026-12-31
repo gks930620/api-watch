@@ -1,0 +1,14 @@
+{
+  "api": "15126467",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/RTMSDataSvcRHTrade2/getRTMSDataSvcRHTrade2?serviceKey=***&LAWD_CD=11110&DEAL_YMD=201512&numOfRows=1&pageNo=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"000\",\"resultMsg\":\"OK\"},\"body\":{\"items\":{\"item\":{\"buildYear\":1997,\"buyerGbn\":\" \",\"cdealDay\":\" \",\"cdealType\":\" \",\"dealAmount\":\"16,000\",\"dealDay\":23,\"dealMonth\":12,\"dealYear\":2015,\"dealingGbn\":\" \",\"estateAgentSggNm\":\" \",\"excluUseAr\":75.45,\"floor\":-1,\"houseType\":\"다세대\",\"jibun\":\"549-3\",\"landAr\":56.5,\"mhouseNm\":\"평창스카이빌\",\"rgstDate\":\" \",\"sggCd\":11110,\"slerGbn\":\" \",\"umdNm\":\"평창동\"}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":40}}}"
+}

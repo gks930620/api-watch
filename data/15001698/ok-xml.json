@@ -1,0 +1,17 @@
+{
+  "api": "15001698",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/hospInfoServicev2/getHospBasisList?ServiceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [
+    "telno",
+    "ykiho"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><addr>경기도 수원시 팔달구 중부대로 93, (지동)</addr><clCd>01</clCd><clCdNm>상급종합</clCdNm><cmdcGdrCnt>0</cmdcGdrCnt><cmdcIntnCnt>0</cmdcIntnCnt><cmdcResdntCnt>0</cmdcResdntCnt><cmdcSdrCnt>0</cmdcSdrCnt><detyGdrCnt>0</detyGdrCnt><detyIntnCnt>0</detyIntnCnt><detyResdntCnt>0</detyResdntCnt><detySdrCnt>5</detySdrCnt><drTotCnt>360</drTotCnt><emdongNm>지동</emdongNm><estbDd>19670523</estbDd><hospUrl>http://www.cmcvincent.or.kr/skip.html</hospUrl><mdeptGdrCnt>0</mdeptGdrCnt><mdeptIntnCnt>31</mdeptIntnCnt><mdeptResdntCnt>77</mdeptResdntCnt><mdeptSdrCnt>247</mdeptSdrCnt><pnursCnt>0</pnursCnt><postNo>16247</postNo><sgguCd>310603</sgguCd><sgguCdNm>수원팔달구</sgguCdNm><sidoCd>310000</sidoCd><sidoCdNm>경기</sidoCdNm><telno>(가림)</telno><XPos>127.0274271</XPos><YPos>37.2779855</YPos><yadmNm>가톨릭대학교 성빈센트병원</yadmNm><ykiho>(가림)</ykiho></item><item><addr>인천광역시 부평구 동수로 56-0, 가톨릭대학교인천성모병원</addr><clCd>01</clCd><clCdNm>상급종합</clCdNm><cmdcGdrCnt>0</cmdcGdrCnt><cmdcIntnCnt>0</cmdcIntnCnt><cmdcResdntCnt>0</cmdcResdntCnt><cmdcSdrCnt>0</cmdcSdrCnt><detyGdrCnt>0</detyGdrCnt><detyIntnCnt>0</detyIntnCnt><detyResdntCnt>0</detyResdntCnt><detySdrCnt>3</detySdrCnt><drTotCnt>340</drTotCnt><emdongNm>부평동</emdongNm><estbDd>19810806</estbDd><hospUrl>http://www.cmcism.or.kr/</hospUrl><mdeptGdrCnt>0</mdeptGdrCnt><mdeptIntnCnt>23</mdeptIntnCnt><mdeptResdntCnt>62</mdeptResdntCnt><mdeptSdrCnt>252</mdeptSdrCnt><pnursCnt>0</pnursCnt><postNo>21431</postNo><sgguCd>220003</sgguCd><sgguCdNm>인천부평구</sgguCdNm><sidoCd>220000</sidoCd><sidoCdNm>인천</sidoCdNm><telno>(가림)</telno><XPos>126.7248987</XPos><YPos>37.4848309</YPos><yadmNm>가톨릭대학교인천성모병원</yadmNm><ykiho>(가림)</ykiho></item><item><addr>강원특별자치도 강릉시 사천면 방동길 38-0, 강릉아산병원</addr><clCd>01</clCd><clCdNm>상급종합</clCdNm><cmdcGdrCnt>0</cmdcGdrCnt><cmdcIntnCnt>0</cmdcIntnCnt><cmdcResdntCnt>0</cmdcResdntCnt><cmdcSdrCnt>0</cmdcSdrCnt><detyGdrCnt>0</detyGdrCnt><detyIntnCnt>0</detyIntnCnt><detyResdntCnt>0</detyResdntCnt><detySdrCnt>2</detySdrCnt><drTotCnt>230</drTotCnt><emdongNm>사천면</emdongNm><estbDd>19960730</estbDd><hospUrl>http://www.gnah.co.kr</hospUrl><mdeptGdrCnt>2</mdeptGdrCnt><mdeptIntnCnt>10</mdeptIntnCnt><mdeptResdntCnt>57</mdeptResdntCnt><mdeptSdrCnt>159</mdeptSdrCnt><pnursCnt>0</pnursCnt><postNo>25440</postNo><sgguCd>320100</sgguCd><sgguCdNm>강릉시</sgguCdNm><sidoCd>320000</sidoCd><sidoCdNm>강원</sidoCdNm><telno>(가림)</telno><XPos>128.8578411</XPos><YPos>37.8184324</YPos><yadmNm>강릉아산병원</yadmNm><ykiho>(가림)</ykiho></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>79891</totalCount></body></response>"
+}

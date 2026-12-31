@@ -1,0 +1,14 @@
+{
+  "api": "15057288",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B553084/ecoapi/EcologyzmpService/attr/getEcologyzmpAttr?ServiceKey=***&pageNo=1&numOfRows=3&type=json&eczmGr=2&ctprvnCd=47&signguCd=47190&emdCd=47190250",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"header\":{\"description\":\"생태‧자연도 속성정보\",\"resultCode\":\"0\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"item\":[{\"eczmGr\":\"2\",\"vtnEvlGr\":\"2\",\"smldEvlGr\":\"3\",\"tpgEvlGr\":\"3\",\"ampltEvlGr\":\"3\",\"clnSymbl\":\"Pd\",\"plntClnNm\":\"소나무군락\",\"frphAgclCd\":\"0\",\"frphAgclNm\":\"N/A\",\"precSmldNm\":\"\",\"censusNm\":\"\",\"tpgrphNm\":\"\",\"vtnCnsGr\":\"Ⅲ\",\"vtnJudCrt\":\"1\",\"vtnLclsCd\":\"03\",\"vtnLcls\":\"산지침엽수림\",\"vtnInvYr\":\"2017\",\"ampltInfo\":\"\",\"wldEndGrd\":\"\",\"wldBrdGrd\":\"\",\"ntcNo\":\"기후에너지환경부고시제2026-128호\",\"ntcNoSe\":\"정기\",\"inxNum\":\"368094\",\"inxName\":\"비룡\"},{\"eczmGr\":\"2\",\"vtnEvlGr\":\"2\",\"smldEvlGr\":\"3\",\"tpgEvlGr\":\"3\",\"ampltEvlGr\":\"3\",\"clnSymbl\":\"Pd\",\"plntClnNm\":\"소나무군락\",\"frphAgclCd\":\"0\",\"frphAgclNm\":\"N/A\",\"precSmldNm\":\"\",\"censusNm\":\"\",\"tpgrphNm\":\"\",\"vtnCnsGr\":\"Ⅲ\",\"vtnJudCrt\":\"1\",\"vtnLclsCd\":\"03\",\"vtnLcls\":\"산지침엽수림\",\"vtnInvYr\":\"2017\",\"ampltInfo\":\"\",\"wldEndGrd\":\"\",\"wldBrdGrd\":\"\",\"ntcNo\":\"기후에너지환경부고시제2026-128호\",\"ntcNoSe\":\"정기\",\"inxNum\":\"368094\",\"inxName\":\"비룡\"},{\"eczmGr\":\"2\",\"vtnEvlGr\":\"2\",\"smldEvlGr\":\"3\",\"tpgEvlGr\":\"3\",\"ampltEvlGr\":\"3\",\"clnSymbl\":\"Pd\",\"plntClnNm\":\"소나무군락\",\"frphAgclCd\":\"0\",\"frphAgclNm\":\"N/A\",\"precSmldNm\":\"\",\"censusNm\":\"\",\"tpgrphNm\":\"\",\"vtnCnsGr\":\"Ⅲ\",\"vtnJudCrt\":\"1\",\"vtnLclsCd\":\"03\",\"vtnLcls\":\"산지침엽수림\",\"vtnInvYr\":\"2017\",\"ampltInfo\":\"\",\"wldEndGrd\":\"\",\"wldBrdGrd\":\"\",\"ntcNo\":\"기후에너지환경부고시제2026-128호\",\"ntcNoSe\":\"정기\",\"inxNum\":\"368094\",\"inxName\":\"비룡\"}],\"numOfRows\":\"3\",\"pageNo\":\"1\",\"totalCount\":\"437\"}}"
+}

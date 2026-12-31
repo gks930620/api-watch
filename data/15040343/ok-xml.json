@@ -1,0 +1,14 @@
+{
+  "api": "15040343",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/NdrgStdInfoService/getNdrgPayList?ServiceKey=***&pageNo=1&numOfRows=3&adtStaDd=20160101&divTyCd=8&divCd=H3018032&ndrgItmIcsnTpCd=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><adtEndDd>20191231</adtEndDd><adtStaDd>20160101</adtStaDd><divCd>H3018032</divCd><divTyCd>8</divTyCd><ndrgItmIcsnTpCd>1</ndrgItmIcsnTpCd><ndrgSelPayAdtYn>N</ndrgSelPayAdtYn><slfBrdnRtCzaApvYn>N</slfBrdnRtCzaApvYn><slfBrdnRtCzbApvYn>N</slfBrdnRtCzbApvYn><slfBrdnRtCzdApvYn>N</slfBrdnRtCzdApvYn><slfBrdnRtCzeApvYn>N</slfBrdnRtCzeApvYn></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>"
+}

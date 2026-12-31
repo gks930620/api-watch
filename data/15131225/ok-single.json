@@ -1,0 +1,14 @@
+{
+  "api": "15131225",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552115/SmpWithForecastDemand/getSmpWithForecastDemand?serviceKey=***&pageNo=1&numOfRows=1&dataType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/json;charset=UTF-8",
+  "masked": [],
+  "body": "{  \"response\" : {    \"header\" : {      \"resultCode\" : \"00\",      \"resultMsg\" : \"OK\"    },    \"body\" : {      \"dataType\" : \"JSON\",      \"totalCount\" : \"122709\",      \"numOfRows\" : \"1\",      \"pageNo\" : \"1\",      \"items\" : {        \"item\" : [ {          \"date\" : \"20261222\",          \"jlfd\" : 683.00000,          \"slfd\" : 64346.00000,          \"hour\" : \"01\",          \"areaName\" : \"육지\",          \"smp\" : 99.63000,          \"rn\" : 1,          \"mlfd\" : 63663.00000        } ]      }    }  }}"
+}

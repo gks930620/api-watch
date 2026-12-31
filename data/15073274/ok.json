@@ -1,0 +1,14 @@
+{
+  "api": "15073274",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1390802/AgriWeather/getObsrSpotList?serviceKey=***&Page_Size=10&Page_No=1&Obsr_Spot_Nm=%EA%B5%AC%EB%A1%80%EA%B5%B0%20%EA%B5%AC%EB%A1%80%EC%9D%8D&Obsr_Spot_Code=542805A001&Do_Se_Code=5&Mgc_Code=74&Obsr_Begin_Datetm=2016-05-04&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/xml;charset=utf-8",
+  "masked": [],
+  "body": "\r\n\r\n\r\n\r\n\r\n\r\n<response> \r\n\t<header>\r\n\t\t<result_Code>200</result_Code> \r\n\t\t<result_Msg>정상</result_Msg>\r\n\t</header>\r\n\t\r\n\t\t<body>\t \r\n\t\t\t<rcdcnt>10</rcdcnt>\r\n\t\t\t<page_No>1</page_No>\r\n\t\t\t<total_Count>1</total_Count>\r\n\t\t\t<items>\r\n\t\t\t\t\r\n\t\t\t\t\t<item>\r\n\t\t\t\t\t\t<no>1</no>\r\n\t\t\t\t\t\t<Obsr_Spot_Code>542805A001</Obsr_Spot_Code>\r\n\t\t\t\t\t\t<Obsr_Spot_Nm>구례군 구례읍</Obsr_Spot_Nm>\r\n\t\t\t\t\t\t<Do_Se_Code>5</Do_Se_Code>\r\n\t\t\t\t\t\t<Mgc_Code>74</Mgc_Code>\r\n\t\t\t\t\t\t<Clmt_Zone_Code>10</Clmt_Zone_Code>\r\n\t\t\t\t\t\t<Comm_Mthd_Code>1</Comm_Mthd_Code>\r\n\t\t\t\t\t\t<Instl_La>35.1972900000000</Instl_La>\r\n\t\t\t\t\t\t<Instl_Lo>127.4609100000000</Instl_Lo>\r\n\t\t\t\t\t\t<Instl_Al>38.0</Instl_Al>\r\n\t\t\t\t\t\t<Instl_Adres>전라남도 구례군 구례읍 동산1길 32</Instl_Adres>\r\n\t\t\t\t\t\t<Obsr_Begin_Datetm>2016-05-04</Obsr_Begin_Datetm>\r\n\t\t\t\t\t</item>\r\n\t\t\t\t\r\n\t\t\t</items>\r\n\t\t</body>\r\n\t\r\n</response> \r\n"
+}

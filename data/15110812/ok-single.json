@@ -1,0 +1,14 @@
+{
+  "api": "15110812",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://api.odcloud.kr/api/ApplyhomeStatSvc/v1/getAPTReqstAreaStat?serviceKey=***&page=1&perPage=1&returnType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"currentCount\":1,\"data\":[{\"AGE_30\":106,\"AGE_40\":71,\"AGE_50\":48,\"AGE_60\":21,\"STAT_DE\":\"202301\",\"SUBSCRPT_AREA_CODE\":\"410\",\"SUBSCRPT_AREA_CODE_NM\":\"경기\"}],\"matchCount\":897,\"page\":1,\"perPage\":1,\"totalCount\":897}\n"
+}

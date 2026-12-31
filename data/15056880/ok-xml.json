@@ -1,0 +1,14 @@
+{
+  "api": "15056880",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/MdcinPrdctnImportAcmsltService02/getMdcinPrdctnImportrstList02?serviceKey=***&pageNo=1&numOfRows=3&result_part=%EC%83%9D%EC%82%B0&date_year=2021&item_name=%EC%8E%88%EB%B9%84%EB%B0%B1%EC%A0%95&entp_name=%ED%95%9C%EA%B5%AD%EC%BD%94%EB%9F%AC%EC%8A%A4(%EC%A3%BC)",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<response>\n<header>\n<resultCode>00</resultCode>\n<resultMsg>NORMAL SERVICE.</resultMsg>\n</header>\n<body>\n<numOfRows>3</numOfRows>\n<pageNo>1</pageNo>\n<totalCount>1</totalCount>\n<items>\n<item>\n<ITEM_SEQ>201800124</ITEM_SEQ>\n<DATE_YEAR>2021</DATE_YEAR>\n<ITEM_NAME> 쎈비백정</ITEM_NAME>\n<ENTP_NAME>한국코러스(주)</ENTP_NAME>\n<ENTP_SEQ>19900018</ENTP_SEQ>\n<RESULT_PART>생산</RESULT_PART>\n<AMT>803.917</AMT>\n<BIZRNO>2058140116</BIZRNO>\n</item>\n</items>\n</body>\n</response>\n"
+}

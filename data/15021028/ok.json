@@ -1,0 +1,14 @@
+{
+  "api": "15021028",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:59:26.513Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/mdfeeCrtrInfoService/getPharmacyMdfeeList?ServiceKey=***&numOfRow=10&pageNo=1&mdfeeCd=Z3000030&mdfeeDivNo=%EC%95%BD&korNm=%EC%A7%80%EB%8F%84&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"adtStaDd\":20260101,\"cvalPnt\":3.28,\"korNm\":\"복약지도료(방문당)-토요09-13 및 09시 이전 정규운영\",\"mdfeeCd\":\"Z3000030\",\"mdfeeDivNo\":\"약3\",\"payTpNm\":\"급여\",\"unprc\":350}},\"numOfRows\":10,\"pageNo\":1,\"totalCount\":1}}}"
+}

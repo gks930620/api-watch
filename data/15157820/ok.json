@@ -1,0 +1,18 @@
+{
+  "api": "15157820",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:35:48.501Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1421000/bizinfo/pblancBsnsService?serviceKey=***&dataType=json&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "flpthNm",
+    "printFlpthNm"
+  ],
+  "body": "{\n  \"response\": {\n    \"header\": {\n      \"resultCode\": \"00\",\n      \"resultMsg\": \"NORMAL_SERVICE\"\n    },\n    \"body\": {\n      \"items\": {\n        \"item\": [\n          {\n            \"pblancNm\": \"…\",\n            \"pblancUrl\": \"…\",\n            \"pblancId\": \"…\",\n            \"jrsdInsttNm\": \"…\",\n            \"excInsttNm\": \"…\",\n            \"bsnsSumryCn\": \"…\",\n            \"pldirSportRealmLclasCodeNm\": \"…\",\n            \"creatPnttm\": \"…\",\n            \"reqstBeginEndDe\": \"…\",\n            \"updtPnttm\": \"…\",\n            \"trgetNm\": \"…\",\n            \"inqireCo\": 0,\n            \"flpthNm\": \"…\",\n            \"fileNm\": \"…\",\n            \"printFlpthNm\": \"…\",\n            \"printFileNm\": \"…\",\n            \"hashtags\": \"…\",\n            \"reqstMthPapersCn\": \"…\",\n            \"refrncNm\": \"…\",\n            \"rceptEngnHmpgUrl\": \"…\"\n          },\n          {\n            \"pblancNm\": \"…\",\n            \"pblancUrl\": \"…\",\n            \"pblancId\": \"…\",\n            \"jrsdInsttNm\": \"…\",\n            \"excInsttNm\": \"…\",\n            \"bsnsSumryCn\": \"…\",\n            \"pldirSportRealmLclasCodeNm\": \"…\",\n            \"creatPnttm\": \"…\",\n            \"reqstBeginEndDe\": \"…\",\n            \"updtPnttm\": \"…\",\n            \"trgetNm\": \"…\",\n            \"inqireCo\": 0,\n            \"flpthNm\": \"…\",\n            \"fileNm\": \"…\",\n            \"printFlpthNm\": \"…\",\n            \"printFileNm\": \"…\",\n            \"hashtags\": \"…\",\n            \"reqstMthPapersCn\": \"…\",\n            \"refrncNm\": \"…\",\n            \"rceptEngnHmpgUrl\": null\n          },\n          {\n            \"pblancNm\": \"…\",\n            \"pblancUrl\": \"…\",\n            \"pblancId\": \"…\",\n            \"jrsdInsttNm\": \"…\",\n            \"excInsttNm\": \"…\",\n            \"bsnsSumryCn\": \"…\",\n            \"pldirSportRealmLclasCodeNm\": \"…\",\n            \"creatPnttm\": \"…\",\n            \"reqstBeginEndDe\": \"…\",\n            \"updtPnttm\": \"…\",\n            \"trgetNm\": \"…\",\n            \"inqireCo\": 0,\n            \"flpthNm\": \"…\",\n            \"fileNm\": \"…\",\n            \"printFlpthNm\": \"…\",\n            \"printFileNm\": \"…\",\n            \"hashtags\": \"…\",\n            \"reqstMthPapersCn\": \"…\",\n            \"refrncNm\": \"…\",\n            \"rceptEngnHmpgUrl\": null\n          }\n        ]\n      },\n      \"numOfRows\": 3,\n      \"pageNo\": 1,\n      \"totalCount\": 1056\n    }\n  }\n}",
+  "skeleton": true
+}

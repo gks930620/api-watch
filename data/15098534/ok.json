@@ -1,0 +1,14 @@
+{
+  "api": "15098534",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/BusSttnInfoInqireService/getCrdntPrxmtSttnList?serviceKey=***&pageNo=1&numOfRows=3&_type=json&gpsLati=36.3&gpsLong=127.3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"citycode\":25,\"gpslati\":36.298546,\"gpslong\":127.29593,\"nodeid\":\"DJB8002012\",\"nodenm\":\"성북3통굿개말길\",\"nodeno\":40600},{\"citycode\":25,\"gpslati\":36.29852,\"gpslong\":127.29574,\"nodeid\":\"DJB8002013\",\"nodenm\":\"성북3통굿개말길\",\"nodeno\":40590}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":2}}}"
+}

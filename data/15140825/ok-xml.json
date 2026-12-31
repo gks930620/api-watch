@@ -1,0 +1,14 @@
+{
+  "api": "15140825",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551982/tsdo_v3/info_vehicle_v3?serviceKey=***&pageNo=1&numOfRows=3&stdgCd=4311000000",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"K0\",\"resultMsg\":\"NORMAL_SERVICE\",\"context\":\"https://ido.sharedata.go.kr/dcat/catalog/C0002.jsonld\",\"dataset\":\"KLID-DATASET-d0002\",\"service\":\"KLID-d0002-s0003\"},\"body\":{\"totalCount\":67,\"pageNo\":1,\"numOfRows\":3,\"item\":[{\"vhclId\":\"155\",\"cntrId\":\"10\",\"cntrNm\":\"충청북도 청주센터\",\"stdgCd\":\"4311000000\",\"lclgvNm\":\"충청북도\",\"vhclUsgNm\":\"특장\",\"vhclMdlNm\":\"\",\"fbctnYr\":\"    \",\"lastMtncYmd\":\"20260526\",\"mpsgrYn\":\" \",\"rdcpctCnt\":\"\",\"wchrActcCntom\":\"\",\"gnrlBrdgPsbltyCnt\":\"\",\"tdrvgDstnc\":\"285243.000\",\"tdyOprNmtm\":\"243\",\"tdyTdrvgDstnc\":\"3960792.000\",\"totCrtrYmd\":\"20261221\"},{\"vhclId\":\"156\",\"cntrId\":\"10\",\"cntrNm\":\"충청북도 청주센터\",\"stdgCd\":\"4311000000\",\"lclgvNm\":\"충청북도\",\"vhclUsgNm\":\"특장\",\"vhclMdlNm\":\"\",\"fbctnYr\":\"    \",\"lastMtncYmd\":\"20260618\",\"mpsgrYn\":\" \",\"rdcpctCnt\":\"\",\"wchrActcCntom\":\"\",\"gnrlBrdgPsbltyCnt\":\"\",\"tdrvgDstnc\":\"169787.000\",\"tdyOprNmtm\":\"252\",\"tdyTdrvgDstnc\":\"2048396.000\",\"totCrtrYmd\":\"20261221\"},{\"vhclId\":\"157\",\"cntrId\":\"10\",\"cntrNm\":\"충청북도 청주센터\",\"stdgCd\":\"4311000000\",\"lclgvNm\":\"충청북도\",\"vhclUsgNm\":\"특장\",\"vhclMdlNm\":\"\",\"fbctnYr\":\"    \",\"lastMtncYmd\":\"20260918\",\"mpsgrYn\":\" \",\"rdcpctCnt\":\"\",\"wchrActcCntom\":\"\",\"gnrlBrdgPsbltyCnt\":\"\",\"tdrvgDstnc\":\"13041.000\",\"tdyOprNmtm\":\"25\",\"tdyTdrvgDstnc\":\"212685.000\",\"totCrtrYmd\":\"20261221\"}]}}"
+}

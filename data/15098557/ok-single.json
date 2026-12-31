@@ -1,0 +1,14 @@
+{
+  "api": "15098557",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/CarSharingInfo/GetCarZoneListByCoord?serviceKey=***&pageNo=1&numOfRows=1&_type=json&latitude=37.5665&longitude=126.978",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"zoneId\":\"S00006405\",\"zoneName\":\"서울시청광장 노상주차장\",\"address\":\"서울 중구 세종대로 지하 101\",\"type\":\"1\",\"longitude\":126.977432,\"latitude\":37.565372}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":45}}}"
+}

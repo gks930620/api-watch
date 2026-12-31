@@ -1,0 +1,14 @@
+{
+  "api": "15125490",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/FftcBrandFrcsDropInfo3_Service/getbrandFrcsDmsstus2?serviceKey=***&pageNo=1&numOfRows=3&jngBizCrtraYr=2017&brandMnno=BRD_20080100006",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<EgovMap><resultCode>00</resultCode><resultMsg>NORMAL SERVICE</resultMsg><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>18</totalCount><items><item><jngBizCrtraYr>2017</jngBizCrtraYr><brandMnno>BRD_20080100006</brandMnno><jnghdqrtrsMnno>JNG_000001</jnghdqrtrsMnno><acntgYr>2016</acntgYr><indutyLclasNm>서비스</indutyLclasNm><indutyMlsfcNm>교육 (외국어)</indutyMlsfcNm><areaNm>서울</areaNm><frcsCnt>56</frcsCnt><dmsCnt>0</dmsCnt><allFrcsDmsCnt>56</allFrcsDmsCnt></item><item><jngBizCrtraYr>2017</jngBizCrtraYr><brandMnno>BRD_20080100006</brandMnno><jnghdqrtrsMnno>JNG_000001</jnghdqrtrsMnno><acntgYr>2016</acntgYr><indutyLclasNm>서비스</indutyLclasNm><indutyMlsfcNm>교육 (외국어)</indutyMlsfcNm><areaNm>부산</areaNm><frcsCnt>42</frcsCnt><dmsCnt>0</dmsCnt><allFrcsDmsCnt>42</allFrcsDmsCnt></item><item><jngBizCrtraYr>2017</jngBizCrtraYr><brandMnno>BRD_20080100006</brandMnno><jnghdqrtrsMnno>JNG_000001</jnghdqrtrsMnno><acntgYr>2016</acntgYr><indutyLclasNm>서비스</indutyLclasNm><indutyMlsfcNm>교육 (외국어)</indutyMlsfcNm><areaNm>대구</areaNm><frcsCnt>4</frcsCnt><dmsCnt>0</dmsCnt><allFrcsDmsCnt>4</allFrcsDmsCnt></item></items></EgovMap>"
+}

@@ -1,0 +1,16 @@
+{
+  "api": "15090532",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B554287/NationalWelfareInformationsV001/NationalWelfarelistV001?serviceKey=***&callTp=&pageNo=1&numOfRows=1&srchKeyCode=&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [
+    "rprsCtadr"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedList><totalCount>461</totalCount><pageNo>1</pageNo><numOfRows>1</numOfRows><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servList><inqNum>11197</inqNum><intrsThemaArray>신체건강,정신건강,생활지원,문화·여가,안전·위기,보호·돌봄</intrsThemaArray><jurMnofNm>고용노동부</jurMnofNm><jurOrgNm>산재보상정책과</jurOrgNm><onapPsbltYn>N</onapPsbltYn><rprsCtadr>(가림)</rprsCtadr><servDgst>산업 재해 및 장해를 입은 근로자가 심리적 충격을 해소하고 재활할 수 있도록 지원합니다.</servDgst><servDtlLink>https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000022&amp;wlfareInfoReldBztpCd=01</servDtlLink><servId>WLF00000022</servId><servNm>산재근로자 사회심리재활지원</servNm><sprtCycNm>월</sprtCycNm><srvPvsnNm>현물지급</srvPvsnNm><svcfrstRegTs>20210903</svcfrstRegTs></servList></wantedList>"
+}

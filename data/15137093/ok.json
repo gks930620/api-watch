@@ -1,0 +1,14 @@
+{
+  "api": "15137093",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:59:26.513Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/ShtRgstHubService/getSrBasisOulnInfo?serviceKey=***&sigunguCd=11680&bjdongCd=10300&platGbCd=0&bun=0012&ji=0004&_type=json&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE\"},\"body\":{\"items\":{\"item\":[{\"rnum\":1,\"platPlc\":\"서울특별시 강남구 개포동 12-4번지\",\"sigunguCd\":\"11680\",\"bjdongCd\":\"10300\",\"platGbCd\":\"0\",\"bun\":\"0012\",\"ji\":\"0004\",\"mgmShtregPk\":102403216,\"shterGbCd\":\"2\",\"shterGbCdNm\":\"말소\",\"regstrGbCd\":\"2\",\"regstrGbCdNm\":\"집합\",\"regstrKindCd\":\"3\",\"regstrKindCdNm\":\"표제부\",\"newPlatPlc\":\" \",\"bldNm\":\"석탑프라자\",\"splotNm\":\" \",\"block\":\" \",\"lot\":\" \",\"bylotCnt\":0,\"naRoadCd\":\" \",\"naBjdongCd\":\" \",\"naUgrndCd\":\"0\",\"naMainBun\":\"0\",\"naSubBun\":\"0\",\"jiyukCd\":\"1020\",\"jiguCd\":\" \",\"guyukCd\":\"300\",\"jiyukCdNm\":\"일반주거지역\",\"jiguCdNm\":\" \",\"guyukCdNm\":\"지구단위계획구역\",\"crtnDay\":\"20220813\"},{\"rnum\":2,\"platPlc\":\"서울특별시 강남구 개포동 12-4번지\",\"sigunguCd\":\"11680\",\"bjdongCd\":\"10300\",\"platGbCd\":\"0\",\"bun\":\"0012\",\"ji\":\"0004\",\"mgmShtregPk\":1024018212,\"shterGbCd\":\"7\",\"shterGbCdNm\":\"일부폐쇄\",\"regstrGbCd\":\"2\",\"regstrGbCdNm\":\"집합\",\"regstrKindCd\":\"4\",\"regstrKindCdNm\":\"전유부\",\"newPlatPlc\":\" \",\"bldNm\":\"석탑프라자\",\"splotNm\":\" \",\"block\":\" \",\"lot\":\" \",\"bylotCnt\":0,\"naRoadCd\":\" \",\"naBjdongCd\":\" \",\"naUgrndCd\":\"0\",\"naMainBun\":\"0\",\"naSubBun\":\"0\",\"jiyukCd\":\" \",\"jiguCd\":\" \",\"guyukCd\":\" \",\"jiyukCdNm\":\" \",\"jiguCdNm\":\" \",\"guyukCdNm\":\" \",\"crtnDay\":\"20220813\"},{\"rnum\":3,\"platPlc\":\"서울특별시 강남구 개포동 12-4번지\",\"sigunguCd\":\"11680\",\"bjdongCd\":\"10300\",\"platGbCd\":\"0\",\"bun\":\"0012\",\"ji\":\"0004\",\"mgmShtregPk\":1024018211,\"shterGbCd\":\"2\",\"shterGbCdNm\":\"말소\",\"regstrGbCd\":\"2\",\"regstrGbCdNm\":\"집합\",\"regstrKindCd\":\"4\",\"regstrKindCdNm\":\"전유부\",\"newPlatPlc\":\" \",\"bldNm\":\"석탑프라자\",\"splotNm\":\" \",\"block\":\" \",\"lot\":\" \",\"bylotCnt\":0,\"naRoadCd\":\" \",\"naBjdongCd\":\" \",\"naUgrndCd\":\"0\",\"naMainBun\":\"0\",\"naSubBun\":\"0\",\"jiyukCd\":\" \",\"jiguCd\":\" \",\"guyukCd\":\" \",\"jiyukCdNm\":\" \",\"jiguCdNm\":\" \",\"guyukCdNm\":\" \",\"crtnDay\":\"20220813\"}]},\"numOfRows\":\"3\",\"pageNo\":\"1\",\"totalCount\":\"4\"}}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15091909",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/holdingProgCompSttusList/holdingProgCompStusListApi?serviceKey=***&pageNo=1&numOfRows=3&presentnYm=202104&jurirno=1101110003543&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><holdingProgCompSttusList><numOfRows>3</numOfRows><pageNo>1</pageNo><resultCode>00</resultCode><resultMsg>SUCCESS</resultMsg><totalCount>64</totalCount><holdingProgCompSttus><cdpnyNm>(주)엘엑스엠엠에이</cdpnyNm><cdpnyJurirno>2062110001805</cdpnyJurirno><cdpnyQotaRate>50</cdpnyQotaRate><hldcpSeNm>자회사</hldcpSeNm><parentJurirno></parentJurirno></holdingProgCompSttus><holdingProgCompSttus><cdpnyNm>(주)엘엑스하우시스</cdpnyNm><cdpnyJurirno>1101114071207</cdpnyJurirno><cdpnyQotaRate>33.53</cdpnyQotaRate><hldcpSeNm>자회사</hldcpSeNm><parentJurirno></parentJurirno></holdingProgCompSttus><holdingProgCompSttus><cdpnyNm>(주)에이치에스애드</cdpnyNm><cdpnyJurirno>1101110375398</cdpnyJurirno><cdpnyQotaRate>35</cdpnyQotaRate><hldcpSeNm>자회사</hldcpSeNm><parentJurirno></parentJurirno></holdingProgCompSttus></holdingProgCompSttusList>"
+}

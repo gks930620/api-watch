@@ -1,0 +1,26 @@
+{
+  "api": "15157254",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B010003/OnbidCltrBidRsltDtlSrvc2/getCltrBidRsltDtl2?serviceKey=***&pageNo=1&numOfRows=3&resultType=json&cltrMngNo=2026-14712-004&pbctCdtnNo=6209333",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "onbidCltrNm:3",
+    "onbidPbancNm:3",
+    "urlAdr",
+    "lrmUrlAdrList",
+    "ltnoPnu",
+    "rdnmPnu",
+    "thnlImgUrlAdr",
+    "prptNm:3",
+    "mvastCmdtyNm:3",
+    "zadrNm:3",
+    "dtlCltrNm:3"
+  ],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_CODE\"},\"body\":{\"items\":{\"item\":[{\"onbidCltrno\":2042994,\"cltrMngNo\":\"2026-14712-004\",\"pbctCdtnNo\":6209333,\"onbidPbancNo\":905855,\"pbctNo\":10101574,\"prptDivCd\":\"0007\",\"prptDivNm\":\"압류재산\",\"dspsMthodCd\":\"0001\",\"dspsMthodNm\":\"매각\",\"cltrUsgLclsCtgrId\":\"10000\",\"cltrUsgMclsCtgrId\":\"10100\",\"cltrUsgSclsCtgrId\":\"10104\",\"cltrUsgLclsCtgrNm\":\"부동산\",\"cltrUsgMclsCtgrNm\":\"토지\",\"cltrUsgSclsCtgrNm\":\"답\",\"onbidCltrNm\":\"경상북도 예천군 용문면 (이하 가림)\",\"usbdNft\":7,\"pbctNsq\":\"046\",\"pbctsn\":null,\"apslEvlAmt\":21372000,\"lowstBidPrcIndctCont\":\"8549000\",\"apslPrcCtrsLowstBidRto\":40,\"frstCtrsLowstBidPrcRto\":null,\"feeRate\":60,\"cltrOpbdDt\":\"202612241100\",\"pbctStatCd\":\"0011\",\"pbctStatNm\":\"유찰\",\"scfbAmt\":null,\"vldBddrNope\":0,\"nfctBddrNope\":0,\"orgNm\":\"한국자산관리공사\",\"pbancMngNo\":\"202609-32167-00\",\"onbidPbancNm\":\"(대구경북지역본부) 2026년 제062차 (이하 가림)\",\"bidMthodCd\":\"0001\",\"bidMthodNm\":\"최고가방식\",\"cptnMthodCd\":\"0001\",\"cptnMthodNm\":\"일반경쟁\",\"totalamtUnpcDivCd\":\"0001\",\"totalamtUnpcDivNm\":\"총액\",\"cltrBidBgngDt\":\"202612211400\",\"cltrBidEndDt\":\"202612231700\",\"opbdBgngDt\":\"202612241101\",\"opbdCmptnDt\":\"202612241104\",\"apslPrcCtrsScfbPrcRto\":0,\"lowstBidCtrsScfbPrcRto\":0,\"pbctTdpsCont\":\"입찰가격*10%\",\"bidDivCd\":\"0001\",\"bidDivNm\":\"전자입찰\",\"bidAmtClgCont\":null,\"afsbRtrcnRsnCont\":null,\"rtrcnRsnCont\":\"유효한 입찰자 없음\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":1}}"
+}

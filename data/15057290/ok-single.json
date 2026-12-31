@@ -1,0 +1,14 @@
+{
+  "api": "15057290",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B500001/rwis/waterQuality/list?serviceKey=***&stDt=2015-11-18&stTm=00&edDt=2015-11-18&edTm=24&fcltyMngNo=4824012333&sujCode=333&liIndDiv=1&numOfRows=1&pageNo=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"clUnit\":\"mg\\/L\",\"clVal\":0.8111,\"fcltyAddr\":\"경남 사천시 축동면\",\"fcltyMngNm\":\"사천정수장\",\"fcltyMngNo\":4824012333,\"liIndDivName\":\"생활정수\",\"no\":24,\"occrrncDt\":2015111824,\"phUnit\":\"pH\",\"phVal\":6.9923,\"tbUnit\":\"NTU\",\"tbVal\":0.0631}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":24}}}"
+}

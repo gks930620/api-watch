@@ -1,0 +1,14 @@
+{
+  "api": "stock-price",
+  "sample": "ok-json-single",
+  "fetchedAt": "2026-12-27T11:52:25.067Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V3/getStockPriceInfo_V3?serviceKey=***&numOfRows=1&pageNo=1&resultType=json&srtnCd=005930&beginBasDt=20261213",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":1,\"pageNo\":1,\"totalCount\":8,\"items\":{\"item\":[{\"basDt\":\"20261223\",\"srtnCd\":\"005930\",\"isinCd\":\"KR7005930003\",\"itmsNm\":\"삼성전자\",\"mrktCtg\":\"KOSPI\",\"clpr\":\"180800\",\"vs\":\"1900\",\"fltRt\":\"1.06\",\"mkp\":\"180600\",\"hipr\":\"185700\",\"lopr\":\"179100\",\"trqu\":\"16117509\",\"trPrc\":\"2928991852100\",\"lstgStCnt\":\"5846278608\",\"mrktTotAmt\":\"1057007172326400\"}]}}}}"
+}

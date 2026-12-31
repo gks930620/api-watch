@@ -1,0 +1,18 @@
+{
+  "api": "15125362",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552735/kisedCertService01/getProductInformation01?serviceKey=***&page=1&perPage=1&returnType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [
+    "ntrp_nm",
+    "brno",
+    "hmpg"
+  ],
+  "body": "{\"currentCount\":1,\"data\":[{\"brno\":\"(가림)\",\"confmdoc_expr_dt\":\"20291224\",\"confmdoc_isu_dt\":\"20261224\",\"confmdoc_isu_no\":\"202612264210100280\",\"hmpg\":null,\"lwdg_nm\":\"경기도\",\"manu_nm\":\"정보통신 공사업\",\"ntrp_nm\":\"(가림)\"}],\"matchCount\":6694,\"page\":1,\"perPage\":1,\"totalCount\":6694}\n"
+}

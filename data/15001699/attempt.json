@@ -1,0 +1,14 @@
+{
+  "api": "15001699",
+  "sample": "attempt",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/MadmDtlInfoService2.8/getEtcHstInfo2.8?serviceKey=***&pageNo=1&numOfRows=3&ykiho=&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":\"\",\"numOfRows\":3,\"pageNo\":1,\"totalCount\":0}}}"
+}

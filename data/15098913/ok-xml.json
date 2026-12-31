@@ -1,0 +1,16 @@
+{
+  "api": "15098913",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1543061/animalInfoSrvc_v3/animalInfo_v3?serviceKey=***&dog_reg_no=410000000230458&rfid_cd=&owner_nm=%ED%99%8D%EA%B8%B8%EB%8F%99&owner_birth=",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/xml;charset=UTF-8",
+  "masked": [
+    "officeTel"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<response>\n    <header>\n        <reqNo>69227997</reqNo>\n        <resultCode>00</resultCode>\n        <resultMsg>NORMAL SERVICE.</resultMsg>\n    </header>\n    <body>\n        <item>\n            <dogRegNo>410000000230458</dogRegNo>\n            <rfidCd>410000000230458</rfidCd>\n            <rfidGubun>N</rfidGubun>\n            <dogNm>몽실</dogNm>\n            <birthDt>2016-05-24</birthDt>\n            <sexNm>수컷</sexNm>\n            <kindNm>시츄</kindNm>\n            <neuterYn>미중성</neuterYn>\n            <orgNm>경기도 안양시</orgNm>\n            <officeTel>(가림)</officeTel>\n            <aprGbNm>승인</aprGbNm>\n            <regTm>2019-07-02</regTm>\n            <aprTm>2019-07-04</aprTm>\n        </item>\n    </body>\n</response>\n"
+}

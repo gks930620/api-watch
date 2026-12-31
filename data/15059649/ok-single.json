@@ -1,0 +1,18 @@
+{
+  "api": "15059649",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/service/GetDiscInfoService_V2/getOutsDireHumaResoAffaRepo_V2?serviceKey=***&numOfRows=1&pageNo=1&resultType=json&basDt=20170317&crno=1101110030710",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/plain;charset=UTF-8",
+  "masked": [
+    "otdrFnm",
+    "otdrCrrCtt",
+    "otdrNowOcptNm"
+  ],
+  "body": "{\"response\":{\"body\":{\"items\":{\"item\":[{\"basDt\":\"20170317\",\"crno\":\"1101110030710\",\"otdrMngCtt\":\"\",\"otdrFnm\":\"(가림)\",\"otdrTrmSttgDt\":\"20170317\",\"otdrTrmXpryDt\":\"20190322\",\"otdrNewDsgnYn\":\"재선임\",\"otdrCrrCtt\":\"(가림)\",\"otdrNowOcptNm\":\"(가림)\",\"otdrDsmsRsnCtt\":\"-\",\"otdrDsmsDt\":\"-\",\"tdrtCnt\":\"3\",\"totdCnt\":\"1\",\"otdrRto\":\"33\",\"lgscCorpYn\":\"\",\"ivsRefCtt\":\"\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":1},\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"}}}"
+}

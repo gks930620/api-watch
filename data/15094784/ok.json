@@ -1,0 +1,14 @@
+{
+  "api": "15094784",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetBondSecuritiesInfoService_V3/getBondPriceInfo_V3?serviceKey=***&pageNo=1&numOfRows=3&resultType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":3,\"pageNo\":1,\"totalCount\":587927,\"items\":{\"item\":[{\"basDt\":\"20261218\",\"srtnCd\":\"C01501DBC\",\"isinCd\":\"KR101501DBC1\",\"itmsNm\":\"국민주택1종21-12\",\"mrktCtg\":\"일반채권\",\"xpYrCnt\":\" \",\"itmsCtg\":\" \",\"clprPrc\":\"10517.4\",\"clprVs\":\"23.4\",\"clprBnfRt\":\"-1.975\",\"mkpPrc\":\"10517.4\",\"mkpBnfRt\":\"-1.975\",\"hiprPrc\":\"10517.4\",\"hiprBnfRt\":\"-1.975\",\"loprPrc\":\"10497.1\",\"loprBnfRt\":\"3.45\",\"trqu\":\"700000\",\"trPrc\":\"736175\"},{\"basDt\":\"20261218\",\"srtnCd\":\"C01501DC2\",\"isinCd\":\"KR101501DC22\",\"itmsNm\":\"국민주택1종22-02\",\"mrktCtg\":\"일반채권\",\"xpYrCnt\":\" \",\"itmsCtg\":\" \",\"clprPrc\":\"10440\",\"clprVs\":\"8\",\"clprBnfRt\":\"3.399\",\"mkpPrc\":\"10440\",\"mkpBnfRt\":\"3.399\",\"hiprPrc\":\"10440\",\"hiprBnfRt\":\"3.399\",\"loprPrc\":\"10440\",\"loprBnfRt\":\"3.399\",\"trqu\":\"400000000\",\"trPrc\":\"417600000\"},{\"basDt\":\"20261218\",\"srtnCd\":\"C01501DC4\",\"isinCd\":\"KR101501DC48\",\"itmsNm\":\"국민주택1종22-04\",\"mrktCtg\":\"일반채권\",\"xpYrCnt\":\" \",\"itmsCtg\":\" \",\"clprPrc\":\"10370.2\",\"clprVs\":\"9.4\",\"clprBnfRt\":\"3.699\",\"mkpPrc\":\"10370.2\",\"mkpBnfRt\":\"3.699\",\"hiprPrc\":\"10370.2\",\"hiprBnfRt\":\"3.699\",\"loprPrc\":\"10370.2\",\"loprBnfRt\":\"3.699\",\"trqu\":\"10000\",\"trPrc\":\"10370\"}]}}}}"
+}

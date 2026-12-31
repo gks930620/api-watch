@@ -1,0 +1,14 @@
+{
+  "api": "15061304",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/service/GetDomeBankInfoService/getDomeBankGeneInfo?serviceKey=***&numOfRows=3&pageNo=1&title=%EC%9D%80%ED%96%89_%EC%9D%BC%EB%B0%98%ED%98%84%ED%99%A9_%EC%9E%84%EC%A7%81%EC%9B%90%ED%98%84%ED%99%A9(18.12%EC%9B%94%EC%9D%B4%ED%9B%84)&basYm=201909",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/plain;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<response>\n    <header>\n        <resultCode>00</resultCode>\n        <resultMsg>NORMAL SERVICE.</resultMsg>\n        <pageNo>1</pageNo>\n        <numOfRows>3</numOfRows>\n    </header>\n    <body>\n        <table>\n            <title>은행_일반현황_임직원현황(18.12월이후)</title>\n            <totalCount>210</totalCount>\n            <items>\n                <item>\n                    <basYm>201909</basYm>\n                    <crno>1101110023393</crno>\n                    <fncoCd>0010001</fncoCd>\n                    <fncoNm>우리은행</fncoNm>\n                    <xcsmCnt>31</xcsmCnt>\n                    <xcsmDcd>A</xcsmDcd>\n                    <xcsmDcdNm>임원</xcsmDcdNm>\n                </item>\n                <item>\n                    <basYm>201909</basYm>\n                    <crno>1101110013419</crno>\n                    <fncoCd>0010002</fncoCd>\n                    <fncoNm>한국스탠다드차타드은행</fncoNm>\n                    <xcsmCnt>30</xcsmCnt>\n                    <xcsmDcd>A</xcsmDcd>\n                    <xcsmDcdNm>임원</xcsmDcdNm>\n                </item>\n                <item>\n                    <basYm>201909</basYm>\n                    <crno>1101110303539</crno>\n                    <fncoCd>0010006</fncoCd>\n                    <fncoNm>한국씨티은행</fncoNm>\n                    <xcsmCnt>18</xcsmCnt>\n                    <xcsmDcd>A</xcsmDcd>\n                    <xcsmDcdNm>임원</xcsmDcdNm>\n                </item>\n            </items>\n        </table>\n    </body>\n</response>\n"
+}

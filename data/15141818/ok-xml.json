@@ -1,0 +1,14 @@
+{
+  "api": "15141818",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552845/katCode/goods?serviceKey=***&pageNo=1&numOfRows=3&cond%5Bgds_lclsf_cd%3A%3AEQ%5D=01&cond%5Bgds_mclsf_cd%3A%3AEQ%5D=01&cond%5Bgds_sclsf_cd%3A%3AEQ%5D=01&selectable=gds_sclsf_cd",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"gds_lclsf_cd\":\"01\",\"gds_lclsf_nm\":\"미곡류\",\"gds_mclsf_cd\":\"01\",\"gds_mclsf_nm\":\"벼\",\"gds_sclsf_cd\":\"01\",\"gds_sclsf_nm\":\"일반계\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":1},\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"}}}\n"
+}

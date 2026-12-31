@@ -1,0 +1,14 @@
+{
+  "api": "15108065",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1741000/admmPpltnHhStus/selectAdmmPpltnHhStus?serviceKey=***&admmCd=1111054000&srchFrYm=202210&srchToYm=202210&lv=4&regSeCd=1&type=JSON&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"Response\": {\n    \"head\": {\n        \"pageNo\": \"1\",\n        \"resultCode\": \"0\",\n        \"totalCount\": \"42\",\n        \"numOfRows\": \"3\",\n        \"resultMsg\": \"NORMAL_SERVICE\"\n    },\n    \"items\": {\"item\": [\n        {\n            \"hhCnt\": \"25\",\n            \"tong\": \"1\",\n            \"femlNmprCnt\": \"29\",\n            \"maleFemlRate\": \"1.07\",\n            \"ban\": \"1\",\n            \"totNmprCnt\": \"60\",\n            \"ctpvNm\": \"서울특별시\",\n            \"maleNmprCnt\": \"31\",\n            \"sggNm\": \"종로구\",\n            \"dongNm\": \"삼청동\",\n            \"hhNmpr\": \"2.40\",\n            \"admmCd\": \"1111054000\",\n            \"statsYm\": \"202210\"\n        },\n        {\n            \"hhCnt\": \"20\",\n            \"tong\": \"1\",\n            \"femlNmprCnt\": \"18\",\n            \"maleFemlRate\": \"0.50\",\n            \"ban\": \"2\",\n            \"totNmprCnt\": \"27\",\n            \"ctpvNm\": \"서울특별시\",\n            \"maleNmprCnt\": \"9\",\n            \"sggNm\": \"종로구\",\n            \"dongNm\": \"삼청동\",\n            \"hhNmpr\": \"1.35\",\n            \"admmCd\": \"1111054000\",\n            \"statsYm\": \"202210\"\n        },\n        {\n            \"hhCnt\": \"26\",\n            \"tong\": \"1\",\n            \"femlNmprCnt\": \"29\",\n            \"maleFemlRate\": \"0.72\",\n            \"ban\": \"3\",\n            \"totNmprCnt\": \"50\",\n            \"ctpvNm\": \"서울특별시\",\n            \"maleNmprCnt\": \"21\",\n            \"sggNm\": \"종로구\",\n            \"dongNm\": \"삼청동\",\n            \"hhNmpr\": \"1.92\",\n            \"admmCd\": \"1111054000\",\n            \"statsYm\": \"202210\"\n        }\n    ]}\n}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15074408",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList?serviceKey=***&numOfRows=1&pageNo=1&dataFormat=json&qualgbCd=T&implYy=2026",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE\"},\"body\":{\"items\":[{\"implYy\":\"2026\",\"implSeq\":107,\"qualgbCd\":\"T\",\"qualgbNm\":\"국가기술자격\",\"description\":\"국가기술자격 기능사 (2026년도 제107회)\",\"docRegStartDt\":\"\",\"docRegEndDt\":\"\",\"docExamStartDt\":\"\",\"docExamEndDt\":\"\",\"docPassDt\":\"\",\"pracRegStartDt\":\"20261127\",\"pracRegEndDt\":\"20261127\",\"pracExamStartDt\":\"20261207\",\"pracExamEndDt\":\"20261216\",\"pracPassDt\":\"20261222\"}],\"numOfRows\":1,\"pageNo\":1,\"totalCount\":74}}"
+}

@@ -1,0 +1,18 @@
+{
+  "api": "15125467",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/FftcBrandRlsInfo2_Service/getBrandinfo?serviceKey=***&pageNo=1&numOfRows=3&jngBizCrtraYr=2017",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [
+    "jnghdqrtrsRprsvNm",
+    "brno",
+    "corpNm"
+  ],
+  "body": "<EgovMap><resultCode>00</resultCode><resultMsg>NORMAL SERVICE</resultMsg><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>5886</totalCount><items><item><jngBizCrtraYr>2017</jngBizCrtraYr><brandMnno>BRD_20080200306</brandMnno><jnghdqrtrsMnno>JNG_000384</jnghdqrtrsMnno><brno>(가림)</brno><crno/><jnghdqrtrsRprsvNm>(가림)</jnghdqrtrsRprsvNm><brandNm>망향비빔국수</brandNm><indutyLclasNm>외식</indutyLclasNm><indutyMlsfcNm>한식</indutyMlsfcNm><majrGdsNm>국수류</majrGdsNm><jngBizStrtDate>20110420</jngBizStrtDate><corpNm>(가림)</corpNm></item><item><jngBizCrtraYr>2017</jngBizCrtraYr><brandMnno>BRD_20100100572</brandMnno><jnghdqrtrsMnno>JNG_000796</jnghdqrtrsMnno><brno>(가림)</brno><crno>1101114592097</crno><jnghdqrtrsRprsvNm>(가림)</jnghdqrtrsRprsvNm><brandNm>소담비빔국수</brandNm><indutyLclasNm>외식</indutyLclasNm><indutyMlsfcNm>분식</indutyMlsfcNm><majrGdsNm>비빔국수</majrGdsNm><jngBizStrtDate>20091130</jngBizStrtDate><corpNm>(가림)</corpNm></item><item><jngBizCrtraYr>2017</jngBizCrtraYr><brandMnno>BRD_20100100161</brandMnno><jnghdqrtrsMnno>JNG_000708</jnghdqrtrsMnno><brno>(가림)</brno><crno/><jnghdqrtrsRprsvNm>(가림)</jnghdqrtrsRprsvNm><brandNm>월수금</brandNm><indutyLclasNm>외식</indutyLclasNm><indutyMlsfcNm>한식</indutyMlsfcNm><majrGdsNm/><jngBizStrtDate>20100901</jngBizStrtDate><corpNm>(가림)</corpNm></item></items></EgovMap>"
+}

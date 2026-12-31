@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response><RequestCnt>1</RequestCnt><MatchCnt>1</MatchCnt><StatusCode>OK</StatusCode><Data><Item><BNo>1248100998</BNo><BStt>계속사업자</BStt><BSttCd>01</BSttCd><TaxType>부가가치세 일반과세자</TaxType><TaxTypeCd>01</TaxTypeCd><EndDt></EndDt><UtccYn>N</UtccYn><TaxTypeChangeDt></TaxTypeChangeDt><StaxInvoicePrintYnDt></StaxInvoicePrintYnDt><RbfTaxType>해당없음</RbfTaxType><RbfTaxTypeCd>99</RbfTaxTypeCd></Item></Data></Response>

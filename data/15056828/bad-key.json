@@ -1,0 +1,25 @@
+{
+  "api": "15056828",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-27T12:46:04.720Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551015/API12_1/jockeyInfo_1?ServiceKey=***&pageNo=1&numOfRows=3&meet=1&_type=json",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/json",
+  "masked": [
+    "birthday",
+    "age",
+    "owName",
+    "owNameEn",
+    "jkName",
+    "jkNameEn",
+    "trName",
+    "trNameEn",
+    "brNm",
+    "brPoNm"
+  ],
+  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\",\n      \"returnAuthMsg\": \"등록되지 않은 서비스키\",\n      \"returnReasonCode\": \"30\"\n    }\n  }\n}\n"
+}

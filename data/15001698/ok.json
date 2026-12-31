@@ -1,0 +1,17 @@
+{
+  "api": "15001698",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/hospInfoServicev2/getHospBasisList?ServiceKey=***&pageNo=1&numOfRows=3&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [
+    "telno",
+    "ykiho"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"addr\":\"경기도 수원시 팔달구 중부대로 93, (지동)\",\"clCd\":\"01\",\"clCdNm\":\"상급종합\",\"cmdcGdrCnt\":0,\"cmdcIntnCnt\":0,\"cmdcResdntCnt\":0,\"cmdcSdrCnt\":0,\"detyGdrCnt\":0,\"detyIntnCnt\":0,\"detyResdntCnt\":0,\"detySdrCnt\":5,\"drTotCnt\":360,\"emdongNm\":\"지동\",\"estbDd\":19670523,\"hospUrl\":\"http:\\/\\/www.cmcvincent.or.kr\\/skip.html\",\"mdeptGdrCnt\":0,\"mdeptIntnCnt\":31,\"mdeptResdntCnt\":77,\"mdeptSdrCnt\":247,\"pnursCnt\":0,\"postNo\":16247,\"sgguCd\":310603,\"sgguCdNm\":\"수원팔달구\",\"sidoCd\":310000,\"sidoCdNm\":\"경기\",\"telno\":\"(가림)\",\"XPos\":127.0274271,\"YPos\":37.2779855,\"yadmNm\":\"가톨릭대학교 성빈센트병원\",\"ykiho\":\"(가림)\"},{\"addr\":\"인천광역시 부평구 동수로 56-0, 가톨릭대학교인천성모병원\",\"clCd\":\"01\",\"clCdNm\":\"상급종합\",\"cmdcGdrCnt\":0,\"cmdcIntnCnt\":0,\"cmdcResdntCnt\":0,\"cmdcSdrCnt\":0,\"detyGdrCnt\":0,\"detyIntnCnt\":0,\"detyResdntCnt\":0,\"detySdrCnt\":3,\"drTotCnt\":340,\"emdongNm\":\"부평동\",\"estbDd\":19810806,\"hospUrl\":\"http:\\/\\/www.cmcism.or.kr\\/\",\"mdeptGdrCnt\":0,\"mdeptIntnCnt\":23,\"mdeptResdntCnt\":62,\"mdeptSdrCnt\":252,\"pnursCnt\":0,\"postNo\":21431,\"sgguCd\":220003,\"sgguCdNm\":\"인천부평구\",\"sidoCd\":220000,\"sidoCdNm\":\"인천\",\"telno\":\"(가림)\",\"XPos\":126.7248987,\"YPos\":37.4848309,\"yadmNm\":\"가톨릭대학교인천성모병원\",\"ykiho\":\"(가림)\"},{\"addr\":\"강원특별자치도 강릉시 사천면 방동길 38-0, 강릉아산병원\",\"clCd\":\"01\",\"clCdNm\":\"상급종합\",\"cmdcGdrCnt\":0,\"cmdcIntnCnt\":0,\"cmdcResdntCnt\":0,\"cmdcSdrCnt\":0,\"detyGdrCnt\":0,\"detyIntnCnt\":0,\"detyResdntCnt\":0,\"detySdrCnt\":2,\"drTotCnt\":230,\"emdongNm\":\"사천면\",\"estbDd\":19960730,\"hospUrl\":\"http:\\/\\/www.gnah.co.kr\",\"mdeptGdrCnt\":2,\"mdeptIntnCnt\":10,\"mdeptResdntCnt\":57,\"mdeptSdrCnt\":159,\"pnursCnt\":0,\"postNo\":25440,\"sgguCd\":320100,\"sgguCdNm\":\"강릉시\",\"sidoCd\":320000,\"sidoCdNm\":\"강원\",\"telno\":\"(가림)\",\"XPos\":128.8578411,\"YPos\":37.8184324,\"yadmNm\":\"강릉아산병원\",\"ykiho\":\"(가림)\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":79891}}}"
+}

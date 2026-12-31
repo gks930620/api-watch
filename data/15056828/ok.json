@@ -1,0 +1,25 @@
+{
+  "api": "15056828",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T12:46:04.720Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551015/API12_1/jockeyInfo_1?ServiceKey=***&pageNo=1&numOfRows=3&meet=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "birthday",
+    "age",
+    "owName",
+    "owNameEn",
+    "jkName",
+    "jkNameEn",
+    "trName",
+    "trNameEn",
+    "brNm",
+    "brPoNm"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"age\":\"(가림)\",\"birthday\":\"(가림)\",\"debut\":20250625,\"jkName\":\"(가림)\",\"jkNo\":\"080618\",\"meet\":\"서울\",\"ord1CntT\":23,\"ord1CntY\":18,\"ord2CntT\":22,\"ord2CntY\":19,\"ord3CntT\":22,\"ord3CntY\":20,\"part\":\"프리기수\",\"rcCntT\":393,\"rcCntY\":347,\"spDate\":\"-\",\"wgOther\":50,\"wgPart\":50},{\"age\":\"(가림)\",\"birthday\":\"(가림)\",\"debut\":20140605,\"jkName\":\"(가림)\",\"jkNo\":\"080529\",\"meet\":\"서울\",\"ord1CntT\":322,\"ord1CntY\":0,\"ord2CntT\":358,\"ord2CntY\":0,\"ord3CntT\":375,\"ord3CntY\":0,\"part\":\"프리기수\",\"rcCntT\":3669,\"rcCntY\":0,\"spDate\":\"-\",\"wgOther\":52,\"wgPart\":52},{\"age\":\"(가림)\",\"birthday\":\"(가림)\",\"debut\":20240101,\"jkName\":\"(가림)\",\"jkNo\":\"080612\",\"meet\":\"서울\",\"ord1CntT\":40,\"ord1CntY\":11,\"ord2CntT\":56,\"ord2CntY\":15,\"ord3CntT\":62,\"ord3CntY\":8,\"part\":\"프리기수\",\"rcCntT\":773,\"rcCntY\":192,\"spDate\":\"-\",\"wgOther\":50,\"wgPart\":50}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":614}}}"
+}

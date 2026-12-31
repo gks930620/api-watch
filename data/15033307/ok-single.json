@@ -1,0 +1,14 @@
+{
+  "api": "15033307",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B553748/CertImgListServiceV3/getCertImgListServiceV3?ServiceKey=***&returnType=json&pageNo=1&numOfRows=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"body\":{\"items\":[{\"item\":{\"prdkindstate\":\"낱개 및 세트박스 포장\",\"manufacture\":\"남원혼불부각\",\"rnum\":\"1\",\"prdkind\":\"과자\",\"rawmtrl\":\"찹쌀,김,참깨,옥수수기름(옥배유),양파,무,대파,천일염,마늘,새우,멸치,다시마,건표고버섯,둥굴레,감초,정제수\",\"prdlstNm\":\"설화눈꽃팝김부각스낵\",\"imgurl2\":\"http://www.haccp.or.kr/fresh/prdimg/2019/201904962715/201904962715-2.jpg\",\"imgurl1\":\"http://www.haccp.or.kr/fresh/prdimg/2019/201904962715/201904962715-1.jpg\",\"productGb\":\"식품\",\"prdlstReportNo\":\"201904962715\",\"allergy\":\"없음\"}}],\"totalCount\":\"14579\",\"pageNo\":\"1\",\"numOfRows\":\"1\"},\"header\":{\"resultCode\":\"OK\",\"resultMessage\":\"success\"}}"
+}

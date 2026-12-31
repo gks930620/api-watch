@@ -1,0 +1,16 @@
+{
+  "api": "15080666",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/6410000/busstationservice/v2/busStationInfov2?serviceKey=***&stationId=120000671",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "mobileNo"
+  ],
+  "body": "{\"response\":{\"comMsgHeader\":\"\",\"msgHeader\":{\"queryTime\":\"2026-12-27 20:44:49.019\",\"resultCode\":0,\"resultMessage\":\"정상적으로 처리되었습니다.\"},\"msgBody\":{\"busStationInfo\":{\"centerYn\":\"Y\",\"mobileNo\":\"(가림)\",\"regionName\":\"서울\",\"stationId\":120000671,\"stationName\":\"남태령역(중)\",\"x\":126.9880667,\"y\":37.4658833}}}}"
+}

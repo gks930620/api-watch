@@ -1,0 +1,16 @@
+{
+  "api": "15108171",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/service/GetSBFinanceInfoService/getDbtInfo?serviceKey=***&pageNo=1&numOfRows=1&resultType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [
+    "rprSexNm"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":1,\"pageNo\":1,\"totalCount\":1097397,\"items\":{\"item\":[{\"basYm\":\"202208\",\"rprSexNm\":\"(가림)\",\"rprAggrNm\":\"50대\",\"estbYr\":\"2012\",\"bizAreaNm\":\"강원도 강릉시\",\"bizBzcCd\":\"96\",\"bizBzcCdNm\":\"기타 개인 서비스업\",\"empeCntNm\":\"0명\",\"fnafBasYr\":\"2013\",\"debtTsumAmt\":\"37000000\"}]}}}}"
+}

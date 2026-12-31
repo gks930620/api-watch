@@ -1,0 +1,14 @@
+{
+  "api": "15012679",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B090041/openapi/service/LrsrCldInfoService/getLunCalInfo?serviceKey=***&solYear=2015&solMonth=09&solDay=22",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><lunDay>10</lunDay><lunIljin>신축(辛丑)</lunIljin><lunLeapmonth>평</lunLeapmonth><lunMonth>08</lunMonth><lunNday>30</lunNday><lunSecha>을미(乙未)</lunSecha><lunWolgeon>을유(乙酉)</lunWolgeon><lunYear>2015</lunYear><solDay>22</solDay><solJd>2457288</solJd><solLeapyear>평</solLeapyear><solMonth>09</solMonth><solWeek>화</solWeek><solYear>2015</solYear></item></items><numOfRows>10</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>"
+}

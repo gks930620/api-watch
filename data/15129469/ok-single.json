@@ -1,0 +1,19 @@
+{
+  "api": "15129469",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1230000/ao/PrvtCntrctInfoService/getPrvtCntrctInfoList?serviceKey=***&pageNo=1&numOfRows=1&type=json&inqryDiv=1&inqryBgnDt=202612200000&inqryEndDt=202612262359",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "cntrctInsttOfclFaxNo",
+    "cntrctInsttOfclTelNo",
+    "cntrctInsttOfclNm",
+    "corpList"
+  ],
+  "body": "{\"response\": {\n  \"header\": {\n    \"resultCode\": \"00\",\n    \"resultMsg\": \"정상\"\n  },\n  \"body\": {\n    \"items\": [\n      {\n        \"untyCntrctNo\": \"R26TE21148286\",\n        \"bsnsDivNm\": \"용역\",\n        \"dcsnCntrctNo\": \"\",\n        \"cntrctRefNo\": \"R26TA0256875600\",\n        \"cntrctNm\": \"조선소 용접 데이터 수집 용역\",\n        \"cmmnCntrctYn\": \"N\",\n        \"cntrctCnclsDate\": \"\",\n        \"cntrctPrd\": \"\",\n        \"totCntrctAmt\": \"104500000\",\n        \"thtmCntrctAmt\": \"104500000\",\n        \"grntymnyRate\": \"10\",\n        \"dfctGrntymnyRate\": \"2\",\n        \"cntrctInfoUrl\": \"http://www.g2b.go.kr\",\n        \"payDivNm\": \"직불\",\n        \"cntrctInsttCd\": \"M032916\",\n        \"cntrctInsttNm\": \"주식회사 비피앤솔루션\",\n        \"cntrctInsttChrgDeptNm\": \"개발지원팀\",\n        \"cntrctInsttOfclNm\": \"(가림)\",\n        \"cntrctInsttOfclTelNo\": \"(가림)\",\n        \"cntrctInsttOfclFaxNo\": \"(가림)\",\n        \"corpList\": \"(가림)\",\n        \"cntrctDtlInfoUrl\": \"https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02568756&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y\",\n        \"crdtrNm\": \"주식회사 비피앤솔루션 대표이사\",\n        \"cntrctCnclsMthdNm\": \"기타\",\n        \"rgstDt\": \"2026-12-21 08:20:52\",\n        \"chgDt\": \"\"\n      }\n    ],\n    \"numOfRows\": 1,\n    \"pageNo\": 1,\n    \"totalCount\": 90\n  }\n}}"
+}

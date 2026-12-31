@@ -1,0 +1,306 @@
+{
+  "id": "onbid-realestate",
+  "order": 5,
+  "name": "온비드 공매 부동산 물건목록",
+  "portalName": "한국자산관리공사_온비드 부동산 물건목록 조회서비스",
+  "provider": "한국자산관리공사",
+  "category": "부동산",
+  "summary": "지역·용도·입찰 기간을 넣으면 공매로 나온 부동산의 감정가, 최저입찰가, 입찰 기간, 유찰 횟수를 준다.",
+  "portalUrl": "https://www.data.go.kr/data/15157207/openapi.do",
+  "approval": "자동승인 (개발·운영 모두)",
+  "dailyLimit": "개발계정 하루 1,000건",
+  "updateCycle": "매시간 (포털 표기)",
+  "license": "이용허락범위 제한 없음",
+  "portalCheckedAt": "2026-12-11",
+  "style": "traditional",
+  "watchId": "datagokr-onbid",
+  "mask": [
+    "onbidCltrNm:3",
+    "ltnoPnu",
+    "rdnmPnu",
+    "thnlImgUrlAdr"
+  ],
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B010003/OnbidRlstListSrvc2/getRlstCltrList2",
+    "keyParam": "serviceKey",
+    "params": [
+      {
+        "name": "pageNo",
+        "required": true,
+        "example": "1",
+        "desc": "쪽 번호"
+      },
+      {
+        "name": "numOfRows",
+        "required": true,
+        "example": "5",
+        "desc": "한 쪽에 받을 건수 (100까지 써 봄)"
+      },
+      {
+        "name": "resultType",
+        "required": true,
+        "example": "json",
+        "desc": "json 또는 xml"
+      },
+      {
+        "name": "prptDivCd",
+        "required": true,
+        "example": "0007",
+        "desc": "재산 구분 코드. 쉼표로 여러 개. 받아 본 것: 0007 압류재산, 0005 기타일반재산"
+      },
+      {
+        "name": "pvctTrgtYn",
+        "required": true,
+        "example": "N",
+        "desc": "수의계약 대상 여부 (Y/N)"
+      },
+      {
+        "name": "dspsMthodCd",
+        "required": false,
+        "example": "0001",
+        "desc": "처분 방식: 0001 매각"
+      },
+      {
+        "name": "bidPrdYmdStart",
+        "required": false,
+        "example": "{today-7}",
+        "desc": "입찰 기간 검색 시작일 (YYYYMMDD)"
+      },
+      {
+        "name": "bidPrdYmdEnd",
+        "required": false,
+        "example": "{today+14}",
+        "desc": "입찰 기간 검색 종료일 (YYYYMMDD)"
+      },
+      {
+        "name": "lctnSdnm",
+        "required": false,
+        "example": "서울특별시",
+        "desc": "소재지 시도 이름 (예: 서울특별시). \"서울\"만 넣어도 결과가 왔다"
+      },
+      {
+        "name": "lctnSggnm",
+        "required": false,
+        "desc": "소재지 시군구 이름 (예: 금천구)"
+      },
+      {
+        "name": "lowstBidPrcEnd",
+        "required": false,
+        "desc": "최저입찰가 상한 (원)"
+      },
+      {
+        "name": "usbdNftStart",
+        "required": false,
+        "desc": "유찰 횟수 하한"
+      }
+    ]
+  },
+  "samples": [
+    {
+      "id": "ok-json",
+      "label": "서울 압류재산 5건",
+      "kind": "success",
+      "format": "json",
+      "expect": "\"resultCode\"\\s*:\\s*\"00\""
+    },
+    {
+      "id": "ok-xml",
+      "label": "서울 압류재산 2건",
+      "kind": "success",
+      "format": "xml",
+      "params": {
+        "numOfRows": "2",
+        "resultType": "xml"
+      },
+      "expect": "<resultCode>00</resultCode>"
+    },
+    {
+      "id": "nodata-json",
+      "label": "0건 (없는 시군구)",
+      "kind": "empty",
+      "format": "json",
+      "params": {
+        "lctnSggnm": "없는구"
+      },
+      "expect": "NODATA_ERROR"
+    },
+    {
+      "id": "nodata-xml",
+      "label": "0건 (없는 시군구)",
+      "kind": "empty",
+      "format": "xml",
+      "params": {
+        "lctnSggnm": "없는구",
+        "resultType": "xml"
+      },
+      "expect": "NODATA_ERROR"
+    },
+    {
+      "id": "missing-param",
+      "label": "필수 변수(prptDivCd) 빠짐",
+      "kind": "error",
+      "format": "json",
+      "params": {
+        "prptDivCd": null
+      },
+      "expect": "\"resultCode\"\\s*:\\s*\"11\""
+    },
+    {
+      "id": "bad-key",
+      "label": "틀린 키",
+      "kind": "error",
+      "format": "json",
+      "fakeKey": true,
+      "expect": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR"
+    }
+  ],
+  "fields": [
+    {
+      "name": "header.resultCode / resultMsg",
+      "meaning": "결과 코드 / 설명. 정상은 \"00\" / \"NORMAL_CODE\"",
+      "note": "response로 감싸지 않고 최상위에 header, body가 있다"
+    },
+    {
+      "name": "body.items.item",
+      "meaning": "물건 목록 (회차별로 한 줄)"
+    },
+    {
+      "name": "cltrMngNo",
+      "meaning": "물건관리번호 (\"2026-1000-058216\"). 물건을 구분하는 값",
+      "note": "같은 번호가 회차마다 여러 줄 올 수 있다"
+    },
+    {
+      "name": "onbidCltrno / pbctCdtnNo / onbidPbancNo / pbctNo",
+      "meaning": "온비드 물건번호 / 공매조건번호 / 공고번호 / 공매번호 (숫자)"
+    },
+    {
+      "name": "pbctNsq",
+      "meaning": "공매 회차",
+      "note": "글자로 온다 (\"3\")"
+    },
+    {
+      "name": "prptDivCd / prptDivNm",
+      "meaning": "재산 구분 코드 / 이름 (0007 압류재산 등)"
+    },
+    {
+      "name": "dspsMthodCd / dspsMthodNm",
+      "meaning": "처분 방식 (0001 매각)"
+    },
+    {
+      "name": "bidDivNm / bidMthodNm / cptnMthodNm",
+      "meaning": "입찰 구분(전자입찰) / 방식(최고가방식) / 경쟁 방식(일반경쟁)"
+    },
+    {
+      "name": "cltrUsgLclsCtgrNm / cltrUsgMclsCtgrNm / cltrUsgSclsCtgrNm",
+      "meaning": "용도 대·중·소분류 (\"부동산\" / \"주거용건물\" / \"아파트\")"
+    },
+    {
+      "name": "onbidCltrNm",
+      "meaning": "물건 이름 (주소와 호수가 들어 있다). 이 사이트에서는 시·구·동까지만 남기고 뒤를 가렸다"
+    },
+    {
+      "name": "lctnSdnm / lctnSggnm / lctnEmdNm",
+      "meaning": "소재지 시도 / 시군구 / 읍면동"
+    },
+    {
+      "name": "ltnoPnu / rdnmPnu",
+      "meaning": "지번 PNU(19자리) / 도로명 PNU",
+      "note": "null로 오는 물건이 있다. 필지를 특정하는 값이라 이 사이트에서는 가렸다"
+    },
+    {
+      "name": "apslEvlAmt",
+      "meaning": "감정평가액 (원, 숫자)",
+      "note": "null로 오는 물건이 있다"
+    },
+    {
+      "name": "lowstBidPrcIndctCont",
+      "meaning": "최저입찰가 (원)",
+      "note": "숫자가 아니라 쉼표 없는 숫자 글자 (\"44258000\")"
+    },
+    {
+      "name": "apslPrcCtrsLowstBidRto",
+      "meaning": "감정가 대비 최저입찰가 비율",
+      "note": "받은 전부가 null이었다. 직접 나눠서 계산해야 한다"
+    },
+    {
+      "name": "usbdNft",
+      "meaning": "유찰 횟수 (숫자)"
+    },
+    {
+      "name": "cltrBidBgngDt / cltrBidEndDt",
+      "meaning": "입찰 시작 / 종료 일시",
+      "note": "yyyyMMddHHmm 12자리 글자. 일정 미정은 \"299901021000\" 같은 값"
+    },
+    {
+      "name": "landSqms / bldSqms",
+      "meaning": "토지 면적 / 건물 면적 (㎡, 숫자)",
+      "note": "건물 면적이 전용면적인지는 문서에 없다"
+    },
+    {
+      "name": "pbctStatCd / pbctStatNm",
+      "meaning": "공매 상태 코드 / 이름",
+      "note": "받은 전부가 \"입찰준비중\"이었다"
+    },
+    {
+      "name": "orgNm",
+      "meaning": "공고 기관"
+    },
+    {
+      "name": "thnlImgUrlAdr",
+      "meaning": "대표 사진 주소",
+      "note": "null인 물건이 있다. 건물이 보이는 사진이라 이 사이트에서는 가렸다"
+    },
+    {
+      "name": "mdfcnDt",
+      "meaning": "수정 일시 (yyyyMMddHHmmss 14자리)"
+    },
+    {
+      "name": "body.totalCount",
+      "meaning": "조건에 맞는 전체 줄 수 (숫자)"
+    }
+  ],
+  "pitfalls": [
+    {
+      "title": "성공 응답을 response로 감싸지 않는다",
+      "body": "특일·단기예보는 response.header / response.body인데 이 API는 최상위에 바로 header, body가 있다. XML은 루트가 <response>라서 JSON과 XML의 깊이가 다르다.",
+      "source": "실제 호출",
+      "evidence": "\"서울 압류재산\" JSON·XML 응답"
+    },
+    {
+      "title": "0건과 변수 오류는 또 다른 모양으로, HTTP 200에 온다",
+      "body": "결과가 없으면 {\"result\": {\"resultCode\": \"03\", \"resultMsg\": \"NODATA_ERROR\"}}, 필수 변수가 빠지면 같은 result 봉투에 \"11\", \"NO_MANDATORY_REQUEST_PARAMETERS_ERROR\"가 온다. 둘 다 HTTP 200이고 header도 body도 없다. 03은 오류가 아니라 빈 목록으로 읽어야 한다.",
+      "source": "실제 호출",
+      "evidence": "\"0건 (없는 시군구)\", \"필수 변수(prptDivCd) 빠짐\" 응답"
+    },
+    {
+      "title": "같은 물건이 회차마다 여러 줄 온다",
+      "body": "같은 물건관리번호(cltrMngNo)가 회차(pbctNsq)마다 다른 최저입찰가로 여러 줄 온다. 물건 수를 세거나 가격 변화를 볼 때는 물건관리번호로 묶고 볼 회차 하나를 골라야 한다.",
+      "source": "실제 호출",
+      "evidence": "onbid-alert에서 2026-12-08 확인: 서울 첫 100줄이 42개 물건"
+    },
+    {
+      "title": "입찰 기간을 안 넣으면 한참 뒤 회차만 보인다",
+      "body": "bidPrdYmdStart / bidPrdYmdEnd 없이 부르면 앞쪽이 몇 달 뒤 회차와 일정 미정 회차로 채워진다. 지금 입찰하는 물건을 보려면 기간을 넣는다. 넣으면 입찰 시작일이 그 범위인 회차가 온다.",
+      "source": "실제 호출",
+      "evidence": "onbid-alert에서 2026-12-08 확인: 서울 3,019줄 중 첫 100줄이 모두 2027년·미정 회차"
+    },
+    {
+      "title": "일정 미정은 2999년으로 온다",
+      "body": "입찰 일시가 정해지지 않은 회차는 cltrBidBgngDt가 \"299901021000\" 같은 자리표시 값이다. 날짜로 바꿔 \"마감까지 남은 날\"을 계산하면 엉뚱한 값이 나온다.",
+      "source": "실제 호출",
+      "evidence": "onbid-alert의 실제 응답 자료 (2026-12-08)"
+    },
+    {
+      "title": "금액의 타입이 필드마다 다르고 null이 많다",
+      "body": "감정가(apslEvlAmt)는 숫자인데 최저입찰가(lowstBidPrcIndctCont)는 글자다. 기타일반재산은 감정가가 null로 왔다. 비율 필드(apslPrcCtrsLowstBidRto)는 받은 전부가 null이라 직접 계산해야 한다.",
+      "source": "실제 호출",
+      "evidence": "2026-12-11 응답: 기타일반재산 5건 모두 apslEvlAmt null, 압류재산은 숫자"
+    }
+  ],
+  "demo": {
+    "type": "auction-table",
+    "sample": "ok-json",
+    "caption": "공매 물건 표"
+  }
+}

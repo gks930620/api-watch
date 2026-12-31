@@ -1,0 +1,16 @@
+{
+  "api": "15129458",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1230000/ao/PrvtScsbidInfoService/getPrvtOpengResultListInfoRebid?serviceKey=***&pageNo=1&numOfRows=1&type=json&bidNtceNo=20150121234&bidNtceOrd=000&rbidNo=001",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "prcbdrCeoNm"
+  ],
+  "body": "{\"response\": {\n  \"header\": {\n    \"resultCode\": \"00\",\n    \"resultMsg\": \"정상\"\n  },\n  \"body\": {\n    \"items\": [\n      {\n        \"opengRsltDivNm\": \"재입찰\",\n        \"bidNtceNo\": \"20150121234\",\n        \"bidNtceOrd\": \"000\",\n        \"rbidNo\": \"001\",\n        \"opengDt\": \"2015-02-23 15:00:00\",\n        \"rbidRsn\": \"서류 부적격으로 재입찰\"\n      }\n    ],\n    \"numOfRows\": 1,\n    \"pageNo\": 1,\n    \"totalCount\": 1\n  }\n}}"
+}

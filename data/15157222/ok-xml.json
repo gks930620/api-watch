@@ -1,0 +1,25 @@
+{
+  "api": "15157222",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B010003/OnbidPbancBidRsltListSrvc2/getPbancBidRsltList2?serviceKey=***&pageNo=1&numOfRows=3&cltrTypeCd=0001&prptDivCd=0007%2C0005&dspsMthodCd=0001&bidDivCd=0001&opbdDtStart=20251201&opbdDtEnd=20251230",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [
+    "onbidPbancNm:3",
+    "urlAdr",
+    "lrmUrlAdrList",
+    "ltnoPnu",
+    "rdnmPnu",
+    "thnlImgUrlAdr",
+    "prptNm:3",
+    "mvastCmdtyNm:3",
+    "zadrNm:3",
+    "dtlCltrNm:3"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><response>\n  <header>\n    <resultCode>00</resultCode>\n    <resultMsg>NORMAL_CODE</resultMsg>\n  </header>\n  <body>\n    <items>\n      <item>\n        <onbidPbancNo>843558</onbidPbancNo>\n        <pbctNo>9978668</pbctNo>\n        <pbancMngNo>202509-40338-00</pbancMngNo>\n        <pbctNsq>8</pbctNsq>\n        <pbctsn>1</pbctsn>\n        <pbancKindCd>0002</pbancKindCd>\n        <pbancKindNm>재공고</pbancKindNm>\n        <prptDivCd>0005</prptDivCd>\n        <prptDivNm>기타일반재산</prptDivNm>\n        <dspsMthodCd>0001</dspsMthodCd>\n        <dspsMthodNm>매각</dspsMthodNm>\n        <onbidPbancNm>대전광역시 유성구 봉명동 (이하 가림)</onbidPbancNm>\n        <orgNm>주식회사 무궁화신탁</orgNm>\n        <rspbSbrNm>공매관리팀</rspbSbrNm>\n        <pbancYmd>20250926</pbancYmd>\n        <cltrOpbdDt>202512010900</cltrOpbdDt>\n        <exctStatCd>0003</exctStatCd>\n        <exctStatNm>개찰완료</exctStatNm>\n      </item>\n      <item>\n        <onbidPbancNo>847503</onbidPbancNo>\n        <pbctNo>9988029</pbctNo>\n        <pbancMngNo>202510-44283-00</pbancMngNo>\n        <pbctNsq>8</pbctNsq>\n        <pbctsn>1</pbctsn>\n        <pbancKindCd>0001</pbancKindCd>\n        <pbancKindNm>일반공고</pbancKindNm>\n        <prptDivCd>0005</prptDivCd>\n        <prptDivNm>기타일반재산</prptDivNm>\n        <dspsMthodCd>0001</dspsMthodCd>\n        <dspsMthodNm>매각</dspsMthodNm>\n        <onbidPbancNm>인천광역시 동구 송현동 (이하 가림)</onbidPbancNm>\n        <orgNm>교보자산신탁(주)</orgNm>\n        <rspbSbrNm>사업지원팀</rspbSbrNm>\n        <pbancYmd>20251029</pbancYmd>\n        <cltrOpbdDt>202512010900</cltrOpbdDt>\n        <exctStatCd>0003</exctStatCd>\n        <exctStatNm>개찰완료</exctStatNm>\n      </item>\n      <item>\n        <onbidPbancNo>848721</onbidPbancNo>\n        <pbctNo>9990687</pbctNo>\n        <pbancMngNo>202511-45501-00</pbancMngNo>\n        <pbctNsq>6</pbctNsq>\n        <pbctsn>1</pbctsn>\n        <pbancKindCd>0001</pbancKindCd>\n        <pbancKindNm>일반공고</pbancKindNm>\n        <prptDivCd>0005</prptDivCd>\n        <prptDivNm>기타일반재산</prptDivNm>\n        <dspsMthodCd>0001</dspsMthodCd>\n        <dspsMthodNm>매각</dspsMthodNm>\n        <onbidPbancNm>서울특별시 광진구 중곡동 (이하 가림)</onbidPbancNm>\n        <orgNm>주식회사 무궁화신탁</orgNm>\n        <rspbSbrNm>공매관리팀</rspbSbrNm>\n        <pbancYmd>20251106</pbancYmd>\n        <cltrOpbdDt>202512010900</cltrOpbdDt>\n        <exctStatCd>0003</exctStatCd>\n        <exctStatNm>개찰완료</exctStatNm>\n      </item>\n    </items>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>4914</totalCount>\n  </body>\n</response>\n"
+}

@@ -1,0 +1,21 @@
+{
+  "api": "15155031",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1741000/tobacco_retailers/history?serviceKey=***&pageNo=1&numOfRows=3&cond%5BOPN_ATMY_GRP_CD%3A%3AEQ%5D=3000000&cond%5BBASE_DATE%3A%3AEQ%5D=20261224",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [
+    "TELNO",
+    "BPLC_NM",
+    "LOTNO_ADDR",
+    "ROAD_NM_ADDR",
+    "CRD_INFO_X",
+    "CRD_INFO_Y"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"},\"body\":{\"dataType\":\"json\",\"numOfRows\":3,\"pageNo\":1,\"totalCount\":2662,\"items\":{\"item\":[{\"DAT_UPDT_PNT\":\"2026-12-03 22:55:59\",\"CLSBIZ_YMD\":null,\"LOTNO_ADDR\":\"(가림)\",\"TCBIZ_END_YMD\":null,\"MNG_NO\":\"2026300024505600032\",\"TCBIZ_BGNG_YMD\":null,\"SALS_STTS_CD\":\"01\",\"ROAD_NM_ZIP\":\"03174\",\"LAST_MDFCN_PNT\":\"2026-12-02 16:39:02\",\"ROAD_NM_ADDR\":\"(가림)\",\"BPLC_NM\":\"(가림)\",\"DTL_SALS_STTS_NM\":\"정상영업\",\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"I\",\"CVLCPT_KND_NM\":\"제7조의3제2항에따른경우\",\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"CRD_INFO_Y\":\"(가림)\",\"LCPMT_YMD\":\"2026-12-02\",\"CRD_INFO_X\":\"(가림)\",\"DSGN_YMD\":\"2026-12-02\",\"DTL_SALS_STTS_CD\":\"0\",\"LCPMT_RTRCN_YMD\":null,\"TELNO\":null},{\"DAT_UPDT_PNT\":\"2026-11-10 22:56:14\",\"CLSBIZ_YMD\":null,\"LOTNO_ADDR\":\"(가림)\",\"TCBIZ_END_YMD\":null,\"MNG_NO\":\"2026300024505600030\",\"TCBIZ_BGNG_YMD\":null,\"SALS_STTS_CD\":\"01\",\"ROAD_NM_ZIP\":\"03173\",\"LAST_MDFCN_PNT\":\"2026-11-09 17:08:28\",\"ROAD_NM_ADDR\":\"(가림)\",\"BPLC_NM\":\"(가림)\",\"DTL_SALS_STTS_NM\":\"정상영업\",\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"I\",\"CVLCPT_KND_NM\":\"제7조의3제2항에따른경우\",\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"CRD_INFO_Y\":null,\"LCPMT_YMD\":\"2026-11-09\",\"CRD_INFO_X\":null,\"DSGN_YMD\":\"2026-11-09\",\"DTL_SALS_STTS_CD\":\"0\",\"LCPMT_RTRCN_YMD\":null,\"TELNO\":null},{\"DAT_UPDT_PNT\":\"2026-11-10 22:56:14\",\"CLSBIZ_YMD\":null,\"LOTNO_ADDR\":\"(가림)\",\"TCBIZ_END_YMD\":null,\"MNG_NO\":\"2026300024505600031\",\"TCBIZ_BGNG_YMD\":null,\"SALS_STTS_CD\":\"01\",\"ROAD_NM_ZIP\":\"03125\",\"LAST_MDFCN_PNT\":\"2026-11-09 17:09:30\",\"ROAD_NM_ADDR\":\"(가림)\",\"BPLC_NM\":\"(가림)\",\"DTL_SALS_STTS_NM\":\"정상영업\",\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"I\",\"CVLCPT_KND_NM\":\"제7조의3제2항에따른경우\",\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"CRD_INFO_Y\":null,\"LCPMT_YMD\":\"2026-11-09\",\"CRD_INFO_X\":null,\"DSGN_YMD\":\"2026-11-09\",\"DTL_SALS_STTS_CD\":\"0\",\"LCPMT_RTRCN_YMD\":null,\"TELNO\":null}]}}}}"
+}

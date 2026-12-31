@@ -1,0 +1,17 @@
+{
+  "api": "15001698",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/hospInfoServicev2/getHospBasisList?ServiceKey=***&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [
+    "telno",
+    "ykiho"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"addr\":\"경기도 수원시 팔달구 중부대로 93, (지동)\",\"clCd\":\"01\",\"clCdNm\":\"상급종합\",\"cmdcGdrCnt\":0,\"cmdcIntnCnt\":0,\"cmdcResdntCnt\":0,\"cmdcSdrCnt\":0,\"detyGdrCnt\":0,\"detyIntnCnt\":0,\"detyResdntCnt\":0,\"detySdrCnt\":5,\"drTotCnt\":360,\"emdongNm\":\"지동\",\"estbDd\":19670523,\"hospUrl\":\"http:\\/\\/www.cmcvincent.or.kr\\/skip.html\",\"mdeptGdrCnt\":0,\"mdeptIntnCnt\":31,\"mdeptResdntCnt\":77,\"mdeptSdrCnt\":247,\"pnursCnt\":0,\"postNo\":16247,\"sgguCd\":310603,\"sgguCdNm\":\"수원팔달구\",\"sidoCd\":310000,\"sidoCdNm\":\"경기\",\"telno\":\"(가림)\",\"XPos\":127.0274271,\"YPos\":37.2779855,\"yadmNm\":\"가톨릭대학교 성빈센트병원\",\"ykiho\":\"(가림)\"}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":79891}}}"
+}

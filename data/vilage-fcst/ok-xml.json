@@ -1,0 +1,14 @@
+{
+  "api": "vilage-fcst",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:52:25.067Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=***&pageNo=1&numOfRows=3&base_date=20261226&base_time=2300&nx=60&ny=127",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml; charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><dataType>XML</dataType><items><item><baseDate>20261226</baseDate><baseTime>2300</baseTime><category>TMP</category><fcstDate>20261227</fcstDate><fcstTime>0000</fcstTime><fcstValue>-10</fcstValue><nx>60</nx><ny>127</ny></item><item><baseDate>20261226</baseDate><baseTime>2300</baseTime><category>UUU</category><fcstDate>20261227</fcstDate><fcstTime>0000</fcstTime><fcstValue>0.5</fcstValue><nx>60</nx><ny>127</ny></item><item><baseDate>20261226</baseDate><baseTime>2300</baseTime><category>VVV</category><fcstDate>20261227</fcstDate><fcstTime>0000</fcstTime><fcstValue>-1.3</fcstValue><nx>60</nx><ny>127</ny></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>980</totalCount></body></response>\r\n"
+}

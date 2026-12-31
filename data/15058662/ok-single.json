@@ -1,0 +1,14 @@
+{
+  "api": "15058662",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1400000/service/cultureInfoService2/mntInfoImgOpenAPI2?ServiceKey=***&mntiListNo=111100101&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"imgfilename\":\"20090918113110_66939.jpg\",\"imgname\":\"북악산\",\"imgno\":3}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":3}}}"
+}

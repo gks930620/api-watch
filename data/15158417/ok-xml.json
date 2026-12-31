@@ -1,0 +1,14 @@
+{
+  "api": "15158417",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1690000/BidResultInfoService/getDmstcCmpetBidResultList?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><bidMth>총액제</bidMth><bidNm>26-F-유선통신체계 증축 관급자재(자동제어) 제조</bidNm><bidResult>순위확정</bidResult><cntrctMth>제한경쟁</cntrctMth><dcsNo>49057</dcsNo><demandYear>2026</demandYear><iemNo>***</iemNo><opengDate>20261221</opengDate><opengDt>202612211130</opengDt><ornt>공군교육사령부</ornt><orntCode>HCM</orntCode><pblancNo>HCM0042</pblancNo><pblancOdr>2</pblancOdr><pblancSe>재공고</pblancSe><sucbidrDecsnMth>적격심사제</sucbidrDecsnMth></item><item><bidMth>총액제</bidMth><bidNm>91전대 공병대대 정비고 등 관급(자동제어)제조설치</bidNm><bidResult>순위확정</bidResult><cntrctMth>제한경쟁</cntrctMth><dcsNo>56059</dcsNo><demandYear>2026</demandYear><iemNo>***</iemNo><opengDate>20261221</opengDate><opengDt>202612211100</opengDt><ornt>공군제19전투비행단</ornt><orntCode>HDP</orntCode><pblancNo>HDP0044</pblancNo><pblancOdr>1</pblancOdr><pblancSe>긴급공고</pblancSe><sucbidrDecsnMth>적격심사제</sucbidrDecsnMth></item><item><bidMth>총액제</bidMth><bidNm>20비 '27년 통합간부식당 식자재(김치)</bidNm><bidResult>낙찰</bidResult><cntrctMth>제한경쟁</cntrctMth><dcsNo>56112</dcsNo><demandYear>2026</demandYear><iemNo>***</iemNo><opengDate>20261221</opengDate><opengDt>202612211100</opengDt><ornt>제20전투비행단</ornt><orntCode>HDQ</orntCode><pblancNo>HDQ0081</pblancNo><pblancOdr>1</pblancOdr><pblancSe>긴급공고</pblancSe><sucbidrDecsnMth>최저가격제</sucbidrDecsnMth></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>155</totalCount></body></response>"
+}

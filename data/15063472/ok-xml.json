@@ -1,0 +1,17 @@
+{
+  "api": "15063472",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/6260000/FoodService/getFoodKr?ServiceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [
+    "CNTCT_TEL",
+    "RPRSNTV_MENU"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><response>\n  <header>\n    <resultCode>00</resultCode>\n    <resultMsg>NORMAL_CODE</resultMsg>\n  </header>\n  <body>\n    <items>\n      <item>\n        <MAIN_TITLE>만드리곤드레밥</MAIN_TITLE>\n        <LNG>128.95245</LNG>\n        <UC_SEQ>70</UC_SEQ>\n        <CNTCT_TEL>(가림)</CNTCT_TEL>\n        <MAIN_IMG_NORMAL>https://www.visitbusan.net/uploadImgs/files/cntnts/20191209162810545_ttiel</MAIN_IMG_NORMAL>\n        <ITEMCNTNTS>곤드레밥에는 일반적으로 건조 곤드레나물이 사용되는데,\n이곳은 생 곤드레나물을 사용하여 돌솥밥을 만든다.\n된장찌개와 함께 열 가지가 넘는 반찬이 제공되는 돌솥곤드레정식이 인기있다\n</ITEMCNTNTS>\n        <PLACE>만드리곤드레밥</PLACE>\n        <SUBTITLE/>\n        <ADDR2/>\n        <USAGE_DAY_WEEK_AND_TIME>10:00-20:00\n(19:50 라스트오더)</USAGE_DAY_WEEK_AND_TIME>\n        <GUGUN_NM>강서구</GUGUN_NM>\n        <ADDR1>강서구 공항앞길 85번길 13</ADDR1>\n        <RPRSNTV_MENU>(가림)</RPRSNTV_MENU>\n        <HOMEPAGE_URL/>\n        <TITLE>만드리곤드레밥</TITLE>\n        <MAIN_IMG_THUMB>https://www.visitbusan.net/uploadImgs/files/cntnts/20191209162810545_thumbL</MAIN_IMG_THUMB>\n        <LAT>35.177387</LAT>\n      </item>\n      <item>\n        <MAIN_TITLE>만호갈미샤브샤브</MAIN_TITLE>\n        <LNG>128.92914</LNG>\n        <UC_SEQ>72</UC_SEQ>\n        <CNTCT_TEL>(가림)</CNTCT_TEL>\n        <MAIN_IMG_NORMAL>https://www.visitbusan.net/uploadImgs/files/cntnts/20250515120924874_ttiel</MAIN_IMG_NORMAL>\n        <ITEMCNTNTS>샤브샤브, 수육, 구이 등 다양한 방식으로 갈미조개를 요리하는 갈미조개 전문 식당. 국물이 맛있기로 유명한 이곳은 갈미샤브샤브와 갈미수육이 대표메뉴이다.\n</ITEMCNTNTS>\n        <PLACE>만호갈미샤브샤브</PLACE>\n        <SUBTITLE/>\n        <ADDR2/>\n        <USAGE_DAY_WEEK_AND_TIME>11:00-15:30 / 17:00-21:30\n(20:30 라스트오더)</USAGE_DAY_WEEK_AND_TIME>\n        <GUGUN_NM>강서구</GUGUN_NM>\n        <ADDR1>강서구 르노삼성대로 602</ADDR1>\n        <RPRSNTV_MENU>(가림)</RPRSNTV_MENU>\n        <HOMEPAGE_URL/>\n        <TITLE>만호갈미샤브샤브</TITLE>\n        <MAIN_IMG_THUMB>https://www.visitbusan.net/uploadImgs/files/cntnts/20250515120924874_thumbL</MAIN_IMG_THUMB>\n        <LAT>35.101425</LAT>\n      </item>\n      <item>\n        <MAIN_TITLE>민물가든</MAIN_TITLE>\n        <LNG>128.89468</LNG>\n        <UC_SEQ>77</UC_SEQ>\n        <CNTCT_TEL>(가림)</CNTCT_TEL>\n        <MAIN_IMG_NORMAL>https://www.visitbusan.net/uploadImgs/files/cntnts/20191217101816206_ttiel</MAIN_IMG_NORMAL>\n        <ITEMCNTNTS>30년간 운영해온 생선찜전문점으로, 전통방식인 나무통을 사용하여 조리하는 것이 특징이다. 20가지 이상의 재료로 만든 양념을 사용하는 이 곳은 묵은지 붕어조림과 붕어찜이 대표메뉴이다.\n\n</ITEMCNTNTS>\n        <PLACE>민물가든</PLACE>\n        <SUBTITLE>민물가든</SUBTITLE>\n        <ADDR2/>\n        <USAGE_DAY_WEEK_AND_TIME>24.03.12 ~ 24. 12.31 휴업중\n11:00a.m. ~ 21:00p.m.\n(break time 15:00~17:00)</USAGE_DAY_WEEK_AND_TIME>\n        <GUGUN_NM>강서구</GUGUN_NM>\n        <ADDR1>강서구 둔치중앙길5(봉림동) </ADDR1>\n        <RPRSNTV_MENU>(가림)</RPRSNTV_MENU>\n        <HOMEPAGE_URL>https://blog.naver.com/rladba1</HOMEPAGE_URL>\n        <TITLE>민물가든</TITLE>\n        <MAIN_IMG_THUMB>https://www.visitbusan.net/uploadImgs/files/cntnts/20191217101816206_thumbL</MAIN_IMG_THUMB>\n        <LAT>35.16055</LAT>\n      </item>\n    </items>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>539</totalCount>\n  </body>\n</response>\n"
+}

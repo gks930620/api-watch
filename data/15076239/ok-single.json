@@ -1,0 +1,14 @@
+{
+  "api": "15076239",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1262000/CountrySafetyService7/getCountrySafetyList7?serviceKey=***&numOfRows=1&cond%5Bcountry_nm%3A%3AEQ%5D=%EC%B9%B4%EC%9E%90%ED%9D%90%EC%8A%A4%ED%83%84&cond%5Bcountry_iso_alp2%3A%3AEQ%5D=KZ&pageNo=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"continent_cd\":\"30\",\"continent_eng_nm\":\"Europe\",\"continent_nm\":\"유럽\",\"country_eng_nm\":\"Kazakhstan\",\"country_iso_alp2\":\"KZ\",\"country_nm\":\"카자흐스탄\",\"ctgy_nm\":null,\"file_download_url\":null,\"file_path\":null,\"other_country_cnt\":null,\"other_country_iso_alp2\":null,\"sfty_notice_id\":\"1310535\",\"sfty_notice_lv\":\"0\",\"sfty_notice_origin_id\":\"44398388\",\"title\":\"초국가범죄에 대한 한국의 단호한 대응과 국제공조의 중요성\",\"txt_origin_cn\":\"\\u003cdiv class=\\\"se-contents\\\" role=\\\"textbox\\\" style=\\\"box-sizing: content-box; font-family: \\u0026quot;Pretendard GOV\\u0026quot;; font-size: 12pt; line-height: 1.4; letter-spacing: 0px;\\\"\\u003e\\u003cp style=\\\"margin: 16px 0px; display: block; overflow-wrap: break-word;\\\"\\u003e\\u003cspan class=\\\"se-drawing-object-wrapper se-image\\\" style=\\\"vertical-align: baseline; text-indent: 0px; display: inline-block;\\\"\\u003e\\u003cimg style=\\\"vertical-align: bottom; width: 1242px; height: 1755px;\\\" src=\\\"https://overseas.mofa.go.kr/upload/se2/0df4a0a8-533e-4ead-8398-d9178827f743.jpg\\\" width=\\\"1242\\\" height=\\\"1755\\\"\\u003e\\u003c/span\\u003e\\u003cspan class=\\\"se-drawing-object-wrapper se-image\\\" style=\\\"vertical-align: baseline; text-indent: 0px; display: inline-block;\\\"\\u003e\\u003cimg style=\\\"vertical-align: bottom; width: 1242px; height: 1755px;\\\" src=\\\"https://overseas.mofa.go.kr/upload/se2/119948a6-c085-49e0-b46f-8da71b9df219.jpg\\\" width=\\\"1242\\\" height=\\\"1755\\\"\\u003e\\u003c/span\\u003e\\u003cspan class=\\\"se-zws-run\\\"\\u003e\\u003cbr/\\u003e\\u003c/span\\u003e\\u003c/p\\u003e\\u003c/div\\u003e\",\"wrt_dt\":\"2026-12-04 09:00:00.000\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":55},\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"}}}\n"
+}

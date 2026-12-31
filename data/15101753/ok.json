@@ -1,0 +1,16 @@
+{
+  "api": "15101753",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/EngService2/areaBasedList2?serviceKey=***&numOfRows=3&pageNo=1&_type=json&MobileOS=ETC&MobileApp=AppTest",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [
+    "tel"
+  ],
+  "body": "{\"response\": {\"header\":{\"resultCode\":\"0000\",\"resultMsg\":\"OK\"},\"body\": {\"items\": {\"item\":[{\"addr1\":\"17-1 Chotdaebawi-gil, Donghae-si, Gangwon-do\",\"addr2\":\"\",\"areacode\":\"\",\"cat1\":\"\",\"cat2\":\"\",\"cat3\":\"\",\"contentid\":\"3506802\",\"contenttypeid\":\"76\",\"createdtime\":\"20250715155508\",\"firstimage\":\"\",\"firstimage2\":\"\",\"cpyrhtDivCd\":\"\",\"mapx\":\"129.1586322942\",\"mapy\":\"37.4789943211\",\"mlevel\":\"6\",\"modifiedtime\":\"20261111084803\",\"sigungucode\":\"\",\"tel\":\"(가림)\",\"title\":\"추암조각공원 (Chuam Sculpture Park)\",\"zipcode\":\"25790\",\"lDongRegnCd\":\"51\",\"lDongSignguCd\":\"170\",\"lclsSystm1\":\"VE\",\"lclsSystm2\":\"VE03\",\"lclsSystm3\":\"VE030500\"},{\"addr1\":\"143 Wangsanmarina-gil, Yeongjong-gu, Incheon\",\"addr2\":\"First Floor\",\"areacode\":\"\",\"cat1\":\"\",\"cat2\":\"\",\"cat3\":\"\",\"contentid\":\"4063990\",\"contenttypeid\":\"82\",\"createdtime\":\"20260513111631\",\"firstimage\":\"https://tong.visitkorea.or.kr/cms/resource/18/4062718_image2_1.jpg\",\"firstimage2\":\"https://tong.visitkorea.or.kr/cms/resource/18/4062718_image3_1.jpg\",\"cpyrhtDivCd\":\"Type3\",\"mapx\":\"126.357802008969\",\"mapy\":\"37.4577045704636\",\"mlevel\":\"\",\"modifiedtime\":\"20260630184411\",\"sigungucode\":\"\",\"tel\":\"(가림)\",\"title\":\"키카페 (Quay Cafe)\",\"zipcode\":\"22383\",\"lDongRegnCd\":\"28\",\"lDongSignguCd\":\"155\",\"lclsSystm1\":\"FD\",\"lclsSystm2\":\"FD05\",\"lclsSystm3\":\"FD050100\"},{\"addr1\":\"1F–2F, 15, Dosan-daero 45-gil, Gangnam-gu, Seoul\",\"addr2\":\"\",\"areacode\":\"\",\"cat1\":\"\",\"cat2\":\"\",\"cat3\":\"\",\"contentid\":\"2955131\",\"contenttypeid\":\"79\",\"createdtime\":\"20230117230203\",\"firstimage\":\"https://tong.visitkorea.or.kr/cms/resource/71/4044971_image2_1.JPG\",\"firstimage2\":\"https://tong.visitkorea.or.kr/cms/resource/71/4044971_image3_1.JPG\",\"cpyrhtDivCd\":\"Type3\",\"mapx\":\"127.03511742497182\",\"mapy\":\"37.523230883209216\",\"mlevel\":\"6\",\"modifiedtime\":\"20260327092151\",\"sigungucode\":\"\",\"tel\":\"(가림)\",\"title\":\"0914 Flagship Store Dosan Park[Tax Refund Shop](0914 도산공원 플래그십 스토어)\",\"zipcode\":\"06021\",\"lDongRegnCd\":\"11\",\"lDongSignguCd\":\"680\",\"lclsSystm1\":\"SH\",\"lclsSystm2\":\"SH04\",\"lclsSystm3\":\"SH040300\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":16671}}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15094806",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetSecuritiesProductInfoService_V3/getELWPriceInfo_V3?serviceKey=***&numOfRows=1&pageNo=1&resultType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":1,\"pageNo\":1,\"totalCount\":5459043,\"items\":{\"item\":[{\"basDt\":\"20261218\",\"srtnCd\":\"52MC74\",\"isinCd\":\"KRA521101GC7\",\"itmsNm\":\"미래MC74삼성전자콜\",\"clpr\":\"55\",\"vs\":\"-5\",\"mkp\":\"60\",\"hipr\":\"60\",\"lopr\":\"55\",\"trqu\":\"1484000\",\"trPrc\":\"88775000\",\"mrktTotAmt\":\"643500000\",\"lstgScrtCnt\":\"11700000\",\"udasAstNm\":\"삼성전자\",\"udasAstClpr\":\"178100\"}]}}}}"
+}

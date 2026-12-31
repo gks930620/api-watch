@@ -1,0 +1,16 @@
+{
+  "api": "15091886",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/appnGroupSttusList/appnGroupSttusListApi?ServiceKey=***&pageNo=1&numOfRows=3&presentnYear=202105&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [
+    "smerNm"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><appnGroupSttusList><numOfRows>3</numOfRows><pageNo>1</pageNo><resultCode>00</resultCode><resultMsg>SUCCESS</resultMsg><totalCount>71</totalCount><appnGroupSttus><unityGrupNm>삼성</unityGrupNm><unityGrupCode>K1000032</unityGrupCode><smerNm>(가림)</smerNm><repreCmpny>삼성전자(주)</repreCmpny><sumCmpnyCo>59</sumCmpnyCo><invstmntLmtt>상호출자제한집단</invstmntLmtt><entrprsCl>일반</entrprsCl></appnGroupSttus><appnGroupSttus><unityGrupNm>현대자동차</unityGrupNm><unityGrupCode>K3000027</unityGrupCode><smerNm>(가림)</smerNm><repreCmpny>현대자동차(주)</repreCmpny><sumCmpnyCo>53</sumCmpnyCo><invstmntLmtt>상호출자제한집단</invstmntLmtt><entrprsCl>일반</entrprsCl></appnGroupSttus><appnGroupSttus><unityGrupNm>에스케이</unityGrupNm><unityGrupCode>K1000050</unityGrupCode><smerNm>(가림)</smerNm><repreCmpny>에스케이(주)</repreCmpny><sumCmpnyCo>148</sumCmpnyCo><invstmntLmtt>상호출자제한집단</invstmntLmtt><entrprsCl>일반</entrprsCl></appnGroupSttus></appnGroupSttusList>"
+}

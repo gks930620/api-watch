@@ -1,0 +1,14 @@
+{
+  "api": "15145706",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/PhokoAwrdService/phokoAwrdSyncList?serviceKey=***&numOfRows=1&pageNo=1&MobileOS=ETC&MobileApp=AppTest&arrange=C&showflag=1&mdfcnDt=20241205&lDongRegnCd=47&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\": {\"header\":{\"resultCode\":\"0000\",\"resultMsg\":\"OK\"},\"body\": {\"items\": {\"item\":[{\"contentId\":\"Avrggd\",\"koTitle\":\"하늘을 걷는 시간\",\"enTitle\":\"Walking on Air\",\"lDongRegnCd\":\"47\",\"koFilmst\":\"경상북도 포항시 북구, 스페이스워크\",\"enFilmst\":\"Space Walk, Buk-gu, Pohang-si, Gyeongsangbuk-do\",\"filmDay\":\"202401\",\"koCmanNm\":\"최윤선\",\"enCmanNm\":\"Choi Yoon-seon\",\"koWnprzDiz\":\"스마트폰 부문 [입선]\",\"enWnprzDiz\":\"Mobile [Honorary Mention]\",\"koKeyWord\":\"2024 대한민국 관광공모전(사진), 한국의 특별한 순간, 하늘을 걷는 시간, 경상북도 포항시, 환호공원, 테마공원, 스페이스워크, 체험형 조형물\",\"enKeyWord\":\"2024 Korea Tourism Contest (Photography), Amazing Moment, Walking on Air, Pohang-si, Gyeongsangbuk-do, Hwanho Park, Theme Park, Space Walk, Experience Sculpture\",\"orgImage\":\"https://tong.visitkorea.or.kr/cms/resource_photo/35/3414735_image2_1.jpg\",\"thumbImage\":\"https://tong.visitkorea.or.kr/cms/resource_photo/35/3414735_image3_1.jpg\",\"cpyrhtDivCd\":\"Type1\",\"regDt\":\"20241113163713\",\"mdfcnDt\":\"20241205181203\",\"showflag\":\"1\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":15}}}"
+}

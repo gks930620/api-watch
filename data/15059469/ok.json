@@ -1,0 +1,14 @@
+{
+  "api": "15059469",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/AptIndvdlzManageCostServiceV3/getHsmpWaterPurifierTankFeeInfoV3?serviceKey=***&kaptCode=A10027953&searchDate=201507&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"response\":{\"body\":{\"item\":{\"kaptCode\":\"A10027953\",\"kaptName\":\"명지에일린의뜰아파트\",\"purifi\":\"0\"}},\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"}}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "3079345",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/6260000/BusanTrafficLightInfoService/getWarningLightInfo?ServiceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<response><header><resultMsg>NORMAL_CODE</resultMsg><resultCode>00</resultCode></header><body><totalCount>2775</totalCount><items><item><mgrnu>16223</mgrnu><road> </road><ins_place>장안일반산업단지 S1점</ins_place><gubun> </gubun><ins_date> </ins_date><road_type>단일로</road_type><sigungu>기장군</sigungu><address>기장군 장안읍 반룡리 산96-9</address><lat>35.33894668</lat><lng>129.258237</lng><confirm_date>2023-07-25</confirm_date></item><item><mgrnu>16224</mgrnu><road> </road><ins_place>장안일반산업단지 S2점</ins_place><gubun> </gubun><ins_date> </ins_date><road_type>단일로</road_type><sigungu>기장군</sigungu><address>기장군 장안읍 반룡리 산 96-3</address><lat>35.337017</lat><lng>129.257448</lng><confirm_date>2023-07-25</confirm_date></item><item><mgrnu>16225</mgrnu><road> </road><ins_place>장안일반산업단지 S3점</ins_place><gubun> </gubun><ins_date> </ins_date><road_type>단일로</road_type><sigungu>기장군</sigungu><address>기장군 장안읍 반룡리 산108</address><lat>35.33286323</lat><lng>129.2581756</lng><confirm_date>2023-07-25</confirm_date></item></items><pageNo>1</pageNo><numOfRows>3</numOfRows></body></response>"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15080757",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1240000/bpp_openapi/getPriceItemList?serviceKey=***&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/xml; charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\" ?>\n<response>\n  <body>\n    <items>\n      <item>\n        <rn>1</rn>\n        <ic>A01101</ic>\n        <in>쌀</in>\n        <ed>2024년 12월 19일 이후</ed>\n      </item>\n    </items>\n    <numOfRows>1</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>402</totalCount>\n  </body>\n</response>"
+}

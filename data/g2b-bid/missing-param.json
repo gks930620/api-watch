@@ -1,0 +1,21 @@
+{
+  "api": "g2b-bid",
+  "sample": "missing-param",
+  "fetchedAt": "2026-12-27T11:52:25.067Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1230000/ad/BidPublicInfoService02/getBidPblancListInfoThng02?serviceKey=***&pageNo=1&numOfRows=3&type=json&inqryDiv=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "ntceInsttOfclNm",
+    "ntceInsttOfclTelNo",
+    "ntceInsttOfclEmailAdrs",
+    "dminsttOfclEmailAdrs",
+    "exctvNm",
+    "crdtrNm"
+  ],
+  "body": "{\"nkoneps.com.response.ResponseError\": {\n  \"header\": {\n    \"resultCode\": \"08\",\n    \"resultMsg\": \"필수값 입력 에러\"\n  }\n}}"
+}

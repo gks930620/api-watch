@@ -1,0 +1,14 @@
+{
+  "api": "15156780",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1760000/PblJobService/getList?serviceKey=***&pageNo=1&numOfRows=3&Pblanc_ty=e01&Instt_se=g01&Instt_nm=%EC%A0%84%EB%9D%BC%EB%B6%81%EB%8F%84&Begin_de=2010-01-01&End_de=2015-02-01&Kwrd=%EC%A7%80%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90&Sort_order=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"areacode\":\"00000\",\"enddate\":20110331,\"idx\":12315,\"insttname\":\"전라북도 군산시 자치행정국 총무과\",\"moddate\":20110318,\"readnum\":2393,\"regdate\":20110318,\"title\":\"군산시 지방계약직 공무원 채용계획 공고\",\"type01\":\"e01\",\"type02\":\"g01\"},{\"areacode\":45000,\"enddate\":20120801,\"idx\":19540,\"insttname\":\"전라북도 익산시\",\"moddate\":20120718,\"readnum\":2487,\"regdate\":20120718,\"title\":\"지방계약직공무원 채용계획 재공고\",\"type01\":\"e01\",\"type02\":\"g01\"},{\"areacode\":45000,\"enddate\":20131024,\"idx\":26830,\"insttname\":\"전라북도 남원시 총무국 총무과\",\"moddate\":20131011,\"readnum\":3506,\"regdate\":20131011,\"title\":\"남원시 지방기능직공무원 경력경쟁채용시험 시행계획 공고\",\"type01\":\"e01\",\"type02\":\"g01\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":9}}}"
+}

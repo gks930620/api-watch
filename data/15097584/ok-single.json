@@ -1,0 +1,14 @@
+{
+  "api": "15097584",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1051000/MoefOpenAPI/T_OPD_PRMSCT_SBBGST?serviceKey=***&pageNo=1&numOfRows=1&resultType=json&bsnsyear=2021&realm_nm=%EC%9D%BC%EB%B0%98%C2%B7%EC%A7%80%EB%B0%A9%ED%96%89%EC%A0%95",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE\"},\"body\":{\"pageNo\":1,\"totalCount\":6,\"items\":{\"item\":[{\"REALM_CODE\":\"010\",\"SECT_NM\":\"입법및선거관리\",\"BGAMT\":\"6852\",\"STDR_DE\":\"20261214\",\"REALM_NM\":\"일반·지방행정\",\"BSNSYEAR\":\"2021\",\"SECT_CODE\":\"011\"}]},\"numOfRows\":1}}}"
+}

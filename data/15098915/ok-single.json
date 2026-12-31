@@ -1,0 +1,16 @@
+{
+  "api": "15098915",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1543061/animalShelterSrvc_v2/shelterInfo_v2?serviceKey=***&numOfRows=1&pageNo=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "careTel"
+  ],
+  "body": "{\n  \"response\" : {\n    \"header\" : {\n      \"reqNo\" : 69228005,\n      \"resultCode\" : \"00\",\n      \"resultMsg\" : \"NORMAL SERVICE.\"\n    },\n    \"body\" : {\n      \"items\" : {\n        \"item\" : [ {\n          \"careNm\" : \"(사)대구수의사회\",\n          \"careRegNo\" : \"327346201500001\",\n          \"orgNm\" : \"대구광역시 수성구\",\n          \"divisionNm\" : \"법인\",\n          \"saveTrgtAnimal\" : \"개+고양이+기타\",\n          \"careAddr\" : \"대구광역시 북구 호국로 229 (서변동) 6층\",\n          \"jibunAddr\" : \" 6층\",\n          \"lat\" : 35.922276,\n          \"lng\" : 128.59904,\n          \"dsignationDate\" : \"2017-01-01\",\n          \"weekOprStime\" : \"00:00\",\n          \"weekOprEtime\" : \"24:00\",\n          \"closeDay\" : \"0\",\n          \"vetPersonCnt\" : 0,\n          \"specsPersonCnt\" : 0,\n          \"careTel\" : \"(가림)\",\n          \"dataStdDt\" : \"2025-01-03\"\n        } ]\n      },\n      \"numOfRows\" : 1,\n      \"pageNo\" : 1,\n      \"totalCount\" : 882\n    }\n  }\n}"
+}

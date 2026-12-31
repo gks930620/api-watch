@@ -1,0 +1,14 @@
+{
+  "api": "15085289",
+  "sample": "attempt",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/HealthWthrIdxServiceV3/getOakPollenRiskIdxV3?serviceKey=***&numOfRows=3&pageNo=1&dataType=JSON&areaNo=1100000000&time=2021070618",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"99\",\"resultMsg\":\"해당지수자료 제공기간이 아닙니다! [자료제공기간 3월 ~ 6월]\"}}}"
+}

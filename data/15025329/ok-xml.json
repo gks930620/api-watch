@@ -1,0 +1,14 @@
+{
+  "api": "15025329",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:55:16.004Z",
+  "request": {
+    "method": "GET",
+    "url": "http://openapi.q-net.or.kr/api/service/rest/InquiryStatSVC/getTotExamList?serviceKey=***&baseYY=2017",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><pilpscnt1>649702</pilpscnt1><pilpscnt2>632502</pilpscnt2><pilpscnt3>590695</pilpscnt3><pilpscnt4>572198</pilpscnt4><pilpscnt5>557850</pilpscnt5><pilpscnt6>14503629</pilpscnt6><pilrccnt1>1550877</pilrccnt1><pilrccnt2>1555921</pilrccnt2><pilrccnt3>1516646</pilrccnt3><pilrccnt4>1525875</pilrccnt4><pilrccnt5>1507143</pilrccnt5><pilrccnt6>38720552</pilrccnt6><silpacnt1>525113</silpacnt1><silpacnt2>516253</silpacnt2><silpacnt3>485331</silpacnt3><silpacnt4>429422</silpacnt4><silpacnt5>445563</silpacnt5><silpacnt6>11746885</silpacnt6><silrccnt1>1109429</silrccnt1><silrccnt2>1082471</silrccnt2><silrccnt3>1042868</silrccnt3><silrccnt4>950087</silrccnt4><silrccnt5>969735</silrccnt5><silrccnt6>24076230</silrccnt6></item></items></body></response>"
+}

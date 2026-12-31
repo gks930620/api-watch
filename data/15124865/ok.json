@@ -1,0 +1,15 @@
+{
+  "api": "15124865",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:55:16.004Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/service/GetCMStckLnbInfoService/getStckLnbInvpnDetail?serviceKey=***&pageNo=1&numOfRows=3&resultType=json&basDt=20231005&beginBasDt=20231005&endBasDt=20231006&likeBasDt=20231005&invpnClsfNm=%EB%82%B4%EA%B5%AD%EC%9D%B8&invpnClsfDtlNm=%EC%9E%90%EC%82%B0%EC%9A%B4%EC%9A%A9",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\n  \"response\": {\n    \"header\": {\n      \"resultCode\": \"00\",\n      \"resultMsg\": \"NORMAL SERVICE.\"\n    },\n    \"body\": {\n      \"numOfRows\": 3,\n      \"pageNo\": 1,\n      \"totalCount\": 1,\n      \"items\": {\n        \"item\": [\n          {\n            \"basDt\": \"…\",\n            \"invpnClsfNm\": \"…\",\n            \"invpnClsfDtlNm\": \"…\",\n            \"lndeCclStckAmt\": \"…\",\n            \"lndeCclStckAmtRto\": \"…\",\n            \"borCclStckAmt\": \"…\",\n            \"borCclStckAmtRto\": \"…\"\n          }\n        ]\n      }\n    }\n  }\n}",
+  "skeleton": true
+}

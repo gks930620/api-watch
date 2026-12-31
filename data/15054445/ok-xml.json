@@ -1,0 +1,14 @@
+{
+  "api": "15054445",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:57:50.456Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/dgamtCrtrInfoService1.2/getDgamtList?ServiceKey=***&numOfRows=3&pageNo=1&mdsCd=G03900131&itmNm=%ED%94%BC%EB%A0%8C%EC%A0%95&mnfEntpNm=%EA%B1%B4%EC%9D%BC&adtStaDd=20050401",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><adtStaDd>20050401</adtStaDd><chgAfMdsCd>G09900011</chgAfMdsCd><gnlNmCd>250401ATB</gnlNmCd><injcPthNm>내복</injcPthNm><itmNm>레스피렌정</itmNm><mdsCd>G03900131</mdsCd><meftDivNo>222</meftDivNo><mnfEntpNm>건일제약</mnfEntpNm><mxCprc>0</mxCprc><nomNm>1</nomNm><optCpmdImplTpNm>향정신성의약품</optCpmdImplTpNm><payTpNm>삭제</payTpNm><sbstPsblTpNm>동등+대조(동등)</sbstPsblTpNm><spcGnlTpNm>전문</spcGnlTpNm><unit>정</unit></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>"
+}

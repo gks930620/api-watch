@@ -1,0 +1,14 @@
+{
+  "api": "15084817",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1400377/forestPointV2/forestPointListGeongugSearchV2?ServiceKey=***&pageNo=1&numOfRows=3&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"analdate\":\"2026-12-21 22\",\"area\":\"     625,769\",\"d1\":100,\"d2\":0,\"d3\":0,\"d4\":0,\"doname\":\"전국\",\"maxi\":47,\"meanavg\":20,\"mini\":6,\"regioncode\":0,\"searchcd\":\"jeongug\",\"std\":5}},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":1}}}"
+}

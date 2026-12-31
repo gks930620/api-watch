@@ -1,0 +1,18 @@
+{
+  "api": "15043232",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/service/GetFnCoBasiInfoService/getFnCoOutl?ServiceKey=***&pageNo=1&numOfRows=3&basDt=20200408&crno=1101113892240&fncoNm=%EB%A9%94%EB%A6%AC%EC%B8%A0%EC%9E%90%EC%82%B0%EC%9A%B4%EC%9A%A9",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "text/plain;charset=UTF-8",
+  "masked": [
+    "fncoFxno",
+    "fncoRprNm",
+    "fncoTlno"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<response>\n    <header>\n        <resultCode>00</resultCode>\n        <resultMsg>NORMAL SERVICE.</resultMsg>\n    </header>\n    <body>\n        <numOfRows>3</numOfRows>\n        <pageNo>1</pageNo>\n        <totalCount>1</totalCount>\n        <items>\n            <item>\n                <actnAudpnNm></actnAudpnNm>\n                <audtRptOpnnCtt></audtRptOpnnCtt>\n                <basDt>20200408</basDt>\n                <bzno>1078708658</bzno>\n                <corpRegMrktDcd>E</corpRegMrktDcd>\n                <corpRegMrktDcdNm>기타</corpRegMrktDcdNm>\n                <crno>1101113892240</crno>\n                <empeAvgCnwkTermCtt></empeAvgCnwkTermCtt>\n                <fncoAdr>서울특별시 종로구 북촌로 104 계동빌딩</fncoAdr>\n                <fncoEmpeAvgSlryAmt>0</fncoEmpeAvgSlryAmt>\n                <fncoEmpeCnt>0</fncoEmpeCnt>\n                <fncoEnsnNm>Meritz Asset Management</fncoEnsnNm>\n                <fncoEstbDt>20080506</fncoEstbDt>\n                <fncoFxno>(가림)</fncoFxno>\n                <fncoHmpgUrl></fncoHmpgUrl>\n                <fncoKosdaqLstgAbolDt></fncoKosdaqLstgAbolDt>\n                <fncoKosdaqLstgDt></fncoKosdaqLstgDt>\n                <fncoKrxLstgAbolDt></fncoKrxLstgAbolDt>\n                <fncoKrxLstgDt></fncoKrxLstgDt>\n                <fncoMainBizNm></fncoMainBizNm>\n                <fncoNm>메리츠자산운용</fncoNm>\n                <fncoRprNm>(가림)</fncoRprNm>\n                <fncoSmenpYn></fncoSmenpYn>\n                <fncoStacMm>12</fncoStacMm>\n                <fncoTlno>(가림)</fncoTlno>\n                <fncoXchgLstgAbolDt></fncoXchgLstgAbolDt>\n                <fncoXchgLstgDt></fncoXchgLstgDt>\n                <fncoZpcd>03051</fncoZpcd>\n                <fssCorpChgDtm>2020/03/23</fssCorpChgDtm>\n                <fssCorpUnqNo>00685935</fssCorpUnqNo>\n                <isinCd></isinCd>\n                <isinCdNm></isinCdNm>\n                <mntrFcnFncoCd></mntrFcnFncoCd>\n                <mntrFcnFncoCdNm></mntrFcnFncoCdNm>\n                <sicCd>64201</sicCd>\n                <sicNm></sicNm>\n            </item>\n        </items>\n    </body>\n</response>\n"
+}

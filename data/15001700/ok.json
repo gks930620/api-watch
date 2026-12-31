@@ -1,0 +1,16 @@
+{
+  "api": "15001700",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/nonPaymentDamtInfoService/getNonPaymentItemHospList2?ServiceKey=***&pageNo=1&numOfRows=3&itemCd=ABZ010001&clCd=01&sidoCd=110000&sgguCd=110007&yadmNm=%EA%B2%BD%ED%9D%AC%EB%8C%80%ED%95%99%EA%B5%90%EB%B3%91%EC%9B%90",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [
+    "ykiho"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><adtEndDd>99991231</adtEndDd><adtFrDd>20260903</adtFrDd><clCd>01</clCd><clCdNm>상급종합</clCdNm><maxPrc>352530</maxPrc><minPrc>182530</minPrc><npayCd>ABZ010001</npayCd><npayDtlDivCd>1010A010</npayDtlDivCd><npayDtlDivCdNm>1인실</npayDtlDivCdNm><npayKorNm>상급병실료/1인실</npayKorNm><npayMdivCd>1010A</npayMdivCd><npayMdivCdNm>상급병실료</npayMdivCdNm><npaySdivCd>1010A010</npaySdivCd><npaySdivCdNm>1인실</npaySdivCdNm><sgguCd>110007</sgguCd><sgguCdNm>동대문구</sgguCdNm><sidoCd>110000</sidoCd><sidoCdNm>서울</sidoCdNm><urlAddr>https://www.khmc.or.kr/kr/treatment/guide/non-payments.do</urlAddr><yadmNm>경희대학교병원</yadmNm><ykiho>(가림)</ykiho></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15129459",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1230000/ao/CntrctProcssIntgOpenService/getCntrctProcssIntgOpenCnstwk?serviceKey=***&pageNo=1&numOfRows=1&inqryDiv=1&bidNtceNo=20160618729&bidNtceOrd=000&bfSpecRgstNo=368604&orderPlanNo=3-1-2016-8031000-000038&prcrmntReqNo=2017000200&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\": {\n  \"header\": {\n    \"resultCode\": \"00\",\n    \"resultMsg\": \"정상\"\n  },\n  \"body\": {\n    \"items\": [\n      {\n        \"orderPlanNo\": \"R16DD10012803\",\n        \"orderPlanUntyNo\": \"R16DD10012803\",\n        \"orderBizNm\": \"홍광초외1교(유치원) 교사도장 및 포장시설공사\",\n        \"orderInsttNm\": \"충청북도교육청 충청북도제천교육지원청\",\n        \"orderYm\": \"2016-06\",\n        \"prcrmntMethdNm\": \"자체조달\",\n        \"cntrctCnclsMthdNm\": \"수의계약\",\n        \"bfSpecRgstNo\": \"368604\",\n        \"bfSpecBizNm\": \"홍광초외1교(남당초) 교사도장\",\n        \"bfSpecDminsttNm\": \"충청북도교육청 충청북도제천교육지원청\",\n        \"bfSpecNtceInsttNm\": \"충청북도교육청 충청북도제천교육지원청\",\n        \"opninRgstClseDt\": \"2016-06-21 23:59:00\",\n        \"bidNtceNo\": \"20160618729\",\n        \"bidNtceOrd\": \"000\",\n        \"prcrmntReqNo\": \"\",\n        \"bidNtceNm\": \"홍광초외1교(남당초) 교사 도장공사 소액수의 견적공고\",\n        \"bidDminsttNm\": \"충청북도교육청 충청북도제천교육지원청\",\n        \"bidMthdNm\": \"전자입찰\",\n        \"bidNtceDt\": \"2016-06-16 15:34:58\",\n        \"bidwinrInfoList\": \"[1^(주)칠공사^3048104950^박영미^48813940^87.769^20^2016-06-22 11:00:00]\",\n        \"cntrctInfoList\": \"[1^2016064693700^홍광초외1교(남당초) 교사 도장공사^충청북도교육청 충청북도제천교육지원청^충청북도교육청 충청북도제천교육지원청^수의계약^48813000^2016-06-27],[2^2016064693701^홍광초외1교(남당초) 교사 도장공사^충청북도교육청 충청북도제천교육지원청^충청북도교육청 충청북도제천교육지원청^수의계약^47024430^2016-09-05]\"\n      }\n    ],\n    \"numOfRows\": 1,\n    \"pageNo\": 1,\n    \"totalCount\": 1\n  }\n}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15136560",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/HsPmsHubService/getHpPlatPlcInfo?serviceKey=***&sigunguCd=11680&bjdongCd=10300&_type=json&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE\"},\"body\":{\"items\":{\"item\":[{\"rnum\":1,\"platPlc\":\"서울특별시 강남구 개포동 -653번지\",\"sigunguCd\":\"11680\",\"bjdongCd\":\"10300\",\"platGbCd\":\"0\",\"bun\":\"0000\",\"ji\":\"0653\",\"mgmHsrgstPk\":1024100017925,\"reprYn\":\"1\",\"hjdongCd\":\" \",\"splotNm\":\" \",\"block\":\" \",\"lot\":\" \",\"jimokCd\":\" \",\"jimokCdNm\":\" \",\"relJibunNm\":\" \",\"platArea\":0,\"minPlatWidth\":0,\"maxPlatWidth\":0,\"dongRelGb\":\" \",\"dongRelGbNm\":\" \",\"crtnDay\":\"20220813\"},{\"rnum\":2,\"platPlc\":\"서울특별시 강남구 개포동 -654번지\",\"sigunguCd\":\"11680\",\"bjdongCd\":\"10300\",\"platGbCd\":\"0\",\"bun\":\"0000\",\"ji\":\"0654\",\"mgmHsrgstPk\":1024100018062,\"reprYn\":\"1\",\"hjdongCd\":\" \",\"splotNm\":\" \",\"block\":\" \",\"lot\":\" \",\"jimokCd\":\" \",\"jimokCdNm\":\" \",\"relJibunNm\":\" \",\"platArea\":0,\"minPlatWidth\":0,\"maxPlatWidth\":0,\"dongRelGb\":\" \",\"dongRelGbNm\":\" \",\"crtnDay\":\"20220813\"},{\"rnum\":3,\"platPlc\":\"서울특별시 강남구 개포동 12번지\",\"sigunguCd\":\"11680\",\"bjdongCd\":\"10300\",\"platGbCd\":\"0\",\"bun\":\"0012\",\"ji\":\"0000\",\"mgmHsrgstPk\":1024100064570,\"reprYn\":\"1\",\"hjdongCd\":\"66000\",\"splotNm\":\" \",\"block\":\" \",\"lot\":\" \",\"jimokCd\":\" \",\"jimokCdNm\":\" \",\"relJibunNm\":\" \",\"platArea\":0,\"minPlatWidth\":0,\"maxPlatWidth\":0,\"dongRelGb\":\" \",\"dongRelGbNm\":\" \",\"crtnDay\":\"20220813\"}]},\"numOfRows\":\"3\",\"pageNo\":\"1\",\"totalCount\":\"1243\"}}}"
+}

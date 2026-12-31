@@ -1,0 +1,14 @@
+{
+  "api": "15098523",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/DmstcShipNvgInfo/GetPortList?serviceKey=***&pageNo=1&numOfRows=3&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"nodeId\":\"SEA99999\",\"nodeNm\":\"주요섬\"},{\"nodeId\":\"SEA97670\",\"nodeNm\":\"여의도\"},{\"nodeId\":\"SEA42010\",\"nodeNm\":\"부산\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":753}}}"
+}

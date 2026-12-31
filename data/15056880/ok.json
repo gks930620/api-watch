@@ -1,0 +1,14 @@
+{
+  "api": "15056880",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/MdcinPrdctnImportAcmsltService02/getMdcinPrdctnImportrstList02?serviceKey=***&pageNo=1&numOfRows=3&type=json&result_part=%EC%83%9D%EC%82%B0&date_year=2021&item_name=%EC%8E%88%EB%B9%84%EB%B0%B1%EC%A0%95&entp_name=%ED%95%9C%EA%B5%AD%EC%BD%94%EB%9F%AC%EC%8A%A4(%EC%A3%BC)",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":1,\"numOfRows\":3,\"items\":[{\"item\":{\"ITEM_SEQ\":\"201800124\",\"DATE_YEAR\":\"2021\",\"ITEM_NAME\":\" 쎈비백정\",\"ENTP_NAME\":\"한국코러스(주)\",\"ENTP_SEQ\":\"19900018\",\"RESULT_PART\":\"생산\",\"AMT\":803.917,\"BIZRNO\":\"2058140116\"}}]}}"
+}

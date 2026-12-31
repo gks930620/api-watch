@@ -1,0 +1,14 @@
+{
+  "api": "15073875",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:55:16.004Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/MdeqStdCdPrdtInfoService03/getMdeqStdCdPrdtInfoInq03?serviceKey=***&pageNo=1&numOfRows=3&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":2755412,\"numOfRows\":3,\"items\":[{\"UDIDI_CD\":\"08809032120579\",\"PRDLST_NM\":\"조직 수복용 생체 재료\",\"MDEQ_CLSF_NO\":\"B04230.01\",\"CLSF_NO_GRAD_CD\":\"4\",\"PERMIT_NO\":\"제허 26-898 호\",\"PRMSN_YMD\":\"2026-12-14\",\"FOML_INFO\":\"블래드코트(Bladcoat)\",\"PRDT_NM_INFO\":null,\"HMBD_TRSPT_MDEQ_YN\":\"예\",\"DSPSBL_MDEQ_YN\":\"예\",\"TRCK_MNG_TRGT_YN\":\"아니오\",\"TOTAL_DEV\":\"아니오\",\"CMBNMD_YN\":\"아니오\",\"USE_BEFORE_STRLZT_NEED_YN\":\"N\",\"STERILIZATION_METHOD_NM\":null,\"USE_PURPS_CONT\":\"방광상피의 손상된 GAG(glycosaminoglycan)층을 보충하여 일시적으로 방광염 증상 개선\",\"STRG_CND_INFO\":null,\"CIRC_CND_INFO\":null,\"MNFT_IPRT_ENTP_NM\":\"(주)휴온스\",\"RCPRSLRY_TRGT_YN\":\"N\"},{\"UDIDI_CD\":\"08809032120586\",\"PRDLST_NM\":\"조직 수복용 생체 재료\",\"MDEQ_CLSF_NO\":\"B04230.01\",\"CLSF_NO_GRAD_CD\":\"4\",\"PERMIT_NO\":\"제허 26-898 호\",\"PRMSN_YMD\":\"2026-12-14\",\"FOML_INFO\":\"블래드코트 25(Bladcoat 25)\",\"PRDT_NM_INFO\":null,\"HMBD_TRSPT_MDEQ_YN\":\"예\",\"DSPSBL_MDEQ_YN\":\"예\",\"TRCK_MNG_TRGT_YN\":\"아니오\",\"TOTAL_DEV\":\"아니오\",\"CMBNMD_YN\":\"아니오\",\"USE_BEFORE_STRLZT_NEED_YN\":\"N\",\"STERILIZATION_METHOD_NM\":null,\"USE_PURPS_CONT\":\"방광상피의 손상된 GAG(glycosaminoglycan)층을 보충하여 일시적으로 방광염 증상 개선\",\"STRG_CND_INFO\":null,\"CIRC_CND_INFO\":null,\"MNFT_IPRT_ENTP_NM\":\"(주)휴온스\",\"RCPRSLRY_TRGT_YN\":\"N\"},{\"UDIDI_CD\":\"8800027401222\",\"PRDLST_NM\":\"기타 방사선 방어용 기구\",\"MDEQ_CLSF_NO\":\"A15050.01\",\"CLSF_NO_GRAD_CD\":\"1\",\"PERMIT_NO\":\"제신 26-1498 호\",\"PRMSN_YMD\":\"2026-12-10\",\"FOML_INFO\":\"DS-STP-L\",\"PRDT_NM_INFO\":null,\"HMBD_TRSPT_MDEQ_YN\":\"아니오\",\"DSPSBL_MDEQ_YN\":\"아니오\",\"TRCK_MNG_TRGT_YN\":\"아니오\",\"TOTAL_DEV\":\"아니오\",\"CMBNMD_YN\":\"아니오\",\"USE_BEFORE_STRLZT_NEED_YN\":\"N\",\"STERILIZATION_METHOD_NM\":null,\"USE_PURPS_CONT\":\"그 밖에 분류되지 않은 방사선 장해 방어용 기구\",\"STRG_CND_INFO\":null,\"CIRC_CND_INFO\":null,\"MNFT_IPRT_ENTP_NM\":\"대승의료기기(주)\",\"RCPRSLRY_TRGT_YN\":\"N\"}]}}"
+}

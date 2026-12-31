@@ -1,0 +1,14 @@
+{
+  "api": "15094802",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetDerivativeProductInfoService_V3/getStockFuturesPriceInfo_V3?serviceKey=***&numOfRows=1&pageNo=1&resultType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"numOfRows\":1,\"pageNo\":1,\"totalCount\":5695571,\"items\":{\"item\":[{\"basDt\":\"20261218\",\"prdCtg\":\"파생 선물 금양\",\"srtnCd\":\"1GNW4000\",\"isinCd\":\"KR41GNW40002\",\"itmsNm\":\"금양       F 202504 (  10)\",\"clpr\":\"0\",\"vs\":\"0\",\"mkp\":\"0\",\"hipr\":\"0\",\"lopr\":\"0\",\"sptPrc\":\"9900\",\"stmPrc\":\"10720\",\"trqu\":\"0\",\"trPrc\":\"0\",\"opnint\":\"79482\"}]}}}}"
+}

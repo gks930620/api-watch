@@ -1,0 +1,15 @@
+{
+  "api": "15073885",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:35:48.501Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552584/UlfptcaAlarmInqireSvc/getUlfptcaAlarmInfo?serviceKey=***&numOfRows=3&pageNo=1&year=2020",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<response>\n  <header>\n    <resultCode>00</resultCode>\n    <resultMsg>NORMAL_CODE</resultMsg>\n  </header>\n  <body>\n    <items>\n      <item>\n        <clearVal>…</clearVal>\n        <sn>…</sn>\n        <districtName>…</districtName>\n        <dataDate>…</dataDate>\n        <issueVal>…</issueVal>\n        <issueTime>…</issueTime>\n        <clearDate>…</clearDate>\n        <issueDate>…</issueDate>\n        <moveName>…</moveName>\n        <clearTime>…</clearTime>\n        <issueGbn>…</issueGbn>\n        <itemCode>…</itemCode>\n      </item>\n      <item>\n        <clearVal>…</clearVal>\n        <sn>…</sn>\n        <districtName>…</districtName>\n        <dataDate>…</dataDate>\n        <issueVal>…</issueVal>\n        <issueTime>…</issueTime>\n        <clearDate>…</clearDate>\n        <issueDate>…</issueDate>\n        <moveName>…</moveName>\n        <clearTime>…</clearTime>\n        <issueGbn>…</issueGbn>\n        <itemCode>…</itemCode>\n      </item>\n      <item>\n        <clearVal>…</clearVal>\n        <sn>…</sn>\n        <districtName>…</districtName>\n        <dataDate>…</dataDate>\n        <issueVal>…</issueVal>\n        <issueTime>…</issueTime>\n        <clearDate>…</clearDate>\n        <issueDate>…</issueDate>\n        <moveName>…</moveName>\n        <clearTime>…</clearTime>\n        <issueGbn>…</issueGbn>\n        <itemCode>…</itemCode>\n      </item>\n    </items>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>304</totalCount>\n  </body>\n</response>",
+  "skeleton": true
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15156057",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552845/perDay/price?serviceKey=***&pageNo=1&numOfRows=3&cond%5Bexmn_ymd%3A%3ALTE%5D=20251204&cond%5Bexmn_ymd%3A%3AGTE%5D=20251204&cond%5Bse_cd%3A%3AEQ%5D=02&cond%5Bctgry_cd%3A%3AEQ%5D=100&cond%5Bitem_cd%3A%3AEQ%5D=111&cond%5Bvrty_cd%3A%3AEQ%5D=01&cond%5Bgrd_cd%3A%3AEQ%5D=04&cond%5Bsgg_cd%3A%3AEQ%5D=1101&cond%5Bmrkt_cd%3A%3AEQ%5D=0110253&selectable=item_cd%2Cvrty_cd",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"item_cd\":\"111\",\"vrty_cd\":\"01\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":1},\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"}}}\n"
+}

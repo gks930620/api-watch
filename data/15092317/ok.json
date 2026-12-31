@@ -1,0 +1,16 @@
+{
+  "api": "15092317",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B554287/DisabledPersonConvenientFacility/getDisConvFaclList?serviceKey=***&pageNo=1&numOfRows=3&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [
+    "faclRprnNm"
+  ],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><facInfoList><totalCount>181901</totalCount><servList><estbDate>20150827</estbDate><faclInfId>20155894537</faclInfId><faclLat>37.50169254</faclLat><faclLng>126.7713209</faclLng><faclNm>센트럴파크리움</faclNm><faclTyCd>금융업소 등 일반업무시설</faclTyCd><lcMnad>경기도 부천시 중동로248번길 45</lcMnad><salStaDivCd>Y</salStaDivCd><salStaNm>영업</salStaNm><wfcltDivCd>017</wfcltDivCd><wfcltId>4119010800-3-11460005</wfcltId></servList><servList><estbDate>20200731</estbDate><faclInfId>20155894538</faclInfId><faclLat>37.47773097</faclLat><faclLng>126.7977805</faclLng><faclNm>하이원</faclNm><faclTyCd>금융업소 등 일반업무시설</faclTyCd><lcMnad>경기도 부천시 은성로61번길 58</lcMnad><salStaDivCd>Y</salStaDivCd><salStaNm>영업</salStaNm><wfcltDivCd>017</wfcltDivCd><wfcltId>4119011000-3-01360012</wfcltId></servList><servList><estbDate>20150727</estbDate><faclInfId>20155894539</faclInfId><faclLat>37.47546163</faclLat><faclLng>126.7976939</faclLng><faclNm>하이트뷰</faclNm><faclTyCd>다세대주택</faclTyCd><lcMnad>경기도 부천시 은성로61번길 6</lcMnad><salStaDivCd>Y</salStaDivCd><salStaNm>영업</salStaNm><wfcltDivCd>017</wfcltDivCd><wfcltId>4119011000-3-01580024</wfcltId></servList><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage></facInfoList>"
+}

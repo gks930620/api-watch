@@ -1,0 +1,14 @@
+{
+  "api": "15052669",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T20:35:48.501Z",
+  "request": {
+    "method": "GET",
+    "url": "http://openapi.its.ulsan.kr/UlsanAPI/AllRouteDetailInfo.xo?serviceKey=***&Routeid=193109231&pageNo=1&numOfRows=3&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<Response>\n  <error>\n    <resultMsg>SERVICE KEY IS NOT REGISTERED ERROR.</resultMsg>\n    <resultCode>30</resultCode>\n  </error>\n</Response>"
+}

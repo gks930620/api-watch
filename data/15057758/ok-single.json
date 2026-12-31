@@ -1,0 +1,17 @@
+{
+  "api": "15057758",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/ApHusPrvCntrNoticeInfoOfferServiceV3/getCntrctDeSearchV3?serviceKey=***&startDate=2018-01-01&endDate=2018-01-02&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [
+    "companyOwner",
+    "companyTel"
+  ],
+  "body": "{\"response\":{\"body\":{\"items\":[{\"pcNum\":\"20160302150123735\",\"kaptCode\":\"A62601006\",\"kaptName\":\"물금7단지휴먼시아\",\"area\":\"48\",\"pcTitle\":\"승강기 유지관리 계약서\",\"companyName\":\"쉰들러엘리베이트\",\"companyOwner\":\"(가림)\",\"companyAddr\":\"부산광역시 부산진구 전포대로 178(전포동)\",\"companyTel\":\"(가림)\",\"pcDate\":\"2018-01-01\",\"pcStDate\":\"2018-01-01\",\"pcEdDate\":\"2019-12-31\",\"pcAmount\":\"37635840\",\"codeClassifyType1\":\"01\",\"codeClassifyType2\":\"01\",\"codeClassifyType3\":null,\"pcReason\":\"월 승강기 유지비1.742,400원\",\"pcFileSeq\":\"315404,315405\",\"regDate\":\"2016-03-02\"}],\"numOfRows\":1,\"pageNo\":1,\"totalCount\":962},\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"}}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "apt-trade",
+  "sample": "ok-json-single",
+  "fetchedAt": "2026-12-21T10:07:03.886Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/RTMSDataSvcAptTrade/getRTMSDataSvcAptTrade?serviceKey=***&LAWD_CD=11110&DEAL_YMD=202611&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"000\",\"resultMsg\":\"OK\"},\"body\":{\"items\":{\"item\":{\"aptDong\":\" \",\"aptNm\":\"현대\",\"buildYear\":2000,\"buyerGbn\":\"개인\",\"cdealDay\":\"26.12.11\",\"cdealType\":\"O\",\"dealAmount\":\"128,990\",\"dealDay\":20,\"dealMonth\":11,\"dealYear\":2026,\"dealingGbn\":\"중개거래\",\"estateAgentSggNm\":\"서울 서초구\",\"excluUseAr\":84.92,\"floor\":5,\"jibun\":82,\"landLeaseholdGbn\":\"N\",\"rgstDate\":\" \",\"sggCd\":11110,\"slerGbn\":\"개인\",\"umdNm\":\"무악동\"}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":22}}}"
+}

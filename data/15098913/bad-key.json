@@ -1,0 +1,16 @@
+{
+  "api": "15098913",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1543061/animalInfoSrvc_v3/animalInfo_v3?serviceKey=***&dog_reg_no=410000000230458&rfid_cd=&owner_nm=%ED%99%8D%EA%B8%B8%EB%8F%99&owner_birth=&_type=json",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/json",
+  "masked": [
+    "officeTel"
+  ],
+  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\",\n      \"returnAuthMsg\": \"등록되지 않은 서비스키\",\n      \"returnReasonCode\": \"30\"\n    }\n  }\n}\n"
+}

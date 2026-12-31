@@ -1,0 +1,14 @@
+{
+  "api": "15126467",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/RTMSDataSvcRHTrade2/getRTMSDataSvcRHTrade2?serviceKey=***&LAWD_CD=11110&DEAL_YMD=201512&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?><response><header><resultCode>000</resultCode><resultMsg>OK</resultMsg></header><body><items><item><buildYear>1997</buildYear><buyerGbn> </buyerGbn><cdealDay> </cdealDay><cdealType> </cdealType><dealAmount>16,000</dealAmount><dealDay>23</dealDay><dealMonth>12</dealMonth><dealYear>2015</dealYear><dealingGbn> </dealingGbn><estateAgentSggNm> </estateAgentSggNm><excluUseAr>75.45</excluUseAr><floor>-1</floor><houseType>다세대</houseType><jibun>549-3</jibun><landAr>56.5</landAr><mhouseNm>평창스카이빌</mhouseNm><rgstDate> </rgstDate><sggCd>11110</sggCd><slerGbn> </slerGbn><umdNm>평창동</umdNm></item><item><buildYear>1996</buildYear><buyerGbn> </buyerGbn><cdealDay> </cdealDay><cdealType> </cdealType><dealAmount>11,900</dealAmount><dealDay>21</dealDay><dealMonth>12</dealMonth><dealYear>2015</dealYear><dealingGbn> </dealingGbn><estateAgentSggNm> </estateAgentSggNm><excluUseAr>39.45</excluUseAr><floor>4</floor><houseType>다세대</houseType><jibun>210-447</jibun><landAr>15.2</landAr><mhouseNm>(210-447)</mhouseNm><rgstDate> </rgstDate><sggCd>11110</sggCd><slerGbn> </slerGbn><umdNm>행촌동</umdNm></item><item><buildYear>1991</buildYear><buyerGbn> </buyerGbn><cdealDay> </cdealDay><cdealType> </cdealType><dealAmount>32,000</dealAmount><dealDay>19</dealDay><dealMonth>12</dealMonth><dealYear>2015</dealYear><dealingGbn> </dealingGbn><estateAgentSggNm> </estateAgentSggNm><excluUseAr>84.91</excluUseAr><floor>2</floor><houseType>다세대</houseType><jibun>456-11</jibun><landAr>92.33</landAr><mhouseNm>평창하이츠빌라가동</mhouseNm><rgstDate> </rgstDate><sggCd>11110</sggCd><slerGbn> </slerGbn><umdNm>평창동</umdNm></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>40</totalCount></body></response>"
+}

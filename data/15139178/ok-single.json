@@ -1,0 +1,14 @@
+{
+  "api": "15139178",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1790387/EIDAPIService01/Region01?serviceKey=***&resType=1&searchType=1&searchYear=2024&searchSidoCd=01&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<response><header><resultCode>00</resultCode><resultMsg>NORMAL_SERVICE</resultMsg></header><body><items><item><year>2024년</year><sidoCd>00</sidoCd><sidoNm>전국</sidoNm><icdGroupNm>1급</icdGroupNm><icdNm>에볼라바이러스병</icdNm><resultVal>0</resultVal></item></items><pageNo>1</pageNo><numOfRows>1</numOfRows><totalCount>134</totalCount></body></response>"
+}

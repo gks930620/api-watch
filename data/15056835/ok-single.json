@@ -1,0 +1,14 @@
+{
+  "api": "15056835",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/MdcinClincTestInfoService02/getMdcinClincTestInfoList02?serviceKey=***&pageNo=1&numOfRows=1&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":7130,\"numOfRows\":1,\"items\":[{\"APPLY_ENTP_NAME\":\"(주)안트로젠\",\"APPROVAL_TIME\":\"20120625\",\"LAB_NAME\":\"삼성서울병원 :서울대학교병원 :재단법인아산사회복지재단서울아산병원 :연세대학교의과대학세브란스병원\",\"GOODS_NAME\":\"큐피스템주(아디포플러스주(ANTG-ASC))\",\"CLINIC_EXAM_TITLE\":\"크론병으로 인한 누공 환자에게 ASC(자가 지방유래 중간엽 줄기세포)와 피브린글루 또는 피브린글루만 주사한 후 효과와 안전성을 비교 평가하는 무작위배정 제 3상 임상시험\",\"CLINIC_STEP_NAME\":\"3상\",\"CLNC_TEST_SN\":\"201003833\"}]}}"
+}

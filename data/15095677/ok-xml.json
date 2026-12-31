@@ -1,0 +1,14 @@
+{
+  "api": "15095677",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/DrugPrdtPrmsnInfoService08/getDrugPrdtMcpnDtlInq08?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<response>\n<header>\n<resultCode>00</resultCode>\n<resultMsg>NORMAL SERVICE.</resultMsg>\n</header>\n<body>\n<numOfRows>3</numOfRows>\n<pageNo>1</pageNo>\n<totalCount>125143</totalCount>\n<items>\n<item>\n<ENTRPS_PRMISN_NO>1302</ENTRPS_PRMISN_NO>\n<ENTRPS>제이더블유중외제약(주)</ENTRPS>\n<PRDUCT>중외5%포도당생리식염액(수출명:5%DextroseinnormalsalineInj.)</PRDUCT>\n<MTRAL_SN>1</MTRAL_SN>\n<MTRAL_CODE>M040702</MTRAL_CODE>\n<MTRAL_NM>포도당</MTRAL_NM>\n<QNT>50</QNT>\n<INGD_UNIT_CD>그램</INGD_UNIT_CD>\n<ITEM_SEQ>195500005</ITEM_SEQ>\n<MAIN_INGR_ENG>Glucose/Sodium Chloride</MAIN_INGR_ENG>\n<BIZRNO>1188102477</BIZRNO>\n<CPNT_CTNT_CONT/>\n<TAMT_SEQ>1</TAMT_SEQ>\n</item>\n<item>\n<ENTRPS_PRMISN_NO>1302</ENTRPS_PRMISN_NO>\n<ENTRPS>제이더블유중외제약(주)</ENTRPS>\n<PRDUCT>중외5%포도당생리식염액(수출명:5%DextroseinnormalsalineInj.)</PRDUCT>\n<MTRAL_SN>2</MTRAL_SN>\n<MTRAL_CODE>M040426</MTRAL_CODE>\n<MTRAL_NM>염화나트륨</MTRAL_NM>\n<QNT>9</QNT>\n<INGD_UNIT_CD>그램</INGD_UNIT_CD>\n<ITEM_SEQ>195500005</ITEM_SEQ>\n<MAIN_INGR_ENG>Glucose/Sodium Chloride</MAIN_INGR_ENG>\n<BIZRNO>1188102477</BIZRNO>\n<CPNT_CTNT_CONT/>\n<TAMT_SEQ>1</TAMT_SEQ>\n</item>\n<item>\n<ENTRPS_PRMISN_NO>1302</ENTRPS_PRMISN_NO>\n<ENTRPS>제이더블유중외제약(주)</ENTRPS>\n<PRDUCT>중외5%포도당주사액</PRDUCT>\n<MTRAL_SN>1</MTRAL_SN>\n<MTRAL_CODE>M040702</MTRAL_CODE>\n<MTRAL_NM>포도당</MTRAL_NM>\n<QNT>50</QNT>\n<INGD_UNIT_CD>그램</INGD_UNIT_CD>\n<ITEM_SEQ>195500006</ITEM_SEQ>\n<MAIN_INGR_ENG>Glucose</MAIN_INGR_ENG>\n<BIZRNO>1188102477</BIZRNO>\n<CPNT_CTNT_CONT/>\n<TAMT_SEQ>1</TAMT_SEQ>\n</item>\n</items>\n</body>\n</response>\n"
+}

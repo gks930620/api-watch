@@ -1,0 +1,14 @@
+{
+  "api": "15095061",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551177/StatusOfArrivals/getArrivalsCongestion?serviceKey=***&numOfRows=3&pageNo=1&terno=T1&airport=HAN",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><airport>HAN</airport><entrygate>C</entrygate><estimatedtime>202612212232</estimatedtime><flightid>9G410</flightid><foreigner>18.0</foreigner><gatenumber>112</gatenumber><korean>0.0</korean><scheduletime>202612212245</scheduletime><terno>T1</terno></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15046035",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552016/PublicFacilSafetyMngService/getPublicFacilSafetyMngList?ServiceKey=***&numOfRows=3&pageNo=1&facilNo=AR1974-0000015&facilNm=1-002%20%EC%84%9C%EC%9A%B8%EC%97%AD&facilAddr=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\n  \"response\": {\n    \"header\": {\n      \"resultCode\": \"0\",\n      \"resultMsg\": \"NORMAL_CODE\"\n    },\n    \"body\": {\n      \"numOfRows\": \"3\",\n      \"pageNo\": \"1\",\n      \"totalCount\": \"1\",\n      \"items\": {\n        \"item\": [\n          {\n            \"facilNo\": \"AR1974-0000015\",\n            \"facilNm\": \"1-002 서울역\",\n            \"facilGbn\": \"건축물\",\n            \"facilKind\": \"철도역시설\",\n            \"cplYmd\": \"19740228\",\n            \"sfGrade\": \"B등급\",\n            \"facilClass\": \"2종\",\n            \"facilAddr\": \"서울특별시 중구 청파로 426 (봉래동2가)\",\n            \"nextPcchkArrvlYmd\": \"20221226\",\n            \"lastChckDignYmd\": \"20241129\",\n            \"gisX\": \"126.969562902303\",\n            \"gisY\": \"37.5570083337729\",\n            \"mgmBldrgstPk\": \"11140-3706\",\n            \"no\": \"1\"\n          }\n        ]\n      }\n    }\n  }\n}"
+}

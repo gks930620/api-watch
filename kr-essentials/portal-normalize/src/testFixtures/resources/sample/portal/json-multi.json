@@ -1,0 +1,1 @@
+{"response":{"header":{"resultCode":"00","resultMsg":"NORMAL SERVICE."},"body":{"items":{"item":[{"id":"1001","name":"첫째","code":"0101","value":"12.5","memo":""},{"id":"1002","name":"둘째","code":"0102","value":"-3","memo":"비고"}]},"numOfRows":10,"pageNo":1,"totalCount":2}}}

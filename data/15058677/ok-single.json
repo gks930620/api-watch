@@ -1,0 +1,23 @@
+{
+  "api": "15058677",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551015/API26_2/entrySheet_2?ServiceKey=***&pageNo=1&numOfRows=1&meet=1&rc_date=20220903&rc_month=202209&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "owName",
+    "owNameEn",
+    "jkName",
+    "jkNameEn",
+    "trName",
+    "trNameEn",
+    "brNm",
+    "brPoNm"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"age\":2,\"ageCond\":\"2세\",\"budam\":\"별정A\",\"chaksun1\":33000000,\"chaksun2\":13200000,\"chaksun3\":8400000,\"chaksun4\":3000000,\"chaksun5\":2400000,\"chaksunT\":0,\"chaksunY\":0,\"chaksun_6m\":0,\"chulNo\":1,\"dusu\":11,\"hrName\":\"인생의감동\",\"hrNameEn\":\"INSAENGUI GAMDONG\",\"hrNo\":\"0046350\",\"ilsu\":65,\"jkName\":\"(가림)\",\"jkNameEn\":\"(가림)\",\"jkNo\":\"080515\",\"meet\":\"서울\",\"ord1CntT\":0,\"ord1CntY\":0,\"ord2CntT\":0,\"ord2CntY\":0,\"ord3CntT\":0,\"ord3CntY\":0,\"owName\":\"(가림)\",\"owNameEn\":\"(가림)\",\"owNo\":121024,\"prd\":\"한국\",\"prizeCond\":\"R0~0\",\"rank\":\"국6등급\",\"rating\":\"-\",\"rcCntT\":2,\"rcCntY\":0,\"rcDate\":20220903,\"rcDay\":\"토요일\",\"rcDist\":1000,\"rcName\":\"일반\",\"rcNo\":1,\"sex\":\"암\",\"sexCond\":\"오픈\",\"stTime\":\"출발 :10:45\",\"trName\":\"(가림)\",\"trNameEn\":\"(가림)\",\"trNo\":\"070170\",\"wgBudam\":53}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":117}}}"
+}

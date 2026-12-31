@@ -1,0 +1,17 @@
+{
+  "api": "15000736",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:56:21.091Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552657/HsptlAsembySearchService/getHsptlMdcncListInfoInqire?serviceKey=***&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [
+    "dutyTel1",
+    "dutyTel3"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"dutyAddr\":\"울산광역시 울주군 서생면 해맞이로 658-63  \",\"dutyDiv\":\"W\",\"dutyDivNam\":\"기타(구급차)\",\"dutyEmcls\":\"G099\",\"dutyEmclsName\":\"응급의료기관 이외\",\"dutyEryn\":2,\"dutyName\":\"\\t삼성물산(주)\",\"dutyTel1\":\"(가림)\",\"dutyTel3\":\"(가림)\",\"dutyTime1c\":1800,\"dutyTime1s\":\"0900\",\"dutyTime2c\":1800,\"dutyTime2s\":\"0900\",\"dutyTime3c\":1800,\"dutyTime3s\":\"0900\",\"dutyTime4c\":1800,\"dutyTime4s\":\"0900\",\"dutyTime5c\":1800,\"dutyTime5s\":\"0900\",\"hpid\":\"G1700006\",\"postCdn1\":450,\"postCdn2\":14,\"rnum\":1,\"wgs84Lat\":35.3367205518594,\"wgs84Lon\":129.30818145211}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":79037}}}"
+}

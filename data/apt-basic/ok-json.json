@@ -1,0 +1,17 @@
+{
+  "api": "apt-basic",
+  "sample": "ok-json",
+  "fetchedAt": "2026-12-27T11:52:25.067Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/AptBasisInfoServiceV6/getAphusBassInfoV6?serviceKey=***&kaptCode=A15876402",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [
+    "kaptTel",
+    "kaptFax"
+  ],
+  "body": "{\"response\":{\"body\":{\"item\":{\"kaptCode\":\"A15876402\",\"kaptName\":\"신정삼성SH임대\",\"kaptAddr\":\"서울특별시 양천구 신정동 1278-1 신정삼성SH임대\",\"codeSaleNm\":\"임대\",\"codeHeatNm\":\"지역난방\",\"kaptTarea\":27610.0,\"kaptDongCnt\":\"2\",\"kaptdaCnt\":506.0,\"kaptBcompany\":\"서울주택도시공사\",\"kaptAcompany\":\"서울주택도시공사\",\"kaptTel\":\"(가림)\",\"kaptUrl\":\"happy.i-sh.co.kr/main.do?deptid=70104\",\"codeAptNm\":\"아파트\",\"doroJuso\":\"서울특별시 양천구 신목로 5\",\"codeMgrNm\":\"위탁관리\",\"codeHallNm\":\"복도식\",\"kaptUsedate\":\"19960910\",\"kaptFax\":\"(가림)\",\"hoCnt\":506,\"kaptMarea\":16576.56,\"kaptMparea60\":506.0,\"kaptMparea85\":0.0,\"kaptMparea135\":0.0,\"kaptMparea136\":0.0,\"privArea\":\"16576.56\",\"bjdCode\":\"1147010100\",\"kaptTopFloor\":22,\"ktownFlrNo\":22,\"kaptBaseFloor\":2,\"kaptdEcntp\":6,\"zipcode\":\"08016\"}},\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"}}}"
+}

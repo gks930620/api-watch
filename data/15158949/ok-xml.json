@@ -1,0 +1,14 @@
+{
+  "api": "15158949",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551178/flight-schedule/taxfree-int?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<response>\n  <header>\n    <resultCode>00</resultCode>\n    <resultMsg>NORMAL SERVICE.</resultMsg>\n  </header>\n  <body>\n    <numOfRows>3</numOfRows>\n    <pageNo>1</pageNo>\n    <totalCount>12559</totalCount>\n    <items>\n      <item>\n        <fid>20241108643332</fid>\n        <fgenType>U</fgenType>\n        <fgentime>20241015170919</fgentime>\n        <flightid>BX1443</flightid>\n        <st>1300</st>\n        <firstdate>20241108</firstdate>\n        <lastdate>20241124</lastdate>\n        <ynmon>N</ynmon>\n        <yntue>N</yntue>\n        <ynwed>N</ynwed>\n        <ynthu>N</ynthu>\n        <ynfri>Y</ynfri>\n        <ynsat>N</ynsat>\n        <ynsun>Y</ynsun>\n        <airline>에어부산</airline>\n        <airlinecode>BX</airlinecode>\n        <depcitycode>PUS</depcitycode>\n        <depcity>부산/김해</depcity>\n        <arrvcitycode>FUK</arrvcitycode>\n        <arrvcity>후쿠오카</arrvcity>\n      </item>\n      <item>\n        <fid>20241108643336</fid>\n        <fgenType>U</fgenType>\n        <fgentime>20241015170919</fgentime>\n        <flightid>BX1433</flightid>\n        <st>1600</st>\n        <firstdate>20241108</firstdate>\n        <lastdate>20241124</lastdate>\n        <ynmon>N</ynmon>\n        <yntue>N</yntue>\n        <ynwed>N</ynwed>\n        <ynthu>N</ynthu>\n        <ynfri>Y</ynfri>\n        <ynsat>N</ynsat>\n        <ynsun>Y</ynsun>\n        <airline>에어부산</airline>\n        <airlinecode>BX</airlinecode>\n        <depcitycode>FUK</depcitycode>\n        <depcity>후쿠오카</depcity>\n        <arrvcitycode>PUS</arrvcitycode>\n        <arrvcity>부산/김해</arrvcity>\n      </item>\n      <item>\n        <fid>20241111643334</fid>\n        <fgenType>U</fgenType>\n        <fgentime>20241015170919</fgentime>\n        <flightid>BX1443</flightid>\n        <st>1650</st>\n        <firstdate>20241111</firstdate>\n        <lastdate>20241125</lastdate>\n        <ynmon>Y</ynmon>\n        <yntue>N</yntue>\n        <ynwed>N</ynwed>\n        <ynthu>N</ynthu>\n        <ynfri>N</ynfri>\n        <ynsat>N</ynsat>\n        <ynsun>N</ynsun>\n        <airline>에어부산</airline>\n        <airlinecode>BX</airlinecode>\n        <depcitycode>PUS</depcitycode>\n        <depcity>부산/김해</depcity>\n        <arrvcitycode>FUK</arrvcitycode>\n        <arrvcity>후쿠오카</arrvcity>\n      </item>\n    </items>\n  </body>\n</response>"
+}

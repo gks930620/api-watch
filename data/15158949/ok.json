@@ -1,0 +1,14 @@
+{
+  "api": "15158949",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551178/flight-schedule/taxfree-int?serviceKey=***&pageNo=1&numOfRows=3&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\": {\"header\": {\"resultCode\": \"00\", \"resultMsg\": \"NORMAL SERVICE.\"}, \"body\": {\"numOfRows\": 3, \"pageNo\": 1, \"totalCount\": 12559, \"items\": {\"item\": [{\"fid\": \"20241108643332\", \"fgenType\": \"U\", \"fgentime\": \"20241015170919\", \"flightid\": \"BX1443\", \"st\": \"1300\", \"firstdate\": \"20241108\", \"lastdate\": \"20241124\", \"ynmon\": \"N\", \"yntue\": \"N\", \"ynwed\": \"N\", \"ynthu\": \"N\", \"ynfri\": \"Y\", \"ynsat\": \"N\", \"ynsun\": \"Y\", \"airline\": \"에어부산\", \"airlinecode\": \"BX\", \"depcitycode\": \"PUS\", \"depcity\": \"부산/김해\", \"arrvcitycode\": \"FUK\", \"arrvcity\": \"후쿠오카\"}, {\"fid\": \"20241108643336\", \"fgenType\": \"U\", \"fgentime\": \"20241015170919\", \"flightid\": \"BX1433\", \"st\": \"1600\", \"firstdate\": \"20241108\", \"lastdate\": \"20241124\", \"ynmon\": \"N\", \"yntue\": \"N\", \"ynwed\": \"N\", \"ynthu\": \"N\", \"ynfri\": \"Y\", \"ynsat\": \"N\", \"ynsun\": \"Y\", \"airline\": \"에어부산\", \"airlinecode\": \"BX\", \"depcitycode\": \"FUK\", \"depcity\": \"후쿠오카\", \"arrvcitycode\": \"PUS\", \"arrvcity\": \"부산/김해\"}, {\"fid\": \"20241111643334\", \"fgenType\": \"U\", \"fgentime\": \"20241015170919\", \"flightid\": \"BX1443\", \"st\": \"1650\", \"firstdate\": \"20241111\", \"lastdate\": \"20241125\", \"ynmon\": \"Y\", \"yntue\": \"N\", \"ynwed\": \"N\", \"ynthu\": \"N\", \"ynfri\": \"N\", \"ynsat\": \"N\", \"ynsun\": \"N\", \"airline\": \"에어부산\", \"airlinecode\": \"BX\", \"depcitycode\": \"PUS\", \"depcity\": \"부산/김해\", \"arrvcitycode\": \"FUK\", \"arrvcity\": \"후쿠오카\"}]}}}}"
+}

@@ -1,0 +1,28 @@
+{
+  "api": "15058815",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1230000/ao/PubDataOpnStdService/getDataSetOpnStdCntrctInfo?serviceKey=***&pageNo=1&numOfRows=1&type=json&cntrctCnclsBgnDate=20261220&cntrctCnclsEndDate=20261220",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "cntrctInsttOfcl",
+    "cntrctInsttOfclNm",
+    "cntrctInsttOfclTel",
+    "dmndInsttOfclDeptNm",
+    "dmndInsttOfclEmailAdrs",
+    "dmndInsttOfclNm",
+    "dmndInsttOfclTel",
+    "rprsntCorpAdrs",
+    "rprsntCorpBizrno",
+    "rprsntCorpCeoNm",
+    "rprsntCorpContactTel",
+    "rprsntCorpNm",
+    "rprsntCorpOfclNm"
+  ],
+  "body": "{\"response\": {\n  \"header\": {\n    \"resultCode\": \"00\",\n    \"resultMsg\": \"정상\"\n  },\n  \"body\": {\n    \"items\": [\n      {\n        \"cntrctNo\": \"R26TA01832937\",\n        \"untyCntrctNo\": \"R26TA010-****-****\",\n        \"cntrctOrd\": \"01\",\n        \"cntrctNm\": \"마전2리 취약지역생활여건개조사업 토목건축기계공사\",\n        \"bsnsDivNm\": \"공사\",\n        \"cntrctCnclsSttusNm\": \"총액계약\",\n        \"cntrctCnclsMthdNm\": \"제한경쟁\",\n        \"lngtrmCtnuDivNm\": \"신규(장기)\",\n        \"cmmnCntrctYn\": \"N\",\n        \"cntrctCnclsDate\": \"2026-12-20\",\n        \"cntrctPrd\": \"\",\n        \"cntrctAmt\": \"359160000\",\n        \"ttalCntrctAmt\": \"805011000\",\n        \"cntrctInfoUrl\": \"https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01832937&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y\",\n        \"bidNtceNo\": \"R26BK01455558\",\n        \"bidNtceOrd\": \"001\",\n        \"bidNtceNm\": \"마전2리 취약지역생활여건개조사업 토목건축기계공사\",\n        \"opengDate\": \"2026-04-17\",\n        \"opengTm\": \"11:00\",\n        \"rsrvtnPrce\": \"\",\n        \"prvtcntrctRsn\": \"재정경제부령 금액미만시 영업소재지(지역제한) [국가계약법 제21조제1항6호]\",\n        \"bidNtceUrl\": \"https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01455558&bidPbancOrd=001\",\n        \"cntrctInsttDivNm\": \"준정부기관\",\n        \"cntrctInsttNm\": \"한국농어촌공사 경기지역본부 안성지사\",\n        \"cntrctInsttCd\": \"D150166\",\n        \"cntrctInsttChrgDeptNm\": \"한국농어촌공사 경기지역본부 안성지사\",\n        \"cntrctInsttOfclNm\": \"(가림)\",\n        \"cntrctInsttOfclTel\": \"(가림)\",\n        \"cntrctInsttOfcl\": \"(가림)\",\n        \"dmndInsttDivNm\": \"준정부기관\",\n        \"dmndInsttNm\": \"한국농어촌공사 경기지역본부 안성지사\",\n        \"dmndInsttCd\": \"D150166\",\n        \"dmndInsttOfclDeptNm\": \"(가림)\",\n        \"dmndInsttOfclNm\": \"(가림)\",\n        \"dmndInsttOfclTel\": \"(가림)\",\n        \"dmndInsttOfclEmailAdrs\": \"(가림)\",\n        \"rprsntCorpNm\": \"(가림)\",\n        \"dmstcCorpYn\": \"Y\",\n        \"rprsntCorpCeoNm\": \"(가림)\",\n        \"rprsntCorpOfclNm\": \"(가림)\",\n        \"rprsntCorpBizrno\": \"(가림)\",\n        \"rprsntCorpAdrs\": \"(가림)\",\n        \"rprsntCorpContactTel\": \"(가림)\",\n        \"dataBssDate\": \"2026-12-21\"\n      }\n    ],\n    \"numOfRows\": 1,\n    \"pageNo\": 1,\n    \"totalCount\": 114\n  }\n}}"
+}

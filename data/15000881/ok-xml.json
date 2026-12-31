@@ -1,0 +1,14 @@
+{
+  "api": "15000881",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/6300000/openapi2022/tourspot/gettourspot?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"C00\",\"resultMsg\":\"NORMAL SERVICE\"},\"body\":{\"totalCount\":142,\"items\":[{\"tourspotNm\":\"유성온천\",\"tourspotZip\":\"34186\",\"tourspotAddr\":\"대전 유성구 봉명동 574\",\"tourspotDtlAddr\":\"대전 유성구 온천로 89 \",\"refadNo\":\"042-611-2114\",\"mngTime\":\"05:30 ~ 22:00\",\"tourUtlzAmt\":\"이용요금:홈페이지 참조\",\"pkgFclt\":\"\",\"cnvenFcltGuid\":\"종합관광안내소(042-861-1330)\",\"urlAddr\":\"https://www.yuseong.go.kr/tour/\",\"tourspotSumm\":\"몸으로 마시는 보약\",\"mapLat\":\"0\",\"mapLot\":\"0\"},{\"tourspotNm\":\"으능정이문화의거리\",\"tourspotZip\":\"34922\",\"tourspotAddr\":\"대전 중구 은행동 45-10\",\"tourspotDtlAddr\":\"\",\"refadNo\":\"042-252-7100\",\"mngTime\":\"\",\"tourUtlzAmt\":\"\",\"pkgFclt\":\"우리들공원 주차장 (355면)\",\"cnvenFcltGuid\":\"\",\"urlAddr\":\"http://www.skyroad.or.kr/\",\"tourspotSumm\":\"청춘과 문화의 놀이터\",\"mapLat\":\"36.329327\",\"mapLot\":\"127.42839\"},{\"tourspotNm\":\"대전문화예술단지\",\"tourspotZip\":\"35204\",\"tourspotAddr\":\"대전 서구 둔산대로 135\",\"tourspotDtlAddr\":\"대전 서구 만년동 396 \",\"refadNo\":\"042-270-8333\",\"mngTime\":\"대전시립미술관 - 매일 10:00 - 18:00 11월-2월<br>(매월 마지막 수요일 20:00까지)\",\"tourUtlzAmt\":\"\",\"pkgFclt\":\"한밭수목원 : 465면(무료), 예술의전당 : 268면(무료), 시립미술관:18면(무료)\",\"cnvenFcltGuid\":\"\",\"urlAddr\":\"\",\"tourspotSumm\":\"사계절 바탕색이 바뀌다\",\"mapLat\":\"36.366615\",\"mapLot\":\"127.38376\"}]}}}"
+}

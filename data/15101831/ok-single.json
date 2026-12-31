@@ -1,0 +1,14 @@
+{
+  "api": "15101831",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/RusService2/ldongCode2?serviceKey=***&numOfRows=1&pageNo=1&MobileOS=ETC&MobileApp=APP&_type=json&lDongRegnCd=11&lDongListYn=N",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\": {\"header\":{\"resultCode\":\"0000\",\"resultMsg\":\"OK\"},\"body\": {\"items\": {\"item\":[{\"rnum\":1,\"code\":\"110\",\"name\":\"окр. Чонно-гу\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":25}}}"
+}

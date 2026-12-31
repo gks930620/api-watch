@@ -1,0 +1,14 @@
+{
+  "api": "15135963",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/BldEngyHubService/getBeGasUsgInfo?serviceKey=***&sigunguCd=11680&bjdongCd=10300&bun=0012&ji=0000&useYm=202001&numOfRows=3&pageNo=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE</resultMsg></header><body><items><item><rnum>1</rnum><useYm>202001</useYm><platPlc>서울특별시 강남구 개포동 12</platPlc><newPlatPlc>서울특별시 강남구 개포로109길 9 (개포동)</newPlatPlc><sigunguCd>11680</sigunguCd><bjdongCd>10300</bjdongCd><platGbCd>0</platGbCd><bun>0012</bun><ji>0000</ji><naRoadCd>116804166040</naRoadCd><naUgrndCd>0</naUgrndCd><naMainBun>9</naMainBun><naSubBun>0</naSubBun><useQty>314093</useQty></item></items><numOfRows>3</numOfRows><pageNo>1</pageNo><totalCount>1</totalCount></body></response>"
+}

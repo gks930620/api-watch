@@ -1,0 +1,15 @@
+{
+  "api": "15073861",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T20:35:48.501Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B552584/ArpltnInforInqireSvc/getMinuDustFrcstDspth?serviceKey=***&returnType=json&numOfRows=1&pageNo=1&searchDate=2026-12-21&InformCode=PM10",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\n  \"response\": {\n    \"body\": {\n      \"totalCount\": 20,\n      \"items\": [\n        {\n          \"imageUrl4\": \"…\",\n          \"informCode\": \"…\",\n          \"imageUrl5\": \"…\",\n          \"imageUrl6\": \"…\",\n          \"actionKnack\": null,\n          \"informCause\": \"…\",\n          \"informOverall\": \"…\",\n          \"informData\": \"…\",\n          \"informGrade\": \"…\",\n          \"dataTime\": \"…\",\n          \"imageUrl3\": \"…\",\n          \"imageUrl2\": \"…\",\n          \"imageUrl1\": \"…\"\n        }\n      ],\n      \"pageNo\": 1,\n      \"numOfRows\": 1\n    },\n    \"header\": {\n      \"resultMsg\": \"NORMAL_CODE\",\n      \"resultCode\": \"00\"\n    }\n  }\n}",
+  "skeleton": true
+}

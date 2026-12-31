@@ -1,0 +1,17 @@
+{
+  "api": "15108292",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B190001/localGiftsPaymentV3/paymentsV3?serviceKey=***&page=1&perPage=1&cond%5Bpar_gend%3A%3AEQ%5D=F&cond%5Bpar_ag%3A%3AEQ%5D=02&cond%5Bemd_cd%3A%3AEQ%5D=11680108&returnType=JSON",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [
+    "mbl_use_amt",
+    "mbl_user_cnt"
+  ],
+  "body": "{\"currentCount\":1,\"data\":[{\"card_use_amt\":0,\"crtr_ym\":\"202004\",\"emd_cd\":\"11680108\",\"emd_nm\":\"논현동\",\"mbl_use_amt\":2076270,\"mbl_user_cnt\":5,\"par_ag\":\"02\",\"par_gend\":\"F\",\"stlm_amt\":2076270,\"stlm_nocs\":5,\"usage_rgn_cd\":\"11680\"}],\"matchCount\":78,\"page\":1,\"perPage\":1,\"totalCount\":3159716}\n"
+}

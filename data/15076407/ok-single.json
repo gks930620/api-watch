@@ -1,0 +1,14 @@
+{
+  "api": "15076407",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/KictTms/eqplist?serviceKey=***&pageNo=0&numOfRows=1&output=json&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=utf-8",
+  "masked": [],
+  "body": "{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE\",\"count\":1,\"totalcount\":550,\"pageNo\":0,\"equipment\":[{\"id\":10001,\"type\":\"코스텍\",\"lat\":36.95863,\"lng\":126.92261,\"address\":\"평택현덕인광313-5\",\"zone\":\"경기\"}]}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15095677",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/DrugPrdtPrmsnInfoService08/getDrugPrdtMcpnDtlInq08?serviceKey=***&pageNo=1&numOfRows=1&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":125143,\"numOfRows\":1,\"items\":[{\"ENTRPS_PRMISN_NO\":\"1302\",\"ENTRPS\":\"제이더블유중외제약(주)\",\"PRDUCT\":\"중외5%포도당생리식염액(수출명:5%DextroseinnormalsalineInj.)\",\"MTRAL_SN\":\"1\",\"MTRAL_CODE\":\"M040702\",\"MTRAL_NM\":\"포도당\",\"QNT\":\"50\",\"INGD_UNIT_CD\":\"그램\",\"ITEM_SEQ\":\"195500005\",\"MAIN_INGR_ENG\":\"Glucose/Sodium Chloride\",\"BIZRNO\":\"1188102477\",\"CPNT_CTNT_CONT\":null,\"TAMT_SEQ\":\"1\"}]}}"
+}

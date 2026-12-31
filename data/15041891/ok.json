@@ -1,0 +1,14 @@
+{
+  "api": "15041891",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1613000/undergroundsafetyinfo01/getSubsidenceEvalutionList01?serviceKey=***&startYmd=20210101&endYmd=20211011&numOfRows=3&pageNo=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=utf-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<resonse>\r\n  <header>\r\n    <resultCode>0</resultCode>\r\n    <resultMsg>NORMAL_CODE</resultMsg>\r\n  </header>\r\n  <body>\r\n    <numOfRows>3</numOfRows>\r\n    <pageNo>1</pageNo>\r\n    <totalCount>3</totalCount>\r\n    <items>\r\n      <item>\r\n        <evalNo>E00098000019</evalNo>\r\n        <evalNm>포항철강산업단지(1,2,3단지) 완충저류시설 설치공사</evalNm>\r\n        <no>1</no>\r\n      </item>\r\n      <item>\r\n        <evalNo>E00098000023</evalNo>\r\n        <evalNm>포항 득량동 신원아침도시 신축공사</evalNm>\r\n        <no>2</no>\r\n      </item>\r\n      <item>\r\n        <evalNo>E10098000001</evalNo>\r\n        <evalNm>올림픽교차로 일원 지반침하위험도평가 용역</evalNm>\r\n        <no>3</no>\r\n      </item>\r\n    </items>\r\n  </body>\r\n</resonse>\r\n"
+}

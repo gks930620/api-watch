@@ -1,0 +1,14 @@
+{
+  "api": "15058856",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B550928/getLtcInsttDetailInfoService02/getConvInsttDetailInfoList02?serviceKey=***&longTermAdminSym=14139000308&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"adptFrDt\":20150601,\"adptToDt\":99991231,\"longTermAdminSym\":14139000308,\"yoyangNm\":\"더베스트내과의원\"}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":2}}}"
+}

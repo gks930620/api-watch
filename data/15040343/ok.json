@@ -1,0 +1,14 @@
+{
+  "api": "15040343",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551182/NdrgStdInfoService/getNdrgPayList?ServiceKey=***&pageNo=1&numOfRows=3&adtStaDd=20160101&divTyCd=8&divCd=H3018032&ndrgItmIcsnTpCd=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"adtEndDd\":20191231,\"adtStaDd\":20160101,\"divCd\":\"H3018032\",\"divTyCd\":8,\"ndrgItmIcsnTpCd\":1,\"ndrgSelPayAdtYn\":\"N\",\"slfBrdnRtCzaApvYn\":\"N\",\"slfBrdnRtCzbApvYn\":\"N\",\"slfBrdnRtCzdApvYn\":\"N\",\"slfBrdnRtCzeApvYn\":\"N\"}},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":1}}}"
+}

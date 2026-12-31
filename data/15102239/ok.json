@@ -1,0 +1,14 @@
+{
+  "api": "15102239",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1360000/BeachInfoservice/getVilageFcstBeach?serviceKey=***&numOfRows=3&pageNo=10&dataType=JSON&base_date=20261220&base_time=1100&beach_num=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"beachNum\":\"1\",\"baseDate\":\"20261220\",\"baseTime\":\"1100\",\"category\":\"VEC\",\"fcstDate\":\"20261220\",\"fcstTime\":\"1400\",\"fcstValue\":\"343\",\"nx\":49,\"ny\":124},{\"beachNum\":\"1\",\"baseDate\":\"20261220\",\"baseTime\":\"1100\",\"category\":\"WSD\",\"fcstDate\":\"20261220\",\"fcstTime\":\"1400\",\"fcstValue\":\"4\",\"nx\":49,\"ny\":124},{\"beachNum\":\"1\",\"baseDate\":\"20261220\",\"baseTime\":\"1100\",\"category\":\"SKY\",\"fcstDate\":\"20261220\",\"fcstTime\":\"1400\",\"fcstValue\":\"3\",\"nx\":49,\"ny\":124}]},\"pageNo\":10,\"numOfRows\":3,\"totalCount\":835}}}"
+}

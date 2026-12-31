@@ -1,0 +1,14 @@
+{
+  "api": "15012679",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B090041/openapi/service/LrsrCldInfoService/getLunCalInfo?serviceKey=***&solYear=2015&solMonth=09&solDay=22&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"lunDay\":10,\"lunIljin\":\"신축(辛丑)\",\"lunLeapmonth\":\"평\",\"lunMonth\":\"08\",\"lunNday\":30,\"lunSecha\":\"을미(乙未)\",\"lunWolgeon\":\"을유(乙酉)\",\"lunYear\":2015,\"solDay\":22,\"solJd\":2457288,\"solLeapyear\":\"평\",\"solMonth\":\"09\",\"solWeek\":\"화\",\"solYear\":2015}},\"numOfRows\":10,\"pageNo\":1,\"totalCount\":1}}}"
+}

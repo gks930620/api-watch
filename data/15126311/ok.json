@@ -1,0 +1,24 @@
+{
+  "api": "15126311",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/MllBs_2Service/getMllBsInfo_2?serviceKey=***&pageNo=1&numOfRows=3&resultType=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "chrgDeptTelno",
+    "rprsvEmladr",
+    "rprsvNm",
+    "bzmnNm",
+    "brno",
+    "rnAddr",
+    "lctnAddr",
+    "lctnRnAddr",
+    "domnCn"
+  ],
+  "body": "{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE\",\"numOfRows\":\"3\",\"pageNo\":\"1\",\"totalCount\":2787635,\"items\":[{\"opnSn\":\"1889428981669799998\",\"prmmiYr\":\"2020\",\"prmmiMnno\":\"2020-충북청주-2475\",\"ctpvNm\":\"충청북도\",\"dclrInstNm\":\"충청북도 청주시\",\"operSttusCdNm\":\"정상영업\",\"bzmnNm\":\"(가림)\",\"crno\":\"N/A\",\"brno\":\"(가림)\",\"rnAddr\":\"(가림)\",\"lctnAddr\":\"(가림)\",\"dclrDate\":\"20201019\",\"prcsDeptDtlNm\":\"충청북도 청주시 재정경제국 경제정책과\",\"prcsDeptAreaNm\":\"충청북도 청주시\",\"prcsDeptNm\":\"경제정책과\",\"chrgDeptTelno\":\"(가림)\",\"rprsvNm\":\"(가림)\",\"rprsvEmladr\":\"(가림)\"},{\"opnSn\":\"1899348993769799999\",\"prmmiYr\":\"2002\",\"prmmiMnno\":\"2002-제주도두-125\",\"ctpvNm\":\"제주특별자치도\",\"dclrInstNm\":\"제주특별자치도 제주시\",\"operSttusCdNm\":\"정상영업\",\"bzmnNm\":\"(가림)\",\"crno\":\"2201710001845\",\"brno\":\"(가림)\",\"rnAddr\":\"(가림)\",\"lctnAddr\":\"(가림)\",\"dclrDate\":\"20020415\",\"prcsDeptDtlNm\":\"제주특별자치도 제주시 도두동\",\"prcsDeptAreaNm\":\"제주특별자치도 제주시\",\"prcsDeptNm\":\"도두동\",\"chrgDeptTelno\":\"(가림)\",\"rprsvNm\":\"(가림)\",\"rprsvEmladr\":\"(가림)\"},{\"opnSn\":\"2599624996769799998\",\"prmmiYr\":\"2022\",\"prmmiMnno\":\"2022-수원장안-0151\",\"ctpvNm\":\"경기도\",\"dclrInstNm\":\"경기도 수원시 장안구\",\"operSttusCdNm\":\"폐업처리\",\"bzmnNm\":\"(가림)\",\"crno\":\"N/A\",\"brno\":\"(가림)\",\"rnAddr\":\"(가림)\",\"lctnAddr\":\"(가림)\",\"dclrDate\":\"20220214\",\"prcsDeptDtlNm\":\"경기도 수원시 장안구 경제교통과\",\"prcsDeptAreaNm\":\"경기도 수원시\",\"prcsDeptNm\":\"경제교통과\",\"chrgDeptTelno\":\"(가림)\",\"rprsvNm\":\"(가림)\",\"rprsvEmladr\":\"(가림)\"}]}"
+}

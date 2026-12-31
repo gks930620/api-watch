@@ -1,0 +1,14 @@
+{
+  "api": "stock-price",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-27T11:52:25.067Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V3/getStockPriceInfo_V3?serviceKey=***&numOfRows=2&pageNo=1&srtnCd=005930&beginBasDt=20261213",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<response>\n    <header>\n        <resultCode>00</resultCode>\n        <resultMsg>NORMAL SERVICE.</resultMsg>\n    </header>\n    <body>\n        <numOfRows>2</numOfRows>\n        <pageNo>1</pageNo>\n        <totalCount>8</totalCount>\n        <items>\n            <item>\n                <basDt>20261223</basDt>\n                <srtnCd>005930</srtnCd>\n                <isinCd>KR7005930003</isinCd>\n                <itmsNm>삼성전자</itmsNm>\n                <mrktCtg>KOSPI</mrktCtg>\n                <clpr>180800</clpr>\n                <vs>1900</vs>\n                <fltRt>1.06</fltRt>\n                <mkp>180600</mkp>\n                <hipr>185700</hipr>\n                <lopr>179100</lopr>\n                <trqu>16117509</trqu>\n                <trPrc>2928991852100</trPrc>\n                <lstgStCnt>5846278608</lstgStCnt>\n                <mrktTotAmt>1057007172326400</mrktTotAmt>\n            </item>\n            <item>\n                <basDt>20261222</basDt>\n                <srtnCd>005930</srtnCd>\n                <isinCd>KR7005930003</isinCd>\n                <itmsNm>삼성전자</itmsNm>\n                <mrktCtg>KOSPI</mrktCtg>\n                <clpr>178900</clpr>\n                <vs>-6700</vs>\n                <fltRt>-3.61</fltRt>\n                <mkp>183900</mkp>\n                <hipr>185600</hipr>\n                <lopr>178000</lopr>\n                <trqu>14124846</trqu>\n                <trPrc>2545932979950</trPrc>\n                <lstgStCnt>5846278608</lstgStCnt>\n                <mrktTotAmt>1045899242971200</mrktTotAmt>\n            </item>\n        </items>\n    </body>\n</response>\n"
+}

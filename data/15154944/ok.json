@@ -1,0 +1,21 @@
+{
+  "api": "15154944",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1741000/pet_grooming/history?serviceKey=***&pageNo=1&numOfRows=3&returnType=json&cond%5BOPN_ATMY_GRP_CD%3A%3AEQ%5D=3000000&cond%5BBASE_DATE%3A%3AEQ%5D=20261224",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [
+    "TELNO",
+    "BPLC_NM",
+    "LOTNO_ADDR",
+    "ROAD_NM_ADDR",
+    "CRD_INFO_X",
+    "CRD_INFO_Y"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"},\"body\":{\"dataType\":\"json\",\"numOfRows\":3,\"pageNo\":1,\"totalCount\":25,\"items\":{\"item\":[{\"DAT_UPDT_PNT\":\"2026-08-07 22:32:50\",\"CLSBIZ_YMD\":null,\"LOTNO_ADDR\":\"(가림)\",\"TCBIZ_END_YMD\":null,\"MNG_NO\":\"300000004920260003\",\"TCBIZ_BGNG_YMD\":null,\"SALS_STTS_CD\":\"01\",\"ROAD_NM_ZIP\":\"03115\",\"LAST_MDFCN_PNT\":\"2026-08-06 09:40:37\",\"ROAD_NM_ADDR\":\"(가림)\",\"BPLC_NM\":\"(가림)\",\"DTL_SALS_STTS_NM\":\"정상\",\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"U\",\"LCTN_AREA\":\"0\",\"RGHT_MNBD_SN\":\"000\",\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"CRD_INFO_Y\":\"(가림)\",\"ROBIZ_YMD\":null,\"LCPMT_YMD\":\"2026-08-04\",\"CRD_INFO_X\":\"(가림)\",\"DTL_TASK_SE_NM\":null,\"DTL_SALS_STTS_CD\":\"0000\",\"LCPMT_RTRCN_YMD\":null,\"TELNO\":\"(가림)\"},{\"DAT_UPDT_PNT\":\"2026-06-20 22:32:50\",\"CLSBIZ_YMD\":null,\"LOTNO_ADDR\":\"(가림)\",\"TCBIZ_END_YMD\":null,\"MNG_NO\":\"300000004920260002\",\"TCBIZ_BGNG_YMD\":null,\"SALS_STTS_CD\":\"01\",\"ROAD_NM_ZIP\":\"03007\",\"LAST_MDFCN_PNT\":\"2026-06-19 09:26:16\",\"ROAD_NM_ADDR\":\"(가림)\",\"BPLC_NM\":\"(가림)\",\"DTL_SALS_STTS_NM\":\"정상\",\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"I\",\"LCTN_AREA\":\"0\",\"RGHT_MNBD_SN\":\"000\",\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"CRD_INFO_Y\":\"(가림)\",\"ROBIZ_YMD\":null,\"LCPMT_YMD\":\"2026-06-19\",\"CRD_INFO_X\":\"(가림)\",\"DTL_TASK_SE_NM\":null,\"DTL_SALS_STTS_CD\":\"0000\",\"LCPMT_RTRCN_YMD\":null,\"TELNO\":null},{\"DAT_UPDT_PNT\":\"2026-05-09 23:29:05\",\"CLSBIZ_YMD\":null,\"LOTNO_ADDR\":\"(가림)\",\"TCBIZ_END_YMD\":null,\"MNG_NO\":\"300000004920260001\",\"TCBIZ_BGNG_YMD\":null,\"SALS_STTS_CD\":\"01\",\"ROAD_NM_ZIP\":\"03082\",\"LAST_MDFCN_PNT\":\"2026-05-08 09:22:16\",\"ROAD_NM_ADDR\":\"(가림)\",\"BPLC_NM\":\"(가림)\",\"DTL_SALS_STTS_NM\":\"정상\",\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"I\",\"LCTN_AREA\":\"0\",\"RGHT_MNBD_SN\":\"000\",\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"CRD_INFO_Y\":\"(가림)\",\"ROBIZ_YMD\":null,\"LCPMT_YMD\":\"2026-05-08\",\"CRD_INFO_X\":\"(가림)\",\"DTL_TASK_SE_NM\":null,\"DTL_SALS_STTS_CD\":\"0000\",\"LCPMT_RTRCN_YMD\":null,\"TELNO\":null}]}}}}"
+}

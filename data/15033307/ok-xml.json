@@ -1,0 +1,14 @@
+{
+  "api": "15033307",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:55:10.562Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B553748/CertImgListServiceV3/getCertImgListServiceV3?ServiceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<response>\n<header>\n<resultCode>OK</resultCode>\n<resultMessage>success</resultMessage>\n</header>\n<body>\n<numOfRows>3</numOfRows>\n<pageNo>1</pageNo>\n<totalCount>14579</totalCount>\n<items>\n<item>\n<rnum>1</rnum>\n<prdlstReportNo>201904962715</prdlstReportNo>\n<productGb>식품</productGb>\n<prdlstNm>설화눈꽃팝김부각스낵</prdlstNm>\n<rawmtrl>찹쌀,김,참깨,옥수수기름(옥배유),양파,무,대파,천일염,마늘,새우,멸치,다시마,건표고버섯,둥굴레,감초,정제수</rawmtrl>\n<allergy>없음</allergy>\n<prdkind>과자</prdkind>\n<prdkindstate>낱개 및 세트박스 포장</prdkindstate>\n<manufacture>남원혼불부각</manufacture>\n<imgurl1>http://www.haccp.or.kr/fresh/prdimg/2019/201904962715/201904962715-1.jpg</imgurl1>\n<imgurl2>http://www.haccp.or.kr/fresh/prdimg/2019/201904962715/201904962715-2.jpg</imgurl2>\n</item>\n<item>\n<rnum>2</rnum>\n<prdlstReportNo>201904962712</prdlstReportNo>\n<productGb>식품</productGb>\n<prdlstNm>설화눈꽃팝김부각스낵 아몬드맛</prdlstNm>\n<rawmtrl>찹쌀,김,참깨,옥수수기름(옥배유),아몬드,양파,무,천일염,대파,마늘,새우,멸치,다시마,건표고버섯,둥굴레,감초,정제수</rawmtrl>\n<allergy>아몬드</allergy>\n<prdkind>과자</prdkind>\n<prdkindstate>낱개 및 세트박스 포장</prdkindstate>\n<manufacture>남원혼불부각</manufacture>\n<imgurl1>http://www.haccp.or.kr/fresh/prdimg/2019/201904962712/201904962712-1.jpg</imgurl1>\n<imgurl2>http://www.haccp.or.kr/fresh/prdimg/2019/201904962712/201904962712-2.jpg</imgurl2>\n</item>\n<item>\n<rnum>3</rnum>\n<prdlstReportNo>201904962711</prdlstReportNo>\n<productGb>식품</productGb>\n<prdlstNm>눈꽃팝김부각스낵</prdlstNm>\n<rawmtrl>찹쌀,김,참깨,옥수수기름(옥배유),양파,무,대파,천일염,마늘,새우,멸치,다시마,건표고버섯,둥굴레,감초,정제수</rawmtrl>\n<allergy>없음</allergy>\n<nutrient>찹쌀(국산)45%,김(국산)25%,옥수수유(외국산), 참깨,양파,무,대파,마늘,천일염,새우,멸치,다시마,건표고버섯,둥글레,감초,정제수</nutrient>\n<prdkind>과자</prdkind>\n<prdkindstate>낱개 및 세트박스 포장</prdkindstate>\n<manufacture>남원혼불부각</manufacture>\n<seller>남원혼불부각</seller>\n<imgurl1>http://www.haccp.or.kr/fresh/prdimg/2019/201904962711/201904962711-1.jpg</imgurl1>\n<imgurl2>http://www.haccp.or.kr/fresh/prdimg/2019/201904962711/201904962711-2.jpg</imgurl2>\n</item>\n</items>\n</body>\n</response>\n"
+}

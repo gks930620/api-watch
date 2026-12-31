@@ -1,0 +1,72 @@
+plugins {
+	id 'java-library'
+	id 'java-test-fixtures'
+	id 'maven-publish'
+}
+
+// OWNER는 GitHub 계정 이름으로 바꾼다. 바꾸지 않고 시험하려면 -PpublishGroup=io.github.내계정
+group = findProperty('publishGroup') ?: 'io.github.OWNER'
+version = '0.1.0'
+
+// Java 17용으로 컴파일한다 (아래 options.release). JDK 17 이상이면 어느 것으로든 빌드된다
+java {
+	withSourcesJar()
+	withJavadocJar()
+}
+
+repositories {
+	mavenCentral()
+}
+
+dependencies {
+	// 공개 API에 JsonNode가 나오므로 api. 이것 말고는 실행 시 의존성이 없다 (XML은 JDK 내장 파서).
+	api 'com.fasterxml.jackson.core:jackson-databind:2.17.2'
+
+	testImplementation platform('org.junit:junit-bom:5.10.3')
+	testImplementation 'org.junit.jupiter:junit-jupiter'
+	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.withType(JavaCompile).configureEach {
+	options.encoding = 'UTF-8'
+	options.release = 17
+}
+
+tasks.named('javadoc') {
+	options.encoding = 'UTF-8'
+	options.charSet = 'UTF-8'
+	options.docEncoding = 'UTF-8'
+	options.addStringOption('Xdoclint:none', '-quiet')
+}
+
+tasks.named('test') {
+	useJUnitPlatform()
+}
+
+// 테스트 자료(src/testFixtures: 실제 응답·모양별 샘플)는 저장소 안에서만 쓰고 배포물에는 넣지 않는다.
+components.java.withVariantsFromConfiguration(configurations.testFixturesApiElements) { skip() }
+components.java.withVariantsFromConfiguration(configurations.testFixturesRuntimeElements) { skip() }
+
+publishing {
+	publications {
+		mavenJava(MavenPublication) {
+			from components.java
+			artifactId = 'portal-normalize'
+			pom {
+				name = 'portal-normalize'
+				description = '공공데이터포털(data.go.kr) OpenAPI 응답을 한 가지 모양으로 정리하는 Java 라이브러리'
+				url = 'https://github.com/OWNER/kr-essentials'
+				licenses {
+					license {
+						name = 'MIT License'
+						url = 'https://opensource.org/licenses/MIT'
+					}
+				}
+				scm {
+					url = 'https://github.com/OWNER/kr-essentials'
+				}
+			}
+		}
+	}
+	// 원격 저장소는 일부러 넣지 않았다. publishToMavenLocal(내 PC의 ~/.m2)만 된다.
+}

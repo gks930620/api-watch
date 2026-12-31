@@ -1,0 +1,19 @@
+{
+  "api": "abandoned-animal",
+  "sample": "ok-json-single",
+  "fetchedAt": "2026-12-21T10:07:03.886Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1543061/abandonmentPublicService_v2/abandonmentPublic_v2?serviceKey=***&bgnde=20261214&endde=20261221&upkind=422400&state=notice&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "careTel",
+    "chargeNm",
+    "officetel",
+    "careOwnerNm"
+  ],
+  "body": "{\n  \"response\" : {\n    \"header\" : {\n      \"reqNo\" : 69210292,\n      \"resultCode\" : \"00\",\n      \"resultMsg\" : \"NORMAL SERVICE.\"\n    },\n    \"body\" : {\n      \"items\" : {\n        \"item\" : [ {\n          \"desertionNo\" : \"450650202603096\",\n          \"happenDt\" : \"20261221\",\n          \"happenPlace\" : \"제주시 한경면 고산리 1717-1\",\n          \"kindFullNm\" : \"[고양이] 한국 고양이\",\n          \"upKindCd\" : \"422400\",\n          \"upKindNm\" : \"고양이\",\n          \"kindCd\" : \"000200\",\n          \"kindNm\" : \"한국 고양이\",\n          \"colorCd\" : \"검정색\",\n          \"age\" : \"2026(60일미만)(년생)\",\n          \"weight\" : \"1.2(Kg)\",\n          \"noticeNo\" : \"제주-제주-2026-02990\",\n          \"noticeSdt\" : \"20261221\",\n          \"noticeEdt\" : \"20261231\",\n          \"popfile1\" : \"http://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612211412687.jpg\",\n          \"popfile2\" : \"http://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612211412700.jpg\",\n          \"processState\" : \"보호중\",\n          \"sexCd\" : \"M\",\n          \"neuterYn\" : \"N\",\n          \"specialMark\" : \"개체관리번호 26710 - 골반골절\",\n          \"careRegNo\" : \"350650202600001\",\n          \"careNm\" : \"제2동물보호센터\",\n          \"careTel\" : \"(가림)\",\n          \"careAddr\" : \"제주특별자치도 제주시 애월읍 어림비로 616-107  \",\n          \"careOwnerNm\" : \"(가림)\",\n          \"orgNm\" : \"제주특별자치도\",\n          \"updTm\" : \"2026-12-21 14:52:26.0\"\n        } ]\n      },\n      \"numOfRows\" : 1,\n      \"pageNo\" : 1,\n      \"totalCount\" : 173\n    }\n  }\n}"
+}

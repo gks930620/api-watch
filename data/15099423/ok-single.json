@@ -1,0 +1,14 @@
+{
+  "api": "15099423",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1661000/EmergencyInformationService/getEmgPatientTransferInfo?serviceKey=***&pageNo=1&numOfRows=1&resultType=json&sidoHqOgidNm=%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%EC%86%8C%EB%B0%A9%EB%B3%B8%EB%B6%80&rsacGutFsttOgidNm=%EA%B3%B5%EC%A3%BC%EC%86%8C%EB%B0%A9%EC%84%9C&stmtYm=202101",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"header\":{\"resultMsg\":\"NORMAL SERVICE\",\"resultCode\":\"00\"},\"headerList\":null,\"numOfRows\":1,\"pageNo\":1,\"totalCount\":601,\"body\":{\"items\":[{\"sidoHqOgidNm\":\"충청남도소방본부\",\"frnrAt\":\"N\",\"ptntSdtSeCdNm\":\"남\",\"anmlInctCdNm\":null,\"stmtYm\":\"202101\",\"ruptOccrPlcCdNm\":\"집\",\"rsacGutFsttOgidNm\":\"공주소방서\",\"ptntTyCdNm\":\"무직\",\"ptntAge\":79,\"rlifAcdAsmCdNm\":null,\"stmtHh\":\"20\",\"rlifOccrTyCdNm\":\"질병\",\"wmhtDamgCdNm\":null}]}}"
+}

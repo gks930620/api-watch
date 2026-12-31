@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><response>
+<header>
+<resultCode>INFO-00</resultCode>
+<resultMsg>NORMAL SERVICE</resultMsg>
+</header>
+<body>
+<items>
+  <item><num>1</num><sgId>20231011</sgId><evPsName>가양제1동사전투표소</evPsName><sdName>서울특별시</sdName><wiwName>강서구</wiwName><emdName>가양제1동</emdName><evOrder>1</evOrder><placeName>가양제1동 주민센터(3층, 다목적실)</placeName></item>
+  <item><num>2</num><sgId>20231011</sgId><evPsName>화곡제8동사전투표소</evPsName><sdName>서울특별시</sdName><wiwName>강서구</wiwName><emdName>화곡제8동</emdName><evOrder>1</evOrder><placeName>화곡제8동 주민센터(3층, 다목적실)</placeName></item>
+  
+</items>
+<numOfRows>3</numOfRows>
+<pageNo>1</pageNo>
+<totalCount>20</totalCount>
+</body>
+</response>

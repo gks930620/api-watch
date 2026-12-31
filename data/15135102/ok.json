@@ -1,0 +1,16 @@
+{
+  "api": "15135102",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/KorPetTourService2/searchKeyword2?serviceKey=***&numOfRows=3&pageNo=1&MobileOS=ETC&MobileApp=AppTest&arrange=C&keyword=%EA%B3%B5%EC%9B%90&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [
+    "tel"
+  ],
+  "body": "{\"response\": {\"header\":{\"resultCode\":\"0000\",\"resultMsg\":\"OK\"},\"body\": {\"items\": {\"item\":[{\"addr1\":\"울산광역시 남구 대공원로 94 (옥동)\",\"addr2\":\"\",\"zipcode\":\"44660\",\"areacode\":\"\",\"cat1\":\"\",\"cat2\":\"\",\"cat3\":\"\",\"contentid\":\"127644\",\"contenttypeid\":\"12\",\"createdtime\":\"20070920090000\",\"firstimage\":\"https://tong.visitkorea.or.kr/cms/resource/89/4134489_image2_1.jpg\",\"firstimage2\":\"https://tong.visitkorea.or.kr/cms/resource/89/4134489_image3_1.jpg\",\"cpyrhtDivCd\":\"Type1\",\"mapx\":\"129.2935190325\",\"mapy\":\"35.5316566254\",\"mlevel\":\"6\",\"modifiedtime\":\"20261218174839\",\"sigungucode\":\"\",\"tel\":\"(가림)\",\"title\":\"울산대공원\",\"lDongRegnCd\":\"31\",\"lDongSignguCd\":\"140\",\"lclsSystm1\":\"VE\",\"lclsSystm2\":\"VE02\",\"lclsSystm3\":\"VE020100\"},{\"addr1\":\"경기도 고양시 일산동구 호수로 595 (장항동)\",\"addr2\":\"\",\"zipcode\":\"10400\",\"areacode\":\"\",\"cat1\":\"\",\"cat2\":\"\",\"cat3\":\"\",\"contentid\":\"127197\",\"contenttypeid\":\"12\",\"createdtime\":\"20031107090000\",\"firstimage\":\"https://tong.visitkorea.or.kr/cms/resource_photo/83/3553283_image2_1.jpg\",\"firstimage2\":\"https://tong.visitkorea.or.kr/cms/resource_photo/83/3553283_image3_1.jpg\",\"cpyrhtDivCd\":\"Type1\",\"mapx\":\"126.7638550000\",\"mapy\":\"37.6570580000\",\"mlevel\":\"6\",\"modifiedtime\":\"20261218173520\",\"sigungucode\":\"\",\"tel\":\"(가림)\",\"title\":\"일산호수공원\",\"lDongRegnCd\":\"41\",\"lDongSignguCd\":\"285\",\"lclsSystm1\":\"VE\",\"lclsSystm2\":\"VE03\",\"lclsSystm3\":\"VE030500\"},{\"addr1\":\"서울특별시 종로구 와룡공원길 192\",\"addr2\":\"\",\"zipcode\":\"03063\",\"areacode\":\"\",\"cat1\":\"\",\"cat2\":\"\",\"cat3\":\"\",\"contentid\":\"1019041\",\"contenttypeid\":\"12\",\"createdtime\":\"20100512005514\",\"firstimage\":\"https://tong.visitkorea.or.kr/cms/resource/81/4152281_image2_1.jpg\",\"firstimage2\":\"https://tong.visitkorea.or.kr/cms/resource/81/4152281_image3_1.jpg\",\"cpyrhtDivCd\":\"Type1\",\"mapx\":\"126.9901418286\",\"mapy\":\"37.5911719079\",\"mlevel\":\"6\",\"modifiedtime\":\"20261218173520\",\"sigungucode\":\"\",\"tel\":\"(가림)\",\"title\":\"와룡공원\",\"lDongRegnCd\":\"11\",\"lDongSignguCd\":\"110\",\"lclsSystm1\":\"VE\",\"lclsSystm2\":\"VE03\",\"lclsSystm3\":\"VE030100\"}]},\"numOfRows\":3,\"pageNo\":1,\"totalCount\":160}}}"
+}

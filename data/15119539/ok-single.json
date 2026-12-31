@@ -1,0 +1,22 @@
+{
+  "api": "15119539",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B190001/localFranchisesV3/franchiseV3?serviceKey=***&page=1&perPage=1&returnType=JSON",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "masked": [
+    "frcs_rprs_telno",
+    "brno",
+    "frcs_addr",
+    "frcs_dtl_addr",
+    "frcs_nm",
+    "lat",
+    "lot"
+  ],
+  "body": "{\"currentCount\":1,\"data\":[{\"alt_text\":\"0000ad7713c48e7b33918809b16c8e99\",\"bk_awa_perf_hd_yn\":null,\"brno\":\"(가림)\",\"bzmn_stts\":\"03\",\"bzmn_stts_nm\":\"폐업자\",\"crtr_ymd\":\"20221031\",\"emd_cd\":\"26170104\",\"emd_nm\":\"범일동\",\"frcs_addr\":\"(가림)\",\"frcs_dtl_addr\":\"(가림)\",\"frcs_nm\":\"(가림)\",\"frcs_reg_se\":\"01\",\"frcs_reg_se_nm\":\"신규\",\"frcs_rprs_telno\":\"(가림)\",\"frcs_stlm_info_se\":\"01\",\"frcs_stlm_info_se_nm\":\"카드\",\"frcs_zip\":\"48737\",\"ksic_cd\":\"474\",\"ksic_cd_nm\":\"소매업; 자동차 제외\",\"lat\":\"(가림)\",\"lot\":\"(가림)\",\"onl_dlvy_ent_use_yn\":null,\"pos_use_yn\":null,\"ppr_frcs_aply_yn\":null,\"pvsn_inst_cd\":\"I0000001\",\"qr_reg_conm\":null,\"sale_base_excs_frcs_yn\":null,\"te_gds_hd_yn\":null,\"usage_rgn_cd\":\"26170\"}],\"matchCount\":8898545,\"page\":1,\"perPage\":1,\"totalCount\":8898545}\n"
+}

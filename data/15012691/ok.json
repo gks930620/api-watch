@@ -1,0 +1,14 @@
+{
+  "api": "15012691",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B090041/openapi/service/AstroEventInfoService/getAstroEventInfo?serviceKey=***&solYear=2017&solMonth=09&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":[{\"astroEvent\":\"9월 17일 새벽 5시 30분 동쪽하늘 낮은 곳에 -1등급 수성과 2등급의 화성이 0.1°의 거리로 대접근한다. 일출 1시간 전에 고도가 4°로 낮기 때문에 동쪽하늘이 열려 있는 곳에서 보는 것이  좋다. 하늘이 희미하게 밝아지면 그 광경을 쌍안경으로 쉽게  찾을 수 있을 것이다. 천체망원경에서는 한 시야에서 반달 모양의 수성과 붉은 화성을 관측할 수 있다.\",\"astroTime\":\"\",\"astroTitle\":\"수성과 화성의 대접근\",\"locdate\":\"201709  \",\"seq\":1},{\"astroEvent\":\"금성과 프레세페 성단의 근접(1.2°)\",\"astroTime\":\"05:00\",\"astroTitle\":\"\",\"locdate\":20170902,\"seq\":1},{\"astroEvent\":\"수성 유(서-동)\",\"astroTime\":\"01:00\",\"astroTitle\":\"\",\"locdate\":20170905,\"seq\":1},{\"astroEvent\":\"해왕성의 충\",\"astroTime\":\"14:00\",\"astroTitle\":\"\",\"locdate\":20170905,\"seq\":2},{\"astroEvent\":\"망\",\"astroTime\":\"16:03\",\"astroTitle\":\"\",\"locdate\":20170906,\"seq\":1},{\"astroEvent\":\"수성과 레굴루스의 근접(0.8°)\",\"astroTime\":\"05:30\",\"astroTitle\":\"\",\"locdate\":20170910,\"seq\":1},{\"astroEvent\":\"수성의 서방최대이각(18°)\",\"astroTime\":\"19:00\",\"astroTitle\":\"\",\"locdate\":20170912,\"seq\":1},{\"astroEvent\":\"달과 알데바란의 근접(2°)\",\"astroTime\":\"23:40\",\"astroTitle\":\"\",\"locdate\":20170912,\"seq\":2},{\"astroEvent\":\"하현\",\"astroTime\":\"15:25\",\"astroTitle\":\"\",\"locdate\":20170913,\"seq\":1},{\"astroEvent\":\"달의 근지점(369,900km)\",\"astroTime\":\"01:04\",\"astroTitle\":\"\",\"locdate\":20170914,\"seq\":1}]},\"numOfRows\":10,\"pageNo\":1,\"totalCount\":16}}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15125490",
+  "sample": "ok",
+  "fetchedAt": "2026-12-21T20:27:40.194Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1130000/FftcBrandFrcsDropInfo3_Service/getbrandFrcsDmsstus2?serviceKey=***&pageNo=1&numOfRows=3&resultType=json&jngBizCrtraYr=2017&brandMnno=BRD_20080100006",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE\",\"numOfRows\":\"3\",\"pageNo\":\"1\",\"totalCount\":18,\"items\":[{\"jngBizCrtraYr\":\"2017\",\"brandMnno\":\"BRD_20080100006\",\"jnghdqrtrsMnno\":\"JNG_000001\",\"acntgYr\":\"2016\",\"indutyLclasNm\":\"서비스\",\"indutyMlsfcNm\":\"교육 (외국어)\",\"areaNm\":\"서울\",\"frcsCnt\":56,\"dmsCnt\":0,\"allFrcsDmsCnt\":56},{\"jngBizCrtraYr\":\"2017\",\"brandMnno\":\"BRD_20080100006\",\"jnghdqrtrsMnno\":\"JNG_000001\",\"acntgYr\":\"2016\",\"indutyLclasNm\":\"서비스\",\"indutyMlsfcNm\":\"교육 (외국어)\",\"areaNm\":\"부산\",\"frcsCnt\":42,\"dmsCnt\":0,\"allFrcsDmsCnt\":42},{\"jngBizCrtraYr\":\"2017\",\"brandMnno\":\"BRD_20080100006\",\"jnghdqrtrsMnno\":\"JNG_000001\",\"acntgYr\":\"2016\",\"indutyLclasNm\":\"서비스\",\"indutyMlsfcNm\":\"교육 (외국어)\",\"areaNm\":\"대구\",\"frcsCnt\":4,\"dmsCnt\":0,\"allFrcsDmsCnt\":4}]}"
+}

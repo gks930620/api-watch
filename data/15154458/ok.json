@@ -1,0 +1,21 @@
+{
+  "api": "15154458",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1741000/hospitals/history?serviceKey=***&pageNo=1&numOfRows=3&returnType=json&cond%5BOPN_ATMY_GRP_CD%3A%3AEQ%5D=3000000&cond%5BBASE_DATE%3A%3AEQ%5D=20261224",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [
+    "TELNO",
+    "BPLC_NM",
+    "LOTNO_ADDR",
+    "ROAD_NM_ADDR",
+    "CRD_INFO_X",
+    "CRD_INFO_Y"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"0\",\"resultMsg\":\"정상\"},\"body\":{\"dataType\":\"json\",\"numOfRows\":3,\"pageNo\":1,\"totalCount\":17,\"items\":{\"item\":[{\"DAT_UPDT_PNT\":\"2026-10-09 22:30:01\",\"CLSBIZ_YMD\":null,\"LOTNO_ADDR\":null,\"MDEXM_SBJCT_CN\":\"101 102 103 109 120 301\",\"GFA\":4524.55,\"TCBIZ_END_YMD\":null,\"BZSTAT_SE_NM\":\"병원\",\"HSPTLZRM_CNT\":36,\"MNG_NO\":\"PHMA220253000034021200001\",\"TCBIZ_BGNG_YMD\":null,\"SALS_STTS_CD\":\"01\",\"ROAD_NM_ZIP\":\"03136\",\"LAST_MDFCN_PNT\":\"2026-10-08 14:13:38\",\"ROAD_NM_ADDR\":\"(가림)\",\"BPLC_NM\":\"(가림)\",\"MNATH\":\"시군구\",\"MDLCR_INST_BTP_NM\":\"병원\",\"DTL_SALS_STTS_NM\":\"영업중\",\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"U\",\"SCKBD_CNT\":92,\"LCTN_AREA\":\"4524.55\",\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"CRD_INFO_Y\":\"(가림)\",\"MDEXM_SBJCT_CN_NM\":\"내과, 신경과, 정신건강의학과, 마취통증의학과, 재활의학과, 한방내과\",\"LCPMT_YMD\":\"2025-02-28\",\"CRD_INFO_X\":\"(가림)\",\"DTL_SALS_STTS_CD\":\"13\",\"LCPMT_RTRCN_YMD\":null,\"HCWKR_CNT\":55,\"TELNO\":\"(가림)\"},{\"DAT_UPDT_PNT\":\"2026-05-11 22:30:11\",\"CLSBIZ_YMD\":null,\"LOTNO_ADDR\":null,\"MDEXM_SBJCT_CN\":\"122 301 302 306 308\",\"GFA\":2406,\"TCBIZ_END_YMD\":null,\"BZSTAT_SE_NM\":\"한방병원\",\"HSPTLZRM_CNT\":24,\"MNG_NO\":\"PHMA220223000034021200001\",\"TCBIZ_BGNG_YMD\":null,\"SALS_STTS_CD\":\"01\",\"ROAD_NM_ZIP\":\"03082\",\"LAST_MDFCN_PNT\":\"2025-07-25 10:51:41\",\"ROAD_NM_ADDR\":\"(가림)\",\"BPLC_NM\":\"(가림)\",\"MNATH\":\"시군구\",\"MDLCR_INST_BTP_NM\":\"한방병원\",\"DTL_SALS_STTS_NM\":\"영업중\",\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"I\",\"SCKBD_CNT\":65,\"LCTN_AREA\":\"2406\",\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"영업/정상\",\"CRD_INFO_Y\":\"(가림)\",\"MDEXM_SBJCT_CN_NM\":\"가정의학과, 한방내과, 한방부인과, 한방재활의학과, 침구과\",\"LCPMT_YMD\":\"2022-04-27\",\"CRD_INFO_X\":\"(가림)\",\"DTL_SALS_STTS_CD\":\"13\",\"LCPMT_RTRCN_YMD\":null,\"HCWKR_CNT\":25,\"TELNO\":\"(가림)\"},{\"DAT_UPDT_PNT\":\"2026-05-11 22:30:11\",\"CLSBIZ_YMD\":\"2026-01-31\",\"LOTNO_ADDR\":null,\"MDEXM_SBJCT_CN\":\"101 105 109 116 122 301 302 304 306 308\",\"GFA\":5840.71,\"TCBIZ_END_YMD\":null,\"BZSTAT_SE_NM\":\"한방병원\",\"HSPTLZRM_CNT\":53,\"MNG_NO\":\"PHMA220213000034021200002\",\"TCBIZ_BGNG_YMD\":null,\"SALS_STTS_CD\":\"03\",\"ROAD_NM_ZIP\":\"03170\",\"LAST_MDFCN_PNT\":\"2026-02-11 13:13:36\",\"ROAD_NM_ADDR\":\"(가림)\",\"BPLC_NM\":\"(가림)\",\"MNATH\":\"시군구\",\"MDLCR_INST_BTP_NM\":\"한방병원\",\"DTL_SALS_STTS_NM\":\"폐업\",\"LCTN_ZIP\":null,\"DAT_UPDT_SE\":\"U\",\"SCKBD_CNT\":151,\"LCTN_AREA\":\"5840.71\",\"OPN_ATMY_GRP_CD\":\"3000000\",\"SALS_STTS_NM\":\"폐업\",\"CRD_INFO_Y\":\"(가림)\",\"MDEXM_SBJCT_CN_NM\":\"내과, 정형외과, 마취통증의학과, 영상의학과, 가정의학과, 한방내과, 한방부인과, 한방안·이비인후·피부과, 한방재활의학과, 침구과\",\"LCPMT_YMD\":\"2021-06-24\",\"CRD_INFO_X\":\"(가림)\",\"DTL_SALS_STTS_CD\":\"03\",\"LCPMT_RTRCN_YMD\":null,\"HCWKR_CNT\":59,\"TELNO\":\"(가림)\"}]}}}}"
+}

@@ -1,0 +1,14 @@
+{
+  "api": "15094805",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1160100/GetGeneralProductInfoService_V3/getCertifiedEmissionReductionPriceInfo_V3?serviceKey=***&pageNo=1&numOfRows=3",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml;charset=UTF-8",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<response>\n    <header>\n        <resultCode>00</resultCode>\n        <resultMsg>NORMAL SERVICE.</resultMsg>\n    </header>\n    <body>\n        <numOfRows>3</numOfRows>\n        <pageNo>1</pageNo>\n        <totalCount>21582</totalCount>\n        <items>\n            <item>\n                <basDt>20261218</basDt>\n                <srtnCd>05004260</srtnCd>\n                <isinCd>KRD050042609</isinCd>\n                <itmsNm>KAU26</itmsNm>\n                <clpr>30200</clpr>\n                <vs>100</vs>\n                <fltRt>.33</fltRt>\n                <mkp>30100</mkp>\n                <hipr>30200</hipr>\n                <lopr>30100</lopr>\n                <trqu>55775</trqu>\n                <trPrc>1682175000</trPrc>\n            </item>\n            <item>\n                <basDt>20261218</basDt>\n                <srtnCd>05004270</srtnCd>\n                <isinCd>KRD050042708</isinCd>\n                <itmsNm>KAU27</itmsNm>\n                <clpr>29450</clpr>\n                <vs>0</vs>\n                <fltRt>0</fltRt>\n                <mkp>0</mkp>\n                <hipr>0</hipr>\n                <lopr>0</lopr>\n                <trqu>0</trqu>\n                <trPrc>0</trPrc>\n            </item>\n            <item>\n                <basDt>20261218</basDt>\n                <srtnCd>05004280</srtnCd>\n                <isinCd>KRD050042807</isinCd>\n                <itmsNm>KAU28</itmsNm>\n                <clpr>29450</clpr>\n                <vs>0</vs>\n                <fltRt>0</fltRt>\n                <mkp>0</mkp>\n                <hipr>0</hipr>\n                <lopr>0</lopr>\n                <trqu>0</trqu>\n                <trPrc>0</trPrc>\n            </item>\n        </items>\n    </body>\n</response>\n"
+}

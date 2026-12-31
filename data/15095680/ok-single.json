@@ -1,0 +1,14 @@
+{
+  "api": "15095680",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01?serviceKey=***&pageNo=1&numOfRows=1&type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=utf-8",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"pageNo\":1,\"totalCount\":199672,\"numOfRows\":1,\"items\":[{\"ITEM_NAME\":\"더마바이탈나노펩타이드토너\",\"REPORT_FLAG_CODE\":\"A\",\"REPORT_FLAG_NAME\":\"제조\",\"MANUF_NAME\":null,\"MANUF_COUNTRY_CODE\":null,\"MANUF_COUNTRY_NAME\":null,\"MANUF_PLACE\":null,\"COSMETIC_STD_CODE\":\"10\",\"COSMETIC_STD_NAME\":\"KFCC\",\"ENTP_NAME\":\"(주)피코바이오\",\"ENTP_SEQ\":\"20020242\",\"REPORT_DATE\":\"20081020\",\"CANCEL_REQ_DATE\":null,\"CANCEL_APPROVAL_DATE\":null,\"CANCEL_APPROVAL_YN\":\"N\",\"ETHANOL_OVER_YN\":\"N\",\"EE_CODE\":null,\"EE_NAME\":null,\"SPF\":null,\"PA\":null,\"USAGE_DOSAGE\":null,\"EE_DOC_DATA\":null,\"NB_DOC_DATA\":null,\"BIZRNO\":\"3078118303\"}]}}"
+}

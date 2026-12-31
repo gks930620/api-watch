@@ -1,0 +1,14 @@
+{
+  "api": "15059401",
+  "sample": "ok",
+  "fetchedAt": "2026-12-27T11:44:37.801Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B553881/newRegistlnfoService_02/getnewRegistlnfoService02?serviceKey=***&registYy=2025&registMt=06&registGrcCode=1",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<response><header><resultCode>00</resultCode><resultMsg>NORMAL_CODE</resultMsg></header><body><dtaCo>15004</dtaCo></body></response>"
+}

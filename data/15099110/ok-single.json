@@ -1,0 +1,14 @@
+{
+  "api": "15099110",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B500001/dam/sluicePresentCondition/hourlist?serviceKey=***&pageNo=1&numOfRows=1&damcode=2022510&stdt=2018-10-01&eddt=2018-10-01&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"inflowqy\":236.038,\"lowlevel\":0.74,\"obsrdt\":\"10-01 01시 \",\"rf\":\"0.000\",\"rsvwtqy\":296.377,\"rsvwtrt\":96.5,\"totdcwtrqy\":108.649}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":24}}}"
+}

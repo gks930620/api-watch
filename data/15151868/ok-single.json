@@ -1,0 +1,14 @@
+{
+  "api": "15151868",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/AreaTarDemDsService/areaTarExpDsList?serviceKey=***&numOfRows=1&pageNo=1&MobileOS=ETC&MobileApp=AppTest&baseYm=202509&areaCd=11&signguCd=11530&tarExpDsIxCd=2201&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"response\": {\"header\":{\"resultCode\":\"0000\",\"resultMsg\":\"OK\"},\"body\": {\"items\": {\"item\":[{\"baseYm\":\"202509\",\"areaCd\":\"11\",\"areaNm\":\"서울특별시\",\"signguCd\":\"11530\",\"signguNm\":\"구로구\",\"tarExpDsIxCd\":\"2201\",\"tarExpDsIxNm\":\"외지인 소비액\",\"tarExpDsIxVal\":\"82.05\"}]},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":1}}}"
+}

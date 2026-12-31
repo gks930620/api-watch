@@ -1,0 +1,18 @@
+{
+  "api": "15057683",
+  "sample": "ok-single",
+  "fetchedAt": "2026-12-21T20:55:16.004Z",
+  "request": {
+    "method": "GET",
+    "url": "https://api.socialservice.or.kr:444/api/service/provider/providerList?serviceKey=***&pageNo=1&numOfRows=1&_type=json",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json;charset=UTF-8",
+  "masked": [
+    "email",
+    "ownerName",
+    "telNumber"
+  ],
+  "body": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL SERVICE.\"},\"body\":{\"items\":{\"item\":{\"address\":\"제주특별자치도 제주시 한림읍\",\"addressDetail\":\"한림로 224,\",\"email\":\"(가림)\",\"loadAddress\":\" \",\"loadAddressDetail\":\" \",\"loadZip\":\" \",\"ownerName\":\"(가림)\",\"providerId\":\"0326122200000009\",\"providerName\":\"지에스(GS)25 한림금능점\",\"serviceName\":\"[지역이음바우처]부안군-부안형 저소득층 기저귀·조제분유 지원 \",\"serviceTypeName\":\"지역이음바우처\",\"sidoName\":\"제주특별자치도\",\"signguName\":\"제주특별자치도 제주시\",\"telNumber\":\"(가림)\",\"zip\":63010}},\"numOfRows\":1,\"pageNo\":1,\"totalCount\":160296}}}"
+}

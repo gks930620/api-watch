@@ -1,0 +1,14 @@
+{
+  "api": "15057623",
+  "sample": "bad-key",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/1471000/MdcinPatentInfoService2/getMdcinPatentInfoList2?serviceKey=***&pageNo=1&numOfRows=3&type=json&ingr_eng_name=Valsartan%2FAmlodipine%20Orotate&ingr_name=%EB%B0%9C%EC%82%AC%EB%A5%B4%ED%83%84%2F%EC%95%94%EB%A1%9C%EB%94%94%ED%95%80%EC%98%A4%EB%A1%9C%ED%8A%B8%EC%82%B0%EC%97%BC&item_eng_name=Orosartan%20tablet%2010%2F160mg&item_name=%EC%98%A4%EB%A1%9C%EC%82%B4%ED%83%84%EC%A0%9510%2F160%EB%B0%80%EB%A6%AC%EA%B7%B8%EB%9E%A8",
+    "body": null
+  },
+  "status": 403,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\",\n      \"returnAuthMsg\": \"등록되지 않은 서비스키\",\n      \"returnReasonCode\": \"30\"\n    }\n  }\n}\n"
+}

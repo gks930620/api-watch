@@ -1,0 +1,14 @@
+{
+  "api": "15101914",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T20:55:16.004Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551011/PhotoGalleryService1/gallerySearchList1?serviceKey=***&numOfRows=3&pageNo=1&MobileOS=ETC&MobileApp=AppTest&arrange=A&keyword=%EC%84%9C%EC%9A%B8%20%EC%95%BC%EA%B2%BD%20%EC%B6%95%EC%A0%9C",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/xml",
+  "masked": [],
+  "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header>\n  <resultCode>0000</resultCode>\n  <resultMsg>OK</resultMsg>\n</header><body><items>\n  <item>\n    <galContentId>2586952</galContentId>\n    <galContentTypeId>17</galContentTypeId>\n    <galTitle>서울빛초롱축제</galTitle>\n    <galWebImageUrl>https://tong.visitkorea.or.kr/cms2/website/52/2586952.jpg</galWebImageUrl>\n    <galCreatedtime>20190109152342</galCreatedtime>\n    <galModifiedtime>20190109152354</galModifiedtime>\n    <galPhotographyMonth>201811</galPhotographyMonth>\n    <galPhotographyLocation>서울특별시 종로구</galPhotographyLocation>\n    <galPhotographer>라이브스튜디오</galPhotographer>\n    <galSearchKeyword>서울빛초롱축제, 서울특별시 종로구, 2018 하반기 기획사진, 청계천 야경, 서울 등 축제, 서울 축제</galSearchKeyword>\n  </item>\n  <item>\n    <galContentId>2586949</galContentId>\n    <galContentTypeId>17</galContentTypeId>\n    <galTitle>서울빛초롱축제</galTitle>\n    <galWebImageUrl>https://tong.visitkorea.or.kr/cms2/website/49/2586949.jpg</galWebImageUrl>\n    <galCreatedtime>20190109152321</galCreatedtime>\n    <galModifiedtime>20190109152332</galModifiedtime>\n    <galPhotographyMonth>201811</galPhotographyMonth>\n    <galPhotographyLocation>서울특별시 종로구</galPhotographyLocation>\n    <galPhotographer>라이브스튜디오</galPhotographer>\n    <galSearchKeyword>서울빛초롱축제, 서울특별시 종로구, 2018 하반기 기획사진, 청계천 야경, 서울 등 축제, 서울 축제</galSearchKeyword>\n  </item>\n  <item>\n    <galContentId>2586948</galContentId>\n    <galContentTypeId>17</galContentTypeId>\n    <galTitle>서울빛초롱축제</galTitle>\n    <galWebImageUrl>https://tong.visitkorea.or.kr/cms2/website/48/2586948.jpg</galWebImageUrl>\n    <galCreatedtime>20190109152256</galCreatedtime>\n    <galModifiedtime>20190109152311</galModifiedtime>\n    <galPhotographyMonth>201811</galPhotographyMonth>\n    <galPhotographyLocation>서울특별시 종로구</galPhotographyLocation>\n    <galPhotographer>라이브스튜디오</galPhotographer>\n    <galSearchKeyword>서울빛초롱축제, 서울특별시 종로구, 2018 하반기 기획사진, 청계천 야경, 서울 등 축제, 서울 축제</galSearchKeyword>\n  </item>\n</items>  <numOfRows>3</numOfRows>\n  <pageNo>1</pageNo>\n  <totalCount>46</totalCount>\n</body></response>"
+}

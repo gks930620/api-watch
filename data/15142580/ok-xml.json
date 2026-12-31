@@ -1,0 +1,14 @@
+{
+  "api": "15142580",
+  "sample": "ok-xml",
+  "fetchedAt": "2026-12-21T14:26:34.817Z",
+  "request": {
+    "method": "GET",
+    "url": "https://apis.data.go.kr/B551982/plr_v3/rlt_rdrm_info_v3?serviceKey=***&pageNo=1&numOfRows=3&stdgCd=5214000000",
+    "body": null
+  },
+  "status": 200,
+  "contentType": "application/json",
+  "masked": [],
+  "body": "{\"header\":{\"resultCode\":\"K0\",\"resultMsg\":\"NORMAL_SERVICE\",\"context\":\"https://ido.sharedata.go.kr/dcat/catalog/C0003.jsonld\",\"dataset\":\"KLID-DATASET-d0003\",\"service\":\"KLID-d0003-s0003\"},\"body\":{\"totalCount\":13,\"pageNo\":1,\"numOfRows\":3,\"item\":[{\"stdgCd\":\"5214000000\",\"lclgvNm\":\"전북특별자치도 익산시\",\"pblibId\":\"PLR004\",\"pblibNm\":\"마동도서관\",\"rdrmId\":\"1\",\"rdrmNo\":\"1\",\"rdrmNm\":\"1 열람실\",\"rdrmTypeNm\":\"일반\",\"bldgFlrExpln\":\"1\",\"nowVstrCnt\":\"0\",\"tseatCnt\":\"66\",\"useSeatCnt\":\"0\",\"rsvtSeatCnt\":\"0\",\"rmndSeatCnt\":\"66\",\"totDt\":\"20261127142504\"},{\"stdgCd\":\"5214000000\",\"lclgvNm\":\"전북특별자치도 익산시\",\"pblibId\":\"PLR004\",\"pblibNm\":\"마동도서관\",\"rdrmId\":\"2\",\"rdrmNo\":\"2\",\"rdrmNm\":\"2 열람실\",\"rdrmTypeNm\":\"일반\",\"bldgFlrExpln\":\"1\",\"nowVstrCnt\":\"0\",\"tseatCnt\":\"41\",\"useSeatCnt\":\"0\",\"rsvtSeatCnt\":\"0\",\"rmndSeatCnt\":\"41\",\"totDt\":\"20261127142504\"},{\"stdgCd\":\"5214000000\",\"lclgvNm\":\"전북특별자치도 익산시\",\"pblibId\":\"PLR004\",\"pblibNm\":\"마동도서관\",\"rdrmId\":\"3\",\"rdrmNo\":\"3\",\"rdrmNm\":\"3 열람실\",\"rdrmTypeNm\":\"일반\",\"bldgFlrExpln\":\"1\",\"nowVstrCnt\":\"0\",\"tseatCnt\":\"32\",\"useSeatCnt\":\"0\",\"rsvtSeatCnt\":\"0\",\"rmndSeatCnt\":\"0\",\"totDt\":\"20261127142504\"}]}}"
+}
