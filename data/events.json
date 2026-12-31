@@ -1,5 +1,14 @@
 [
   {
+    "time": "2026-12-31T20:57:50.401Z",
+    "api": "law",
+    "probe": "gateway",
+    "kind": "down",
+    "detail": {
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    }
+  },
+  {
     "time": "2026-12-31T01:48:42.839Z",
     "api": "seoul-subway",
     "probe": "data",
