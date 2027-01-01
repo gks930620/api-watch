@@ -1,5 +1,14 @@
 [
   {
+    "time": "2027-01-01T01:28:30.219Z",
+    "api": "neis",
+    "probe": "school",
+    "kind": "down",
+    "detail": {
+      "error": "EAI_AGAIN"
+    }
+  },
+  {
     "time": "2026-12-31T20:57:50.401Z",
     "api": "law",
     "probe": "gateway",
