@@ -1,7 +1,7 @@
 {
   "neis/school": {
     "firstSeen": "2026-12-07T20:31:32.746Z",
-    "failures": 3,
+    "failures": 4,
     "down": true,
     "shapes": {
       "200": {
@@ -84,8 +84,8 @@
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 10044,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 10051,
     "keyed": true,
     "status": 200,
     "format": "json",
@@ -136,47 +136,47 @@
           "$.nzmimeepazxkubdpn[].row[].PUBL_PROPOSER": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[]": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].head": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].head[]": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].head[].list_total_count": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].head[].RESULT": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].head[].RESULT.CODE": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].head[].RESULT.MESSAGE": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[]": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].BILL_ID": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].BILL_NO": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].BILL_NAME": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].COMMITTEE": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].PROPOSE_DT": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].PROC_RESULT": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].AGE": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].DETAIL_LINK": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].PROPOSER": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].MEMBER_LIST": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].LAW_PROC_DT": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].LAW_PROC_RESULT_CD": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].RST_MONA_CD": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].LAW_PRESENT_DT": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].LAW_SUBMIT_DT": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].CMT_PROC_RESULT_CD": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].CMT_PROC_DT": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].CMT_PRESENT_DT": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].COMMITTEE_DT": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].PROC_DT": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].COMMITTEE_ID": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].PUBL_MONA_CD": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].RST_PROPOSER": "2027-01-01T09:55:30.954Z",
-          "$.nzmimeepazxkubdpn[].row[].PUBL_PROPOSER": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[]": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].head": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].head[]": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].head[].list_total_count": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].head[].RESULT": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].head[].RESULT.CODE": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].head[].RESULT.MESSAGE": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[]": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].BILL_ID": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].BILL_NO": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].BILL_NAME": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].COMMITTEE": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].PROPOSE_DT": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].PROC_RESULT": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].AGE": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].DETAIL_LINK": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].PROPOSER": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].MEMBER_LIST": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].LAW_PROC_DT": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].LAW_PROC_RESULT_CD": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].RST_MONA_CD": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].LAW_PRESENT_DT": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].LAW_SUBMIT_DT": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].CMT_PROC_RESULT_CD": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].CMT_PROC_DT": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].CMT_PRESENT_DT": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].COMMITTEE_DT": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].PROC_DT": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].COMMITTEE_ID": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].PUBL_MONA_CD": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].RST_PROPOSER": "2027-01-01T21:23:46.989Z",
+          "$.nzmimeepazxkubdpn[].row[].PUBL_PROPOSER": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1772,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1305,
     "keyed": true,
     "status": 200,
     "format": "json",
@@ -218,39 +218,39 @@
           "$.I0490.RESULT.CODE": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.I0490": "2027-01-01T09:55:30.954Z",
-          "$.I0490.total_count": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[]": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[].RTRVLPLANDOC_RTRVLMTHD": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[].PRDLST_CD": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[].RTRVLPRVNS": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[].FRMLCUNIT": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[].PRDLST_REPORT_NO": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[].CRET_DTM": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[].LCNS_NO": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[].DISTBTMLMT": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[].PRDLST_TYPE": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[].ADDR": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[].BRCDNO": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[].IMG_FILE_PATH": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[].MNFDT": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[].PRDTNM": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[].PRDLST_CD_NM": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[].TELNO": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[].BSSHNM": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[].RTRVLDSUSE_SEQ": "2027-01-01T09:55:30.954Z",
-          "$.I0490.row[].RTRVL_GRDCD_NM": "2027-01-01T09:55:30.954Z",
-          "$.I0490.RESULT": "2027-01-01T09:55:30.954Z",
-          "$.I0490.RESULT.MSG": "2027-01-01T09:55:30.954Z",
-          "$.I0490.RESULT.CODE": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.I0490": "2027-01-01T21:23:46.989Z",
+          "$.I0490.total_count": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[]": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[].RTRVLPLANDOC_RTRVLMTHD": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[].PRDLST_CD": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[].RTRVLPRVNS": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[].FRMLCUNIT": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[].PRDLST_REPORT_NO": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[].CRET_DTM": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[].LCNS_NO": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[].DISTBTMLMT": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[].PRDLST_TYPE": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[].ADDR": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[].BRCDNO": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[].IMG_FILE_PATH": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[].MNFDT": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[].PRDTNM": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[].PRDLST_CD_NM": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[].TELNO": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[].BSSHNM": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[].RTRVLDSUSE_SEQ": "2027-01-01T21:23:46.989Z",
+          "$.I0490.row[].RTRVL_GRDCD_NM": "2027-01-01T21:23:46.989Z",
+          "$.I0490.RESULT": "2027-01-01T21:23:46.989Z",
+          "$.I0490.RESULT.MSG": "2027-01-01T21:23:46.989Z",
+          "$.I0490.RESULT.CODE": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1716,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1357,
     "keyed": true,
     "status": 200,
     "format": "json",
@@ -280,27 +280,27 @@
           "$.rentBikeStatus.row[].stationId": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.rentBikeStatus": "2027-01-01T09:55:30.954Z",
-          "$.rentBikeStatus.list_total_count": "2027-01-01T09:55:30.954Z",
-          "$.rentBikeStatus.RESULT": "2027-01-01T09:55:30.954Z",
-          "$.rentBikeStatus.RESULT.CODE": "2027-01-01T09:55:30.954Z",
-          "$.rentBikeStatus.RESULT.MESSAGE": "2027-01-01T09:55:30.954Z",
-          "$.rentBikeStatus.row": "2027-01-01T09:55:30.954Z",
-          "$.rentBikeStatus.row[]": "2027-01-01T09:55:30.954Z",
-          "$.rentBikeStatus.row[].rackTotCnt": "2027-01-01T09:55:30.954Z",
-          "$.rentBikeStatus.row[].stationName": "2027-01-01T09:55:30.954Z",
-          "$.rentBikeStatus.row[].parkingBikeTotCnt": "2027-01-01T09:55:30.954Z",
-          "$.rentBikeStatus.row[].shared": "2027-01-01T09:55:30.954Z",
-          "$.rentBikeStatus.row[].stationLatitude": "2027-01-01T09:55:30.954Z",
-          "$.rentBikeStatus.row[].stationLongitude": "2027-01-01T09:55:30.954Z",
-          "$.rentBikeStatus.row[].stationId": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.rentBikeStatus": "2027-01-01T21:23:46.989Z",
+          "$.rentBikeStatus.list_total_count": "2027-01-01T21:23:46.989Z",
+          "$.rentBikeStatus.RESULT": "2027-01-01T21:23:46.989Z",
+          "$.rentBikeStatus.RESULT.CODE": "2027-01-01T21:23:46.989Z",
+          "$.rentBikeStatus.RESULT.MESSAGE": "2027-01-01T21:23:46.989Z",
+          "$.rentBikeStatus.row": "2027-01-01T21:23:46.989Z",
+          "$.rentBikeStatus.row[]": "2027-01-01T21:23:46.989Z",
+          "$.rentBikeStatus.row[].rackTotCnt": "2027-01-01T21:23:46.989Z",
+          "$.rentBikeStatus.row[].stationName": "2027-01-01T21:23:46.989Z",
+          "$.rentBikeStatus.row[].parkingBikeTotCnt": "2027-01-01T21:23:46.989Z",
+          "$.rentBikeStatus.row[].shared": "2027-01-01T21:23:46.989Z",
+          "$.rentBikeStatus.row[].stationLatitude": "2027-01-01T21:23:46.989Z",
+          "$.rentBikeStatus.row[].stationLongitude": "2027-01-01T21:23:46.989Z",
+          "$.rentBikeStatus.row[].stationId": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 2679,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1461,
     "keyed": true,
     "status": 200,
     "format": "json",
@@ -308,99 +308,93 @@
   },
   "datagokr-animal/doc": {
     "firstSeen": "2026-12-07T20:31:32.746Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10493,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 4545,
     "keyed": true,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-01-23"
     ],
-    "stableStatus": 200,
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    "stableStatus": 200
   },
   "datagokr-holiday/doc": {
     "firstSeen": "2026-12-07T20:31:32.746Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10487,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 4607,
     "keyed": true,
     "status": 200,
     "format": "html",
     "extract": [
       "2023-03-29"
     ],
-    "stableStatus": 200,
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    "stableStatus": 200
   },
   "datagokr-tide/doc": {
     "firstSeen": "2026-12-07T20:31:32.746Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10491,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1579,
     "keyed": true,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-11-06"
     ],
-    "stableStatus": 200,
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    "stableStatus": 200
   },
   "datagokr-license/doc": {
     "firstSeen": "2026-12-07T20:31:32.746Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10488,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 2148,
     "keyed": true,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-12-22"
     ],
-    "stableStatus": 200,
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    "stableStatus": 200
   },
   "datagokr-subscription/doc": {
     "firstSeen": "2026-12-07T20:31:32.746Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10482,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1900,
     "keyed": true,
     "status": 200,
     "format": "html",
     "extract": [
       "2024-03-19"
     ],
-    "stableStatus": 200,
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    "stableStatus": 200
   },
   "datagokr-g2b/doc": {
     "firstSeen": "2026-12-07T20:31:32.746Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10491,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 3634,
     "keyed": true,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-11-10"
     ],
-    "stableStatus": 200,
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    "stableStatus": 200
   },
   "koreaexim/gateway": {
     "firstSeen": "2026-12-07T20:31:32.746Z",
@@ -424,25 +418,25 @@
           "$[].cur_nm": null
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$[]": "2027-01-01T09:55:30.954Z",
-          "$[].result": "2027-01-01T09:55:30.954Z",
-          "$[].cur_unit": "2027-01-01T09:55:30.954Z",
-          "$[].ttb": "2027-01-01T09:55:30.954Z",
-          "$[].tts": "2027-01-01T09:55:30.954Z",
-          "$[].deal_bas_r": "2027-01-01T09:55:30.954Z",
-          "$[].bkpr": "2027-01-01T09:55:30.954Z",
-          "$[].yy_efee_r": "2027-01-01T09:55:30.954Z",
-          "$[].ten_dd_efee_r": "2027-01-01T09:55:30.954Z",
-          "$[].kftc_bkpr": "2027-01-01T09:55:30.954Z",
-          "$[].kftc_deal_bas_r": "2027-01-01T09:55:30.954Z",
-          "$[].cur_nm": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$[]": "2027-01-01T21:23:46.989Z",
+          "$[].result": "2027-01-01T21:23:46.989Z",
+          "$[].cur_unit": "2027-01-01T21:23:46.989Z",
+          "$[].ttb": "2027-01-01T21:23:46.989Z",
+          "$[].tts": "2027-01-01T21:23:46.989Z",
+          "$[].deal_bas_r": "2027-01-01T21:23:46.989Z",
+          "$[].bkpr": "2027-01-01T21:23:46.989Z",
+          "$[].yy_efee_r": "2027-01-01T21:23:46.989Z",
+          "$[].ten_dd_efee_r": "2027-01-01T21:23:46.989Z",
+          "$[].kftc_bkpr": "2027-01-01T21:23:46.989Z",
+          "$[].kftc_deal_bas_r": "2027-01-01T21:23:46.989Z",
+          "$[].cur_nm": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 3932,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1000,
     "keyed": false,
     "status": 200,
     "format": "json",
@@ -460,15 +454,15 @@
           "$.message": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.status": "2027-01-01T09:55:30.954Z",
-          "$.message": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.status": "2027-01-01T21:23:46.989Z",
+          "$.message": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 4104,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 842,
     "keyed": false,
     "status": 200,
     "format": "json",
@@ -511,40 +505,40 @@
           "$[].timestamp": "number"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$[]": "2027-01-01T09:55:30.954Z",
-          "$[].market": "2027-01-01T09:55:30.954Z",
-          "$[].trade_date": "2027-01-01T09:55:30.954Z",
-          "$[].trade_time": "2027-01-01T09:55:30.954Z",
-          "$[].trade_date_kst": "2027-01-01T09:55:30.954Z",
-          "$[].trade_time_kst": "2027-01-01T09:55:30.954Z",
-          "$[].trade_timestamp": "2027-01-01T09:55:30.954Z",
-          "$[].opening_price": "2027-01-01T09:55:30.954Z",
-          "$[].high_price": "2027-01-01T09:55:30.954Z",
-          "$[].low_price": "2027-01-01T09:55:30.954Z",
-          "$[].trade_price": "2027-01-01T09:55:30.954Z",
-          "$[].prev_closing_price": "2027-01-01T09:55:30.954Z",
-          "$[].change": "2027-01-01T09:55:30.954Z",
-          "$[].change_price": "2027-01-01T09:55:30.954Z",
-          "$[].change_rate": "2027-01-01T09:55:30.954Z",
-          "$[].signed_change_price": "2027-01-01T09:55:30.954Z",
-          "$[].signed_change_rate": "2027-01-01T09:55:30.954Z",
-          "$[].trade_volume": "2027-01-01T09:55:30.954Z",
-          "$[].acc_trade_price": "2027-01-01T09:55:30.954Z",
-          "$[].acc_trade_price_24h": "2027-01-01T09:55:30.954Z",
-          "$[].acc_trade_volume": "2027-01-01T09:55:30.954Z",
-          "$[].acc_trade_volume_24h": "2027-01-01T09:55:30.954Z",
-          "$[].highest_52_week_price": "2027-01-01T09:55:30.954Z",
-          "$[].highest_52_week_date": "2027-01-01T09:55:30.954Z",
-          "$[].lowest_52_week_price": "2027-01-01T09:55:30.954Z",
-          "$[].lowest_52_week_date": "2027-01-01T09:55:30.954Z",
-          "$[].timestamp": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$[]": "2027-01-01T21:23:46.989Z",
+          "$[].market": "2027-01-01T21:23:46.989Z",
+          "$[].trade_date": "2027-01-01T21:23:46.989Z",
+          "$[].trade_time": "2027-01-01T21:23:46.989Z",
+          "$[].trade_date_kst": "2027-01-01T21:23:46.989Z",
+          "$[].trade_time_kst": "2027-01-01T21:23:46.989Z",
+          "$[].trade_timestamp": "2027-01-01T21:23:46.989Z",
+          "$[].opening_price": "2027-01-01T21:23:46.989Z",
+          "$[].high_price": "2027-01-01T21:23:46.989Z",
+          "$[].low_price": "2027-01-01T21:23:46.989Z",
+          "$[].trade_price": "2027-01-01T21:23:46.989Z",
+          "$[].prev_closing_price": "2027-01-01T21:23:46.989Z",
+          "$[].change": "2027-01-01T21:23:46.989Z",
+          "$[].change_price": "2027-01-01T21:23:46.989Z",
+          "$[].change_rate": "2027-01-01T21:23:46.989Z",
+          "$[].signed_change_price": "2027-01-01T21:23:46.989Z",
+          "$[].signed_change_rate": "2027-01-01T21:23:46.989Z",
+          "$[].trade_volume": "2027-01-01T21:23:46.989Z",
+          "$[].acc_trade_price": "2027-01-01T21:23:46.989Z",
+          "$[].acc_trade_price_24h": "2027-01-01T21:23:46.989Z",
+          "$[].acc_trade_volume": "2027-01-01T21:23:46.989Z",
+          "$[].acc_trade_volume_24h": "2027-01-01T21:23:46.989Z",
+          "$[].highest_52_week_price": "2027-01-01T21:23:46.989Z",
+          "$[].highest_52_week_date": "2027-01-01T21:23:46.989Z",
+          "$[].lowest_52_week_price": "2027-01-01T21:23:46.989Z",
+          "$[].lowest_52_week_date": "2027-01-01T21:23:46.989Z",
+          "$[].timestamp": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1977,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 181,
     "keyed": true,
     "status": 200,
     "format": "json",
@@ -651,104 +645,104 @@
           "$.filings.files[].filingTo": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.cik": "2027-01-01T09:55:30.954Z",
-          "$.entityType": "2027-01-01T09:55:30.954Z",
-          "$.sic": "2027-01-01T09:55:30.954Z",
-          "$.sicDescription": "2027-01-01T09:55:30.954Z",
-          "$.ownerOrg": "2027-01-01T09:55:30.954Z",
-          "$.insiderTransactionForOwnerExists": "2027-01-01T09:55:30.954Z",
-          "$.insiderTransactionForIssuerExists": "2027-01-01T09:55:30.954Z",
-          "$.name": "2027-01-01T09:55:30.954Z",
-          "$.tickers": "2027-01-01T09:55:30.954Z",
-          "$.tickers[]": "2027-01-01T09:55:30.954Z",
-          "$.exchanges": "2027-01-01T09:55:30.954Z",
-          "$.exchanges[]": "2027-01-01T09:55:30.954Z",
-          "$.ein": "2027-01-01T09:55:30.954Z",
-          "$.lei": "2027-01-01T09:55:30.954Z",
-          "$.description": "2027-01-01T09:55:30.954Z",
-          "$.website": "2027-01-01T09:55:30.954Z",
-          "$.investorWebsite": "2027-01-01T09:55:30.954Z",
-          "$.category": "2027-01-01T09:55:30.954Z",
-          "$.fiscalYearEnd": "2027-01-01T09:55:30.954Z",
-          "$.stateOfIncorporation": "2027-01-01T09:55:30.954Z",
-          "$.stateOfIncorporationDescription": "2027-01-01T09:55:30.954Z",
-          "$.addresses": "2027-01-01T09:55:30.954Z",
-          "$.addresses.mailing": "2027-01-01T09:55:30.954Z",
-          "$.addresses.mailing.street1": "2027-01-01T09:55:30.954Z",
-          "$.addresses.mailing.street2": "2027-01-01T09:55:30.954Z",
-          "$.addresses.mailing.city": "2027-01-01T09:55:30.954Z",
-          "$.addresses.mailing.stateOrCountry": "2027-01-01T09:55:30.954Z",
-          "$.addresses.mailing.zipCode": "2027-01-01T09:55:30.954Z",
-          "$.addresses.mailing.stateOrCountryDescription": "2027-01-01T09:55:30.954Z",
-          "$.addresses.mailing.isForeignLocation": "2027-01-01T09:55:30.954Z",
-          "$.addresses.mailing.foreignStateTerritory": "2027-01-01T09:55:30.954Z",
-          "$.addresses.mailing.country": "2027-01-01T09:55:30.954Z",
-          "$.addresses.mailing.countryCode": "2027-01-01T09:55:30.954Z",
-          "$.addresses.business": "2027-01-01T09:55:30.954Z",
-          "$.addresses.business.street1": "2027-01-01T09:55:30.954Z",
-          "$.addresses.business.street2": "2027-01-01T09:55:30.954Z",
-          "$.addresses.business.city": "2027-01-01T09:55:30.954Z",
-          "$.addresses.business.stateOrCountry": "2027-01-01T09:55:30.954Z",
-          "$.addresses.business.zipCode": "2027-01-01T09:55:30.954Z",
-          "$.addresses.business.stateOrCountryDescription": "2027-01-01T09:55:30.954Z",
-          "$.addresses.business.isForeignLocation": "2027-01-01T09:55:30.954Z",
-          "$.addresses.business.foreignStateTerritory": "2027-01-01T09:55:30.954Z",
-          "$.addresses.business.country": "2027-01-01T09:55:30.954Z",
-          "$.addresses.business.countryCode": "2027-01-01T09:55:30.954Z",
-          "$.phone": "2027-01-01T09:55:30.954Z",
-          "$.flags": "2027-01-01T09:55:30.954Z",
-          "$.formerNames": "2027-01-01T09:55:30.954Z",
-          "$.formerNames[]": "2027-01-01T09:55:30.954Z",
-          "$.formerNames[].name": "2027-01-01T09:55:30.954Z",
-          "$.formerNames[].from": "2027-01-01T09:55:30.954Z",
-          "$.formerNames[].to": "2027-01-01T09:55:30.954Z",
-          "$.filings": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.accessionNumber": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.accessionNumber[]": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.filingDate": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.filingDate[]": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.reportDate": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.reportDate[]": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.acceptanceDateTime": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.acceptanceDateTime[]": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.act": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.act[]": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.form": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.form[]": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.fileNumber": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.fileNumber[]": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.filmNumber": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.filmNumber[]": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.items": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.items[]": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.core_type": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.core_type[]": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.size": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.size[]": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.isXBRL": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.isXBRL[]": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.isInlineXBRL": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.isInlineXBRL[]": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.isXBRLNumeric": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.isXBRLNumeric[]": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.primaryDocument": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.primaryDocument[]": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.primaryDocDescription": "2027-01-01T09:55:30.954Z",
-          "$.filings.recent.primaryDocDescription[]": "2027-01-01T09:55:30.954Z",
-          "$.filings.files": "2027-01-01T09:55:30.954Z",
-          "$.filings.files[]": "2027-01-01T09:55:30.954Z",
-          "$.filings.files[].name": "2027-01-01T09:55:30.954Z",
-          "$.filings.files[].filingCount": "2027-01-01T09:55:30.954Z",
-          "$.filings.files[].filingFrom": "2027-01-01T09:55:30.954Z",
-          "$.filings.files[].filingTo": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.cik": "2027-01-01T21:23:46.989Z",
+          "$.entityType": "2027-01-01T21:23:46.989Z",
+          "$.sic": "2027-01-01T21:23:46.989Z",
+          "$.sicDescription": "2027-01-01T21:23:46.989Z",
+          "$.ownerOrg": "2027-01-01T21:23:46.989Z",
+          "$.insiderTransactionForOwnerExists": "2027-01-01T21:23:46.989Z",
+          "$.insiderTransactionForIssuerExists": "2027-01-01T21:23:46.989Z",
+          "$.name": "2027-01-01T21:23:46.989Z",
+          "$.tickers": "2027-01-01T21:23:46.989Z",
+          "$.tickers[]": "2027-01-01T21:23:46.989Z",
+          "$.exchanges": "2027-01-01T21:23:46.989Z",
+          "$.exchanges[]": "2027-01-01T21:23:46.989Z",
+          "$.ein": "2027-01-01T21:23:46.989Z",
+          "$.lei": "2027-01-01T21:23:46.989Z",
+          "$.description": "2027-01-01T21:23:46.989Z",
+          "$.website": "2027-01-01T21:23:46.989Z",
+          "$.investorWebsite": "2027-01-01T21:23:46.989Z",
+          "$.category": "2027-01-01T21:23:46.989Z",
+          "$.fiscalYearEnd": "2027-01-01T21:23:46.989Z",
+          "$.stateOfIncorporation": "2027-01-01T21:23:46.989Z",
+          "$.stateOfIncorporationDescription": "2027-01-01T21:23:46.989Z",
+          "$.addresses": "2027-01-01T21:23:46.989Z",
+          "$.addresses.mailing": "2027-01-01T21:23:46.989Z",
+          "$.addresses.mailing.street1": "2027-01-01T21:23:46.989Z",
+          "$.addresses.mailing.street2": "2027-01-01T21:23:46.989Z",
+          "$.addresses.mailing.city": "2027-01-01T21:23:46.989Z",
+          "$.addresses.mailing.stateOrCountry": "2027-01-01T21:23:46.989Z",
+          "$.addresses.mailing.zipCode": "2027-01-01T21:23:46.989Z",
+          "$.addresses.mailing.stateOrCountryDescription": "2027-01-01T21:23:46.989Z",
+          "$.addresses.mailing.isForeignLocation": "2027-01-01T21:23:46.989Z",
+          "$.addresses.mailing.foreignStateTerritory": "2027-01-01T21:23:46.989Z",
+          "$.addresses.mailing.country": "2027-01-01T21:23:46.989Z",
+          "$.addresses.mailing.countryCode": "2027-01-01T21:23:46.989Z",
+          "$.addresses.business": "2027-01-01T21:23:46.989Z",
+          "$.addresses.business.street1": "2027-01-01T21:23:46.989Z",
+          "$.addresses.business.street2": "2027-01-01T21:23:46.989Z",
+          "$.addresses.business.city": "2027-01-01T21:23:46.989Z",
+          "$.addresses.business.stateOrCountry": "2027-01-01T21:23:46.989Z",
+          "$.addresses.business.zipCode": "2027-01-01T21:23:46.989Z",
+          "$.addresses.business.stateOrCountryDescription": "2027-01-01T21:23:46.989Z",
+          "$.addresses.business.isForeignLocation": "2027-01-01T21:23:46.989Z",
+          "$.addresses.business.foreignStateTerritory": "2027-01-01T21:23:46.989Z",
+          "$.addresses.business.country": "2027-01-01T21:23:46.989Z",
+          "$.addresses.business.countryCode": "2027-01-01T21:23:46.989Z",
+          "$.phone": "2027-01-01T21:23:46.989Z",
+          "$.flags": "2027-01-01T21:23:46.989Z",
+          "$.formerNames": "2027-01-01T21:23:46.989Z",
+          "$.formerNames[]": "2027-01-01T21:23:46.989Z",
+          "$.formerNames[].name": "2027-01-01T21:23:46.989Z",
+          "$.formerNames[].from": "2027-01-01T21:23:46.989Z",
+          "$.formerNames[].to": "2027-01-01T21:23:46.989Z",
+          "$.filings": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.accessionNumber": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.accessionNumber[]": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.filingDate": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.filingDate[]": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.reportDate": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.reportDate[]": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.acceptanceDateTime": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.acceptanceDateTime[]": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.act": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.act[]": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.form": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.form[]": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.fileNumber": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.fileNumber[]": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.filmNumber": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.filmNumber[]": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.items": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.items[]": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.core_type": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.core_type[]": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.size": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.size[]": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.isXBRL": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.isXBRL[]": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.isInlineXBRL": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.isInlineXBRL[]": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.isXBRLNumeric": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.isXBRLNumeric[]": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.primaryDocument": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.primaryDocument[]": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.primaryDocDescription": "2027-01-01T21:23:46.989Z",
+          "$.filings.recent.primaryDocDescription[]": "2027-01-01T21:23:46.989Z",
+          "$.filings.files": "2027-01-01T21:23:46.989Z",
+          "$.filings.files[]": "2027-01-01T21:23:46.989Z",
+          "$.filings.files[].name": "2027-01-01T21:23:46.989Z",
+          "$.filings.files[].filingCount": "2027-01-01T21:23:46.989Z",
+          "$.filings.files[].filingFrom": "2027-01-01T21:23:46.989Z",
+          "$.filings.files[].filingTo": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1790,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 60,
     "keyed": true,
     "status": 200,
     "format": "json",
@@ -759,8 +753,8 @@
     "failures": 0,
     "down": false,
     "shapes": {},
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1414,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 472,
     "keyed": true,
     "status": 403,
     "format": "empty",
@@ -778,15 +772,15 @@
           "$.errorCode": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.errorMessage": "2027-01-01T09:55:30.954Z",
-          "$.errorCode": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.errorMessage": "2027-01-01T21:23:46.989Z",
+          "$.errorCode": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1080,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 845,
     "keyed": false,
     "status": 401,
     "format": "json",
@@ -804,15 +798,15 @@
           "$.errorCode": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.errorMessage": "2027-01-01T09:55:30.954Z",
-          "$.errorCode": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.errorMessage": "2027-01-01T21:23:46.989Z",
+          "$.errorCode": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1132,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 928,
     "keyed": false,
     "status": 401,
     "format": "json",
@@ -830,15 +824,15 @@
           "$.message": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.errorType": "2027-01-01T09:55:30.954Z",
-          "$.message": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.errorType": "2027-01-01T21:23:46.989Z",
+          "$.message": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1464,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1156,
     "keyed": false,
     "status": 401,
     "format": "json",
@@ -858,17 +852,17 @@
           "$.error[].message": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.error": "2027-01-01T09:55:30.954Z",
-          "$.error[]": "2027-01-01T09:55:30.954Z",
-          "$.error[].code": "2027-01-01T09:55:30.954Z",
-          "$.error[].message": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.error": "2027-01-01T21:23:46.989Z",
+          "$.error[]": "2027-01-01T21:23:46.989Z",
+          "$.error[].code": "2027-01-01T21:23:46.989Z",
+          "$.error[].message": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1694,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1098,
     "keyed": false,
     "status": 200,
     "format": "json",
@@ -886,15 +880,15 @@
           "$.errorMessage": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.errorCode": "2027-01-01T09:55:30.954Z",
-          "$.errorMessage": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.errorCode": "2027-01-01T21:23:46.989Z",
+          "$.errorMessage": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 2769,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 826,
     "keyed": false,
     "status": 200,
     "format": "json",
@@ -914,16 +908,16 @@
           "$.success": "boolean"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.status_code": "2027-01-01T09:55:30.954Z",
-          "$.status_message": "2027-01-01T09:55:30.954Z",
-          "$.success": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.status_code": "2027-01-01T21:23:46.989Z",
+          "$.status_message": "2027-01-01T21:23:46.989Z",
+          "$.success": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 909,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 638,
     "keyed": false,
     "status": 401,
     "format": "json",
@@ -931,8 +925,8 @@
   },
   "kobis/gateway": {
     "firstSeen": "2026-12-07T20:31:32.746Z",
-    "failures": 2,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {
       "200": {
         "paths": {
@@ -942,21 +936,20 @@
           "$.faultInfo.errorCode": "string"
         },
         "lastSeen": {
-          "$": "2026-12-31T20:57:50.401Z",
-          "$.faultInfo": "2026-12-31T20:57:50.401Z",
-          "$.faultInfo.message": "2026-12-31T20:57:50.401Z",
-          "$.faultInfo.errorCode": "2026-12-31T20:57:50.401Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.faultInfo": "2027-01-01T21:23:46.989Z",
+          "$.faultInfo.message": "2027-01-01T21:23:46.989Z",
+          "$.faultInfo.errorCode": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 10484,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 861,
     "keyed": false,
     "status": 200,
     "format": "json",
-    "stableStatus": 200,
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    "stableStatus": 200
   },
   "chzzk/gateway": {
     "firstSeen": "2026-12-07T20:31:32.746Z",
@@ -970,15 +963,15 @@
           "$.message": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.code": "2027-01-01T09:55:30.954Z",
-          "$.message": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.code": "2027-01-01T21:23:46.989Z",
+          "$.message": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 2097,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1227,
     "keyed": true,
     "status": 401,
     "format": "json",
@@ -997,16 +990,16 @@
           "$.status.status_code": "number"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.status": "2027-01-01T09:55:30.954Z",
-          "$.status.message": "2027-01-01T09:55:30.954Z",
-          "$.status.status_code": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.status": "2027-01-01T21:23:46.989Z",
+          "$.status.message": "2027-01-01T21:23:46.989Z",
+          "$.status.status_code": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1733,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 997,
     "keyed": true,
     "status": 401,
     "format": "json",
@@ -1025,16 +1018,16 @@
           "$.error.message": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.error": "2027-01-01T09:55:30.954Z",
-          "$.error.name": "2027-01-01T09:55:30.954Z",
-          "$.error.message": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.error": "2027-01-01T21:23:46.989Z",
+          "$.error.name": "2027-01-01T21:23:46.989Z",
+          "$.error.message": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1734,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 992,
     "keyed": true,
     "status": 400,
     "format": "json",
@@ -1081,44 +1074,44 @@
           "$.rate.used": "number"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.resources": "2027-01-01T09:55:30.954Z",
-          "$.resources.code_search": "2027-01-01T09:55:30.954Z",
-          "$.resources.code_search.limit": "2027-01-01T09:55:30.954Z",
-          "$.resources.code_search.remaining": "2027-01-01T09:55:30.954Z",
-          "$.resources.code_search.reset": "2027-01-01T09:55:30.954Z",
-          "$.resources.code_search.used": "2027-01-01T09:55:30.954Z",
-          "$.resources.core": "2027-01-01T09:55:30.954Z",
-          "$.resources.core.limit": "2027-01-01T09:55:30.954Z",
-          "$.resources.core.remaining": "2027-01-01T09:55:30.954Z",
-          "$.resources.core.reset": "2027-01-01T09:55:30.954Z",
-          "$.resources.core.used": "2027-01-01T09:55:30.954Z",
-          "$.resources.graphql": "2027-01-01T09:55:30.954Z",
-          "$.resources.graphql.limit": "2027-01-01T09:55:30.954Z",
-          "$.resources.graphql.remaining": "2027-01-01T09:55:30.954Z",
-          "$.resources.graphql.reset": "2027-01-01T09:55:30.954Z",
-          "$.resources.graphql.used": "2027-01-01T09:55:30.954Z",
-          "$.resources.integration_manifest": "2027-01-01T09:55:30.954Z",
-          "$.resources.integration_manifest.limit": "2027-01-01T09:55:30.954Z",
-          "$.resources.integration_manifest.remaining": "2027-01-01T09:55:30.954Z",
-          "$.resources.integration_manifest.reset": "2027-01-01T09:55:30.954Z",
-          "$.resources.integration_manifest.used": "2027-01-01T09:55:30.954Z",
-          "$.resources.search": "2027-01-01T09:55:30.954Z",
-          "$.resources.search.limit": "2027-01-01T09:55:30.954Z",
-          "$.resources.search.remaining": "2027-01-01T09:55:30.954Z",
-          "$.resources.search.reset": "2027-01-01T09:55:30.954Z",
-          "$.resources.search.used": "2027-01-01T09:55:30.954Z",
-          "$.rate": "2027-01-01T09:55:30.954Z",
-          "$.rate.limit": "2027-01-01T09:55:30.954Z",
-          "$.rate.remaining": "2027-01-01T09:55:30.954Z",
-          "$.rate.reset": "2027-01-01T09:55:30.954Z",
-          "$.rate.used": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.resources": "2027-01-01T21:23:46.989Z",
+          "$.resources.code_search": "2027-01-01T21:23:46.989Z",
+          "$.resources.code_search.limit": "2027-01-01T21:23:46.989Z",
+          "$.resources.code_search.remaining": "2027-01-01T21:23:46.989Z",
+          "$.resources.code_search.reset": "2027-01-01T21:23:46.989Z",
+          "$.resources.code_search.used": "2027-01-01T21:23:46.989Z",
+          "$.resources.core": "2027-01-01T21:23:46.989Z",
+          "$.resources.core.limit": "2027-01-01T21:23:46.989Z",
+          "$.resources.core.remaining": "2027-01-01T21:23:46.989Z",
+          "$.resources.core.reset": "2027-01-01T21:23:46.989Z",
+          "$.resources.core.used": "2027-01-01T21:23:46.989Z",
+          "$.resources.graphql": "2027-01-01T21:23:46.989Z",
+          "$.resources.graphql.limit": "2027-01-01T21:23:46.989Z",
+          "$.resources.graphql.remaining": "2027-01-01T21:23:46.989Z",
+          "$.resources.graphql.reset": "2027-01-01T21:23:46.989Z",
+          "$.resources.graphql.used": "2027-01-01T21:23:46.989Z",
+          "$.resources.integration_manifest": "2027-01-01T21:23:46.989Z",
+          "$.resources.integration_manifest.limit": "2027-01-01T21:23:46.989Z",
+          "$.resources.integration_manifest.remaining": "2027-01-01T21:23:46.989Z",
+          "$.resources.integration_manifest.reset": "2027-01-01T21:23:46.989Z",
+          "$.resources.integration_manifest.used": "2027-01-01T21:23:46.989Z",
+          "$.resources.search": "2027-01-01T21:23:46.989Z",
+          "$.resources.search.limit": "2027-01-01T21:23:46.989Z",
+          "$.resources.search.remaining": "2027-01-01T21:23:46.989Z",
+          "$.resources.search.reset": "2027-01-01T21:23:46.989Z",
+          "$.resources.search.used": "2027-01-01T21:23:46.989Z",
+          "$.rate": "2027-01-01T21:23:46.989Z",
+          "$.rate.limit": "2027-01-01T21:23:46.989Z",
+          "$.rate.remaining": "2027-01-01T21:23:46.989Z",
+          "$.rate.reset": "2027-01-01T21:23:46.989Z",
+          "$.rate.used": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 28,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 859,
     "keyed": true,
     "status": 200,
     "format": "json",
@@ -1345,19 +1338,18 @@
   },
   "datagokr-weather-short/doc": {
     "firstSeen": "2026-12-10T18:58:36.499Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10381,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 3709,
     "keyed": true,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-10-19"
     ],
-    "stableStatus": 200,
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    "stableStatus": 200
   },
   "datagokr-nts-status/data": {
     "firstSeen": "2026-12-10T18:58:36.499Z",
@@ -1414,19 +1406,18 @@
   },
   "datagokr-nts-status/doc": {
     "firstSeen": "2026-12-10T18:58:36.499Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10494,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 3761,
     "keyed": true,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-05-13"
     ],
-    "stableStatus": 200,
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    "stableStatus": 200
   },
   "datagokr-onbid/data": {
     "firstSeen": "2026-12-10T18:58:36.499Z",
@@ -1597,19 +1588,18 @@
   },
   "datagokr-onbid/doc": {
     "firstSeen": "2026-12-10T18:58:36.499Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10495,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 4365,
     "keyed": true,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-12-07"
     ],
-    "stableStatus": 200,
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    "stableStatus": 200
   },
   "naver-book/gateway": {
     "firstSeen": "2026-12-10T18:58:36.499Z",
@@ -1623,15 +1613,15 @@
           "$.errorCode": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.errorMessage": "2027-01-01T09:55:30.954Z",
-          "$.errorCode": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.errorMessage": "2027-01-01T21:23:46.989Z",
+          "$.errorCode": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1063,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1040,
     "keyed": false,
     "status": 401,
     "format": "json",
@@ -1639,851 +1629,798 @@
   },
   "datagokr-15073861/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10044,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1724,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-06-30"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15101578/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10026,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 2602,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-12-24"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15058453/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10461,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1485,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-12-14"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15126469/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10433,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 2053,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-07-22"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15094808/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10277,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 2071,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
-      "2026-12-28"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+      "2026-12-30"
+    ]
   },
   "datagokr-15126468/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10420,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1106,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-09-08"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15134735/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10494,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 3944,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-07-10"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15012005/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10490,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 2389,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-12-02"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15000193/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10496,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 690,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2023-03-08"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15000332/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10491,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1361,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2025-12-02"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15057332/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10491,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1772,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-08-07"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15126474/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10492,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 889,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-07-29"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-3046071/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10496,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1743,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2025-11-25"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15059468/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10491,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1542,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-11-27"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15000314/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10497,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 845,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2025-12-02"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15059093/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10493,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1417,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2025-09-17"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15000124/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10490,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1444,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2021-08-17"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15126467/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10492,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1534,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-12-22"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15129397/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10496,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1132,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-11-10"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15057210/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10491,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1549,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2025-09-17"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15001698/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10497,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1490,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-05-12"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15095677/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10493,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1584,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-09-18"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15073855/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10490,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1864,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-06-30"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15000303/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10493,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1606,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2025-12-02"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15125364/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10493,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 967,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
-      "2026-11-25"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+      "2026-12-30"
+    ]
   },
   "datagokr-15000415/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10488,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1775,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-12-22"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15127578/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10494,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1561,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-09-16"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15073877/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10491,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1396,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-06-30"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15077871/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10487,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 960,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2025-11-07"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15058815/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10491,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1567,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-12-16"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15076352/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10496,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1236,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-07-21"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15001699/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10492,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1862,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-05-29"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15126464/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10498,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 962,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-07-22"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15073885/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10495,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1373,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-06-30"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15043459/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10491,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1481,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-11-20"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15094807/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10495,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1386,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
-      "2026-12-28"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+      "2026-12-30"
+    ]
   },
   "datagokr-15129427/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10498,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1995,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-11-10"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15000576/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10493,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1249,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2025-07-03"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15098534/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10500,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 948,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
-      "2023-07-12"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+      "2026-12-17"
+    ]
   },
   "datagokr-15126463/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10496,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1369,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-07-22"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15094775/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10491,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1493,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
-      "2026-12-28"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+      "2026-12-30"
+    ]
   },
   "datagokr-15126475/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10494,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1240,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-07-22"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15126473/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10496,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1381,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-07-22"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15129437/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10492,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1608,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-08-10"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15100475/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10497,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 872,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-12-23"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15080346/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10494,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1318,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2025-05-12"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15043184/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10490,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1393,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-11-20"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15126465/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10495,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1230,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-07-22"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15000563/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10494,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1528,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-08-27"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15126466/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10490,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 964,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-07-22"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15075057/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10494,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1207,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2025-09-19"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15058822/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10491,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1349,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-02-12"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "datagokr-15085288/doc": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 3,
-    "down": true,
+    "failures": 0,
+    "down": false,
     "shapes": {},
-    "checkedAt": "2026-12-31T20:57:50.401Z",
-    "ms": 10487,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1075,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
     "format": "html",
     "extract": [
       "2026-10-30"
-    ],
-    "error": "UND_ERR_CONNECT_TIMEOUT"
+    ]
   },
   "bok-ecos/data": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
@@ -2513,31 +2450,31 @@
           "$.StatisticSearch.row[].DATA_VALUE": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.StatisticSearch": "2027-01-01T09:55:30.954Z",
-          "$.StatisticSearch.list_total_count": "2027-01-01T09:55:30.954Z",
-          "$.StatisticSearch.row": "2027-01-01T09:55:30.954Z",
-          "$.StatisticSearch.row[]": "2027-01-01T09:55:30.954Z",
-          "$.StatisticSearch.row[].STAT_CODE": "2027-01-01T09:55:30.954Z",
-          "$.StatisticSearch.row[].STAT_NAME": "2027-01-01T09:55:30.954Z",
-          "$.StatisticSearch.row[].ITEM_CODE1": "2027-01-01T09:55:30.954Z",
-          "$.StatisticSearch.row[].ITEM_NAME1": "2027-01-01T09:55:30.954Z",
-          "$.StatisticSearch.row[].ITEM_CODE2": "2027-01-01T09:55:30.954Z",
-          "$.StatisticSearch.row[].ITEM_NAME2": "2027-01-01T09:55:30.954Z",
-          "$.StatisticSearch.row[].ITEM_CODE3": "2027-01-01T09:55:30.954Z",
-          "$.StatisticSearch.row[].ITEM_NAME3": "2027-01-01T09:55:30.954Z",
-          "$.StatisticSearch.row[].ITEM_CODE4": "2027-01-01T09:55:30.954Z",
-          "$.StatisticSearch.row[].ITEM_NAME4": "2027-01-01T09:55:30.954Z",
-          "$.StatisticSearch.row[].UNIT_NAME": "2027-01-01T09:55:30.954Z",
-          "$.StatisticSearch.row[].WGT": "2027-01-01T09:55:30.954Z",
-          "$.StatisticSearch.row[].TIME": "2027-01-01T09:55:30.954Z",
-          "$.StatisticSearch.row[].DATA_VALUE": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.StatisticSearch": "2027-01-01T21:23:46.989Z",
+          "$.StatisticSearch.list_total_count": "2027-01-01T21:23:46.989Z",
+          "$.StatisticSearch.row": "2027-01-01T21:23:46.989Z",
+          "$.StatisticSearch.row[]": "2027-01-01T21:23:46.989Z",
+          "$.StatisticSearch.row[].STAT_CODE": "2027-01-01T21:23:46.989Z",
+          "$.StatisticSearch.row[].STAT_NAME": "2027-01-01T21:23:46.989Z",
+          "$.StatisticSearch.row[].ITEM_CODE1": "2027-01-01T21:23:46.989Z",
+          "$.StatisticSearch.row[].ITEM_NAME1": "2027-01-01T21:23:46.989Z",
+          "$.StatisticSearch.row[].ITEM_CODE2": "2027-01-01T21:23:46.989Z",
+          "$.StatisticSearch.row[].ITEM_NAME2": "2027-01-01T21:23:46.989Z",
+          "$.StatisticSearch.row[].ITEM_CODE3": "2027-01-01T21:23:46.989Z",
+          "$.StatisticSearch.row[].ITEM_NAME3": "2027-01-01T21:23:46.989Z",
+          "$.StatisticSearch.row[].ITEM_CODE4": "2027-01-01T21:23:46.989Z",
+          "$.StatisticSearch.row[].ITEM_NAME4": "2027-01-01T21:23:46.989Z",
+          "$.StatisticSearch.row[].UNIT_NAME": "2027-01-01T21:23:46.989Z",
+          "$.StatisticSearch.row[].WGT": "2027-01-01T21:23:46.989Z",
+          "$.StatisticSearch.row[].TIME": "2027-01-01T21:23:46.989Z",
+          "$.StatisticSearch.row[].DATA_VALUE": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 823,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 486,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
@@ -2545,7 +2482,7 @@
   },
   "gg-data/data": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 0,
+    "failures": 1,
     "down": false,
     "shapes": {
       "200": {
@@ -2608,12 +2545,13 @@
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1293,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 15001,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
-    "format": "json"
+    "format": "json",
+    "error": "timeout"
   },
   "seoul-subway/data": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
@@ -2665,53 +2603,53 @@
           "$.realtimeArrivalList[].lstcarAt": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.errorMessage": "2027-01-01T09:55:30.954Z",
-          "$.errorMessage.status": "2027-01-01T09:55:30.954Z",
-          "$.errorMessage.code": "2027-01-01T09:55:30.954Z",
-          "$.errorMessage.message": "2027-01-01T09:55:30.954Z",
-          "$.errorMessage.link": "2027-01-01T09:55:30.954Z",
-          "$.errorMessage.developerMessage": "2027-01-01T09:55:30.954Z",
-          "$.errorMessage.total": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[]": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].beginRow": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].endRow": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].curPage": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].pageRow": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].totalCount": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].rowNum": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].selectedCount": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].subwayId": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].subwayNm": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].updnLine": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].trainLineNm": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].subwayHeading": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].statnFid": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].statnTid": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].statnId": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].statnNm": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].trainCo": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].trnsitCo": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].ordkey": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].subwayList": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].statnList": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].btrainSttus": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].barvlDt": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].btrainNo": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].bstatnId": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].bstatnNm": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].recptnDt": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].arvlMsg2": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].arvlMsg3": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].arvlCd": "2027-01-01T09:55:30.954Z",
-          "$.realtimeArrivalList[].lstcarAt": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.errorMessage": "2027-01-01T21:23:46.989Z",
+          "$.errorMessage.status": "2027-01-01T21:23:46.989Z",
+          "$.errorMessage.code": "2027-01-01T21:23:46.989Z",
+          "$.errorMessage.message": "2027-01-01T21:23:46.989Z",
+          "$.errorMessage.link": "2027-01-01T21:23:46.989Z",
+          "$.errorMessage.developerMessage": "2027-01-01T21:23:46.989Z",
+          "$.errorMessage.total": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[]": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].beginRow": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].endRow": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].curPage": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].pageRow": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].totalCount": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].rowNum": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].selectedCount": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].subwayId": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].subwayNm": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].updnLine": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].trainLineNm": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].subwayHeading": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].statnFid": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].statnTid": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].statnId": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].statnNm": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].trainCo": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].trnsitCo": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].ordkey": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].subwayList": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].statnList": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].btrainSttus": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].barvlDt": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].btrainNo": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].bstatnId": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].bstatnNm": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].recptnDt": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].arvlMsg2": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].arvlMsg3": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].arvlCd": "2027-01-01T21:23:46.989Z",
+          "$.realtimeArrivalList[].lstcarAt": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1380,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1097,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
@@ -2754,40 +2692,40 @@
           "$[].timestamp": "number"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$[]": "2027-01-01T09:55:30.954Z",
-          "$[].market": "2027-01-01T09:55:30.954Z",
-          "$[].trade_date": "2027-01-01T09:55:30.954Z",
-          "$[].trade_time": "2027-01-01T09:55:30.954Z",
-          "$[].trade_date_kst": "2027-01-01T09:55:30.954Z",
-          "$[].trade_time_kst": "2027-01-01T09:55:30.954Z",
-          "$[].trade_timestamp": "2027-01-01T09:55:30.954Z",
-          "$[].opening_price": "2027-01-01T09:55:30.954Z",
-          "$[].high_price": "2027-01-01T09:55:30.954Z",
-          "$[].low_price": "2027-01-01T09:55:30.954Z",
-          "$[].trade_price": "2027-01-01T09:55:30.954Z",
-          "$[].prev_closing_price": "2027-01-01T09:55:30.954Z",
-          "$[].change": "2027-01-01T09:55:30.954Z",
-          "$[].change_price": "2027-01-01T09:55:30.954Z",
-          "$[].change_rate": "2027-01-01T09:55:30.954Z",
-          "$[].signed_change_price": "2027-01-01T09:55:30.954Z",
-          "$[].signed_change_rate": "2027-01-01T09:55:30.954Z",
-          "$[].trade_volume": "2027-01-01T09:55:30.954Z",
-          "$[].acc_trade_price": "2027-01-01T09:55:30.954Z",
-          "$[].acc_trade_price_24h": "2027-01-01T09:55:30.954Z",
-          "$[].acc_trade_volume": "2027-01-01T09:55:30.954Z",
-          "$[].acc_trade_volume_24h": "2027-01-01T09:55:30.954Z",
-          "$[].highest_52_week_price": "2027-01-01T09:55:30.954Z",
-          "$[].highest_52_week_date": "2027-01-01T09:55:30.954Z",
-          "$[].lowest_52_week_price": "2027-01-01T09:55:30.954Z",
-          "$[].lowest_52_week_date": "2027-01-01T09:55:30.954Z",
-          "$[].timestamp": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$[]": "2027-01-01T21:23:46.989Z",
+          "$[].market": "2027-01-01T21:23:46.989Z",
+          "$[].trade_date": "2027-01-01T21:23:46.989Z",
+          "$[].trade_time": "2027-01-01T21:23:46.989Z",
+          "$[].trade_date_kst": "2027-01-01T21:23:46.989Z",
+          "$[].trade_time_kst": "2027-01-01T21:23:46.989Z",
+          "$[].trade_timestamp": "2027-01-01T21:23:46.989Z",
+          "$[].opening_price": "2027-01-01T21:23:46.989Z",
+          "$[].high_price": "2027-01-01T21:23:46.989Z",
+          "$[].low_price": "2027-01-01T21:23:46.989Z",
+          "$[].trade_price": "2027-01-01T21:23:46.989Z",
+          "$[].prev_closing_price": "2027-01-01T21:23:46.989Z",
+          "$[].change": "2027-01-01T21:23:46.989Z",
+          "$[].change_price": "2027-01-01T21:23:46.989Z",
+          "$[].change_rate": "2027-01-01T21:23:46.989Z",
+          "$[].signed_change_price": "2027-01-01T21:23:46.989Z",
+          "$[].signed_change_rate": "2027-01-01T21:23:46.989Z",
+          "$[].trade_volume": "2027-01-01T21:23:46.989Z",
+          "$[].acc_trade_price": "2027-01-01T21:23:46.989Z",
+          "$[].acc_trade_price_24h": "2027-01-01T21:23:46.989Z",
+          "$[].acc_trade_volume": "2027-01-01T21:23:46.989Z",
+          "$[].acc_trade_volume_24h": "2027-01-01T21:23:46.989Z",
+          "$[].highest_52_week_price": "2027-01-01T21:23:46.989Z",
+          "$[].highest_52_week_date": "2027-01-01T21:23:46.989Z",
+          "$[].lowest_52_week_price": "2027-01-01T21:23:46.989Z",
+          "$[].lowest_52_week_date": "2027-01-01T21:23:46.989Z",
+          "$[].timestamp": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1558,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 481,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
@@ -2826,36 +2764,36 @@
           "$.tickers[].id": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.result": "2027-01-01T09:55:30.954Z",
-          "$.error_code": "2027-01-01T09:55:30.954Z",
-          "$.server_time": "2027-01-01T09:55:30.954Z",
-          "$.tickers": "2027-01-01T09:55:30.954Z",
-          "$.tickers[]": "2027-01-01T09:55:30.954Z",
-          "$.tickers[].quote_currency": "2027-01-01T09:55:30.954Z",
-          "$.tickers[].target_currency": "2027-01-01T09:55:30.954Z",
-          "$.tickers[].timestamp": "2027-01-01T09:55:30.954Z",
-          "$.tickers[].high": "2027-01-01T09:55:30.954Z",
-          "$.tickers[].low": "2027-01-01T09:55:30.954Z",
-          "$.tickers[].first": "2027-01-01T09:55:30.954Z",
-          "$.tickers[].last": "2027-01-01T09:55:30.954Z",
-          "$.tickers[].quote_volume": "2027-01-01T09:55:30.954Z",
-          "$.tickers[].target_volume": "2027-01-01T09:55:30.954Z",
-          "$.tickers[].best_asks": "2027-01-01T09:55:30.954Z",
-          "$.tickers[].best_asks[]": "2027-01-01T09:55:30.954Z",
-          "$.tickers[].best_asks[].price": "2027-01-01T09:55:30.954Z",
-          "$.tickers[].best_asks[].qty": "2027-01-01T09:55:30.954Z",
-          "$.tickers[].best_bids": "2027-01-01T09:55:30.954Z",
-          "$.tickers[].best_bids[]": "2027-01-01T09:55:30.954Z",
-          "$.tickers[].best_bids[].price": "2027-01-01T09:55:30.954Z",
-          "$.tickers[].best_bids[].qty": "2027-01-01T09:55:30.954Z",
-          "$.tickers[].id": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.result": "2027-01-01T21:23:46.989Z",
+          "$.error_code": "2027-01-01T21:23:46.989Z",
+          "$.server_time": "2027-01-01T21:23:46.989Z",
+          "$.tickers": "2027-01-01T21:23:46.989Z",
+          "$.tickers[]": "2027-01-01T21:23:46.989Z",
+          "$.tickers[].quote_currency": "2027-01-01T21:23:46.989Z",
+          "$.tickers[].target_currency": "2027-01-01T21:23:46.989Z",
+          "$.tickers[].timestamp": "2027-01-01T21:23:46.989Z",
+          "$.tickers[].high": "2027-01-01T21:23:46.989Z",
+          "$.tickers[].low": "2027-01-01T21:23:46.989Z",
+          "$.tickers[].first": "2027-01-01T21:23:46.989Z",
+          "$.tickers[].last": "2027-01-01T21:23:46.989Z",
+          "$.tickers[].quote_volume": "2027-01-01T21:23:46.989Z",
+          "$.tickers[].target_volume": "2027-01-01T21:23:46.989Z",
+          "$.tickers[].best_asks": "2027-01-01T21:23:46.989Z",
+          "$.tickers[].best_asks[]": "2027-01-01T21:23:46.989Z",
+          "$.tickers[].best_asks[].price": "2027-01-01T21:23:46.989Z",
+          "$.tickers[].best_asks[].qty": "2027-01-01T21:23:46.989Z",
+          "$.tickers[].best_bids": "2027-01-01T21:23:46.989Z",
+          "$.tickers[].best_bids[]": "2027-01-01T21:23:46.989Z",
+          "$.tickers[].best_bids[].price": "2027-01-01T21:23:46.989Z",
+          "$.tickers[].best_bids[].qty": "2027-01-01T21:23:46.989Z",
+          "$.tickers[].id": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 810,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 469,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
@@ -2887,29 +2825,29 @@
           "$.data[].lastTradedAt": "number"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.success": "2027-01-01T09:55:30.954Z",
-          "$.data": "2027-01-01T09:55:30.954Z",
-          "$.data[]": "2027-01-01T09:55:30.954Z",
-          "$.data[].symbol": "2027-01-01T09:55:30.954Z",
-          "$.data[].open": "2027-01-01T09:55:30.954Z",
-          "$.data[].high": "2027-01-01T09:55:30.954Z",
-          "$.data[].low": "2027-01-01T09:55:30.954Z",
-          "$.data[].close": "2027-01-01T09:55:30.954Z",
-          "$.data[].prevClose": "2027-01-01T09:55:30.954Z",
-          "$.data[].priceChange": "2027-01-01T09:55:30.954Z",
-          "$.data[].priceChangePercent": "2027-01-01T09:55:30.954Z",
-          "$.data[].volume": "2027-01-01T09:55:30.954Z",
-          "$.data[].quoteVolume": "2027-01-01T09:55:30.954Z",
-          "$.data[].bestBidPrice": "2027-01-01T09:55:30.954Z",
-          "$.data[].bestAskPrice": "2027-01-01T09:55:30.954Z",
-          "$.data[].lastTradedAt": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.success": "2027-01-01T21:23:46.989Z",
+          "$.data": "2027-01-01T21:23:46.989Z",
+          "$.data[]": "2027-01-01T21:23:46.989Z",
+          "$.data[].symbol": "2027-01-01T21:23:46.989Z",
+          "$.data[].open": "2027-01-01T21:23:46.989Z",
+          "$.data[].high": "2027-01-01T21:23:46.989Z",
+          "$.data[].low": "2027-01-01T21:23:46.989Z",
+          "$.data[].close": "2027-01-01T21:23:46.989Z",
+          "$.data[].prevClose": "2027-01-01T21:23:46.989Z",
+          "$.data[].priceChange": "2027-01-01T21:23:46.989Z",
+          "$.data[].priceChangePercent": "2027-01-01T21:23:46.989Z",
+          "$.data[].volume": "2027-01-01T21:23:46.989Z",
+          "$.data[].quoteVolume": "2027-01-01T21:23:46.989Z",
+          "$.data[].bestBidPrice": "2027-01-01T21:23:46.989Z",
+          "$.data[].bestAskPrice": "2027-01-01T21:23:46.989Z",
+          "$.data[].lastTradedAt": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 442,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 706,
     "keyed": true,
     "stableStatus": 200,
     "status": 200,
@@ -2933,21 +2871,21 @@
           "$.results.juso": null
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.results": "2027-01-01T09:55:30.954Z",
-          "$.results.common": "2027-01-01T09:55:30.954Z",
-          "$.results.common.countPerPage": "2027-01-01T09:55:30.954Z",
-          "$.results.common.errorMessage": "2027-01-01T09:55:30.954Z",
-          "$.results.common.errorCode": "2027-01-01T09:55:30.954Z",
-          "$.results.common.totalCount": "2027-01-01T09:55:30.954Z",
-          "$.results.common.currentPage": "2027-01-01T09:55:30.954Z",
-          "$.results.juso": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.results": "2027-01-01T21:23:46.989Z",
+          "$.results.common": "2027-01-01T21:23:46.989Z",
+          "$.results.common.countPerPage": "2027-01-01T21:23:46.989Z",
+          "$.results.common.errorMessage": "2027-01-01T21:23:46.989Z",
+          "$.results.common.errorCode": "2027-01-01T21:23:46.989Z",
+          "$.results.common.totalCount": "2027-01-01T21:23:46.989Z",
+          "$.results.common.currentPage": "2027-01-01T21:23:46.989Z",
+          "$.results.juso": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 825,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 730,
     "keyed": false,
     "stableStatus": 200,
     "status": 200,
@@ -2955,15 +2893,16 @@
   },
   "vworld/gateway": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
-    "failures": 0,
+    "failures": 1,
     "down": false,
     "shapes": {},
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1224,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 720,
     "keyed": false,
     "stableStatus": 502,
     "status": 502,
-    "format": "text"
+    "format": "text",
+    "error": "UND_ERR_SOCKET"
   },
   "kma-apihub/gateway": {
     "firstSeen": "2026-12-20T21:55:48.597Z",
@@ -2978,16 +2917,16 @@
           "$.result.message": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.result": "2027-01-01T09:55:30.954Z",
-          "$.result.status": "2027-01-01T09:55:30.954Z",
-          "$.result.message": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.result": "2027-01-01T21:23:46.989Z",
+          "$.result.status": "2027-01-01T21:23:46.989Z",
+          "$.result.message": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 2350,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 1317,
     "keyed": false,
     "stableStatus": 401,
     "status": 401,
@@ -3004,14 +2943,14 @@
           "$.type": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.type": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.type": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1805,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 590,
     "keyed": true,
     "stableStatus": 401,
     "status": 401,
@@ -3029,15 +2968,15 @@
           "$.errMsg": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.err": "2027-01-01T09:55:30.954Z",
-          "$.errMsg": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.err": "2027-01-01T21:23:46.989Z",
+          "$.errMsg": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 2043,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 776,
     "keyed": false,
     "stableStatus": 200,
     "status": 200,
@@ -3057,17 +2996,17 @@
           "dbs/db/responsetime": null
         },
         "lastSeen": {
-          "dbs": "2027-01-01T09:55:30.954Z",
-          "dbs/db": "2027-01-01T09:55:30.954Z",
-          "dbs/db/returncode": "2027-01-01T09:55:30.954Z",
-          "dbs/db/errmsg": "2027-01-01T09:55:30.954Z",
-          "dbs/db/responsetime": "2027-01-01T09:55:30.954Z"
+          "dbs": "2027-01-01T21:23:46.989Z",
+          "dbs/db": "2027-01-01T21:23:46.989Z",
+          "dbs/db/returncode": "2027-01-01T21:23:46.989Z",
+          "dbs/db/errmsg": "2027-01-01T21:23:46.989Z",
+          "dbs/db/responsetime": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1653,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 690,
     "keyed": false,
     "stableStatus": 200,
     "status": 200,
@@ -3086,16 +3025,16 @@
           "$.response.error": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.response": "2027-01-01T09:55:30.954Z",
-          "$.response.errCode": "2027-01-01T09:55:30.954Z",
-          "$.response.error": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.response": "2027-01-01T21:23:46.989Z",
+          "$.response.errCode": "2027-01-01T21:23:46.989Z",
+          "$.response.error": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1911,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 894,
     "keyed": false,
     "stableStatus": 200,
     "status": 200,
@@ -3113,15 +3052,15 @@
           "$.errorMsg": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.errorCode": "2027-01-01T09:55:30.954Z",
-          "$.errorMsg": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.errorCode": "2027-01-01T21:23:46.989Z",
+          "$.errorMsg": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 960,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 762,
     "keyed": false,
     "stableStatus": 200,
     "status": 200,
@@ -3139,15 +3078,15 @@
           "$.message": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.code": "2027-01-01T09:55:30.954Z",
-          "$.message": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.code": "2027-01-01T21:23:46.989Z",
+          "$.message": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1192,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 968,
     "keyed": false,
     "stableStatus": 200,
     "status": 200,
@@ -3165,15 +3104,15 @@
           "$.msg": "string"
         },
         "lastSeen": {
-          "$": "2027-01-01T09:55:30.954Z",
-          "$.result": "2027-01-01T09:55:30.954Z",
-          "$.msg": "2027-01-01T09:55:30.954Z"
+          "$": "2027-01-01T21:23:46.989Z",
+          "$.result": "2027-01-01T21:23:46.989Z",
+          "$.msg": "2027-01-01T21:23:46.989Z"
         },
         "missingSince": {}
       }
     },
-    "checkedAt": "2027-01-01T09:55:30.954Z",
-    "ms": 1045,
+    "checkedAt": "2027-01-01T21:23:46.989Z",
+    "ms": 904,
     "keyed": false,
     "stableStatus": 200,
     "status": 200,

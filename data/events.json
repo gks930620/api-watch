@@ -1,5 +1,642 @@
 [
   {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-animal",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-holiday",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-weather-short",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-nts-status",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-onbid",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-tide",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-license",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-subscription",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-g2b",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "kobis",
+    "probe": "gateway",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15073861",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15101578",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15058453",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15126469",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15094808",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15094808",
+    "probe": "doc",
+    "kind": "page",
+    "detail": {
+      "from": [
+        "2026-12-28"
+      ],
+      "to": [
+        "2026-12-30"
+      ]
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15126468",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15134735",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15012005",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15000193",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15000332",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15057332",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15126474",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-3046071",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15059468",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15000314",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15059093",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15000124",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15126467",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15129397",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15057210",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15001698",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15095677",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15073855",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15000303",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15125364",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15125364",
+    "probe": "doc",
+    "kind": "page",
+    "detail": {
+      "from": [
+        "2026-11-25"
+      ],
+      "to": [
+        "2026-12-30"
+      ]
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15000415",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15127578",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15073877",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15077871",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15058815",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15076352",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15001699",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15126464",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15073885",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15043459",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15094807",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15094807",
+    "probe": "doc",
+    "kind": "page",
+    "detail": {
+      "from": [
+        "2026-12-28"
+      ],
+      "to": [
+        "2026-12-30"
+      ]
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15129427",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15000576",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15098534",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15098534",
+    "probe": "doc",
+    "kind": "page",
+    "detail": {
+      "from": [
+        "2023-07-12"
+      ],
+      "to": [
+        "2026-12-17"
+      ]
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15126463",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15094775",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15094775",
+    "probe": "doc",
+    "kind": "page",
+    "detail": {
+      "from": [
+        "2026-12-28"
+      ],
+      "to": [
+        "2026-12-30"
+      ]
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15126475",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15126473",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15129437",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15100475",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15080346",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15043184",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15126465",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15000563",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15126466",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15075057",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15058822",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
+    "time": "2027-01-01T21:23:46.989Z",
+    "api": "datagokr-15085288",
+    "probe": "doc",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
     "time": "2027-01-01T09:55:30.954Z",
     "api": "kobis",
     "probe": "gateway",
