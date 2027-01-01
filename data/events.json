@@ -1,5 +1,23 @@
 [
   {
+    "time": "2027-01-01T09:55:30.954Z",
+    "api": "kobis",
+    "probe": "gateway",
+    "kind": "down",
+    "detail": {
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    }
+  },
+  {
+    "time": "2027-01-01T09:55:30.954Z",
+    "api": "law",
+    "probe": "gateway",
+    "kind": "recovered",
+    "detail": {
+      "status": 200
+    }
+  },
+  {
     "time": "2027-01-01T01:28:30.219Z",
     "api": "neis",
     "probe": "school",
