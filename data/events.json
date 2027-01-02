@@ -1,5 +1,14 @@
 [
   {
+    "time": "2027-01-02T01:22:18.675Z",
+    "api": "gg-data",
+    "probe": "data",
+    "kind": "down",
+    "detail": {
+      "error": "timeout"
+    }
+  },
+  {
     "time": "2027-01-01T21:23:46.989Z",
     "api": "datagokr-animal",
     "probe": "doc",
